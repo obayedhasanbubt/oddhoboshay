@@ -1,5 +1,66 @@
 [
   {
+    "id": "daily-sun-bd-01c8a74698",
+    "date": "2026-12-21",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Who is responsible for banking disruptions? - www.daily-sun.com",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xRGV6TU5fUUZFbjB6SC14cjJnaE5LTGZyYWpBaEdxYU9ZXzZvbUM0Rlo3aUs1YnlQMnNqRld4ZXZId3hRODRlSkdCZG5jYUVRTktieQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Who is responsible for banking disruptions? www.daily-sun.com",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Who is responsible for banking disruptions?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"Who is responsible for banking disruptions? - www.daily-sun.com\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Who is responsible for banking disruptions? - www.daily-sun.com\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Who is responsible for banking disruptions? - www.daily-sun.com\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Who is responsible for banking disruptions? www.daily-sun.com",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "financial-express-50eff6a467",
     "date": "2026-12-21",
     "newspaperId": "financial-express",

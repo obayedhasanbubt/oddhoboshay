@@ -1,5 +1,384 @@
 [
   {
+    "id": "daily-star-editorial-8416d8faec",
+    "date": "2026-12-25",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Bangladesh’s green-certified factories are not as sustainable as they seem",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 15:01:48 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHJrNDZva2RnV1JyUld1eG9VdjFSSU5peHJORDRwX3phaVFDcUJQYWFzdGZBRzB6TkxkTEhxb1FvUlhRTW5raU1waHhlVzFRaWZwTGdKQkVpSzZtblEwZ3p3Q19yZXZRWHE0ZHJaZjRDYTViMnZnMnlEOXBfNXNiOHpGNDhWRkF5X0lpaUppS3VmN0dCMTdScmotODI4aGFHOUJIdkRqOE4tZVEtRGptUm1nSzk2ckFTRTJoMEhsQTI?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Bangladesh’s green-certified factories are not as sustainable as they seem\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "sustainable",
+        "uccharon": "সাসটেইনেবল (suh-STAY-nuh-buhl)",
+        "pos": "adjective",
+        "bn": "টেকসই / দীর্ঘমেয়াদী ও পরিবেশবান্ধব",
+        "en": "Able to be maintained at a certain rate or level without depleting resources.",
+        "synonyms": [
+          "viable",
+          "durable",
+          "eco-friendly",
+          "enduring"
+        ],
+        "antonyms": [
+          "unsustainable",
+          "temporary",
+          "depleting"
+        ],
+        "bcsRef": "35th–46th BCS Core",
+        "example": "Sustainable urban planning must prioritize public transit and green parks."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bangladesh’s green-certified factories are not as sustainable as they seem\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bangladesh’s green-certified factories are not as sustainable as they seem\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "ittefaq-bn-b183f6d994",
+    "date": "2026-12-25",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "দাউদ ইব্রাহিমের মুম্বাইয়ের বাসভবন ভেঙে ফেলার নির্দেশ হাইকোর্টের",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 10:15:32 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipARBVV95cUxPc0FocU5DcWFlUjktSzh6cms3QTNLZ2U5R1czWUQ0VUh3eFV3MXlFcDdSdjktZmxybGJoaHJXeDhpOVEtRDk4Y2hMWEJwUW9ncTYtQlkyV1M4OGp3My14RTY3M21GV0hsSk5kT0o1YXRfNVdYc0ZoTVA3SzI2VUpValFFa3d4Yk1Td0ViYlVrTlZrbGxjMTBRUzVPTUg5MkVCM0x1UG5xLWZScFNuay1SVmhQeEFoUmN3TktFd0V0TkFuQUxqRFQ2Ny1nVEVpaWFpMmVxWnhXOXZGSTgwR1k1OWl1WVEzaklyUjhxZGZFejN3WWxOYmF2eFZPM1I1bF94and5Rmszdk5jOV9jOU52SVBRU1dMMlllOENJYU5IbU4yOUloOTJ2UEVfZk1oNHM4TnFUQ2I5NHNOTlpQZlJhQjJqQlN4RVNYSHNfN2Z4UWNTczdhajBpaUhwdXB5Mk9saFNBZEJWMklLWk9QOGxucWYwVFJmS1NCZ1pPa3dFbnBuX1RKWFZuZk9fdy1CcUhXald0VENrVzl6eklUR2FwNWRSRkgwMFF5S2c3RmVLYmNsY3k1eUg1RWFaUFRnU2tRX0Y2M3JvdERvRjZua1hFT3FNS2VFaW11WE85WWx5WXZ3b3d2WEpiWFlRd0hGYXUwU2lXdmJuSlBteThMQ2ZlMHZyb0JnZXladGJNU1dqSzRFRzJwT3NjTnNnVHRoMWdTdV9kZNIBqgRBVV95cUxOTTVOS3pGNGx4Mjk4Y3d2NXNsUFJ3WHhHejRtZmJPN0xLSmtreXp2bVhzSlZxeFlvSGwtejVMbksxUTNwVmtFSDBkM2M1Y0FGeEpRZ29yYjV1YTBKWGNCVkV0bWdNaEkta1lPQVhWWENRNU5faGJQejNDdDZfMWtmUkpoTzE3V2lxanpZa0N3UHl2MS1KQmllNkhlTUF4ZFNzVkxybjdGRXNyRWtxM0dDVE5YZzhZcWtPSkZtdVVhWUpxaUFrLW1JblJydnlyaTJ0dE4yYXhua19fLXJPNmNuc0dEamhFSmNNeUVFNmZ6VTdxamhRcTRLTEs5bG9xXzNJMVFaR0Rha0VuNzMyLVBIbFhyNzR5d2trTzlwUDJOaHR1M3JXaE1DcUVHMVlIRFhpa1JqaTVXZGlobXlDTG10UGJ2LXN4RkxhMDRUVmo0VXFyNnpwUDdCM1RFcEVmUkRWcUxLQi1Dd2ZYM0dzTUFmbWlXc1lsS3N5VkxySDUyY2t5NlB0eUg1LWdYTFp3cU9FWnZJc0lWYTAxVlkzWkRPUFV2M1ltS2QyMWR2Rk43OXJGZFY2ZUxGU3NFVnN0RTJMc2gyUHRNRFNRNjRueW9SOUVDUFhqLTRQckpXWXp4OFJjRWgzTXQ2SmpuemlZOW4xa1dVbXFZdlJDY3BWOGZNVjkwbHd4dldrMEt2YnlYTDNfYmV0cWlUMWpjTklGYUZzM3l6T29mc0pOZw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দাউদ ইব্রাহিমের মুম্বাইয়ের বাসভবন ভেঙে ফেলার নির্দেশ হাইকোর্টের The Daily Ittefaq",
+        "bn": "দাউদ ইব্রাহিমের মুম্বাইয়ের বাসভবন ভেঙে ফেলার নির্দেশ হাইকোর্টের The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): দাউদ ইব্রাহিমের মুম্বাইয়ের বাসভবন ভেঙে ফেলার নির্দেশ হাইকোর্টের",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দাউদ ইব্রাহিমের মুম্বাইয়ের বাসভবন ভেঙে ফেলার নির্দেশ হাইকোর্টের The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দাউদ ইব্রাহিমের মুম্বাইয়ের বাসভবন ভেঙে ফেলার নির্দেশ হাইকোর্টের\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দাউদ ইব্রাহিমের মুম্বাইয়ের বাসভবন ভেঙে ফেলার নির্দেশ হাইকোর্টের\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-9dec9aee50",
+    "date": "2026-12-25",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "শীত ও তাপমাত্রা নিয়ে আবহাওয়া অফিসের নতুন বার্তা",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 12:30:47 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZHNCSi1wdC02TlV6SlJyUWlsVXhCU3I5X2V4dXNhV0xIaER3WUxsX3VfOEc2TjJCbUp6MW1kbkVlemxkbnl1NVQ5OGlmREZPTGRfblFRWW5ianYz?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "শীত ও তাপমাত্রা নিয়ে আবহাওয়া অফিসের নতুন বার্তা Jugantor",
+        "bn": "শীত ও তাপমাত্রা নিয়ে আবহাওয়া অফিসের নতুন বার্তা Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): শীত ও তাপমাত্রা নিয়ে আবহাওয়া অফিসের নতুন বার্তা",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "শীত ও তাপমাত্রা নিয়ে আবহাওয়া অফিসের নতুন বার্তা Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"শীত ও তাপমাত্রা নিয়ে আবহাওয়া অফিসের নতুন বার্তা\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"শীত ও তাপমাত্রা নিয়ে আবহাওয়া অফিসের নতুন বার্তা\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-1966bf8ff8",
+    "date": "2026-12-25",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "আকাশে তিন ঘণ্টার অপেক্ষা, অবশেষে নিরাপদে নামল বিমান",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 18:08:40 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJQi1VMEgxN1E4RE40OS0xNldBdV9kQXhWaFhDVElUQmcxUmtfaDFxc0xsMWdpS3FlaC1hdWlETzluWUs0M2dLWXBLdk5GZTFldWc4?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "আকাশে তিন ঘণ্টার অপেক্ষা, অবশেষে নিরাপদে নামল বিমান Jugantor",
+        "bn": "আকাশে তিন ঘণ্টার অপেক্ষা, অবশেষে নিরাপদে নামল বিমান Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): আকাশে তিন ঘণ্টার অপেক্ষা, অবশেষে নিরাপদে নামল বিমান",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "আকাশে তিন ঘণ্টার অপেক্ষা, অবশেষে নিরাপদে নামল বিমান Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"আকাশে তিন ঘণ্টার অপেক্ষা, অবশেষে নিরাপদে নামল বিমান\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"আকাশে তিন ঘণ্টার অপেক্ষা, অবশেষে নিরাপদে নামল বিমান\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "financial-express-d71f94b779",
+    "date": "2026-12-25",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Black marketing of tickets must stop",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 18:03:03 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbURTLW5veG5QWUhYb1lRYU01cUxLVjVPc1lNajRaRmlreDZheGNSOXVYV044a21yWXVrdnFYZEluYWUyUzk2TnhEcm9sbFRMSnlodFpkYzlCRnprbFdQV25zUFViY3Y1aDZRSXhjelFLNzE1U0FPRkJJejM2UkxSU2QxclpBVG1TWHl3VWRaTGhwN0l0TEVyQWd6VFV0MUXSAasBQVVfeXFMUDRTbmtXazVJN3kwYkpfcGtjczVHRkVlZmRMRGNVV1NyR3dCanhzTGk2OEdNNzMwRkNHNE9UN0hZZ1BWQ1pGRUhUeUY2dDhPdkY0VHpCT1lXLVAtalFWSVNEOVNRY3dSWDJFbk11R2J3Rl8xRlhBaXNrZFJibG5XOWQzZERUZ2g3aEJFTTdfQTJEemkwd1J2NzEzOTlJWEE3OFV3QndfczN0SEtF?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Black marketing of tickets must stop The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Black marketing of tickets must stop The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Black marketing of tickets must stop\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Black marketing of tickets must stop\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Black marketing of tickets must stop\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Black marketing of tickets must stop The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bonik-barta-5686250184",
+    "date": "2026-12-25",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "সাইবার জগতের স্বাধীনতা আদৌ সম্ভব?",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 07:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xa01zQ1hfZlRaSzFLTTh5N3dYUnRVclduT2w0am5FMnFzSVlKYnRRcmd2QVJudnoxT2tCdG1DcE1GTHdTSkF5bG1DVXRicGs0XzBZd1pucHUwcUF0YWc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সাইবার জগতের স্বাধীনতা আদৌ সম্ভব? Bonik Barta",
+        "bn": "সাইবার জগতের স্বাধীনতা আদৌ সম্ভব? Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): সাইবার জগতের স্বাধীনতা আদৌ সম্ভব?",
+      "Relevant for BCS Science & ICT preparation."
+    ],
+    "summaryBn": [
+      "সাইবার জগতের স্বাধীনতা আদৌ সম্ভব?"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সাইবার জগতের স্বাধীনতা আদৌ সম্ভব?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সাইবার জগতের স্বাধীনতা আদৌ সম্ভব?\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "new-age-bd-1f029f6b33",
     "date": "2026-12-25",
     "newspaperId": "new-age-bd",

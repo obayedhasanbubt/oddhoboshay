@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-26T07:06:03.502Z",
+  "generatedAt": "2026-12-26T20:00:01.866Z",
   "today": "2026-12-26",
   "dates": [
     {
       "date": "2026-12-26",
-      "count": 15
+      "count": 32
     },
     {
       "date": "2026-12-25",
-      "count": 39
+      "count": 45
     },
     {
       "date": "2026-12-24",
-      "count": 50
+      "count": 53
     },
     {
       "date": "2026-12-23",
@@ -24,7 +24,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-12-20",
@@ -546,9 +546,9 @@
     }
   ],
   "lastSyncReport": {
-    "syncedAt": "2026-12-26T07:05:50.135Z",
+    "syncedAt": "2026-12-26T19:59:46.679Z",
     "totalSources": 25,
     "succeeded": 24,
-    "totalAdded": 22
+    "totalAdded": 27
   }
 }

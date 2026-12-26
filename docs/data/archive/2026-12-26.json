@@ -1,5 +1,1103 @@
 [
   {
+    "id": "new-age-bd-927048240e",
+    "date": "2026-12-26",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "New Age | The Outspoken Daily",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 09:18:26 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jOGhWZmlWOUliU2dTNF8tUHNuc2lnR1pZOHduVkRQR1o5aldZMFFfdUhpUFhoaXVqZnJTMjdJZE9nUmNIUDRvOUpYSG01bXZrMElr?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "New Age | The Outspoken Daily New Age BD",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "New Age | The Outspoken Daily New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"New Age | The Outspoken Daily\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"New Age | The Outspoken Daily\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"New Age | The Outspoken Daily\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "New Age | The Outspoken Daily New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-47c1ee236d",
+    "date": "2026-12-26",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে!",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 04:06:46 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BY2JtbFJwT19NMVUtQUh3MmlsajVhc2lsbVlpeEszN09wbjMxX1hOQUlEQzk5WGNJXzJNT05GNDBpQUVUOVMyVVR2d3U?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে! Manab Zamin",
+        "bn": "বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে! Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে!",
+      "Relevant for BCS Bangladesh Affairs preparation."
+    ],
+    "summaryBn": [
+      "বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে!"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে!\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে!\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-9aac0844da",
+    "date": "2026-12-26",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "হতাশ শ্রাবন্তী",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 18:27:59 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXJSeTVnWllYR1BVZnZ3cVFMUVBYNEc0c0hvcmE4cFhOaVNTZVkxcGNYRkRWM3Nyd0E3Z1BWSTJpaXlXWVFKS0dBd1ZJNmVtRExCVm1Wd0J2Qm1SN01nOHlvaDJUbml4d29ieFZHMDNPMTBUazROSldLU1pOdFoxTUxUX1BfTGRDRmhMQnRZbjhFTU9pUTBLbENvVFBGTWU5bE9KZnd0Q3J4bkpVNXdNd2JBOG1ocjA2RUp1cWI2R2tnYTJZbEVDZ0UwSklTM3pMYUZ2RzZfbDR6d2pNbW9ZUWlyazhKZjItTElR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "হতাশ শ্রাবন্তী Manab Zamin",
+        "bn": "হতাশ শ্রাবন্তী Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): হতাশ শ্রাবন্তী",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "হতাশ শ্রাবন্তী Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"হতাশ শ্রাবন্তী\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"হতাশ শ্রাবন্তী\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bangla-tribune-bn-119ddc06f9",
+    "date": "2026-12-26",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "বাংলাদেশ কি বিনিয়োগের বাধা কাটিয়ে উঠতে পারবে?",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 10:22:44 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPVXVGUmVjUnZFeVFYWGNuZDBHRWVVbTh1ZkdLV1JGZlVzUU1QZG13cXZhY0U4YXQ4NXRHaDBpV0kyeEtQZ3liT2dmbnpETFljSzA1Z3lpdWpRWnpEdWlWLVRtbm9hNkFyMlRYM01GZHpnb3VXSlQ5OHZuVkJhbGdjOHFxRTBIZ2FKT214YUNEUXI4R2gxX0lXc0tLTjZVR1NRbktQTnJXRFEzUmJfLVA4OG5pNFE3ZGszM285ZXZyTDdVbnNrSGkxTnYxVWZDOExwZGdPMGlMTlNkYnR6dEpQUTdXZXhDWks0cDg3U3NXRVdFbXE2YkI0S3NHS3g2VUhqeWQwQkVjNExWRG1iSE5OX1JLQVh5NWdJUFAwdS1SZlQ5X0MyVzNYYWEyQ2xseVh6OEN1V05jbGVfUlg2bm0wcW9OcXdRSkhQbmZVVVhrRWtHQVdueDNHLUlQbGxuZGV3alZ1bVl0Tk56cGc1aVdob3M4eHhQRWo4UUNwa3JnMWtzMUhxMHV3WVRQSUVZenhXOGFfRU1aNm94QUxNVnlwY21uRHdZZkl0QkVhMnRSTmtUbDNDcWtoTENyNlkwcHBSWFBjaXBzOE9oMlR4ZkpObnJ1UVYyVDVCSk1xRFE3S0s3cUFVV1NjdVhOVWlGclMtWkdWRWdYazVzcTFLODRJZmZTMzJmMlpjZVNhejdldjN6SEluM2Vsc044b0lVdWlWWlNJcklMNUTSAa4EQVVfeXFMUDdjaVVBM0hHNEttZDZtRVBlRllycnR3VUZBZzJ0WWpFRlpvWTczaFBySzJuVTFHSk1GNmVBeUpCQmRpRzVfVnlIM3A5VTVWQWNBc3BCQWVVNDA1U2Y4bjF0RnJYbFM5ZzVnX0hhdXBxaWNJZTFkSVhuYy1sRkNsMFVCM3FTZEx6M2M1NDZleERvSXpYUEt0QnhqVzRTX2VJVGRGNVBXT0pGUlA2OWk2NFltNGtKeDNHWVUwNjl5ZWdvbm43bnlvQTF0dXlDdG9yZlNtWE9nYXVCNy1DVVc1d2N1SklrdHltME1malR2U21FZFlNa19qdGdHa0VDTWhaUHFGRTFmNU81b0oxU2lmMW1xSy1icU12Y1pJMnNXXzY4STY3eHVyQWJMdFNUeXRucFhib1AxOHI4Y0thQ05EMEhZaXlVV0tQWXhoRUt6TWdKUndCdHp6MGVaRUtHNlU1dThQOEg1bXk3OVRYVjdjRVNDUUZ0V0EzODRtSG9qT1JjTUNyMmtyWmo3eVV2TWNfUXk1MFpzNGFiR0x1Nk1vWVltQWt4ZzdxVTZ6eng2TGkyRVdfUHpPTXFFcGpSYWZfQjRhWWZrSDBwOFBmdUtNU29hVGxEMU5PSnp5Z01wMlh6bHhXMndpOVJLZ0ZyWVpoRzNfeHNWWXJtV19Vb3N4WnhWNkNpZ1ZfRWFlb242TXRxV2RLUDQ4MXV4NVI1ZHNHMmx2WDZFR3J3Z0oyQUln?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বাংলাদেশ কি বিনিয়োগের বাধা কাটিয়ে উঠতে পারবে? Bangla Tribune",
+        "bn": "বাংলাদেশ কি বিনিয়োগের বাধা কাটিয়ে উঠতে পারবে? Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): বাংলাদেশ কি বিনিয়োগের বাধা কাটিয়ে উঠতে পারবে?",
+      "Relevant for BCS Bangladesh Affairs preparation."
+    ],
+    "summaryBn": [
+      "বাংলাদেশ কি বিনিয়োগের বাধা কাটিয়ে উঠতে পারবে?"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বাংলাদেশ কি বিনিয়োগের বাধা কাটিয়ে উঠতে পারবে?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বাংলাদেশ কি বিনিয়োগের বাধা কাটিয়ে উঠতে পারবে?\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "inqilab-bn-d3196744ee",
+    "date": "2026-12-26",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "বহুমাত্রিক উন্নয়ন রোডম্যাপে বগুড়া",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 18:05:25 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yMGUwZ1hQUElJUURfd1F1SmltVTNuSU5xXzhUYlZ2dldERmFGVFpjZkh1NGR0V1VfcmU5bHp6THg0aE11ZzByX0FsRHRpa00wZndkclhOeHpMdw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বহুমাত্রিক উন্নয়ন রোডম্যাপে বগুড়া দৈনিক ইনকিলাব",
+        "bn": "বহুমাত্রিক উন্নয়ন রোডম্যাপে বগুড়া দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): বহুমাত্রিক উন্নয়ন রোডম্যাপে বগুড়া",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বহুমাত্রিক উন্নয়ন রোডম্যাপে বগুড়া দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বহুমাত্রিক উন্নয়ন রোডম্যাপে বগুড়া\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বহুমাত্রিক উন্নয়ন রোডম্যাপে বগুড়া\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "guardian-opinion-2ba701ba7a",
+    "date": "2026-12-26",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
+    "author": "Hassan Abo Qamar",
+    "publishedAt": "Sat, 26 Dec 2026 07:00:16 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to survive",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "In October this year, I enrolled as a student at the Islamic University of Gaza. I registered for my course in electrical engineering in a tent erected in the rubble of the town of al-Mawasi . I lived in Nuseirat, in the middle area of Gaza. I had been displaced to Rafah for one month, from 21 December 2023 to 21 January 2024, but then we returned to Nuseirat. Living there, I forced myself to study despite the food shortages and bombings, believing that this was the best way to avoid falling into a quagmire of depression because of the desperate situation in Gaza.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "Back then, I never imagined that I would escape the genocide. That the next month, I would be waking up in a warm bed, having a healthy breakfast, taking a hot shower and getting dressed to head to a top UK university as an international student. That I would be studying my dream course, business economics, and taking my first steps towards building a career and a life. That I would have a future.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "I told my friend Ahmed we were once again aiming for a goal beyond the sky.",
+      "Yes, he replied, but this time our goal was to succeed, not just to survive In October this year, I enrolled as a student at the Islamic University of Gaza.",
+      "I registered for my course in electrical engineering in a tent erected in the rubble of the town of al-Mawasi ."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Now my success will show the potential of young Palestinians | Hassan Abo Qamar."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Yes, he replied, but this time our goal was to succeed, not just to survive In October this year, I enrolled as a student at the Islamic University of Gaza."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "I had been displaced to Rafah for one month, from 21 December 2023 to 21 January 2024, but then we returned to Nuseirat."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "That the next month, I would be waking up in a warm bed, having a healthy breakfast, taking a hot shower and getting dressed to head to a top UK university as an international student."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to survive",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-55b8c840aa",
+    "date": "2026-12-26",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "All the evidence says it's bad for me, so why can’t I get off social media? | Devi Sridhar",
+    "author": "Devi Sridhar",
+    "publishedAt": "Sat, 26 Dec 2026 12:00:21 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/26/social-media-addiction-mental-health-evidence",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The original idea is still meaningful: we want to feel part of something bigger than ourselves. But we need a new model that prioritises people over profit",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "I care what other people think about issues, whether it be the latest US election results or the final of Celebrity Traitors. I enjoy learning from my colleagues’ latest research articles, reading the insights of experienced journalists and hearing random thoughts from funny, witty people. So it’s no wonder that when I found Twitter in 2010, it was love at first sight. It was about reading people’s thoughts, and they were often very clever, informed and funny people. I enjoyed it, and I’m not unique.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "We are social animals. For thousands of years our survival depended on connecting with others, forming relationships, communicating and community. We evolved to find safety in belonging – initially physically, and then increasingly virtually. We don’t like being left out: Fomo may be a newish term but, evolutionarily, being excluded from a group could have serious life-threatening consequences. It has always paid to be popular and likable – whether, thousands of years ago, to have access to scarce resources such as shelter and food or, today, for success in politics or on The Traitors.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "Prof Devi Sridhar is chair of global public health at the University of Edinburgh",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education",
+      "International Affairs",
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The original idea is still meaningful: we want to feel part of something bigger than ourselves.",
+      "But we need a new model that prioritises people over profit I care what other people think about issues, whether it be the latest US election results or the final of Celebrity Traitors.",
+      "I enjoy learning from my colleagues’ latest research articles, reading the insights of experienced journalists and hearing random thoughts from funny, witty people."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"All the evidence says it's bad for me, so why can’t I get off social media? | Devi Sridhar\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education, International Affairs, Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "I enjoy learning from my colleagues’ latest research articles, reading the insights of experienced journalists and hearing random thoughts from funny, witty people."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "So it’s no wonder that when I found Twitter in 2010, it was love at first sight."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "It was about reading people’s thoughts, and they were often very clever, informed and funny people."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "I enjoyed it, and I’m not unique."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "For thousands of years our survival depended on connecting with others, forming relationships, communicating and community."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"All the evidence says it's bad for me, so why can’t I get off social media? | Devi Sridhar\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"All the evidence says it's bad for me, so why can’t I get off social media? | Devi Sridhar\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The original idea is still meaningful: we want to feel part of something bigger than ourselves. But we need a new model that prioritises people over profit",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-b9e8d1cc9c",
+    "date": "2026-12-26",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 15:05:29 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Jerusalem Daily: Israeli officer tells class to shoot Palestinian children\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Jerusalem Daily: Israeli officer tells class to shoot Palestinian children\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Jerusalem Daily: Israeli officer tells class to shoot Palestinian children\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-4d2487df3d",
+    "date": "2026-12-26",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Peruvians fight on Christmas Day to settle disputes",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 17:24:30 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Peruvians fight on Christmas Day to settle disputes\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Peruvians fight on Christmas Day to settle disputes\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Peruvians fight on Christmas Day to settle disputes\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-ca500e2619",
+    "date": "2026-12-26",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 19:31:34 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Paraguay announces evacuation of town before anticipated El Nino flooding\" — এই সম্পাদকীয়টি বিসিএস-এর Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Paraguay announces evacuation of town before anticipated El Nino flooding."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Paraguay announces evacuation of town before anticipated El Nino flooding\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Paraguay announces evacuation of town before anticipated El Nino flooding\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-a7e763740a",
+    "date": "2026-12-26",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 19:03:59 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-8fa8dc5038",
+    "date": "2026-12-26",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 16:48:08 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Finland accuses Russia of new airspace violation, days after shooting down suspected missile\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Finland accuses Russia of new airspace violation, days after shooting down suspected missile\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Finland accuses Russia of new airspace violation, days after shooting down suspected missile\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-7d481ab8ea",
+    "date": "2026-12-26",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "The Original ‘Sex and the City’ Book Was No Fairy Tale",
+    "author": "Glynnis MacNicol",
+    "publishedAt": "Sat, 26 Dec 2026 12:00:18 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/26/opinion/sex-and-the-city-candace-bushnell-book-observer.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"The Original ‘Sex and the City’ Book Was No Fairy Tale\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The Original ‘Sex and the City’ Book Was No Fairy Tale\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The Original ‘Sex and the City’ Book Was No Fairy Tale\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-bd728334a7",
+    "date": "2026-12-26",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
+    "author": "Ali Vaez",
+    "publishedAt": "Sat, 26 Dec 2026 12:00:21 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Gulf and other Muslim states can reach their own agreement with Iran, and a separate deal with the United States. Both the Americans and the Iranians will benefit.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Gulf and other Muslim states can reach their own agreement with Iran, and a separate deal with the United States.",
+      "Both the Americans and the Iranians will benefit."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"The U.S. and Iran Are at a Stalemate. Here’s a Solution.\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Gulf and other Muslim states can reach their own agreement with Iran, and a separate deal with the United States."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The U.S. and Iran Are at a Stalemate. Here’s a Solution.\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The U.S. and Iran Are at a Stalemate. Here’s a Solution.\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Gulf and other Muslim states can reach their own agreement with Iran, and a separate deal with the United States. Both the Americans and the Iranians will benefit.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-69b16ba519",
+    "date": "2026-12-26",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Social Security Showers Money on Our Wealthiest Generation",
+    "author": "Jessica Riedl",
+    "publishedAt": "Sat, 26 Dec 2026 12:00:24 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Social Security Showers Money on Our Wealthiest Generation\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Social Security Showers Money on Our Wealthiest Generation\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Social Security Showers Money on Our Wealthiest Generation\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-8b96d14fb1",
+    "date": "2026-12-26",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Ties in turmoil: on India-Bangladesh ties",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 12:56:48 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh missed an opportunity to rebuild its democracy",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Governance & Law",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Bangladesh missed an opportunity to rebuild its democracy"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Ties in turmoil: on India-Bangladesh ties\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Governance & Law, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Bangladesh missed an opportunity to rebuild its democracy"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Ties in turmoil: on India-Bangladesh ties\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Ties in turmoil: on India-Bangladesh ties\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh missed an opportunity to rebuild its democracy",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-e020bc0806",
+    "date": "2026-12-26",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Justice denied: on ‘encounter’ killings in West Bengal",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 12:57:55 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/justice-denied-on-encounter-killings-in-west-bengal/article71856677.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "A spate of ‘encounter’ killings in West Bengal raises human rights concerns",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "A spate of ‘encounter’ killings in West Bengal raises human rights concerns"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Justice denied: on ‘encounter’ killings in West Bengal\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Justice denied: on ‘encounter’ killings in West Bengal."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "A spate of ‘encounter’ killings in West Bengal raises human rights concerns"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Justice denied: on ‘encounter’ killings in West Bengal\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Justice denied: on ‘encounter’ killings in West Bengal\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "A spate of ‘encounter’ killings in West Bengal raises human rights concerns",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "ittefaq-bn-7979d868e8",
     "date": "2026-12-26",
     "newspaperId": "ittefaq-bn",
