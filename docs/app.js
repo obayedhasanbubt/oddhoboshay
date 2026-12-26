@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261226v26', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261226v26', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261226v26', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261226v26', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261226v26', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261226v29', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261226v29', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261226v29', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261226v29', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261226v29', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1367,9 +1367,11 @@ function switchView(viewName) {
   if (viewName === 'study-timer' && window.StudyTools?.renderStudyTimer) window.StudyTools.renderStudyTimer();
   if (viewName === 'quick-notes' && window.StudyTools?.renderQuickNotes) window.StudyTools.renderQuickNotes();
 
-  // On narrow/mobile/split viewports where sidebar stacks above main, scroll directly to the opened view!
+  if (window.StudyTools?.syncMobileBottomActive) window.StudyTools.syncMobileBottomActive(viewName);
+
+  // On mobile/tablet, smoothly jump to top of view after closing drawer
   if (window.innerWidth <= 1040 && targetSec) {
-    targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 }
 

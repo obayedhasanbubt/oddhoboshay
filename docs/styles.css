@@ -2988,3 +2988,600 @@ body,
     top: 0;
   }
 }
+
+
+/* ============================================================================
+   ANDROID & iOS ALL-BROWSER RESPONSIVE ARMOR, MOBILE DRAWER, BOTTOM NAV & LOGIN
+   ============================================================================ */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  touch-action: manipulation;
+}
+
+body.modal-open,
+body.mobile-drawer-open {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Password Eye Toggle inside Login / Sign Up */
+.pwd-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.pwd-input-wrap .text-input {
+  width: 100%;
+  padding-right: 44px;
+}
+
+.pwd-eye-btn {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  font-size: 16px;
+  display: grid;
+  place-items: center;
+}
+
+.pwd-eye-btn:hover {
+  background: var(--surface-alt);
+}
+
+/* Desktop hides mobile-only chrome */
+.mobile-drawer-head,
+.mobile-drawer-backdrop,
+.mobile-guest-strip,
+.mobile-bottom-nav {
+  display: none;
+}
+
+/* Modal Always 100% Inside Viewport (Desktop + Android + iOS Safari + Keyboard Safe) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(10, 15, 28, 0.58);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom)) 12px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.modal-card {
+  width: min(680px, calc(100vw - 24px));
+  max-width: 100%;
+  max-height: calc(100dvh - 28px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: auto;
+}
+
+.modal-card-sm {
+  width: min(460px, calc(100vw - 20px));
+}
+
+.modal-card-lg {
+  width: min(860px, calc(100vw - 20px));
+}
+
+.modal-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--surface);
+  flex-shrink: 0;
+  gap: 10px;
+}
+
+.modal-header h3 {
+  font-size: 16.5px;
+  line-height: 1.3;
+  color: var(--navy);
+}
+
+.modal-body {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  flex: 1 1 auto;
+}
+
+/* Global Content Overflow Safety (Tables, Code, Formulas, Long Bengali/English Words) */
+.main-area,
+.view-section,
+.page-container,
+.study-companion,
+.study-panel,
+.textbook-section,
+.mcq-card,
+.written-card,
+.worked-example-card,
+.card-panel {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.mcq-question,
+.mcq-opt,
+.mcq-exp,
+.para-bn,
+.tb-sec-body,
+.tb-bullets li,
+.written-prompt,
+.article-body,
+.note-card-body {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.written-solution-pre,
+.formula-code {
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tb-table-block,
+.sources-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ==================== MOBILE & TABLET (<= 1040px) NATIVE APP SHELL ==================== */
+@media (max-width: 1040px) {
+  /* Topbar: Clean 2-Row Compact Layout */
+  .topbar {
+    height: auto;
+    min-height: 56px;
+    padding: max(8px, env(safe-area-inset-top)) 12px 10px 12px;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .brand-cluster {
+    min-width: 0;
+    gap: 7px;
+    flex: 1 1 auto;
+  }
+
+  .brand-logo {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+    border-radius: 9px;
+  }
+
+  .brand-title {
+    font-size: 18px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .topbar-actions {
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  #btnSyncLive {
+    display: none;
+  }
+
+  .topbar-search {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  /* Slide-In Off-Canvas Drawer Sidebar (Never steals initial screen!) */
+  .mobile-drawer-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(10, 15, 28, 0.48);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    transition: opacity 0.25s ease;
+  }
+
+  .mobile-drawer-backdrop.hidden {
+    display: none !important;
+  }
+
+  .mobile-drawer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .app-shell {
+    display: block;
+    min-height: calc(100dvh - 104px);
+  }
+
+  .sidebar {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(300px, 84vw);
+    max-width: 84vw;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    z-index: 95;
+    border-right: 1px solid var(--border);
+    border-bottom: none;
+    box-shadow: var(--shadow-lg);
+    padding: max(14px, env(safe-area-inset-top)) 14px max(24px, env(safe-area-inset-bottom)) 14px;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    transform: translateX(-108%) !important;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, visibility 0.3s ease !important;
+  }
+
+  body.mobile-drawer-open .sidebar {
+    transform: translateX(0) !important;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  /* Instant Eye-Level Guest Login Strip on Phones */
+  .mobile-guest-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: var(--primary-soft);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 14px;
+  }
+
+  .mobile-guest-strip.hidden {
+    display: none !important;
+  }
+
+  .mobile-guest-copy {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.3;
+  }
+
+  .mobile-guest-copy strong {
+    font-size: 13.5px;
+    color: var(--navy);
+  }
+
+  .mobile-guest-copy span {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+  }
+
+  .mobile-guest-btns {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Native Mobile Bottom App Navigation Bar */
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 85;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 5px 4px max(6px, env(safe-area-inset-bottom)) 4px;
+    box-shadow: 0 -4px 18px rgba(10, 20, 35, 0.08);
+  }
+
+  .mbn-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 5px 2px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--ink-muted);
+    font-family: inherit;
+    cursor: pointer;
+    min-height: 44px;
+    transition: color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+  }
+
+  .mbn-item:active {
+    transform: scale(0.94);
+  }
+
+  .mbn-item.active {
+    color: var(--primary);
+    background: var(--primary-soft);
+  }
+
+  .mbn-icon {
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  .mbn-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  /* Leave breathing room above fixed bottom bar */
+  .page-container {
+    padding: 14px 12px calc(86px + env(safe-area-inset-bottom)) 12px !important;
+  }
+
+  .editorial-grid {
+    padding-bottom: calc(84px + env(safe-area-inset-bottom));
+  }
+
+  .toast {
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    left: 12px;
+    right: 12px;
+    text-align: center;
+  }
+
+  .zen-exit-chip {
+    display: none !important;
+  }
+}
+
+/* ==================== SMALL PHONES (<= 640px: Android 360px & iPhone SE/14/15/16) ==================== */
+@media (max-width: 640px) {
+  /* CRITICAL FOR iOS SAFARI: >=16px inputs prevent auto-zoom pushing Login off screen! */
+  input,
+  select,
+  textarea,
+  .text-input,
+  .select-input,
+  .topbar-search input {
+    font-size: 16px !important;
+  }
+
+  /* Make Login / Sign-Up modal crystal-clear & 100% centered in screen */
+  .modal-backdrop {
+    padding: max(10px, env(safe-area-inset-top)) 8px max(10px, env(safe-area-inset-bottom)) 8px;
+    align-items: flex-start;
+  }
+
+  .modal-card,
+  .modal-card-sm,
+  .modal-card-lg {
+    width: 100% !important;
+    max-width: calc(100vw - 16px) !important;
+    max-height: calc(100dvh - 20px) !important;
+    border-radius: 16px;
+    margin-top: max(6px, 2vh);
+  }
+
+  .modal-header {
+    padding: 13px 14px;
+  }
+
+  .modal-header h3 {
+    font-size: 15px;
+  }
+
+  .modal-body {
+    padding: 14px;
+  }
+
+  .auth-tabs {
+    gap: 4px;
+    padding: 4px;
+    margin-bottom: 12px;
+  }
+
+  .auth-tab {
+    font-size: 12px;
+    padding: 9px 4px;
+    min-height: 40px;
+  }
+
+  .btn-full {
+    min-height: 46px;
+    font-size: 15px;
+  }
+
+  /* Topbar crisp compact controls so zero buttons ever clip */
+  #topbarAccountSlot .btn {
+    padding: 6px 9px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .topbar-user-name {
+    max-width: 72px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .btn-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .theme-picker-menu {
+    right: -4px;
+    width: min(260px, calc(100vw - 20px));
+  }
+
+  .universal-search-dropdown {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: calc(100vw - 24px) !important;
+  }
+
+  /* Single-column fluid grids so NO card ever forces horizontal scroll */
+  .subject-grid,
+  .bookmark-grid,
+  .notes-grid,
+  .ca-grid,
+  .track-grid,
+  .vocab-grid,
+  .spell-grid,
+  .subject-check-grid,
+  .tracker-summary-grid,
+  .kpi-grid,
+  .scorecard-stats,
+  .pomo-grid,
+  .form-grid-2,
+  .form-grid-3,
+  .form-grid-4 {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  /* Compact Hero, Tabs & Chapter Pills as Smooth Horizontal Swipe Strips */
+  .hero-banner {
+    padding: 16px 15px !important;
+    border-radius: 12px;
+  }
+
+  .hero-banner h2 {
+    font-size: 18.5px !important;
+  }
+
+  .hero-banner p {
+    font-size: 13.5px !important;
+  }
+
+  .topic-pills-row {
+    display: flex;
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 8px;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+
+  .topic-pills-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .topic-pill-btn {
+    flex: 0 0 auto;
+    max-width: 82vw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .study-tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+  }
+
+  .study-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .study-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .study-panel {
+    padding: 14px 12px;
+  }
+
+  .textbook-section,
+  .mcq-card,
+  .written-card,
+  .worked-example-card,
+  .card-panel,
+  .pomo-card {
+    padding: 13px 12px;
+  }
+
+  .formula-table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 13px;
+  }
+
+  .omr-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .profile-hero {
+    padding: 16px 14px;
+  }
+
+  .guest-wall-card {
+    padding: 26px 16px;
+    margin: 12px auto;
+  }
+
+  .word-popover {
+    left: 10px !important;
+    right: 10px !important;
+    width: auto !important;
+    max-width: calc(100vw - 20px) !important;
+  }
+
+  .pomo-ring-wrap,
+  .pomo-ring-svg {
+    width: 196px;
+    height: 196px;
+  }
+
+  .pomo-time-display {
+    font-size: 38px;
+  }
+}

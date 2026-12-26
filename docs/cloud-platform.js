@@ -585,12 +585,18 @@
     cloud.authMode = mode;
     const modal = document.getElementById('authModal');
     if (!modal) return;
+    if (window.StudyTools?.closeMobileDrawer) window.StudyTools.closeMobileDrawer();
     modal.classList.remove('hidden');
+    document.body.classList.add('modal-open');
     renderAuthModalBody(reasonMsg);
+    modal.scrollTop = 0;
+    const card = modal.querySelector('.modal-card');
+    if (card) card.scrollTop = 0;
   }
 
   function closeAuthModal() {
     document.getElementById('authModal')?.classList.add('hidden');
+    document.body.classList.remove('modal-open');
   }
 
   function renderAuthModalBody(reasonMsg = '') {
@@ -600,9 +606,9 @@
     body.innerHTML = `
       ${reasonMsg ? `<div class="auth-reason-banner bn-text">🔐 ${esc(reasonMsg)}</div>` : ''}
       <div class="auth-tabs">
-        <button class="auth-tab ${m === 'login' ? 'active' : ''}" data-amode="login">🔑 লগইন (Login)</button>
-        <button class="auth-tab ${m === 'signup' ? 'active' : ''}" data-amode="signup">✨ নতুন অ্যাকাউন্ট (Sign Up)</button>
-        <button class="auth-tab ${m === 'forgot' ? 'active' : ''}" data-amode="forgot">🔄 পাসওয়ার্ড রিসেট</button>
+        <button type="button" class="auth-tab ${m === 'login' ? 'active' : ''}" data-amode="login">🔑 লগইন</button>
+        <button type="button" class="auth-tab ${m === 'signup' ? 'active' : ''}" data-amode="signup">✨ সাইন-আপ</button>
+        <button type="button" class="auth-tab ${m === 'forgot' ? 'active' : ''}" data-amode="forgot">🔄 রিসেট</button>
       </div>
 
       <div id="authErrorBox" class="auth-error hidden"></div>
@@ -611,54 +617,70 @@
       ${m === 'login' ? `
         <form id="authLoginForm" class="auth-form">
           <div class="form-group">
-            <label class="form-label">Gmail অথবা মোবাইল নম্বর</label>
-            <input type="text" id="loginIdentifier" class="text-input" placeholder="name@gmail.com অথবা 017XXXXXXXX" required autocomplete="username" />
+            <label class="form-label" for="loginIdentifier">Gmail অথবা মোবাইল নম্বর</label>
+            <input type="text" id="loginIdentifier" class="text-input" placeholder="name@gmail.com অথবা 017XXXXXXXX" required autocomplete="username" inputmode="email" autocapitalize="none" autocorrect="off" />
           </div>
           <div class="form-group">
-            <label class="form-label">পাসওয়ার্ড</label>
-            <input type="password" id="loginPassword" class="text-input" placeholder="আপনার পাসওয়ার্ড দিন" required autocomplete="current-password" />
+            <label class="form-label" for="loginPassword">পাসওয়ার্ড</label>
+            <div class="pwd-input-wrap">
+              <input type="password" id="loginPassword" class="text-input" placeholder="আপনার পাসওয়ার্ড দিন" required autocomplete="current-password" />
+              <button type="button" class="pwd-eye-btn" data-toggle-pwd="loginPassword" aria-label="Show or hide password">👁</button>
+            </div>
           </div>
           <button type="submit" class="btn btn-primary btn-full" id="btnAuthSubmit">লগইন করুন →</button>
-          <p class="small muted bn-text" style="text-align:center;margin-top:10px;">
+          <p class="small muted bn-text" style="text-align:center;margin-top:8px;">
             অ্যাকাউন্ট নেই? <button type="button" class="link-btn" data-amode="signup">ফ্রি নতুন অ্যাকাউন্ট খুলুন</button>
           </p>
         </form>
       ` : m === 'signup' ? `
         <form id="authSignupForm" class="auth-form">
           <div class="form-group">
-            <label class="form-label">পূর্ণ নাম (Full Name) *</label>
-            <input type="text" id="suName" class="text-input" placeholder="যেমন: Obayed Hasan" required />
+            <label class="form-label" for="suName">পূর্ণ নাম (Full Name) *</label>
+            <input type="text" id="suName" class="text-input" placeholder="যেমন: Obayed Hasan" required autocomplete="name" />
           </div>
           <div class="form-grid-2">
             <div class="form-group">
-              <label class="form-label">Gmail / Email *</label>
-              <input type="email" id="suEmail" class="text-input" placeholder="yourname@gmail.com" required autocomplete="email" />
+              <label class="form-label" for="suEmail">Gmail / Email *</label>
+              <input type="email" id="suEmail" class="text-input" placeholder="yourname@gmail.com" required autocomplete="email" inputmode="email" autocapitalize="none" autocorrect="off" />
             </div>
             <div class="form-group">
-              <label class="form-label">মোবাইল নম্বর (বাংলাদেশ) *</label>
-              <input type="tel" id="suPhone" class="text-input" placeholder="017XXXXXXXX" required />
+              <label class="form-label" for="suPhone">মোবাইল নম্বর (বাংলাদেশ) *</label>
+              <input type="tel" id="suPhone" class="text-input" placeholder="017XXXXXXXX" required inputmode="tel" autocomplete="tel" />
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label">পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর) *</label>
-            <input type="password" id="suPassword" class="text-input" placeholder="••••••••" minlength="6" required autocomplete="new-password" />
+            <label class="form-label" for="suPassword">পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর) *</label>
+            <div class="pwd-input-wrap">
+              <input type="password" id="suPassword" class="text-input" placeholder="••••••••" minlength="6" required autocomplete="new-password" />
+              <button type="button" class="pwd-eye-btn" data-toggle-pwd="suPassword" aria-label="Show or hide password">👁</button>
+            </div>
           </div>
           <button type="submit" class="btn btn-primary btn-full" id="btnAuthSubmit">ফ্রি অ্যাকাউন্ট তৈরি করুন →</button>
-          <p class="small muted bn-text" style="text-align:center;margin-top:8px;">
+          <p class="small muted bn-text" style="text-align:center;margin-top:6px;">
             ১০০% ফ্রি! আপনার অ্যাকাউন্টে BCS, Bank, EEE, IT, NSI ও ৯ম–২০তম গ্রেডের সব পরীক্ষা উন্মুক্ত থাকবে।
           </p>
         </form>
       ` : `
         <form id="authForgotForm" class="auth-form">
-          <p class="small muted bn-text" style="margin-bottom:10px;">আপনার রেজিস্টার্ড Gmail ঠিকানা দিন — পাসওয়ার্ড রিসেট লিংক ইমেইলে পাঠানো হবে।</p>
+          <p class="small muted bn-text" style="margin-bottom:8px;">আপনার রেজিস্টার্ড Gmail ঠিকানা দিন — পাসওয়ার্ড রিসেট লিংক ইমেইলে পাঠানো হবে।</p>
           <div class="form-group">
-            <label class="form-label">Gmail ঠিকানা</label>
-            <input type="email" id="fgEmail" class="text-input" placeholder="yourname@gmail.com" required />
+            <label class="form-label" for="fgEmail">Gmail ঠিকানা</label>
+            <input type="email" id="fgEmail" class="text-input" placeholder="yourname@gmail.com" required inputmode="email" autocapitalize="none" />
           </div>
           <button type="submit" class="btn btn-primary btn-full" id="btnAuthSubmit">রিসেট লিংক পাঠান</button>
         </form>
       `}
     `;
+
+    body.querySelectorAll('.pwd-eye-btn').forEach(eye => {
+      eye.addEventListener('click', () => {
+        const inp = body.querySelector('#' + eye.dataset.togglePwd);
+        if (!inp) return;
+        const isPwd = inp.type === 'password';
+        inp.type = isPwd ? 'text' : 'password';
+        eye.textContent = isPwd ? '🙈' : '👁';
+      });
+    });
 
     body.querySelectorAll('[data-amode]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -784,6 +806,7 @@
       }
       if (adminNav) adminNav.classList.add('hidden');
     }
+    if (window.StudyTools?.syncMobileAuthUI) window.StudyTools.syncMobileAuthUI(Boolean(cloud.user && cloud.profile), cloud.profile);
     renderNoticeBanner();
   }
 
@@ -1103,11 +1126,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v26', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v29', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v26', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v29', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1131,7 +1154,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v26`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v29`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];

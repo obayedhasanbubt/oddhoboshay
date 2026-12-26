@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261226v26';
+  const ASSET_VER = '20261226v29';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -208,8 +208,27 @@
     if (activeNav?.dataset.view) expandGroupForView(activeNav.dataset.view);
   }
 
-  // ==================== 4. ZEN / FOCUS READING MODE ====================
+  // ==================== 4. ZEN MODE (DESKTOP) + OFF-CANVAS DRAWER (MOBILE) ====================
+  function isMobileViewport() {
+    return window.innerWidth <= 1040;
+  }
+
+  function openMobileDrawer() {
+    document.body.classList.add('mobile-drawer-open');
+    document.getElementById('mobileDrawerBackdrop')?.classList.remove('hidden');
+  }
+
+  function closeMobileDrawer() {
+    document.body.classList.remove('mobile-drawer-open');
+    document.getElementById('mobileDrawerBackdrop')?.classList.add('hidden');
+  }
+
   function setZenMode(enabled, silent = false) {
+    if (isMobileViewport()) {
+      if (enabled) openMobileDrawer();
+      else closeMobileDrawer();
+      return;
+    }
     document.body.classList.toggle('zen-mode', enabled);
     const chip = document.getElementById('btnExitZenChip');
     if (chip) chip.classList.toggle('hidden', !enabled);
@@ -225,13 +244,140 @@
   function initZenMode() {
     const topBtn = document.getElementById('btnZenMode');
     const exitChip = document.getElementById('btnExitZenChip');
-    if (topBtn) topBtn.addEventListener('click', () => setZenMode(!document.body.classList.contains('zen-mode')));
+    const backdrop = document.getElementById('mobileDrawerBackdrop');
+    const closeDrawerBtn = document.getElementById('btnCloseMobileDrawer');
+    const sidebar = document.getElementById('appSidebar');
+
+    if (topBtn) {
+      topBtn.addEventListener('click', () => {
+        if (isMobileViewport()) {
+          if (document.body.classList.contains('mobile-drawer-open')) closeMobileDrawer();
+          else openMobileDrawer();
+        } else {
+          setZenMode(!document.body.classList.contains('zen-mode'));
+        }
+      });
+    }
     if (exitChip) exitChip.addEventListener('click', () => setZenMode(false));
+    if (backdrop) backdrop.addEventListener('click', closeMobileDrawer);
+    if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeMobileDrawer);
+
+    document.querySelectorAll('#sidebarNavMenu .nav-item').forEach(item => {
+      item.addEventListener('click', () => {
+        if (isMobileViewport()) closeMobileDrawer();
+      });
+    });
+
+    if (sidebar) {
+      let startX = 0;
+      sidebar.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+      sidebar.addEventListener('touchend', (e) => {
+        if (!isMobileViewport() || !document.body.classList.contains('mobile-drawer-open')) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        if (dx < -55) closeMobileDrawer();
+      }, { passive: true });
+    }
+
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && document.body.classList.contains('zen-mode')) {
-        setZenMode(false);
+      if (e.key === 'Escape') {
+        if (document.body.classList.contains('mobile-drawer-open')) closeMobileDrawer();
+        else if (document.body.classList.contains('zen-mode')) setZenMode(false);
       }
     });
+
+    window.addEventListener('resize', () => {
+      if (!isMobileViewport() && document.body.classList.contains('mobile-drawer-open')) {
+        closeMobileDrawer();
+      }
+    });
+  }
+
+  // ==================== 4B. MOBILE BOTTOM NAV & INSTANT PHONE LOGIN UX ====================
+  function syncMobileAuthUI(isLoggedIn) {
+    const strip = document.getElementById('mobileGuestLoginStrip');
+    if (strip) strip.classList.toggle('hidden', Boolean(isLoggedIn));
+
+    const accIcon = document.getElementById('mbnAccountIcon');
+    const accLabel = document.getElementById('mbnAccountLabel');
+    if (accIcon && accLabel) {
+      if (isLoggedIn) {
+        accIcon.textContent = '👤';
+        accLabel.textContent = 'Profile';
+      } else {
+        accIcon.textContent = '🔐';
+        accLabel.textContent = 'Login';
+      }
+    }
+  }
+
+  function syncMobileBottomActive(viewName) {
+    const mapToTab = {
+      'subject-care': 'subject-care',
+      'job-solution': 'subject-care',
+      'exam-tracks': 'subject-care',
+      'bookmarks': 'subject-care',
+      'custom-exam': 'custom-exam',
+      'mistake-bank': 'custom-exam',
+      'leaderboard': 'custom-exam',
+      'editorials': 'editorials',
+      'current-affairs': 'editorials',
+      'vocab': 'editorials',
+      'spelling': 'editorials',
+      'blueprint': 'editorials',
+      'syllabus-tracker': 'syllabus-tracker',
+      'study-timer': 'syllabus-tracker',
+      'quick-notes': 'syllabus-tracker',
+      'profile': 'account',
+      'admin': 'account'
+    };
+    const activeKey = mapToTab[viewName] || 'subject-care';
+    document.querySelectorAll('#mobileBottomNav .mbn-item').forEach(btn => {
+      const k = btn.dataset.mbnView || btn.dataset.mbnAction;
+      btn.classList.toggle('active', k === activeKey);
+    });
+  }
+
+  function initMobileExperience() {
+    document.getElementById('btnMobileQuickLogin')?.addEventListener('click', () => {
+      if (window.BCSCloud?.openAuthModal) window.BCSCloud.openAuthModal('login');
+    });
+    document.getElementById('btnMobileQuickSignup')?.addEventListener('click', () => {
+      if (window.BCSCloud?.openAuthModal) window.BCSCloud.openAuthModal('signup');
+    });
+
+    document.querySelectorAll('#mobileBottomNav .mbn-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        closeMobileDrawer();
+        const action = btn.dataset.mbnAction;
+        if (action === 'account') {
+          if (window.BCSCloud?.isLoggedIn && window.BCSCloud.isLoggedIn()) {
+            const nav = document.querySelector('.nav-item[data-view="profile"]');
+            if (nav) nav.click();
+          } else if (window.BCSCloud?.openAuthModal) {
+            window.BCSCloud.openAuthModal('login');
+          }
+          return;
+        }
+        const targetView = btn.dataset.mbnView;
+        if (targetView) {
+          const nav = document.querySelector(`.nav-item[data-view="${targetView}"]`);
+          if (nav) nav.click();
+          else if (window.BCSApp?.switchView) window.BCSApp.switchView(targetView);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+    });
+
+    document.querySelectorAll('.nav-item').forEach(item => {
+      item.addEventListener('click', () => {
+        if (item.dataset.view) syncMobileBottomActive(item.dataset.view);
+      });
+    });
+
+    setTimeout(() => {
+      const logged = Boolean(window.BCSCloud?.isLoggedIn && window.BCSCloud.isLoggedIn());
+      syncMobileAuthUI(logged);
+    }, 120);
   }
 
   // ==================== 5. SYLLABUS PROGRESS TRACKER ====================
@@ -928,6 +1074,10 @@
   window.StudyTools = {
     applyTheme,
     setZenMode,
+    openMobileDrawer,
+    closeMobileDrawer,
+    syncMobileAuthUI,
+    syncMobileBottomActive,
     expandGroupForView,
     getChapterNote,
     setChapterNote,
@@ -979,6 +1129,7 @@
     initThemePicker();
     initAccordionSidebar();
     initZenMode();
+    initMobileExperience();
     initReadingProgressBar();
     updateNotesBadge();
     updateSidebarProgressBadge();

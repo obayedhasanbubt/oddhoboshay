@@ -2,14 +2,17 @@
 <html lang="en" data-theme="mint">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b7365" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="referrer" content="no-referrer" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://alatbwgudcdzoboutbqy.supabase.co https://api.dictionaryapi.dev https://api.datamuse.com https://translate.googleapis.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self';" />
   <title>অধ্যবসায় — বিসিএস, ব্যাংক, প্রকৌশল ও সরকারি চাকরির সম্পূর্ণ স্টাডি প্ল্যাটফর্ম</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261226v28" />
+  <link rel="stylesheet" href="./styles.css?v=20261226v29" />
 </head>
 <body>
   <!-- Top Header -->
@@ -67,8 +70,14 @@
 
   <!-- Main App Shell -->
   <div class="app-shell">
-    <!-- Left Sidebar -->
+    <!-- Mobile Drawer Backdrop -->
+    <div class="mobile-drawer-backdrop hidden" id="mobileDrawerBackdrop" aria-hidden="true"></div>
+    <!-- Left Sidebar (Desktop Sticky + Mobile Slide-in Drawer) -->
     <aside class="sidebar" id="appSidebar">
+      <div class="mobile-drawer-head">
+        <span style="font-weight:800;color:var(--navy);font-size:15px;">🎓 অধ্যবসায় মেনু</span>
+        <button class="btn btn-icon btn-sm" id="btnCloseMobileDrawer" aria-label="Close Menu">✕</button>
+      </div>
       <nav class="nav-menu" id="sidebarNavMenu">
         <!-- Standalone Top Profile & Admin -->
         <button class="nav-item nav-item-standalone" data-view="profile">
@@ -203,6 +212,18 @@
     <main class="main-area">
       <!-- Live Admin Notice Strip -->
       <div id="globalNoticeBanner" class="global-notice-banner hidden"></div>
+
+      <!-- Mobile Guest Quick-Login Strip (Visible right in front of eyes on phones until signed in) -->
+      <div id="mobileGuestLoginStrip" class="mobile-guest-strip hidden">
+        <div class="mobile-guest-copy">
+          <strong>🔐 লগইন / ফ্রি অ্যাকাউন্ট</strong>
+          <span>লাইভ এক্সাম, রেজাল্ট ও Mistake Bank-এর জন্য</span>
+        </div>
+        <div class="mobile-guest-btns">
+          <button class="btn btn-primary btn-sm" id="btnMobileQuickLogin">লগইন</button>
+          <button class="btn btn-outline btn-sm" id="btnMobileQuickSignup">সাইন-আপ</button>
+        </div>
+      </div>
 
       <!-- VIEW 1: DAILY EDITORIALS -->
       <section class="view-section" id="view-editorials">
@@ -401,6 +422,30 @@
     🧘 Zen Mode চালু • <strong>সাইডবার ফেরত আনুন (Esc)</strong>
   </button>
 
+  <!-- Mobile Bottom App Navigation Bar (Android & iOS Native Feel) -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Quick Navigation">
+    <button class="mbn-item active" data-mbn-view="subject-care">
+      <span class="mbn-icon">📖</span>
+      <span class="mbn-label">Study</span>
+    </button>
+    <button class="mbn-item" data-mbn-view="custom-exam">
+      <span class="mbn-icon">🎯</span>
+      <span class="mbn-label">Exam</span>
+    </button>
+    <button class="mbn-item" data-mbn-view="editorials">
+      <span class="mbn-icon">📰</span>
+      <span class="mbn-label">Daily</span>
+    </button>
+    <button class="mbn-item" data-mbn-view="syllabus-tracker">
+      <span class="mbn-icon">🛠️</span>
+      <span class="mbn-label">Tools</span>
+    </button>
+    <button class="mbn-item" id="mbnAccountBtn" data-mbn-action="account">
+      <span class="mbn-icon" id="mbnAccountIcon">🔐</span>
+      <span class="mbn-label" id="mbnAccountLabel">Login</span>
+    </button>
+  </nav>
+
   <!-- Floating Click-Any-Word Dictionary Popover -->
   <div class="word-popover hidden" id="wordPopover">
     <div class="popover-header">
@@ -480,10 +525,10 @@
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast"></div>
 
-  <script src="./app.js?v=20261226v26"></script>
-  <script src="./cloud-platform.js?v=20261226v26"></script>
-  <script src="./study-hub.js?v=20261226v26"></script>
-  <script src="./smart-search.js?v=20261226v26"></script>
-  <script src="./study-tools.js?v=20261226v28"></script>
+  <script src="./app.js?v=20261226v29"></script>
+  <script src="./cloud-platform.js?v=20261226v29"></script>
+  <script src="./study-hub.js?v=20261226v29"></script>
+  <script src="./smart-search.js?v=20261226v29"></script>
+  <script src="./study-tools.js?v=20261226v29"></script>
 </body>
 </html>
