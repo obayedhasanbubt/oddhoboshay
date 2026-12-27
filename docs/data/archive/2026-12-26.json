@@ -1,5 +1,310 @@
 [
   {
+    "id": "manabzamin-bn-d387208d69",
+    "date": "2026-12-26",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "ঘাটেই সন্তান প্রসব",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 18:25:49 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNX09UclpITlR1UkJIRHB6cmZIQlM3bzljaFpyODZxSkJuOTJqU1NGZ3dVWE93akIxOUE0eVpoWFN1SkhMMVpBMXB1QldtUTQ0MFRiUkZENklSTVRHU0ZaTDFxVVNpeG9tM1R4VGRQWnJ0Nmkya2lodnRPV3NVMEVINGxKTFEyS05CcEtKa05ETndhOGVPejNYbXh1Wlk1ak1OQm12eWs4bWRRalNFTUdEaXk2Y2dFREdqd0xOVXFKODlhZTJOV0RYNkRZUUIwd1Z6N1hJU2pzM2pHeVpDZFl6R0hibTAzRTJyOFdhQTl5SXlabWItaWtiSGVmbnpjS09vaEtYa0dnYXprRXpMYWNLdg?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ঘাটেই সন্তান প্রসব Manab Zamin",
+        "bn": "ঘাটেই সন্তান প্রসব Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): ঘাটেই সন্তান প্রসব",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ঘাটেই সন্তান প্রসব Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ঘাটেই সন্তান প্রসব\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ঘাটেই সন্তান প্রসব\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-1214398733",
+    "date": "2026-12-26",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "গাজায় ইসরাইলি হামলায় হামাস শীর্ষ নেতাসহ নিহত ৯",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 23:48:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rTHBGTUdqcGJsYklHSUZ1b3ltbTczb19pZVE1QXRSVUUzZDQ1Y2NZMmtnOEVHY2JfQW5rclFKaTZ1UE00ZGlIaWlHcnozclk1aFQ4Rm4xSWtYYmpzVk1TTlFPTQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "গাজায় ইসরাইলি হামলায় হামাস শীর্ষ নেতাসহ নিহত ৯ Daily Naya Diganta",
+        "bn": "গাজায় ইসরাইলি হামলায় হামাস শীর্ষ নেতাসহ নিহত ৯ Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): গাজায় ইসরাইলি হামলায় হামাস শীর্ষ নেতাসহ নিহত ৯",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "গাজায় ইসরাইলি হামলায় হামাস শীর্ষ নেতাসহ নিহত ৯ Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"গাজায় ইসরাইলি হামলায় হামাস শীর্ষ নেতাসহ নিহত ৯\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"গাজায় ইসরাইলি হামলায় হামাস শীর্ষ নেতাসহ নিহত ৯\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "financial-express-b4f8088bce",
+    "date": "2026-12-26",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Overseas dreams and distress",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 18:01:26 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTJxOC1yV1JLYTlicjlrUmlQQV8tQkdyVUQycTBqWHpKbE5RSU5qS0dkYjAwZzctRld4X01wTENkS3ZwNFpobXpRQ0RINzdXOHJ1QWNIWlhKLXMyRnlkcTdteVV3RnFHY2RlZ25TVDg0dmNoZjBGRjJBa28zbXNCa1c2LWVvWHdLWlFIRE9TbG83NWxZ0gGgAUFVX3lxTFBpRGRIeDhnQmd1SU5XcXAyckpFRmp1UnAxbFlPLURMS1BCRjhXWEtRRFVvM3NQS1RraHlLV2RXcVZ6VEV6LURyeExrRlZmVms2dG1IQi11cl9lQi0xemhiU3h1clBKb3h4WkxUbmdKZEdIaWZueTc3aElGazJaTC0xaG5DRXNxM0xNREtnVHQ5cFROQjR1UzVCUXZ1eS1lcEE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Overseas dreams and distress The Financial Express",
+        "bn": "বিদেশী স্বপ্ন এবং কষ্ট দ্য ফিনান্সিয়াল এক্সপ্রেস"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Overseas dreams and distress The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Overseas dreams and distress\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Overseas dreams and distress\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Overseas dreams and distress\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Overseas dreams and distress The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "tbs-thoughts-0e22cdf56d",
+    "date": "2026-12-26",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Amending the Law essential to achieve universal birth and death registration",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 09:30:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkExeDdUYlVVZ1QwZllXaE1pS1dqTV9Ba2pMOWZsMER0VWo0REhEWmFxMDJ5aG1QTHdmSGZ5a0t4cm1GdEEzVzBZb08ycjJCbzNCYkNKRVRmNUVXT3NzSXlqalhMNFZfVGZLSVEwd3VkakttSEdLM18wUzRYUUxzNU9JLWQ5RGVUd0xpMVlDYWVNQXZUQVM5UEk1djNJb0RkZ3BhRUt4MmZTU1lSWW9J?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Amending the Law essential to achieve universal birth and death registration The Business Standard",
+        "bn": "সার্বজনীন জন্ম ও মৃত্যু নিবন্ধন দ্য বিজনেস স্ট্যান্ডার্ড অর্জনের জন্য প্রয়োজনীয় আইন সংশোধন করা"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Amending the Law essential to achieve universal birth and death registration The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Amending the Law essential to achieve universal birth and death registration\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Amending the Law essential to achieve universal birth and death registration."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Amending the Law essential to achieve universal birth and death registration The Business Standard"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Amending the Law essential to achieve universal birth and death registration\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Amending the Law essential to achieve universal birth and death registration\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Amending the Law essential to achieve universal birth and death registration The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "kaler-kantho-bn-23996edaff",
+    "date": "2026-12-26",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "প্রকল্পের আওতা বাড়ানো হোক",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 26 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tQXFSeUllT3NaaGl6OUd4T2ZvNE1JWFR5LUc1Y3MzdjBuVDNYMTgyaHU3NUE0WXRZX1lUNFJwYzB0YkpJaHJkMUJKdG4yVnNTdENUblgwd0l5dzhlcWtRTlJVdkY4SnlIUXhoNUtsNUM2UzU1WER3S1N3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "প্রকল্পের আওতা বাড়ানো হোক কালের কণ্ঠ",
+        "bn": "প্রকল্পের আওতা বাড়ানো হোক কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): প্রকল্পের আওতা বাড়ানো হোক",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "প্রকল্পের আওতা বাড়ানো হোক কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"প্রকল্পের আওতা বাড়ানো হোক\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"প্রকল্পের আওতা বাড়ানো হোক\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "new-age-bd-927048240e",
     "date": "2026-12-26",
     "newspaperId": "new-age-bd",
@@ -20,7 +325,7 @@
     "paragraphs": [
       {
         "original": "New Age | The Outspoken Daily New Age BD",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "নতুন যুগ | স্পষ্টভাষী দৈনিক নিউ এইজ বিডি"
       }
     ],
     "bcsTags": [
@@ -316,15 +621,15 @@
     "paragraphs": [
       {
         "original": "I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to survive",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "আমি আমার বন্ধু আহমেদকে বলেছিলাম আমরা আবার আকাশের ওপারে একটি লক্ষ্যের লক্ষ্যে রয়েছি। হ্যাঁ, তিনি উত্তর দিলেন, তবে এবার আমাদের লক্ষ্য সফল হওয়া, শুধু বেঁচে থাকা নয়"
       },
       {
         "original": "In October this year, I enrolled as a student at the Islamic University of Gaza. I registered for my course in electrical engineering in a tent erected in the rubble of the town of al-Mawasi . I lived in Nuseirat, in the middle area of Gaza. I had been displaced to Rafah for one month, from 21 December 2023 to 21 January 2024, but then we returned to Nuseirat. Living there, I forced myself to study despite the food shortages and bombings, believing that this was the best way to avoid falling into a quagmire of depression because of the desperate situation in Gaza.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "এই বছরের অক্টোবরে, আমি গাজার ইসলামী বিশ্ববিদ্যালয়ে ছাত্র হিসেবে ভর্তি হই। আমি আল-মাওয়াসি শহরের ধ্বংসস্তূপের মধ্যে একটি তাঁবুতে তড়িৎ প্রকৌশলে আমার কোর্সের জন্য নিবন্ধন করেছি। আমি গাজার মাঝামাঝি এলাকায় নুসিরাত শহরে থাকতাম। আমি 21 ডিসেম্বর 2023 থেকে 21 জানুয়ারী 2024 পর্যন্ত এক মাসের জন্য রাফাতে বাস্তুচ্যুত ছিলাম, কিন্তু তারপরে আমরা নুসিরাত ফিরে আসি। সেখানে বসবাস করে, আমি খাদ্য ঘাটতি এবং বোমা হামলা সত্ত্বেও নিজেকে পড়াশোনা করতে বাধ্য করেছিলাম, বিশ্বাস করে যে গাজার মরিয়া পরিস্থিতির কারণে হতাশার জলাবদ্ধতায় পড়া এড়াতে এটাই ছিল সর্বোত্তম উপায়।"
       },
       {
         "original": "Back then, I never imagined that I would escape the genocide. That the next month, I would be waking up in a warm bed, having a healthy breakfast, taking a hot shower and getting dressed to head to a top UK university as an international student. That I would be studying my dream course, business economics, and taking my first steps towards building a career and a life. That I would have a future.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "তখন আমি কল্পনাও করিনি যে আমি গণহত্যা থেকে রেহাই পাব। যে পরের মাসে, আমি একটি উষ্ণ বিছানায় জেগে উঠব, একটি স্বাস্থ্যকর প্রাতঃরাশ করব, গরম গোসল করব এবং আন্তর্জাতিক ছাত্র হিসাবে যুক্তরাজ্যের একটি শীর্ষ বিশ্ববিদ্যালয়ে যাওয়ার জন্য পোশাক পরব। যে আমি আমার স্বপ্নের কোর্স, ব্যবসায়িক অর্থনীতি অধ্যয়ন করব এবং একটি ক্যারিয়ার এবং জীবন গড়ার দিকে আমার প্রথম পদক্ষেপ গ্রহণ করব। যে আমি একটি ভবিষ্যত হবে."
       }
     ],
     "bcsTags": [
@@ -400,19 +705,19 @@
     "paragraphs": [
       {
         "original": "The original idea is still meaningful: we want to feel part of something bigger than ourselves. But we need a new model that prioritises people over profit",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "মূল ধারণাটি এখনও অর্থবহ: আমরা নিজেদের থেকে বড় কিছুর অংশ অনুভব করতে চাই। কিন্তু আমাদের একটি নতুন মডেল দরকার যা লাভের চেয়ে মানুষকে অগ্রাধিকার দেয়"
       },
       {
         "original": "I care what other people think about issues, whether it be the latest US election results or the final of Celebrity Traitors. I enjoy learning from my colleagues’ latest research articles, reading the insights of experienced journalists and hearing random thoughts from funny, witty people. So it’s no wonder that when I found Twitter in 2010, it was love at first sight. It was about reading people’s thoughts, and they were often very clever, informed and funny people. I enjoyed it, and I’m not unique.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "আমি চিন্তা করি যে অন্যান্য লোকেরা সমস্যাগুলি সম্পর্কে কী ভাবেন, তা সাম্প্রতিক মার্কিন নির্বাচনের ফলাফল হোক বা সেলিব্রিটি বিশ্বাসঘাতকদের চূড়ান্ত হোক৷ আমি আমার সহকর্মীদের সাম্প্রতিক গবেষণা নিবন্ধগুলি থেকে শিখতে, অভিজ্ঞ সাংবাদিকদের অন্তর্দৃষ্টি পড়তে এবং মজার, বিদগ্ধ ব্যক্তিদের কাছ থেকে এলোমেলো চিন্তাভাবনা শুনতে উপভোগ করি। সুতরাং এতে অবাক হওয়ার কিছু নেই যে আমি যখন 2010 সালে টুইটার পেয়েছি, তখন এটি প্রথম দর্শনে প্রেম ছিল। এটি মানুষের চিন্তাভাবনা পড়ার বিষয়ে ছিল এবং তারা প্রায়শই খুব চতুর, সচেতন এবং মজার মানুষ ছিল। আমি এটি উপভোগ করেছি এবং আমি অনন্য নই।"
       },
       {
         "original": "We are social animals. For thousands of years our survival depended on connecting with others, forming relationships, communicating and community. We evolved to find safety in belonging – initially physically, and then increasingly virtually. We don’t like being left out: Fomo may be a newish term but, evolutionarily, being excluded from a group could have serious life-threatening consequences. It has always paid to be popular and likable – whether, thousands of years ago, to have access to scarce resources such as shelter and food or, today, for success in politics or on The Traitors.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "আমরা সামাজিক প্রাণী। হাজার হাজার বছর ধরে আমাদের বেঁচে থাকা নির্ভর করে অন্যদের সাথে সংযোগ স্থাপন, সম্পর্ক গঠন, যোগাযোগ এবং সম্প্রদায়ের উপর। আমরা আত্মীয়তার মধ্যে নিরাপত্তা খুঁজতে বিকশিত হয়েছি - প্রাথমিকভাবে শারীরিকভাবে, এবং তারপর ক্রমবর্ধমানভাবে কার্যত। আমরা বাদ পড়া পছন্দ করি না: ফোমো একটি নতুন শব্দ হতে পারে কিন্তু, বিবর্তনীয়ভাবে, একটি গোষ্ঠী থেকে বাদ দেওয়া গুরুতর জীবন-হুমকির পরিণতি হতে পারে। এটি সর্বদা জনপ্রিয় এবং পছন্দের হওয়ার জন্য অর্থ প্রদান করেছে - হাজার হাজার বছর আগে, আশ্রয় এবং খাদ্যের মতো দুষ্প্রাপ্য সংস্থানগুলিতে অ্যাক্সেস থাকতে বা, আজ, রাজনীতিতে বা বিশ্বাসঘাতকদের সাফল্যের জন্য।"
       },
       {
         "original": "Prof Devi Sridhar is chair of global public health at the University of Edinburgh",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "অধ্যাপক দেবী শ্রীধর এডিনবার্গ বিশ্ববিদ্যালয়ের গ্লোবাল পাবলিক হেলথের চেয়ারম্যান"
       }
     ],
     "bcsTags": [
@@ -493,7 +798,7 @@
     "paragraphs": [
       {
         "original": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "একজন ইসরায়েলি সংরক্ষক প্রশিক্ষণার্থীদেরকে বলছেন যে তারা চার বছর বয়সী ফিলিস্তিনি শিশুদের গুলি করতে ইচ্ছুক।"
       }
     ],
     "bcsTags": [
@@ -554,7 +859,7 @@
     "paragraphs": [
       {
         "original": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "পেরুর চুম্বিভিলকাস সম্প্রদায়ের সদস্যরা বিরোধ নিষ্পত্তির জন্য স্বেচ্ছায় লড়াইয়ের মাধ্যমে বড়দিনের দিনে তাকানাকুয় উদযাপন করেছে।"
       }
     ],
     "bcsTags": [
@@ -615,7 +920,7 @@
     "paragraphs": [
       {
         "original": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "শক্তিশালী এল নিনো লাতিন আমেরিকা জুড়ে চরম আবহাওয়া এবং বন্যার জ্বালানি অব্যাহত রাখার কারণে স্বেচ্ছায় উচ্ছেদ ঘটে।"
       }
     ],
     "bcsTags": [
@@ -680,7 +985,7 @@
     "paragraphs": [
       {
         "original": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "কর্মকর্তার দাবি, তুরস্ক খলিল আল-হাইয়াকে বলেছে যে তারা সেখানে হামাস নেতাদের হত্যার ইসরায়েলি ষড়যন্ত্রের ইঙ্গিত দিয়ে গোপন বার্তাগুলি ট্র্যাক করেছে।"
       }
     ],
     "bcsTags": [

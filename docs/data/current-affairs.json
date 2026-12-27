@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T19:59:48.333Z",
-  "count": 32,
+  "updatedAt": "2026-12-27T06:57:36.706Z",
+  "count": 31,
   "items": [
     {
       "id": "ca-bd-bn-0ee9a0afab",
@@ -31,31 +31,15 @@
       ]
     },
     {
-      "id": "ca-bd-bn-5059c30e8c",
+      "id": "ca-bd-bn-b46a9d8e31",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-26",
-      "title": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে",
-      "summary": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X2wzcWdIZWVOdHh4emhHbjgxVjIyNDhMOUFDbmVocFlUVUFFak5yMXpLVTN2aXNCTk5MVFRQZ2dXdUY2VXEtM1hVMFJpNkVfUDlRbll3M2Fwc0lLRlI3eHhlcUxFeU1welVrWFBB?oc=5",
+      "date": "2026-12-24",
+      "title": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ",
+      "summary": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ The Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MUHp0czNYOE95SFF3Zm9YUXM2WVVDbHI4NTd5S3BoR0pHNjg5RnlzdmVlMTR1dGpfZEVtMVU0THRhak1oZXRWTHIzX3JxZXJRUmZhV1hFSXF3MzNPaVdZeFpHYUZiWUdwSmNCSG5n?oc=5",
       "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-bn-00b3514885",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-23",
-      "title": "সাইবার হামলায় আক্রান্ত ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল পেয়েছিল বাংলাদেশ ব্যাংক",
-      "summary": "সাইবার হামলায় আক্রান্ত ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল পেয়েছিল বাংলাদেশ ব্যাংক দ্য ডেইলি স্টার বাংলা",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LelpVTUtzZ3ZReVNXanBzbVB6ejNKQUZiVVJDRnFYMVQxRHZ6Nk9OTFVXTG1IV1NBZlZPSGlLM094eEw1aFpERWl0NDRfakxBYzRuRHJMVWxzLURlZGdjTDhHNA?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Science & ICT",
         "Bangladesh Affairs"
       ]
     },
@@ -75,16 +59,17 @@
       ]
     },
     {
-      "id": "ca-bd-bn-72a3056b75",
+      "id": "ca-bd-bn-00b3514885",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
       "date": "2026-12-23",
-      "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ নির্ধারণ করলো বাংলাদেশ ব্যাংক",
-      "summary": "নীতি সুদহার কমিয়ে ৯ শতাংশ নির্ধারণ করলো বাংলাদেশ ব্যাংক Bangla Tribune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQQlEwYVdrX01qWXhaZTNnem1rM2JaVnJfYUQzV1BoOUpfVlpFdlcwR1BVZHNBRHY0VDV1d0M3SlRMR01sbDZoQWZ5cDN2TlRpb1JMQ1Nmb0MySFFOYk5fMEVOVnpraXhockhqVDVuMTRUOXFTeHpIVzliNUJXUmtLRGd1LWExR19raVg2Rzd3bFFuRGFrM3VhTG9ocDBSMVc2WGEyaG1QVkdiWVVUOUhXMVBqV3pfeU5oZE5CSXBtd0lRR041S2hlQzJSamFCSVRUdGk1cGJNZzFHdi1RdlhrUDFGMnM1NGhpeHZSR1p4LUw4Q1daSmF3SkZEM3VZVE9KLW9oMU12SXRmcDdLOF8tRTdsWXJIODlfbGxfTGkyVlRKV3dVaTM2NFJOUHRZQk02WkV1MC1idGdOUE0xTnpjVDBoZHlBZldVUmJDRXZCWWlBN29jLWl1NDgzcGR1RGxWS3hwQUhCbTZnSF9iQjlxTUJXcDhMZGY3aXZCMnBWLXBPRVZmSHFvS0xUVW1yVllZV0FibWQyMHVHeEhNS1gzS211NXY5MURuTFA3WEdfU3pFNWdCU0JiamxhWGQteEx5YjNYUjVrLTdmNVB3UmhxT1c4T2dkcUgxdWxsX2x0U0JRMG5ESDNLaU0xcHBFTHQ0dGNhdXItMzl1LVhLcG1XZU9fYjZPQ0M2aVZqLUtZY01wRjBCcDFFMjVNdVkxaUFYeHlVMXoxTWJKT0N5RFVTeDdhREQ2Nm9nM3R3VFlNNWxRWE4zdWdEVlRBZnZLdkHSAdQEQVVfeXFMUDRaOXBpUF9lNUpfV002VFpjR292azhNRk1YLUlGc1pSLVRfU0ZtZXJpaEo2N3BEbmN6U01OTGFHWkJRNjZsM1ZhNV9zLXQxTU1FbGI5VWtCQmIzUWx3M1ZqcGdDQnN3R2l1REJHSmhIeENHWHJicjgyblZfcGotb2Q3YllVbTZLRXVTN3VFaXJfWWgyNHBhdGw4RGZIbVRxamZCTzRMQXlzMGtmbHgtM05kVVpBVUhSUDR0d1Vfa290dVZZbU9aMUNpTHJPVkFVUVpkb3p2VWRNUlRXQVRQaWRxczF1bjR1OUY2a21RY3RXZTI0Vm9rODEzb2gwQzAtdjdkeE5YRi1xamlId1dfdksza1FwYTlPRjBMOFhFNjlhTzJhUTAxX1pSWmN5NmhwSWJmRF9zaXhvQTFEdW5CY3Z3OHFCNFZDZmVfMU5pTFk3QXZ4aVZrV3BVTVYxcUtkblVQOUVUcWxzdTl2aTNDZGJYWmxYYkc4TFZfeDBGUHBCNXRuSWpJWWpkMWV3Zzd4ay02OVFxT1ZrTzA2MFBKdWg1a3RxY2NJdDJzOTJlcDctc0F6SkdSbWFobWVVa2d6ZmxSSnRheDctRVdXeXpjYVBZNnJkZmJ3OEh4WUVzb09XMTlWMEx5eEhSSlNaUGZnOHJtaE52REwzWC05S2p4eERCNFBEYXA2UXBmMFA4SjVvQXVQRkQ3Z3dYOW4tcjFpRTdTeXphRWZvUnZjRGJEbjZaNG5fSThZMHZwMHdaMXhXaHJ0bE81WGpSY2NIMW9zdzNXcE0?oc=5",
+      "title": "সাইবার হামলায় আক্রান্ত ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল পেয়েছিল বাংলাদেশ ব্যাংক",
+      "summary": "সাইবার হামলায় আক্রান্ত ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল পেয়েছিল বাংলাদেশ ব্যাংক দ্য ডেইলি স্টার বাংলা",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LelpVTUtzZ3ZReVNXanBzbVB6ejNKQUZiVVJDRnFYMVQxRHZ6Nk9OTFVXTG1IV1NBZlZPSGlLM094eEw1aFpERWl0NDRfakxBYzRuRHJMVWxzLURlZGdjTDhHNA?oc=5",
       "bcsTags": [
         "Economy & Banking",
+        "Science & ICT",
         "Bangladesh Affairs"
       ]
     },
@@ -118,6 +103,20 @@
       ]
     },
     {
+      "id": "ca-bd-bn-5059c30e8c",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-26",
+      "title": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে",
+      "summary": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে The Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X2wzcWdIZWVOdHh4emhHbjgxVjIyNDhMOUFDbmVocFlUVUFFak5yMXpLVTN2aXNCTk5MVFRQZ2dXdUY2VXEtM1hVMFJpNkVfUDlRbll3M2Fwc0lLRlI3eHhlcUxFeU1welVrWFBB?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
       "id": "ca-bd-en-4fdb10fe2d",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
@@ -133,33 +132,18 @@
       ]
     },
     {
-      "id": "ca-bd-en-db3016bdcc",
+      "id": "ca-bd-en-76e2c27a51",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
       "language": "en",
-      "date": "2026-12-23",
-      "title": "AI-driven cyberattacks pound digital banking in Bangladesh",
-      "summary": "AI-driven cyberattacks pound digital banking in Bangladesh Asia News Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWI2UE9pNkhjLVViM211SnBqNnpCNWxlUDN0NmV2ZV9IdzV1bTJhN0VncGFma09wVVFqM2ZMYXlWVkh6YlBVWnZKYjRnSnlxdDZkUzRqa1E0WUdxWXRSek05d00wT1hwQUZBMFB1QmtBcTltR1k3ck9xT2c4d0FyOW1XcVdkNnFwV0ZrXw?oc=5",
+      "date": "2026-12-21",
+      "title": "Bangladesh banks go offline following cyberattack warning",
+      "summary": "Bangladesh banks go offline following cyberattack warning Asia News Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNck9rbzNPWWZlMWxfZUlJa3FnS3RzZjBrdHNmbmFrNTUxVE8tcmtmelZzMktDOEhBMk45Q3JYNFoxVFoxSmFEemxxX0ZRLWt4OHFjcTJVVmdWTndDSkpFSDFvbXNZTnM0Rmw0RkxlaHpncnVYX3FTYXd4bTlpRFRfZ3RMWUpCS1BtTE1V?oc=5",
       "bcsTags": [
-        "Science & ICT",
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-420971215d",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-25",
-      "title": "AI Cyberattacks Reportedly Stole Millions in Customer Funds from Bangladesh Banks",
-      "summary": "AI Cyberattacks Reportedly Stole Millions in Customer Funds from Bangladesh Banks BeInCrypto",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vQUhUY1l2SWdpeFFMcnBsaHdMekZETVFrR2g2NWN0dmU4ZXp3X0VWTllrTVNVS3Iyc3pGRksyUnN4MW15YmkxdVQ5R2t4WTBZZEJCdnpMREFpc1hfUGI1SmgyLTh3b0xta3hKaVIzZHVJX0xUYlczNk5n?oc=5",
-      "bcsTags": [
-        "Science & ICT",
         "Bangladesh Affairs",
-        "Economy & Banking"
+        "Economy & Banking",
+        "Science & ICT"
       ]
     },
     {
@@ -191,21 +175,6 @@
       ]
     },
     {
-      "id": "ca-bd-en-4c51dfcfdb",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-21",
-      "title": "Bangladesh banks suspend digital services amid cyberattacks, theft of customer funds",
-      "summary": "Bangladesh banks suspend digital services amid cyberattacks, theft of customer funds TRT World",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GbVZYM243dFJYRTBDWkpuT3JsSjhlQkd0WXFYdzd0aUhzdTk2UHJVNHRWeWdTWXZCZXZjdlNtQk04M0tEMWd1X0hfMmpsMUxjLXJyeFMzU3c?oc=5",
-      "bcsTags": [
-        "Science & ICT",
-        "Bangladesh Affairs",
-        "Economy & Banking"
-      ]
-    },
-    {
       "id": "ca-bd-en-49d8e40e19",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
@@ -232,6 +201,35 @@
       "bcsTags": [
         "Economy & Banking",
         "International Affairs",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-a5baa7b7f3",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-23",
+      "title": "Bangladesh's Central Bank Tells Banks Not to Restore Digital Services Until Systems Are Secure",
+      "summary": "Bangladesh's Central Bank Tells Banks Not to Restore Digital Services Until Systems Are Secure Greater Belize Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV0VYWEkzUzh1S2NxNUFRbl9sSDZtNVhkUTJETGMtNkdCVElBTmdIdHlWdFJkbkpMSUd3OGZ6ek9MR0dMTi1tdmFJOWthTXJPa3htNGVmalYxNk5laVNkdEoxQ1lYN0g2OWtJZ1UxT2MtWEJWNkoyN3ZyNGVJdVRKcndYNTA1Q1RmSldvQ2tZZjVmS3VqS3RNZXlWMlIyVEx1MG1scVlEd3VaclNRQ194em9UaFdpUnRnRzE4b1VkTTFCUQ?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Science & ICT",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-db6a1362d9",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-26",
+      "title": "NCC Bank, Swiss-backed program to expand green loans for Bangladesh SMEs",
+      "summary": "NCC Bank, Swiss-backed program to expand green loans for Bangladesh SMEs International Business Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WUjhLemtnX1pRUzdJcDgxcHFBMEdweEx6X3B3b1Brdl9yQXEycVJzaEtadmRUS0xGTUw3NDh4dnY4UDNXRmhhSVN5Wm5NQWNXenpwSXdVUkh0SkhyZjhYUHBDQ050MzR3cy05dy1MRUk2Zw?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
@@ -279,6 +277,19 @@
       ]
     },
     {
+      "id": "ca-world-un-cde09fd0c3",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-23",
+      "title": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
+      "summary": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
+      "bcsTags": [
+        "Economy & Banking"
+      ]
+    },
+    {
       "id": "ca-world-un-4214196578",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -291,19 +302,6 @@
         "International Affairs",
         "Environment & Climate",
         "Society & Education"
-      ]
-    },
-    {
-      "id": "ca-world-un-cde09fd0c3",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
-      "summary": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
-      "bcsTags": [
-        "Economy & Banking"
       ]
     },
     {
@@ -362,16 +360,16 @@
       ]
     },
     {
-      "id": "ca-sci-sports-14c1877d85",
+      "id": "ca-sci-sports-9b8104123a",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
       "date": "2026-12-23",
-      "title": "Claudia Sheinbaum | Education, Policies, & Biography",
-      "summary": "Claudia Sheinbaum | Education, Policies, & Biography Britannica",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWTJnTjdBajhlODR0bC1mMWd5dTAyUDVkSGVIRTI4T01SaVNmdVFreFJyY19oUGR0UWJTT3g1N0ZSM1IzWWgydW1aR2dHdzU1SDRnX2N3blNlNldNSFQ2SUdVS2Y?oc=5",
+      "title": "What nuclear arms control teaches us about setting verifiable limits on AI development",
+      "summary": "What nuclear arms control teaches us about setting verifiable limits on AI development Fortune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb1VLWEwwYXFtREh6ay1ZYm54WTBEX3A0NnUyRy1ZTkxQMG4xSk0wa1FlYTU5T1YtNkM1ZS1MakF5YzhudDMyaEhKdmpOS0hPd0EtUDBNNHA4SzZMRkxmcVp6aHBGbW9pRkEtWjdma1ExTVhzYllvYm9aOXpOTk5fSlZZWUR4MlRHSWlZemhqMms?oc=5",
       "bcsTags": [
-        "Society & Education"
+        "Science & ICT"
       ]
     },
     {
@@ -389,33 +387,6 @@
       ]
     },
     {
-      "id": "ca-sci-sports-cb88c8b514",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-24",
-      "title": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención'",
-      "summary": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención' 懂球帝",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZM2JiUHhqR2hWVVlYNGlJcjNXS1Vpb2p3OEJmNkxsSzcyQ0E1cFpXQ3lBa0k5WU9lTUloQzc2NmRFNUlCcHpNWlBpWVdTYVU?oc=5",
-      "bcsTags": [
-        "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-9ab1fe9f1c",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-25",
-      "title": "This Nobel-winning lab used AI to invent new proteins that can regrow your bones and build computer chips",
-      "summary": "This Nobel-winning lab used AI to invent new proteins that can regrow your bones and build computer chips The Times of India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPM1JvRUFKRUJCQml0T0VLNlYtUlI5NWRLYWVsSHlzeWZ3TXRmUDRJZENURHBTbUFEYm8tYkYzLTByNWVjblV4NVUya01lTzI2UVdraVV2MmNOR3gyU0VKaDBOaFdZMWx6S3g4d3JmY0NsdlNCVVFxRGRrWkNXejdhekNtMlFaMWozVm5ZMVByc3ozSjdKYWdQYjZVYS1PZEM0dTNESmUtSVhVWUxoc2hBYUxKdG5MNTVEQlFnLTdQcWJjTS1CM2JVZkdlVkMwUTF1YVlPS0JwT1FuNlAwSjlLQUs5QW1uZTB0UHdVM3ltc2hTM0pHdjBhbnVlcnhMQ1VxLThQMVNVaFZlZE1DcXZFMTlCcVNfWjjSAZwCQVVfeXFMTTBPUHROdENsLXE5MHNiU1FBb0JZTlIzUTJlTnhqWk53ZTRZeDB6TGxVbnNKRDlIX3l6WGI4dEg0dGh4WG9Yel9Tblo2ZHF6bkF0NGtwaFpnLUFpWWF2RE0tYzVyaUVkcG5pRnp4RDRKMTZWMXQwM242dnBYQ29BNm1yXzVIUGFueVhwendmZnBFOWNvMHpxRlB0SjJnSk9kV0UyQVg5NW1ZRFc5YnBfbURBdmlZV0VxdTR4d1JFZEhrS0FTRzBndzRCdndlbURNQmJqQW9hTHMyR3JUWE1CZDFPa1gxXzc3aVBMRkxHelFyeFZweHF1ZXFESXlHdUl5T25mU2F3Y0tqQjdKS1RLZXRDTzVTYkM1YXJvTmo?oc=5",
-      "bcsTags": [
-        "International Affairs",
-        "Science & ICT"
-      ]
-    },
-    {
       "id": "ca-sci-sports-91c61f6c56",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -426,6 +397,19 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tOGx4cnRwWXZ3U1NBbWNhNjBtMU1vMXFVWUdVWmhBdktIZ2N0S1NwelJSbGs4VG9rM1kxeGFrbDBrblczWGZiVXFZSTVCNWNiMnhIOHVsM0J3VmM?oc=5",
       "bcsTags": [
         "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-cb88c8b514",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-24",
+      "title": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención'",
+      "summary": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención' 懂球帝",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZM2JiUHhqR2hWVVlYNGlJcjNXS1Vpb2p3OEJmNkxsSzcyQ0E1cFpXQ3lBa0k5WU9lTUloQzc2NmRFNUlCcHpNWlBpWVdTYVU?oc=5",
+      "bcsTags": [
         "International Affairs"
       ]
     },

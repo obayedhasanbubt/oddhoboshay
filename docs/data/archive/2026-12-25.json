@@ -1,5 +1,123 @@
 [
   {
+    "id": "naya-diganta-bn-10502126c4",
+    "date": "2026-12-25",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "শেখ হাসিনার দেশে ফেরা হচ্ছে না",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 23:23:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wMFJsc3JYMVlFT1V4VFlQQ3ZQOFBiOEZDUVZiNHQ3Vk9tUGFaSlhmeElZUWtDaUxwZnRaRW5rcU5MZU4zdXQ0dk1UYmhqSE1GXzBsaVc1M2pkYlRGQ0NJ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "শেখ হাসিনার দেশে ফেরা হচ্ছে না Daily Naya Diganta",
+        "bn": "শেখ হাসিনার দেশে ফেরা হচ্ছে না Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): শেখ হাসিনার দেশে ফেরা হচ্ছে না",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "শেখ হাসিনার দেশে ফেরা হচ্ছে না Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"শেখ হাসিনার দেশে ফেরা হচ্ছে না\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"শেখ হাসিনার দেশে ফেরা হচ্ছে না\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-a9bb74111b",
+    "date": "2026-12-25",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "জমি অধিগ্রহণ হলে ক্ষতিপূরণ পেতে যা করবেন",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 06:59:48 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5reGZ5elVtS2h1UHFwT0d6OXVLQXYzXzRJbEwwR1p6b0g0b3FEVW5GX1FTOTBNMmZ1b1VxaG9OX0tJM1NKV0I1UktyM3AzZXF6akhoMg?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "জমি অধিগ্রহণ হলে ক্ষতিপূরণ পেতে যা করবেন Jugantor",
+        "bn": "জমি অধিগ্রহণ হলে ক্ষতিপূরণ পেতে যা করবেন Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): জমি অধিগ্রহণ হলে ক্ষতিপূরণ পেতে যা করবেন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "জমি অধিগ্রহণ হলে ক্ষতিপূরণ পেতে যা করবেন Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"জমি অধিগ্রহণ হলে ক্ষতিপূরণ পেতে যা করবেন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"জমি অধিগ্রহণ হলে ক্ষতিপূরণ পেতে যা করবেন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "daily-star-editorial-8416d8faec",
     "date": "2026-12-25",
     "newspaperId": "daily-star-editorial",

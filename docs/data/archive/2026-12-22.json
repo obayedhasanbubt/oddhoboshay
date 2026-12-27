@@ -1,5 +1,66 @@
 [
   {
+    "id": "new-age-bd-852b1aa0a4",
+    "date": "2026-12-22",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Documenting gendered labour is not enough",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 17:17:08 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPSFV5LUFVazJhMXdpM3haTFVWamk4WlFnT0d5MTJOV2tYNXo5dGUwN1NkNXFMOXB1cFRmcm1rUVVmUDEwZWVFVHFHRTJkMkpDQ2k5U1BfN2VIcTJaWEtJTmhIZjNNbl9mdllVSDJ1YXdnaWZkLUp3OQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Documenting gendered labour is not enough New Age BD",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Documenting gendered labour is not enough New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"Documenting gendered labour is not enough\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Documenting gendered labour is not enough\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Documenting gendered labour is not enough\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Documenting gendered labour is not enough New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "bonik-barta-31d78b9306",
     "date": "2026-12-22",
     "newspaperId": "bonik-barta",

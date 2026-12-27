@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "nyt-opinion-75472ed4aa",
+    "date": "2026-12-27",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "The Year 2026, in 10 Charts",
+    "author": "Steven Rattner",
+    "publishedAt": "Sun, 27 Dec 2026 06:00:11 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The year’s biggest political and economic trends.",
+        "bn": "বছরের সবচেয়ে বড় রাজনৈতিক ও অর্থনৈতিক প্রবণতা।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The year’s biggest political and economic trends."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"The Year 2026, in 10 Charts\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The Year 2026, in 10 Charts\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The Year 2026, in 10 Charts\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The year’s biggest political and economic trends.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "samakal-bn-55897c1dab",
+    "date": "2026-12-27",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "বই বিতরণে সাফল্য ও করণীয়",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 01:30:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQdUVpUkhYdlR0U09qdlpsRmZjbWFmSkFraW51ejJIRHhIdi1VdUFaeE9KcDBWRkFZUTRvcjBQRDBDUWs2OTFkZThabTVXWm54d2N3SnRITVMtUEhzcmRIVEtzU3BGNG04QVZlWk5aOGZEY1BhN19CVURDQlBBRFVPM2xwMDVFRXVTMENqMTlUcE55NkhCV0RaMGFwTkhPS1BzU3Rtem9SZ0Nyang1NVlWNkJGbHMtdEtsRGtKSV9raGhUYUkySnpZU19RQ1RFZ2t4a09mNGVuRVo3R3pDb0p3MEdtajhQMjZzU2hMM0lwUW9LczBuS1ZZYm1IcDRaNVNMRjJKMkpyWmQydk9kalptU1QxVEoxNW43U0UwSVRYbjE4UnlSaHlGbHQwaC1iTXM2OU1fNGtHUlppRTRJZnYwTm45NTdNQm9uTFo0?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বই বিতরণে সাফল্য ও করণীয় SAMAKAL",
+        "bn": "বই বিতরণে সাফল্য ও করণীয় SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): বই বিতরণে সাফল্য ও করণীয়",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বই বিতরণে সাফল্য ও করণীয় SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বই বিতরণে সাফল্য ও করণীয়\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বই বিতরণে সাফল্য ও করণীয়\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-408fbb093c",
+    "date": "2026-12-27",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "ব্যবসায়ীদের উদ্বেগকে গুরুত্ব দিন",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 01:34:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOWUVTd05UZGxoMDdmZlFXdXVHWEtmUW9teXBnaHJsR2JKN2JEVHpXSXNyaW14cmZnbDJJWFowajU0RGt0d3pQaG1tS1gxRmd6T0dVd3dvSkVFTlh4VkZIdlNFUExSQlAtdGg3VUNDRlBsTnhoQ3ZRTndDT0hiTUpwSi1KMFFmbWN3OTZvY0txQnpzZWFMbXFrcnlZQXlEanBkMzNzWWNERkVsYkJMTFRPbVhGZmctLWF3VU82dzJBQW01LXdjR2NxcmRXd1NNLTNPMC1COTJiYWNJc1NlamFINTVxRmNOOF92d3Z3TXhoVHFid09PaDN0YWVtbVc0QWNLRU9QOWYyODlWSDFMNm1HdHliWkpsTnNIUkFZam9oWG1sNGtncG9EemE2UkZyclYzUTNSZ3J0WlFBVjRZWnJkUTUtcW1qNmk3V041RHlLNmxtTThZQ2dnMjhieXJiN3F5ZER1TXhZeGo0dHJIRXBINzk1TklYM093eEEzTnVtdVI3UmNUcUxoY3YxQmVsbDhnTXZlanhPMzZCOFFmMllpZThvZWN4Q2NvUkhyVzRadEg0dlVkN0E?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ব্যবসায়ীদের উদ্বেগকে গুরুত্ব দিন SAMAKAL",
+        "bn": "ব্যবসায়ীদের উদ্বেগকে গুরুত্ব দিন SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): ব্যবসায়ীদের উদ্বেগকে গুরুত্ব দিন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ব্যবসায়ীদের উদ্বেগকে গুরুত্ব দিন SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ব্যবসায়ীদের উদ্বেগকে গুরুত্ব দিন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ব্যবসায়ীদের উদ্বেগকে গুরুত্ব দিন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-f426aaa608",
+    "date": "2026-12-27",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "ভারতে হাসপাতাল বন্ধের হুমকি হিন্দুত্ববাদী সংগঠনের, অভিযোগ মুসলিম চিকিৎসকের",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 01:38:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zTjVTQUxHSVJtNUU0NlFEZVBmb0tlX3JVNGtWRjV0TTlBUTdtQUVCM2VUb0FQanpOcWJsOWhUN2dqZ0JVVkxLUUh3aUZMUUNFQXFKVENZc2MxeTZqczZnT1l3WQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ভারতে হাসপাতাল বন্ধের হুমকি হিন্দুত্ববাদী সংগঠনের, অভিযোগ মুসলিম চিকিৎসকের Daily Naya Diganta",
+        "bn": "ভারতে হাসপাতাল বন্ধের হুমকি হিন্দুত্ববাদী সংগঠনের, অভিযোগ মুসলিম চিকিৎসকের Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): ভারতে হাসপাতাল বন্ধের হুমকি হিন্দুত্ববাদী সংগঠনের, অভিযোগ মুসলিম চিকিৎসকের",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ভারতে হাসপাতাল বন্ধের হুমকি হিন্দুত্ববাদী সংগঠনের, অভিযোগ মুসলিম চিকিৎসকের Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ভারতে হাসপাতাল বন্ধের হুমকি হিন্দুত্ববাদী সংগঠনের, অভিযোগ মুসলিম চিকিৎসকের\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ভারতে হাসপাতাল বন্ধের হুমকি হিন্দুত্ববাদী সংগঠনের, অভিযোগ মুসলিম চিকিৎসকের\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bangla-tribune-bn-e8f9af0787",
+    "date": "2026-12-27",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "সচিবালয় সরালেই কি কমবে ঢাকার চাপ?",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 06:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNa1U1RXlmbTZUZ3cxT0xoNHRRZVFOUkJzblZOdFZUVlREMTVoQWE0VzBsMU54QVpveXlMODMxVEU2TW90X1E4QVdUY2VfSzhnZElBQkU0aGFWM1dOYWpvbDJURHN6WEp0OTdSS0hHalp4UlkyMnc3ekQwZnE1bTlLSEhseHJrMC04c1dCOXNYNTlQc0p0aXZjVDFlQk01X1BYaDc3SnZnR05nM1F0cHFLSFZYZFhEd3JKUFprNl9FbW9NcXF5ZUlIRG96aFpwWGdKeWtkbzRZc2lJN0h1RFFNTHI5SXRuRXo4NGFfSzRpNGdQLUg3M2ktYWc5SUhIdktLYnVDUWpFaWNQODFFV0prMGpGa042T3ZRX0R3OGJXSEJyVGVpZi1IYWRjTXNmNm5zb0tjbC0ydUJiMzJoTGVFN2lvTWMtVWNqbm40ajhnQXN4TUg3U25oSUU0andoT2d4NXBfTG8ya2ZHdGVlWldKenVBY3ZpX3ZNRnpmX0I4dmFGbUlNMTMwdU5xa1F3YWhxZGxDd0xfMERZbkFUNjVDZ2tfONIBqANBVV95cUxQSWw2YVRxY2dfdzZJQXM1NkdtZjNQOVNnNGV0RHBsN2lvdXFiSXk1MkxJNkxkRE1YZG1NV2wtTDdySkt6bkc2Uy1wdDhTNFNBMDZiQ3Z3dE9mT1BoeG1qbmRldUprTkhoSzBRbXNrRjZIRUxOSlprZUhhTFRyNXA3c1VPU2o0b3RfaFNQNUxmUm84blNUaUhUUmQ1Qm9EQTRqZU9GSXZQVDc4ZWhUamtVRm13Ym9WR1JDdUZnVGhpbDlORDZnNVRMbnFoWUN1OVdFZVYwcVFCZVhNd1FwbTMwNGd1ZmhIY0dvTHo5c2tSTFNjYWdRdzJ3YTdpY3J5ODduRUNwSGdzMC1LdmRyUEE3UGJMNTlxUXdNcS04YTVBQXRSMjVYS3hwbVI1azE3ZEloU3ZJaFp5Z05qSk5lcG1sOVlDOFQ3WmNPNXo2Y013WU9rMXlySmxqeDA1SW1tY1ZfVzl6Sng3ZlZaa0U5MXJpSUxzQk0yR25ZZEh4QkhQbWxRUzVwZUlDblJyenZBX0hfR3ZzdXExV3pYSk9zZV9nVERsaEJzRjU3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সচিবালয় সরালেই কি কমবে ঢাকার চাপ? Bangla Tribune",
+        "bn": "সচিবালয় সরালেই কি কমবে ঢাকার চাপ? Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): সচিবালয় সরালেই কি কমবে ঢাকার চাপ?",
+      "Relevant for BCS Bangladesh Affairs preparation."
+    ],
+    "summaryBn": [
+      "সচিবালয় সরালেই কি কমবে ঢাকার চাপ?"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সচিবালয় সরালেই কি কমবে ঢাকার চাপ?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সচিবালয় সরালেই কি কমবে ঢাকার চাপ?\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bbc-world-75a3868a16",
+    "date": "2026-12-27",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 00:40:13 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+        "bn": "দাঙ্গা পুলিশ স্টান গ্রেনেড ব্যবহার করে যখন শত শত বিক্ষোভকারী ব্যারিকেড ভেঙ্গে তেল আবিবের প্রধান হাইওয়েতে প্রবেশ করে।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Scores injured as Pro-Netanyahu protesters clash with Israeli police\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Scores injured as Pro-Netanyahu protesters clash with Israeli police\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Scores injured as Pro-Netanyahu protesters clash with Israeli police\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-0e82ace411",
+    "date": "2026-12-27",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 06:48:17 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "bn": "এই মাসের গোড়ার দিকে গাদি আইসেনকোট প্রধানমন্ত্রী হওয়ার পর থেকে এটি হিজবুল্লাহর উপর সবচেয়ে গুরুত্বপূর্ণ ইসরায়েলি হামলা চিহ্নিত করেছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Hezbollah's top military commander killed in Israeli air strike\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Hezbollah's top military commander killed in Israeli air strike\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Hezbollah's top military commander killed in Israeli air strike\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-892d57edca",
+    "date": "2026-12-27",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Shattering stereotypes",
+    "author": "none@none.com (Shumaila Jaffery)",
+    "publishedAt": "Sun, 27 Dec 2026 05:43:23 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054077/shattering-stereotypes",
+    "readingMinutes": 5,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "EARLIER this month, India’s home minister, Amit Shah, used the derogatory term ‘kathmullah’ to refer to Muslims during a Rajya Sabha debate. His remark has angered the country’s Muslim community, which has called it an Islamophobic insult. The term reflects how, over the past century, Hindutva imaginaries have reduced Muslim men to caricatures of bigoted, extremist, religious fanatics.",
+        "bn": "এই মাসের শুরুর দিকে, ভারতের স্বরাষ্ট্রমন্ত্রী, অমিত শাহ, রাজ্যসভার বিতর্কের সময় মুসলমানদের বোঝাতে অবমাননাকর শব্দ 'কাঠমুল্লা' ব্যবহার করেছিলেন। তার মন্তব্য দেশটির মুসলিম সম্প্রদায়কে ক্ষুব্ধ করেছে, যা এটিকে ইসলামফোবিক অপমান বলে অভিহিত করেছে। শব্দটি প্রতিফলিত করে কিভাবে, গত শতাব্দীতে, হিন্দুত্ববাদী কাল্পনিকরা মুসলিম পুরুষদেরকে গোঁড়া, চরমপন্থী, ধর্মীয় গোঁড়াদের ব্যঙ্গচিত্রে পরিণত করেছে।"
+      },
+      {
+        "original": "For decades, Hindutva discourse has projected and reinforced this image both locally and globally. However, Abu Bakar, the main protagonist of the hugely popular Pakistani drama Dar-i-Nijaat, has challenged that view, prompting crackdowns on Indian fans’ watch parties and the banning of Pakistan’s first Netflix series in India.",
+        "bn": "কয়েক দশক ধরে, হিন্দুত্ব বক্তৃতা স্থানীয় এবং বিশ্বব্যাপী এই চিত্রটিকে প্রজেক্ট এবং শক্তিশালী করেছে। যাইহোক, অত্যন্ত জনপ্রিয় পাকিস্তানি নাটক দার-ই-নিজাতের প্রধান নায়ক আবু বকর সেই দৃষ্টিভঙ্গিকে চ্যালেঞ্জ করেছেন, ভারতীয় ভক্তদের ওয়াচ পার্টিগুলির উপর ক্র্যাকডাউন এবং ভারতে পাকিস্তানের প্রথম নেটফ্লিক্স সিরিজ নিষিদ্ধ করার প্ররোচনা দিয়েছেন।"
+      },
+      {
+        "original": "Ironically, Abu Bakar has sparked anxiety among Hindutva cultural vigilantes. Unlike the Muslim men depicted in Hindutva discourses, Abu Bakar is an empathetic, educated, and secure man, an antithesis to the violent, hypersexual, predatory Muslim male figure systematically manufactured by Hindutva hate entrepreneurs.",
+        "bn": "হাস্যকরভাবে, আবু বকর হিন্দুত্ববাদী সাংস্কৃতিক তত্ত্বাবধায়কদের মধ্যে উদ্বেগ সৃষ্টি করেছে। হিন্দুত্ববাদী বক্তৃতায় চিত্রিত মুসলিম পুরুষদের বিপরীতে, আবু বকর একজন সহানুভূতিশীল, শিক্ষিত এবং সুরক্ষিত মানুষ, হিন্দুত্ব বিদ্বেষী উদ্যোক্তাদের দ্বারা পদ্ধতিগতভাবে তৈরি করা হিংস্র, অত্যধিক যৌনতাপূর্ণ, শিকারী মুসলিম পুরুষ চরিত্রের বিরোধী।"
+      },
+      {
+        "original": "The drama’s immense popularity and Indians’ particular admiration for its star have rattled those invested in dehumanising the entire community for their political survival. Countless fans, particularly women from across the border, have been swooning over Abu Bakar, whom they hail as a green flag for his emotional maturity and sensitivity.",
+        "bn": "নাটকটির ব্যাপক জনপ্রিয়তা এবং ভারতীয়রা এর তারকাদের জন্য বিশেষ প্রশংসা তাদের রাজনৈতিক টিকে থাকার জন্য সমগ্র সম্প্রদায়কে অমানবিক করার জন্য বিনিয়োগকারীদের বিচলিত করেছে। অগণিত অনুরাগী, বিশেষ করে সীমান্তের ওপারের মহিলারা, আবু বকরের উপর অস্বস্তি বোধ করছেন, যাকে তারা তার মানসিক পরিপক্কতা এবং সংবেদনশীলতার জন্য সবুজ পতাকা হিসাবে স্বাগত জানায়।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "EARLIER this month, India’s home minister, Amit Shah, used the derogatory term ‘kathmullah’ to refer to Muslims during a Rajya Sabha debate.",
+      "His remark has angered the country’s Muslim community, which has called it an Islamophobic insult.",
+      "The term reflects how, over the past century, Hindutva imaginaries have reduced Muslim men to caricatures of bigoted, extremist, religious fanatics."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Shattering stereotypes\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "hegemony",
+        "uccharon": "হেজেমনি (hi-JEM-uh-nee)",
+        "pos": "noun",
+        "bn": "আধিপত্য / কর্তৃত্ববাদ",
+        "en": "Leadership or dominance by one state or group over others.",
+        "synonyms": [
+          "dominance",
+          "supremacy",
+          "ascendancy",
+          "predominance"
+        ],
+        "antonyms": [
+          "subordination",
+          "equality",
+          "multipolarity"
+        ],
+        "bcsRef": "40th–46th BCS Intl Affairs",
+        "example": "Emerging economies are debating alternatives to dollar hegemony."
+      },
+      {
+        "word": "nuance",
+        "uccharon": "নিউয়ান্স (NOO-ahns)",
+        "pos": "noun",
+        "bn": "সূক্ষ্ম পার্থক্য বা ভাবের সূক্ষ্ম ছায়া",
+        "en": "A subtle difference in or shade of meaning, expression, or sound.",
+        "synonyms": [
+          "subtlety",
+          "shade",
+          "distinction",
+          "refinement"
+        ],
+        "antonyms": [
+          "obviousness",
+          "coarseness"
+        ],
+        "bcsRef": "Oxford C2 / Cambridge IELTS",
+        "example": "Good translators capture the exact cultural nuance of a Bangla idiom."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "His remark has angered the country’s Muslim community, which has called it an Islamophobic insult."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The drama’s immense popularity and Indians’ particular admiration for its star have rattled those invested in dehumanising the entire community for their political survival."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Countless fans, particularly women from across the border, have been swooning over Abu Bakar, whom they hail as a green flag for his emotional maturity and sensitivity."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Rooted in the idea of civilisational supremacy, right-wing Hindu nationalism was conceived by its founding ideologues, M.S."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Muslim women are depicted as oppressed and silent victims of patriarchy, while Muslim men are cast as underworld dons, terrorists, or people who continually have to prove their allegiance to the country."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Shattering stereotypes\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Shattering stereotypes\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "EARLIER this month, India’s home minister, Amit Shah, used the derogatory term ‘kathmullah’ to refer to Muslims during a Rajya Sabha debate. His remark has angered the country’s Muslim community, which has called it an Islamophobic insult. The term reflects how, over the past century, Hindutva imaginaries have reduced Muslim men to caricatures of bigoted, extremist, religious f",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-adc4d6e8d1",
+    "date": "2026-12-27",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Uncomfortable truths",
+    "author": "none@none.com (Aisha Khan)",
+    "publishedAt": "Sun, 27 Dec 2026 08:38:35 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054078/uncomfortable-truths",
+    "readingMinutes": 4,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "WE live in an age of unprecedented technological advancement but equally unprecedented commercial exploitation. Humanity has acquired the scientific knowledge to understand the limits of the planet and the technological ingenuity to live within them, yet lacks the political wisdom and moral restraint to do so.",
+        "bn": "আমরা অভূতপূর্ব প্রযুক্তিগত অগ্রগতির যুগে বাস করছি কিন্তু সমানভাবে অভূতপূর্ব বাণিজ্যিক শোষণের যুগে। মানবতা গ্রহের সীমা এবং তাদের মধ্যে বসবাস করার প্রযুক্তিগত চাতুর্য বোঝার জন্য বৈজ্ঞানিক জ্ঞান অর্জন করেছে, তবে তা করার জন্য রাজনৈতিক প্রজ্ঞা এবং নৈতিক সংযমের অভাব রয়েছে।"
+      },
+      {
+        "original": "The paradox of our civilisation is that technological sophistication has not translated into ethical maturity. Instead, innovation has become an instrument of commercial expansion, political dominance, and resource appropriation. Even the green transition risks becoming another frontier for profit-making and geopolitical competition rather than an opportunity to redefine humanity’s relationship with nature.",
+        "bn": "আমাদের সভ্যতার প্যারাডক্স হল যে প্রযুক্তিগত পরিশীলিততা নৈতিক পরিপক্কতায় অনুবাদ করেনি। পরিবর্তে, উদ্ভাবন বাণিজ্যিক সম্প্রসারণ, রাজনৈতিক আধিপত্য এবং সম্পদের বিয়োজনের একটি হাতিয়ার হয়ে উঠেছে। এমনকি সবুজ রূপান্তর প্রকৃতির সাথে মানবতার সম্পর্ককে নতুন করে সংজ্ঞায়িত করার সুযোগের পরিবর্তে মুনাফা অর্জন এবং ভূ-রাজনৈতিক প্রতিযোগিতার জন্য আরেকটি সীমান্তে পরিণত হওয়ার ঝুঁকি তৈরি করে।"
+      },
+      {
+        "original": "The year exposed an uncomfortable truth: the climate crisis is no longer principally a contest between science and ignorance. It is a contest between public interest and private gain, between political expediency and planetary necessity, and between the pursuit of national power and the preservation of collective security.",
+        "bn": "বছরটি একটি অস্বস্তিকর সত্য প্রকাশ করেছে: জলবায়ু সংকট আর প্রধানত বিজ্ঞান এবং অজ্ঞতার মধ্যে একটি প্রতিযোগিতা নয়। এটি জনস্বার্থ এবং ব্যক্তিগত লাভের মধ্যে একটি প্রতিযোগিতা, রাজনৈতিক সুবিধা এবং গ্রহের প্রয়োজনীয়তার মধ্যে এবং জাতীয় ক্ষমতার অন্বেষণ এবং যৌথ নিরাপত্তা সংরক্ষণের মধ্যে।"
+      },
+      {
+        "original": "The World Meteorological Organisation indicated that 2026 was on course to rank among the four warmest years on record. But behind the statistics lies a more consequential story. The deterioration of natural systems is beginning to undermine the very assets on which political stability and economic prosperity depend. Water, food, habitable land, and predictable weather are becoming less assured in a world that continues to treat nature as an inexhaustible subsidy for growth.",
+        "bn": "বিশ্ব আবহাওয়া সংস্থা ইঙ্গিত দিয়েছে যে 2026 রেকর্ডের চারটি উষ্ণতম বছরের মধ্যে স্থান পেতে চলেছে। কিন্তু পরিসংখ্যানের আড়ালে রয়েছে আরও পরিণতিমূলক গল্প। প্রাকৃতিক ব্যবস্থার অবনতি সেই সম্পদকে ক্ষতিগ্রস্ত করতে শুরু করেছে যার ওপর রাজনৈতিক স্থিতিশীলতা এবং অর্থনৈতিক সমৃদ্ধি নির্ভর করে। জল, খাদ্য, বাসযোগ্য জমি এবং পূর্বাভাসযোগ্য আবহাওয়া এমন একটি বিশ্বে কম নিশ্চিত হয়ে উঠছে যা প্রকৃতিকে বৃদ্ধির জন্য অক্ষয় ভর্তুকি হিসাবে বিবেচনা করে চলেছে।"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education",
+      "Economy & Banking",
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "WE live in an age of unprecedented technological advancement but equally unprecedented commercial exploitation.",
+      "Humanity has acquired the scientific knowledge to understand the limits of the planet and the technological ingenuity to live within them, yet lacks the political wisdom and moral restraint to do so.",
+      "The paradox of our civilisation is that technological sophistication has not translated into ethical maturity."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Uncomfortable truths\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education, Economy & Banking, Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "unprecedented",
+        "uccharon": "আনপ্রেসিডেন্টেড (un-PRES-i-den-tid)",
+        "pos": "adjective",
+        "bn": "নজিরবিহীন / অভূতপূর্ব",
+        "en": "Never done or known before.",
+        "synonyms": [
+          "unparalleled",
+          "unmatched",
+          "extraordinary",
+          "novel"
+        ],
+        "antonyms": [
+          "commonplace",
+          "familiar",
+          "routine"
+        ],
+        "bcsRef": "38th & 44th BCS",
+        "example": "Global temperatures reached unprecedented highs across Asia."
+      },
+      {
+        "word": "paradox",
+        "uccharon": "প্যারাডক্স (PAR-uh-doks)",
+        "pos": "noun",
+        "bn": "আপাতবিরোধী সত্য / কূটাভাস",
+        "en": "A seemingly absurd or contradictory statement that proves true.",
+        "synonyms": [
+          "contradiction",
+          "irony",
+          "anomaly",
+          "enigma"
+        ],
+        "antonyms": [
+          "consistency",
+          "harmony",
+          "certainty"
+        ],
+        "bcsRef": "33rd & 43rd BCS",
+        "example": "High GDP growth alongside rising youth unemployment is an economic paradox."
+      },
+      {
+        "word": "undermine",
+        "uccharon": "আন্ডারমাইন (un-der-MYNE)",
+        "pos": "verb",
+        "bn": "ভেতর থেকে দুর্বল করা / ক্ষুণ্ণ করা",
+        "en": "To lessen the effectiveness, power, or ability of gradually.",
+        "synonyms": [
+          "weaken",
+          "erode",
+          "sabotage",
+          "subvert"
+        ],
+        "antonyms": [
+          "bolster",
+          "strengthen",
+          "reinforce",
+          "uphold"
+        ],
+        "bcsRef": "37th & 45th BCS / Guardian",
+        "example": "Corruption and nepotism undermine public trust in institutions."
+      },
+      {
+        "word": "fiscal",
+        "uccharon": "ফিস্ক্যাল (FIS-kuhl)",
+        "pos": "adjective",
+        "bn": "রাজস্ব ও সরকারি বাজেট সংক্রান্ত",
+        "en": "Relating to government revenue, taxes, and public expenditure.",
+        "synonyms": [
+          "budgetary",
+          "financial",
+          "tax-related"
+        ],
+        "antonyms": [
+          "non-financial"
+        ],
+        "bcsRef": "37th–46th BCS Economy",
+        "example": "Fiscal discipline curbs excessive government borrowing from banks."
+      },
+      {
+        "word": "protracted",
+        "uccharon": "প্রোট্র্যাক্টেড (proh-TRAK-tid)",
+        "pos": "adjective",
+        "bn": "দীর্ঘায়িত / সুদীর্ঘ",
+        "en": "Lasting for a long time or longer than expected.",
+        "synonyms": [
+          "prolonged",
+          "extended",
+          "lengthy",
+          "drawn-out"
+        ],
+        "antonyms": [
+          "brief",
+          "short",
+          "curtailed",
+          "fleeting"
+        ],
+        "bcsRef": "38th & 45th BCS",
+        "example": "Protracted court litigation delays recovery of defaulted bank loans."
+      },
+      {
+        "word": "demographic",
+        "uccharon": "ডেমোগ্রাফিক (dem-uh-GRAF-ik)",
+        "pos": "adjective",
+        "bn": "জনমিতিক / জনসংখ্যা সংক্রান্ত",
+        "en": "Relating to the structure and age profile of populations.",
+        "synonyms": [
+          "population-based",
+          "statistical",
+          "census-related"
+        ],
+        "antonyms": [
+          "individual"
+        ],
+        "bcsRef": "38th–46th BCS Written",
+        "example": "Reaping the demographic dividend requires investing in youth health and ICT."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "WE live in an age of unprecedented technological advancement but equally unprecedented commercial exploitation."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Humanity has acquired the scientific knowledge to understand the limits of the planet and the technological ingenuity to live within them, yet lacks the political wisdom and moral restraint to do so."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Even the green transition risks becoming another frontier for profit-making and geopolitical competition rather than an opportunity to redefine humanity’s relationship with nature."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The year exposed an uncomfortable truth: the climate crisis is no longer principally a contest between science and ignorance."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The World Meteorological Organisation indicated that 2026 was on course to rank among the four warmest years on record."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Uncomfortable truths\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Uncomfortable truths\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "WE live in an age of unprecedented technological advancement but equally unprecedented commercial exploitation. Humanity has acquired the scientific knowledge to understand the limits of the planet and the technological ingenuity to live within them, yet lacks the political wisdom and moral restraint to do so.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-0f4ab0b84b",
+    "date": "2026-12-27",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Tehran Quad & Afghanistan",
+    "author": "none@none.com (Khurram Abbas)",
+    "publishedAt": "Sun, 27 Dec 2026 08:34:45 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054079/tehran-quad-amp-afghanistan",
+    "readingMinutes": 6,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ON Dec 14, Tehran hosted a Quad meeting, which was attended by special representatives of China, Russia, Pakistan, and Iran. The previous quadrilateral meeting on Afghanistan was held in September 2025 in Dushanbe.",
+        "bn": "14 ডিসেম্বর, তেহরান একটি কোয়াড বৈঠকের আয়োজন করে, যেখানে চীন, রাশিয়া, পাকিস্তান এবং ইরানের বিশেষ প্রতিনিধিরা উপস্থিত ছিলেন। আফগানিস্তান নিয়ে আগের চতুর্পক্ষীয় বৈঠকটি 2025 সালের সেপ্টেম্বরে দুশানবেতে অনুষ্ঠিত হয়েছিল।"
+      },
+      {
+        "original": "Pakistan views the dialogue as an important forum compared to broader global forums. Unlike the UN Doha process, which includes distant Western states, the regional Quad on Afghanistan is composed entirely of nations that share borders or immediate Eurasian proximity to Afghanistan. This means that these states bear the physical brunt of any instability in Kabul.",
+        "bn": "বৃহত্তর বৈশ্বিক ফোরামের তুলনায় পাকিস্তান সংলাপকে একটি গুরুত্বপূর্ণ ফোরাম হিসেবে দেখে। জাতিসংঘের দোহা প্রক্রিয়ার বিপরীতে, যার মধ্যে দূরবর্তী পশ্চিমা রাজ্যগুলি অন্তর্ভুক্ত রয়েছে, আফগানিস্তানের আঞ্চলিক কোয়াড সম্পূর্ণরূপে এমন দেশগুলির সমন্বয়ে গঠিত যেগুলি আফগানিস্তানের সাথে সীমান্ত বা অবিলম্বে ইউরেশীয় নৈকট্য ভাগ করে। এর মানে হল এই রাজ্যগুলি কাবুলের যেকোনো অস্থিরতার শারীরিক ক্ষতি বহন করে।"
+      },
+      {
+        "original": "Pakistan and Iran control Afghanistan’s primary transit trade routes, seaports, and border crossings. China and Russia can offer Afghanistan the largest sources of potential foreign investment, infrastructure development, and diplomatic backing at the UN Security Council. Therefore, Kabul is overwhelmingly relying on these four countries for trade, energy, and regional legitimacy. Hence, Pakistan believes that a coordinated message from the Quad carries far greater weight with the de facto authorities in Kabul than an isolated bilateral approach.",
+        "bn": "পাকিস্তান ও ইরান আফগানিস্তানের প্রাথমিক ট্রানজিট বাণিজ্য রুট, সমুদ্রবন্দর এবং সীমান্ত ক্রসিং নিয়ন্ত্রণ করে। চীন এবং রাশিয়া আফগানিস্তানকে সম্ভাব্য বিদেশী বিনিয়োগ, অবকাঠামো উন্নয়ন এবং জাতিসংঘের নিরাপত্তা পরিষদে কূটনৈতিক সমর্থনের সবচেয়ে বড় উৎস দিতে পারে। তাই, কাবুল বাণিজ্য, শক্তি এবং আঞ্চলিক বৈধতার জন্য এই চারটি দেশের উপর অত্যধিক নির্ভর করছে। তাই, পাকিস্তান বিশ্বাস করে যে কোয়াডের একটি সমন্বিত বার্তা একটি বিচ্ছিন্ন দ্বিপাক্ষিক পদ্ধতির চেয়ে কাবুলের ডি ফ্যাক্টো কর্তৃপক্ষের সাথে অনেক বেশি ওজন বহন করে।"
+      },
+      {
+        "original": "Several minilateral and multilateral forums are currently working to build a regional consensus on issues related to Afghanistan. They include the China-Afghanistan-Pakistan trilateral, the UN Doha process, the SCO Contact Group on Afghanistan, and the Moscow Format, among others. Pakistan has been an active member of all of these forums. Islamabad has four primary strategic and political motivations that consistently drive its regional diplomacy on Afghanistan.",
+        "bn": "আফগানিস্তান সংক্রান্ত বিষয়ে একটি আঞ্চলিক ঐকমত্য গড়ে তোলার জন্য বর্তমানে বেশ কয়েকটি ক্ষুদ্র ও বহুপাক্ষিক ফোরাম কাজ করছে। এর মধ্যে রয়েছে চীন-আফগানিস্তান-পাকিস্তান ত্রিপক্ষীয়, জাতিসংঘের দোহা প্রক্রিয়া, আফগানিস্তানে এসসিও কন্টাক্ট গ্রুপ এবং মস্কো ফরম্যাট। পাকিস্তান এই সব ফোরামের সক্রিয় সদস্য। ইসলামাবাদের চারটি প্রাথমিক কৌশলগত এবং রাজনৈতিক প্রেরণা রয়েছে যা ধারাবাহিকভাবে আফগানিস্তানে তার আঞ্চলিক কূটনীতিকে চালিত করে।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Economy & Banking",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "ON Dec 14, Tehran hosted a Quad meeting, which was attended by special representatives of China, Russia, Pakistan, and Iran.",
+      "The previous quadrilateral meeting on Afghanistan was held in September 2025 in Dushanbe.",
+      "Pakistan views the dialogue as an important forum compared to broader global forums."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Tehran Quad & Afghanistan\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Economy & Banking, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "consensus",
+        "uccharon": "কনসেনসাস (kuhn-SEN-suhs)",
+        "pos": "noun",
+        "bn": "সর্বসম্মতি / ঐকমত্য",
+        "en": "General agreement among stakeholders or nations.",
+        "synonyms": [
+          "accord",
+          "harmony",
+          "unanimity",
+          "concurrence"
+        ],
+        "antonyms": [
+          "discord",
+          "dissent",
+          "conflict"
+        ],
+        "bcsRef": "34th & 44th BCS",
+        "example": "National consensus is essential for enduring constitutional reforms."
+      },
+      {
+        "word": "indispensable",
+        "uccharon": "ইন্ডিস্পেন্সেবল (in-di-SPEN-suh-buhl)",
+        "pos": "adjective",
+        "bn": "অপরিহার্য / যা ছাড়া চলেই না",
+        "en": "Absolutely necessary.",
+        "synonyms": [
+          "essential",
+          "vital",
+          "crucial",
+          "mandatory"
+        ],
+        "antonyms": [
+          "dispensable",
+          "optional",
+          "unnecessary"
+        ],
+        "bcsRef": "Oxford C1 / IELTS / BCS",
+        "example": "Sadiku and Theraja are indispensable textbooks for EEE job prep."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The previous quadrilateral meeting on Afghanistan was held in September 2025 in Dushanbe."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Unlike the UN Doha process, which includes distant Western states, the regional Quad on Afghanistan is composed entirely of nations that share borders or immediate Eurasian proximity to Afghanistan."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "This means that these states bear the physical brunt of any instability in Kabul."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "China and Russia can offer Afghanistan the largest sources of potential foreign investment, infrastructure development, and diplomatic backing at the UN Security Council."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Therefore, Kabul is overwhelmingly relying on these four countries for trade, energy, and regional legitimacy."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Tehran Quad & Afghanistan\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Tehran Quad & Afghanistan\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "ON Dec 14, Tehran hosted a Quad meeting, which was attended by special representatives of China, Russia, Pakistan, and Iran. The previous quadrilateral meeting on Afghanistan was held in September 2025 in Dushanbe.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-915c8c5041",
+    "date": "2026-12-27",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Israel releases footage of deadly airstrike in southern Syria",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 04:11:01 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+        "bn": "ইসরায়েলের সামরিক বাহিনী রবিবার একটি বিমান হামলার ফুটেজ প্রকাশ করেছে যা বলছে যে দক্ষিণ সিরিয়ায় একজন ব্যক্তি নিহত হয়েছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Israel releases footage of deadly airstrike in southern Syria\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Israel releases footage of deadly airstrike in southern Syria\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Israel releases footage of deadly airstrike in southern Syria\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-1509a1ad90",
+    "date": "2026-12-27",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 05:06:12 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+        "bn": "জাতিসংঘে মার্কিন রাষ্ট্রদূত মাইক ওয়াল্টজ বলেছেন, কিউবা 'এখন পর্যন্ত সবচেয়ে কূটনৈতিকভাবে বিচ্ছিন্ন'।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"US ambassador says Cuba is the ‘most isolated’ it has ever been\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"US ambassador says Cuba is the ‘most isolated’ it has ever been\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"US ambassador says Cuba is the ‘most isolated’ it has ever been\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-824e66103b",
+    "date": "2026-12-27",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 06:03:04 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+        "bn": "নিউ জার্সির আমেরিকান ড্রিম মলের অভ্যন্তরে একজন বন্দুকধারী গুলি চালানোর পর বক্সিং ডে ক্রেতারা আড়াল হয়ে পড়ে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Panic inside New Jersey shopping mall amid reports of active shooter\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Panic inside New Jersey shopping mall amid reports of active shooter\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Panic inside New Jersey shopping mall amid reports of active shooter\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]
