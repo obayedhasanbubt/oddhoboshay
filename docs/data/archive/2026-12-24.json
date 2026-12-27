@@ -1,5 +1,128 @@
 [
   {
+    "id": "daily-sun-bd-96c79156ce",
+    "date": "2026-12-24",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1akFhRWhwQmhoZ0RRcktocERBNEN4NkpYc2o2NVlDcnRHXzl5UDg5ZUZVXzVJeXF4YUpXamhHWm1yV2hTb01zTmpCZjNhMDdTSkE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year Daily Sun",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year Daily Sun"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year Daily Sun"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "‘I Have a Plan’ to a Politics of Change: Tarique Rahman’s First Year Daily Sun",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "tbs-thoughts-2a38564bc2",
+    "date": "2026-12-24",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Can AI bridge the gap between the internet's dark population and meaningful connectivity?",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 07:28:39 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWXRxTlIwY25lMnpDUTAtb0FHVHJXQnpnUDVjWkZKbGYyUG9lNXY3Y2hmMmo5TUVjVF9VT2p5YjhSTFl3YlFTOTBlVWw0cFY2bUZ5TDFEakY4bUpFaGZQQ0t0SkRETXpwelRmeG5UM3JPUmVxSjRHamIxemoydVl6MDAycDdiUG9EM21BY1JKVVhVeWpWcV93LS1qQVZzY1JONHRkYUktNF9sQVIyaGhSWHoySmtlTVpKcU93aA?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Can AI bridge the gap between the internet's dark population and meaningful connectivity? The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Can AI bridge the gap between the internet's dark population and meaningful connectivity?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Can AI bridge the gap between the internet's dark population and meaningful connectivity?\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Can AI bridge the gap between the internet's dark population and meaningful connectivity?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Can AI bridge the gap between the internet's dark population and meaningful connectivity?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Can AI bridge the gap between the internet's dark population and meaningful connectivity? The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "new-age-bd-da68296d1a",
     "date": "2026-12-24",
     "newspaperId": "new-age-bd",

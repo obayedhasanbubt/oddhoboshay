@@ -1,5 +1,67 @@
 [
   {
+    "id": "daily-star-editorial-4301010dec",
+    "date": "2026-01-09",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "The magic of Khaleda Zia",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 09 Jan 2026 04:11:20 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2p4UHhKREVBSFJpRE1tM3Vxdlhpa2VyRHlpQW56T1N2c3BXSDUyaElJVDZBNTRUbDdkUm1XMUhKeHRuWG9EcTVnR1QtM1BmeU5jR2FoUnRQZ0Z0a3o5MVM3SnFMOHB3TVJBNE11Y3BqMEpyN1dCZFpLZF8yUWI2VXlIS3RheFZERE1SeS1pcDJPdw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The magic of Khaleda Zia The Daily Star",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The magic of Khaleda Zia The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"The magic of Khaleda Zia\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The magic of Khaleda Zia\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The magic of Khaleda Zia\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The magic of Khaleda Zia The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-star-editorial-01071f3167",
     "date": "2026-01-09",
     "newspaperId": "daily-star-editorial",

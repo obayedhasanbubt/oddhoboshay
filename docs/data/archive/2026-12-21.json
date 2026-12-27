@@ -1,5 +1,67 @@
 [
   {
+    "id": "daily-sun-bd-a55c491686",
+    "date": "2026-12-21",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Banking Paralysed Overnight: Will Bangladesh Wake Up?",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 10:50:17 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjJIYlU0QnJBS3BYQlQ5Z1cwZ19ZRExIOEY0c3ZBUmR2cTluTGM0dEdsNWJna1pPUlU4eElvTHM5Z2I5d2Rjd0JydndLM1pGaEgyQUZObnVDUGdCazdCWl81QmEzRUdaa3oxSkt4ZG9wVVpRMV9rNHpuaVZPUzJrei1QbGpnWm1HSEJrUHhtdk5EeVJIWnhN?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Banking Paralysed Overnight: Will Bangladesh Wake Up? Daily Sun",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Banking Paralysed Overnight: Will Bangladesh Wake Up?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"Banking Paralysed Overnight: Will Bangladesh Wake Up?\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Banking Paralysed Overnight: Will Bangladesh Wake Up?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Banking Paralysed Overnight: Will Bangladesh Wake Up?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Banking Paralysed Overnight: Will Bangladesh Wake Up? Daily Sun",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-sun-bd-01c8a74698",
     "date": "2026-12-21",
     "newspaperId": "daily-sun-bd",

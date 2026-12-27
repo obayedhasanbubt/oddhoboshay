@@ -1,0 +1,64 @@
+[
+  {
+    "id": "tbs-thoughts-4c7a0cda4c",
+    "date": "2021-03-10",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "The forgotten thalassemia patients during the pandemic",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 10 Mar 2021 21:30:47 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXBYSEZKQmlleF9XQmIxeTE1V09ZeDFWUWJwMkV4a2c3XzQxbHhzc1U5azctck5KZHUyNU9BaTJ5aWYwLUd2N3Y5TWEyRDktN0FnVzdyalpfb1I4M1IyN3FXdlU1TzNaUldLUUJIS3BVakJ4ZXhCNFlSamRPZGt4b25fMUZMU05qZVBibVFB?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The forgotten thalassemia patients during the pandemic The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The forgotten thalassemia patients during the pandemic The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"The forgotten thalassemia patients during the pandemic\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The forgotten thalassemia patients during the pandemic\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The forgotten thalassemia patients during the pandemic\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The forgotten thalassemia patients during the pandemic The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

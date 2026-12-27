@@ -1,5 +1,64 @@
 [
   {
+    "id": "kaler-kantho-bn-1fa77730d6",
+    "date": "2026-12-25",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "কার্যকর পদক্ষেপ নিতে হবে",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBENWM3Wll5N0ZfemV3bUFYUEEzV2ZmLVBWWVdMZzU4dTJNMWxuM0xSWDA5M21Gd0NnVW5hR0FDMzE5RXpUZmNjOVhUa3pEWmllUkhxc0pNWGdacE9FY1VmQjl4QzF2UG9vekN2Mjg0UklRMFVhd0lENFB3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "কার্যকর পদক্ষেপ নিতে হবে কালের কণ্ঠ",
+        "bn": "কার্যকর পদক্ষেপ নিতে হবে কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): কার্যকর পদক্ষেপ নিতে হবে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "কার্যকর পদক্ষেপ নিতে হবে কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"কার্যকর পদক্ষেপ নিতে হবে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"কার্যকর পদক্ষেপ নিতে হবে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "naya-diganta-bn-10502126c4",
     "date": "2026-12-25",
     "newspaperId": "naya-diganta-bn",
