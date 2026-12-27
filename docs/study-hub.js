@@ -96,7 +96,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261226v29', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261227v30', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -104,7 +104,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261226v29', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261227v30', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -112,7 +112,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261226v29`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261227v30`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -360,14 +360,20 @@
 
   function renderTopicTabBody(topic) {
     if (hub.activeTopicTab === 'guide') {
+      const mr = window.MathRender;
+      const fmtInline = (s) => (mr ? mr.formatInlineMath(s) : esc(s));
+      const fmtBlock = (s, opts) => (mr ? mr.renderMathBlock(s, opts) : `<pre class="written-solution-pre">${esc(s)}</pre>`);
+      const fmtDiag = (id, cap) => (mr && id ? mr.renderDiagram(id, cap) : '');
+
       const sectionsHtml = Array.isArray(topic.sections) && topic.sections.length > 0
         ? topic.sections.map((sec, si) => `
             <div class="textbook-section">
               <h4 class="tb-sec-heading">📘 ${si + 1}. ${esc(sec.heading)}</h4>
-              ${sec.body ? `<p class="tb-sec-body bn-text">${esc(sec.body)}</p>` : ''}
+              ${sec.body ? `<p class="tb-sec-body bn-text">${fmtInline(sec.body)}</p>` : ''}
+              ${sec.diagram ? fmtDiag(sec.diagram, sec.diagramCaption) : ''}
               ${Array.isArray(sec.bullets) && sec.bullets.length > 0 ? `
                 <ul class="tb-bullets bn-text">
-                  ${sec.bullets.map(b => `<li>${esc(b)}</li>`).join('')}
+                  ${sec.bullets.map(b => `<li>${fmtInline(b)}</li>`).join('')}
                 </ul>
               ` : ''}
             </div>
@@ -392,13 +398,14 @@
 
       const workedHtml = Array.isArray(topic.workedExamples) && topic.workedExamples.length > 0
         ? `
-            <h4 class="tb-sub-title">🧪 Worked Textbook Examples (ধাপে ধাপে উদাহরণ)</h4>
+            <h4 class="tb-sub-title">🧪 Worked Textbook Examples (ধাপে ধাপে সমাধান — Theraja / Sadiku ফরম্যাট)</h4>
             ${topic.workedExamples.map((ex, ei) => `
               <div class="worked-example-card">
                 <div class="written-type">Example ${ei + 1}: ${esc(ex.title)}</div>
-                <div class="written-prompt bn-text" style="margin-bottom:6px;">${esc(ex.problem)}</div>
-                <pre class="written-solution-pre">${esc(ex.steps)}</pre>
-                ${ex.shortcut ? `<div class="worked-shortcut-box bn-text"><strong>⚡ শর্টকাট / কৌশল:</strong> ${esc(ex.shortcut)}</div>` : ''}
+                <div class="written-prompt bn-text" style="margin-bottom:6px;">${fmtInline(ex.problem)}</div>
+                ${ex.diagram ? fmtDiag(ex.diagram, ex.diagramCaption) : ''}
+                ${fmtBlock(ex.steps)}
+                ${ex.shortcut ? `<div class="worked-shortcut-box bn-text"><strong>⚡ শর্টকাট / Exam Tip:</strong> ${fmtInline(ex.shortcut)}</div>` : ''}
               </div>
             `).join('')}
           `
@@ -415,7 +422,7 @@
                     ${formulasList.map((f, fi) => `
                       <tr>
                         <td><strong>${fi + 1}</strong></td>
-                        <td><span class="formula-code" style="white-space:pre-line;">${esc(typeof f === 'string' ? f : (f.name + ': ' + f.eq))}</span></td>
+                        <td><span class="formula-code" style="white-space:pre-line;">${fmtInline(typeof f === 'string' ? f : (f.name + ': ' + f.eq))}</span></td>
                       </tr>
                     `).join('')}
                   </tbody>
@@ -428,8 +435,8 @@
                   <tbody>
                     ${formulasList.map(f => `
                       <tr>
-                        <td><strong>${esc(f.name)}</strong></td>
-                        <td><span class="formula-code" style="white-space:pre-line;">${esc(f.eq)}</span></td>
+                        <td><strong>${fmtInline(f.name)}</strong></td>
+                        <td><span class="formula-code" style="white-space:pre-line;">${fmtInline(f.eq)}</span></td>
                       </tr>
                     `).join('')}
                   </tbody>
@@ -505,7 +512,7 @@
                   </button>`;
                 }).join('')}
               </div>
-              ${showAns ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${esc(m.exp)}</div>` : ''}
+              ${showAns ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.exp, { compact: true }) : esc(m.exp)}</div>` : ''}
             </div>
           `;
         }).join('')}
@@ -513,6 +520,7 @@
     }
 
     // Written tab
+    const mrW = window.MathRender;
     return `
       ${topic.uncommonFramework ? `
         <div class="framework-card" style="margin-top:0;">
@@ -527,10 +535,11 @@
         return `
           <div class="written-card">
             <div class="written-type">✍️ Written Problem ${i + 1} — ${esc(wTitle)}</div>
-            <div class="written-prompt bn-text" style="margin-bottom:8px;">${esc(wPrompt)}</div>
+            <div class="written-prompt bn-text" style="margin-bottom:8px;">${mrW ? mrW.formatInlineMath(wPrompt) : esc(wPrompt)}</div>
+            ${w.diagram && mrW ? mrW.renderDiagram(w.diagram, w.diagramCaption) : ''}
             ${w.framework ? `<div class="small muted bn-text" style="margin-bottom:8px;"><strong>📐 উত্তর কাঠামো:</strong> ${esc(w.framework)}</div>` : ''}
             <button class="btn btn-sm btn-primary btn-toggle-sol" data-widx="${i}">👁 Show / Hide Step-by-Step Textbook Solution</button>
-            <pre class="written-solution-pre" id="wsol-${i}">${esc(wSol)}</pre>
+            <div class="written-solution-wrap" id="wsol-${i}">${mrW ? mrW.renderMathBlock(wSol) : `<pre class="written-solution-pre">${esc(wSol)}</pre>`}</div>
           </div>
         `;
       }).join('')}

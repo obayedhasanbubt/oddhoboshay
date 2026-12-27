@@ -1,0 +1,524 @@
+// Crisp Vector SVG Circuit, Phasor & Graph Diagram Library (B.L. Theraja / Sadiku Style)
+// 100% theme-adaptive using CSS variables (--ink, --primary, --red, --amber, --blue, --surface)
+// Responsive viewBox on Desktop, Android & iOS!
+
+(function () {
+  // Reusable clean SVG resistor horizontal & vertical helpers
+  function hRes(x, y, label = '', labelAbove = true) {
+    // 50px wide zigzag resistor centered at y, from x to x+50
+    const path = `M ${x} ${y} l 6 0 l 3 -7 l 6 14 l 6 -14 l 6 14 l 6 -14 l 6 14 l 3 -7 l 8 0`;
+    const ly = labelAbove ? y - 13 : y + 21;
+    return `<path d="${path}" class="svg-wire"/>${label ? `<text x="${x + 25}" y="${ly}" class="svg-lbl" text-anchor="middle">${label}</text>` : ''}`;
+  }
+
+  function vRes(x, y, label = '', labelRight = true) {
+    // 50px tall zigzag resistor centered at x, from y to y+50
+    const path = `M ${x} ${y} l 0 6 l 7 3 l -14 6 l 14 6 l -14 6 l 14 6 l -14 6 l 7 3 l 0 8`;
+    const lx = labelRight ? x + 14 : x - 14;
+    const anchor = labelRight ? 'start' : 'end';
+    return `<path d="${path}" class="svg-wire"/>${label ? `<text x="${lx}" y="${y + 29}" class="svg-lbl" text-anchor="${anchor}">${label}</text>` : ''}`;
+  }
+
+  function vSource(x, y, label = '') {
+    // Circle DC voltage source centered at (x, y), radius 18
+    return `
+      <circle cx="${x}" cy="${y}" r="18" class="svg-comp"/>
+      <text x="${x}" y="${y - 4}" class="svg-sign" text-anchor="middle">+</text>
+      <text x="${x}" y="${y + 13}" class="svg-sign" text-anchor="middle">−</text>
+      ${label ? `<text x="${x - 24}" y="${y + 5}" class="svg-lbl-accent" text-anchor="end">${label}</text>` : ''}
+    `;
+  }
+
+  function acSource(x, y, label = '') {
+    return `
+      <circle cx="${x}" cy="${y}" r="18" class="svg-comp"/>
+      <path d="M ${x - 10} ${y} q 5 -9 10 0 t 10 0" class="svg-wire-accent" fill="none"/>
+      ${label ? `<text x="${x - 24}" y="${y + 5}" class="svg-lbl-accent" text-anchor="end">${label}</text>` : ''}
+    `;
+  }
+
+  function iSource(x, y, label = '') {
+    return `
+      <circle cx="${x}" cy="${y}" r="18" class="svg-comp"/>
+      <line x1="${x}" y1="${y + 10}" x2="${x}" y2="${y - 8}" class="svg-wire-accent"/>
+      <polygon points="${x},${y - 12} ${x - 4},${y - 4} ${x + 4},${y - 4}" class="svg-fill-accent"/>
+      ${label ? `<text x="${x - 24}" y="${y + 5}" class="svg-lbl-accent" text-anchor="end">${label}</text>` : ''}
+    `;
+  }
+
+  function hInd(x, y, label = '') {
+    // 52px wide inductor coils from x to x+52
+    const path = `M ${x} ${y} l 4 0 a 5.5 6 0 0 1 11 0 a 5.5 6 0 0 1 11 0 a 5.5 6 0 0 1 11 0 a 5.5 6 0 0 1 11 0 l 4 0`;
+    return `<path d="${path}" class="svg-wire"/>${label ? `<text x="${x + 26}" y="${y - 13}" class="svg-lbl" text-anchor="middle">${label}</text>` : ''}`;
+  }
+
+  function hCap(x, y, label = '') {
+    // 36px wide capacitor from x to x+36
+    return `
+      <line x1="${x}" y1="${y}" x2="${x + 14}" y2="${y}" class="svg-wire"/>
+      <line x1="${x + 14}" y1="${y - 13}" x2="${x + 14}" y2="${y + 13}" class="svg-wire-thick"/>
+      <line x1="${x + 22}" y1="${y - 13}" x2="${x + 22}" y2="${y + 13}" class="svg-wire-thick"/>
+      <line x1="${x + 22}" y1="${y}" x2="${x + 36}" y2="${y}" class="svg-wire"/>
+      ${label ? `<text x="${x + 18}" y="${y - 18}" class="svg-lbl" text-anchor="middle">${label}</text>` : ''}
+    `;
+  }
+
+  function nodeDot(x, y, label = '', dx = 0, dy = -10) {
+    return `<circle cx="${x}" cy="${y}" r="3.5" class="svg-node"/>${label ? `<text x="${x + dx}" y="${y + dy}" class="svg-node-lbl" text-anchor="middle">${label}</text>` : ''}`;
+  }
+
+  const DIAGRAMS = {
+    // Exact B.L. Theraja Fig. 1.17 (Series-Parallel Combination with 60V across A-B)
+    'fig-theraja-1-17': {
+      caption: 'Fig. 1.17 (B.L. Theraja Ex. 1.26): Series-Parallel Network across Terminals A–B (V_AB = 60 V)',
+      svg: `<svg viewBox="0 0 430 165" class="eee-svg" role="img" aria-label="Series-Parallel Circuit Fig 1.17">
+        <!-- Terminal A to split -->
+        <circle cx="24" cy="68" r="4" class="svg-term"/>
+        <text x="24" y="54" class="svg-node-lbl" text-anchor="middle">A</text>
+        <line x1="28" y1="68" x2="72" y2="68" class="svg-wire"/>
+        ${nodeDot(72, 68, '')}
+        <!-- Parallel 3Ω and 6Ω between A and C -->
+        <polyline points="72,68 72,34 102,34" class="svg-wire" fill="none"/>
+        ${hRes(102, 34, '3 Ω', true)}
+        <polyline points="152,34 184,34 184,68" class="svg-wire" fill="none"/>
+
+        <polyline points="72,68 72,96 102,96" class="svg-wire" fill="none"/>
+        ${hRes(102, 96, '6 Ω', true)}
+        <polyline points="152,96 184,96 184,68" class="svg-wire" fill="none"/>
+        ${nodeDot(184, 68, 'C', 0, -11)}
+
+        <!-- 18Ω between C and D -->
+        <line x1="184" y1="68" x2="208" y2="68" class="svg-wire"/>
+        ${hRes(208, 68, '18 Ω', true)}
+        <line x1="258" y1="68" x2="288" y2="68" class="svg-wire"/>
+        ${nodeDot(288, 68, 'D', 0, -11)}
+
+        <!-- Bottom 5Ω parallel branch A to D -->
+        <polyline points="52,68 52,138 145,138" class="svg-wire" fill="none"/>
+        ${nodeDot(52, 68, '')}
+        ${hRes(145, 138, '5 Ω', true)}
+        <polyline points="195,138 288,138 288,68" class="svg-wire" fill="none"/>
+
+        <!-- 8Ω between D and B -->
+        <line x1="288" y1="68" x2="312" y2="68" class="svg-wire"/>
+        ${hRes(312, 68, '8 Ω', true)}
+        <line x1="362" y1="68" x2="398" y2="68" class="svg-wire"/>
+        <circle cx="402" cy="68" r="4" class="svg-term"/>
+        <text x="402" y="54" class="svg-node-lbl" text-anchor="middle">B</text>
+
+        <!-- Total Current & Supply indicator -->
+        <text x="38" y="88" class="svg-lbl-accent">I = 5 A →</text>
+        <text x="215" y="158" class="svg-lbl-muted" text-anchor="middle">Applied Potential Difference V_AB = 60 V</text>
+      </svg>`
+    },
+
+    // Exact B.L. Theraja Fig. 1.19 (a)(b)(c) — Triangular Network Redrawn as Balanced Wheatstone Bridge
+    'fig-theraja-1-19': {
+      caption: 'Fig. 1.19 (B.L. Theraja): (a) Original Triangular Network → (b) Redrawn Wheatstone Bridge → (c) Balanced Bridge (X Removed)',
+      svg: `<svg viewBox="0 0 600 185" class="eee-svg" role="img" aria-label="Wheatstone Bridge Redraw Fig 1.19">
+        <!-- (a) Original Triangle -->
+        <text x="95" y="176" class="svg-fig-sub" text-anchor="middle">(a) Original Circuit</text>
+        <line x1="95" y1="22" x2="26" y2="128" class="svg-wire"/>
+        <line x1="95" y1="22" x2="164" y2="128" class="svg-wire"/>
+        <line x1="95" y1="22" x2="95" y2="90" class="svg-wire-accent"/>
+        <line x1="95" y1="90" x2="26" y2="128" class="svg-wire"/>
+        <line x1="95" y1="90" x2="164" y2="128" class="svg-wire"/>
+        <polyline points="26,128 65,128" class="svg-wire" fill="none"/>
+        <line x1="65" y1="118" x2="65" y2="138" class="svg-wire-thick"/>
+        <line x1="72" y1="122" x2="72" y2="134" class="svg-wire"/>
+        <line x1="72" y1="128" x2="104" y2="128" class="svg-wire"/>
+        ${hRes(104, 128, '2 Ω', false)}
+        <line x1="154" y1="128" x2="164" y2="128" class="svg-wire"/>
+        ${nodeDot(95, 22, 'A', 0, -8)}
+        ${nodeDot(26, 128, 'B', -11, 4)}
+        ${nodeDot(164, 128, 'C', 11, 4)}
+        ${nodeDot(95, 90, 'O', 10, 12)}
+        <text x="48" y="68" class="svg-lbl">1 Ω</text>
+        <text x="142" y="68" class="svg-lbl">1.5 Ω</text>
+        <text x="103" y="60" class="svg-lbl-accent">X</text>
+        <text x="55" y="106" class="svg-lbl">4 Ω</text>
+        <text x="135" y="106" class="svg-lbl-accent">R</text>
+        <text x="68" y="152" class="svg-lbl-accent" text-anchor="middle">10 V</text>
+
+        <!-- Arrow a -> b -->
+        <text x="195" y="88" class="svg-lbl-accent" text-anchor="middle" font-size="18">⇒</text>
+
+        <!-- (b) Redrawn Wheatstone Bridge -->
+        <text x="295" y="176" class="svg-fig-sub" text-anchor="middle">(b) Wheatstone Bridge</text>
+        <polygon points="295,22 232,74 295,122 358,74" class="svg-wire" fill="none"/>
+        <line x1="295" y1="22" x2="295" y2="122" class="svg-wire-accent" stroke-dasharray="4 3"/>
+        <polyline points="232,74 232,148 272,148" class="svg-wire" fill="none"/>
+        <line x1="272" y1="138" x2="272" y2="158" class="svg-wire-thick"/>
+        <line x1="279" y1="142" x2="279" y2="154" class="svg-wire"/>
+        <line x1="279" y1="148" x2="300" y2="148" class="svg-wire"/>
+        ${hRes(300, 148, '2 Ω', true)}
+        <polyline points="350,148 358,148 358,74" class="svg-wire" fill="none"/>
+        ${nodeDot(295, 22, 'A', 0, -8)}
+        ${nodeDot(232, 74, 'B', -11, 4)}
+        ${nodeDot(358, 74, 'C', 11, 4)}
+        ${nodeDot(295, 122, 'O', 0, 14)}
+        <text x="255" y="42" class="svg-lbl">1 Ω</text>
+        <text x="333" y="42" class="svg-lbl">1.5 Ω</text>
+        <text x="303" y="77" class="svg-lbl-accent">X (I=0)</text>
+        <text x="255" y="110" class="svg-lbl">4 Ω</text>
+        <text x="336" y="110" class="svg-lbl-accent">R=6Ω</text>
+        <text x="268" y="164" class="svg-lbl-accent" text-anchor="middle">10 V</text>
+
+        <!-- Arrow b -> c -->
+        <text x="395" y="88" class="svg-lbl-accent" text-anchor="middle" font-size="18">⇒</text>
+
+        <!-- (c) Simplified Balanced Bridge (X Removed) -->
+        <text x="498" y="176" class="svg-fig-sub" text-anchor="middle">(c) X Removed (2.5Ω ∥ 10Ω)</text>
+        <polygon points="498,22 435,74 498,122 561,74" class="svg-wire" fill="none"/>
+        <polyline points="435,74 435,148 475,148" class="svg-wire" fill="none"/>
+        <line x1="475" y1="138" x2="475" y2="158" class="svg-wire-thick"/>
+        <line x1="482" y1="142" x2="482" y2="154" class="svg-wire"/>
+        <line x1="482" y1="148" x2="503" y2="148" class="svg-wire"/>
+        ${hRes(503, 148, '2 Ω', true)}
+        <polyline points="553,148 561,148 561,74" class="svg-wire" fill="none"/>
+        ${nodeDot(498, 22, 'A', 0, -8)}
+        ${nodeDot(435, 74, 'B', -11, 4)}
+        ${nodeDot(561, 74, 'C', 11, 4)}
+        ${nodeDot(498, 122, 'O', 0, 14)}
+        <text x="498" y="54" class="svg-lbl-accent" text-anchor="middle">x = 2 A (2.5 Ω)</text>
+        <text x="498" y="96" class="svg-lbl-accent" text-anchor="middle">y = 0.5 A (10 Ω)</text>
+        <text x="427" y="122" class="svg-lbl" text-anchor="end">2.5 A ↑</text>
+      </svg>`
+    },
+
+    // Voltage & Current Divider Rule Side-by-Side
+    'fig-vdr-cdr': {
+      caption: 'Fig. 1.2: Voltage Divider Rule (Series) vs. Current Divider Rule (Parallel)',
+      svg: `<svg viewBox="0 0 540 165" class="eee-svg" role="img" aria-label="Voltage and Current Divider Circuits">
+        <!-- Left: Voltage Divider -->
+        <text x="120" y="18" class="svg-fig-sub" text-anchor="middle">Voltage Divider (Series)</text>
+        <polyline points="55,140 55,40 175,40 175,46" class="svg-wire" fill="none"/>
+        ${vSource(55, 90, 'V')}
+        ${vRes(175, 42, 'R₁', true)}
+        ${vRes(175, 92, 'R₂', true)}
+        <polyline points="175,142 55,142" class="svg-wire" fill="none"/>
+        <text x="115" y="158" class="svg-lbl-accent" text-anchor="middle">V₂ = V × R₂ / (R₁ + R₂)</text>
+
+        <!-- Divider Line -->
+        <line x1="255" y1="20" x2="255" y2="155" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: Current Divider -->
+        <text x="405" y="18" class="svg-fig-sub" text-anchor="middle">Current Divider (Parallel)</text>
+        <polyline points="325,142 325,42 475,42" class="svg-wire" fill="none"/>
+        ${iSource(325, 92, 'I')}
+        ${nodeDot(395, 42, '')}
+        ${vRes(395, 65, 'R₁', false)}
+        <line x1="395" y1="42" x2="395" y2="65" class="svg-wire"/>
+        <line x1="395" y1="115" x2="395" y2="142" class="svg-wire"/>
+        ${vRes(475, 65, 'R₂', true)}
+        <line x1="475" y1="42" x2="475" y2="65" class="svg-wire"/>
+        <line x1="475" y1="115" x2="475" y2="142" class="svg-wire"/>
+        <line x1="325" y1="142" x2="475" y2="142" class="svg-wire"/>
+        <text x="383" y="57" class="svg-lbl-accent">I₁↓</text>
+        <text x="485" y="57" class="svg-lbl-accent">I₂↓</text>
+        <text x="405" y="158" class="svg-lbl-accent" text-anchor="middle">I₁ = I × R₂ / (R₁ + R₂) [Opposite!]</text>
+      </svg>`
+    },
+
+    // Star (Y) <-> Delta (Δ) Transformation
+    'fig-star-delta': {
+      caption: 'Fig. 2.1: Delta (Δ) ↔ Star (Y) Equivalence (R₁ = R_b R_c / (R_a+R_b+R_c) | Symmetric: R_Δ = 3 R_Y)',
+      svg: `<svg viewBox="0 0 520 175" class="eee-svg" role="img" aria-label="Star Delta Transformation">
+        <!-- Delta -->
+        <text x="120" y="166" class="svg-fig-sub" text-anchor="middle">Delta (Δ) Network</text>
+        <polygon points="120,24 45,134 195,134" class="svg-wire" fill="none"/>
+        ${nodeDot(120, 24, '1', 0, -9)}
+        ${nodeDot(45, 134, '2', -12, 5)}
+        ${nodeDot(195, 134, '3', 12, 5)}
+        <text x="68" y="76" class="svg-lbl-accent">R_c</text>
+        <text x="172" y="76" class="svg-lbl-accent">R_b</text>
+        <text x="120" y="149" class="svg-lbl-accent" text-anchor="middle">R_a</text>
+
+        <text x="260" y="88" class="svg-lbl-accent" text-anchor="middle" font-size="22">⟺</text>
+        <text x="260" y="108" class="svg-lbl-muted" text-anchor="middle">R_Δ = 3 R_Y</text>
+
+        <!-- Star -->
+        <text x="395" y="166" class="svg-fig-sub" text-anchor="middle">Star (Y) Network</text>
+        <line x1="395" y1="24" x2="395" y2="90" class="svg-wire"/>
+        <line x1="395" y1="90" x2="328" y2="134" class="svg-wire"/>
+        <line x1="395" y1="90" x2="462" y2="134" class="svg-wire"/>
+        ${nodeDot(395, 24, '1', 0, -9)}
+        ${nodeDot(328, 134, '2', -12, 5)}
+        ${nodeDot(462, 134, '3', 12, 5)}
+        ${nodeDot(395, 90, 'N', 12, 4)}
+        <text x="408" y="60" class="svg-lbl-accent">R₁</text>
+        <text x="352" y="106" class="svg-lbl-accent">R₂</text>
+        <text x="438" y="106" class="svg-lbl-accent">R₃</text>
+      </svg>`
+    },
+
+    // Two-Loop Mesh & Nodal Reference Circuit
+    'fig-mesh-nodal': {
+      caption: 'Fig. 2.2: Two-Loop Circuit for Mesh (I₁, I₂) & Nodal (V_A) Analysis Comparison',
+      svg: `<svg viewBox="0 0 440 165" class="eee-svg" role="img" aria-label="Two Loop Mesh and Nodal Circuit">
+        <polyline points="60,136 60,38 95,38" class="svg-wire" fill="none"/>
+        ${vSource(60, 88, '24 V')}
+        ${hRes(95, 38, '4 Ω', true)}
+        <line x1="145" y1="38" x2="295" y2="38" class="svg-wire"/>
+        ${nodeDot(220, 38, 'V_A', 0, -11)}
+        <line x1="220" y1="38" x2="220" y2="62" class="svg-wire"/>
+        ${vRes(220, 62, '6 Ω', true)}
+        <line x1="220" y1="112" x2="220" y2="136" class="svg-wire"/>
+        ${hRes(295, 38, '3 Ω', true)}
+        <polyline points="345,38 380,38 380,136 60,136" class="svg-wire" fill="none"/>
+        ${vSource(380, 88, '')}
+        <text x="405" y="92" class="svg-lbl-accent">12 V</text>
+        <!-- Mesh Loop Arrows -->
+        <path d="M 122 92 a 18 18 0 1 1 28 10" class="svg-wire-accent" fill="none"/>
+        <text x="136" y="96" class="svg-lbl-accent" text-anchor="middle">I₁</text>
+        <path d="M 288 92 a 18 18 0 1 1 28 10" class="svg-wire-accent" fill="none"/>
+        <text x="302" y="96" class="svg-lbl-accent" text-anchor="middle">I₂</text>
+        <!-- Ground -->
+        <line x1="208" y1="146" x2="232" y2="146" class="svg-wire"/>
+        <line x1="213" y1="151" x2="227" y2="151" class="svg-wire"/>
+        <line x1="217" y1="156" x2="223" y2="156" class="svg-wire"/>
+        <line x1="220" y1="136" x2="220" y2="146" class="svg-wire"/>
+      </svg>`
+    },
+
+    // Thevenin <-> Norton Equivalent + Maximum Power Transfer
+    'fig-thevenin-norton': {
+      caption: 'Fig. 3.1: Thevenin Equivalent (V_th, R_th) ⟺ Norton Equivalent (I_N = V_th/R_th, R_N = R_th) with Load R_L',
+      svg: `<svg viewBox="0 0 540 160" class="eee-svg" role="img" aria-label="Thevenin and Norton Equivalent Circuits">
+        <text x="125" y="18" class="svg-fig-sub" text-anchor="middle">Thevenin Equivalent</text>
+        <polyline points="55,134 55,44 92,44" class="svg-wire" fill="none"/>
+        ${vSource(55, 89, 'V_th')}
+        ${hRes(92, 44, 'R_th', true)}
+        <line x1="142" y1="44" x2="188" y2="44" class="svg-wire"/>
+        <circle cx="176" cy="44" r="3.5" class="svg-term"/>
+        <text x="176" y="34" class="svg-node-lbl" text-anchor="middle">a</text>
+        <line x1="188" y1="44" x2="188" y2="64" class="svg-wire"/>
+        ${vRes(188, 64, 'R_L', true)}
+        <polyline points="188,114 188,134 55,134" class="svg-wire" fill="none"/>
+        <circle cx="176" cy="134" r="3.5" class="svg-term"/>
+        <text x="176" y="149" class="svg-node-lbl" text-anchor="middle">b</text>
+
+        <text x="270" y="92" class="svg-lbl-accent" text-anchor="middle" font-size="22">⟺</text>
+        <text x="270" y="112" class="svg-lbl-muted" text-anchor="middle">P_max at R_L = R_th</text>
+
+        <text x="415" y="18" class="svg-fig-sub" text-anchor="middle">Norton Equivalent</text>
+        <polyline points="345,134 345,44 475,44 475,64" class="svg-wire" fill="none"/>
+        ${iSource(345, 89, 'I_N')}
+        <line x1="412" y1="44" x2="412" y2="64" class="svg-wire"/>
+        ${vRes(412, 64, 'R_N', false)}
+        <line x1="412" y1="114" x2="412" y2="134" class="svg-wire"/>
+        ${vRes(475, 64, 'R_L', true)}
+        <polyline points="475,114 475,134 345,134" class="svg-wire" fill="none"/>
+        <circle cx="456" cy="44" r="3.5" class="svg-term"/>
+        <circle cx="456" cy="134" r="3.5" class="svg-term"/>
+      </svg>`
+    },
+
+    // Magnetically Coupled Coils (Dot Convention: Series Aiding vs Opposing)
+    'fig-coupled-dot': {
+      caption: 'Fig. 4.1: Magnetically Coupled Coils — Series Aiding (L_eq = L₁ + L₂ + 2M) vs. Series Opposing (L_eq = L₁ + L₂ − 2M)',
+      svg: `<svg viewBox="0 0 520 140" class="eee-svg" role="img" aria-label="Magnetically Coupled Inductors Dot Convention">
+        <!-- Series Aiding -->
+        <text x="125" y="20" class="svg-fig-sub" text-anchor="middle">Series Aiding (+2M)</text>
+        <line x1="30" y1="72" x2="62" y2="72" class="svg-wire"/>
+        ${hInd(62, 72, 'L₁')}
+        <circle cx="68" cy="58" r="3.5" class="svg-fill-accent"/>
+        <line x1="114" y1="72" x2="146" y2="72" class="svg-wire"/>
+        ${hInd(146, 72, 'L₂')}
+        <circle cx="152" cy="58" r="3.5" class="svg-fill-accent"/>
+        <line x1="198" y1="72" x2="230" y2="72" class="svg-wire"/>
+        <path d="M 88 46 Q 130 26 172 46" class="svg-wire-accent" fill="none" stroke-dasharray="4 3"/>
+        <text x="130" y="34" class="svg-lbl-accent" text-anchor="middle">M</text>
+        <text x="125" y="114" class="svg-lbl-accent" text-anchor="middle">L_eq = L₁ + L₂ + 2M</text>
+
+        <line x1="260" y1="18" x2="260" y2="128" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Series Opposing -->
+        <text x="395" y="20" class="svg-fig-sub" text-anchor="middle">Series Opposing (−2M)</text>
+        <line x1="295" y1="72" x2="327" y2="72" class="svg-wire"/>
+        ${hInd(327, 72, 'L₁')}
+        <circle cx="333" cy="58" r="3.5" class="svg-fill-accent"/>
+        <line x1="379" y1="72" x2="411" y2="72" class="svg-wire"/>
+        ${hInd(411, 72, 'L₂')}
+        <circle cx="457" cy="58" r="3.5" class="svg-fill-accent"/>
+        <line x1="463" y1="72" x2="495" y2="72" class="svg-wire"/>
+        <path d="M 353 46 Q 395 26 437 46" class="svg-wire-accent" fill="none" stroke-dasharray="4 3"/>
+        <text x="395" y="34" class="svg-lbl-accent" text-anchor="middle">M</text>
+        <text x="395" y="114" class="svg-lbl-accent" text-anchor="middle">L_eq = L₁ + L₂ − 2M</text>
+      </svg>`
+    },
+
+    // RC Charging & Discharging Exponential Transient Curve
+    'fig-rc-transient': {
+      caption: 'Fig. 5.1: First-Order RC Charging v_C(t) = V(1 − e^(−t/τ)) & Discharging v_C(t) = V·e^(−t/τ) [At t = τ: 63.2% / 36.8%]',
+      svg: `<svg viewBox="0 0 500 185" class="eee-svg" role="img" aria-label="RC Transient Exponential Curves">
+        <!-- Axes -->
+        <line x1="55" y1="152" x2="465" y2="152" class="svg-wire"/>
+        <line x1="55" y1="152" x2="55" y2="24" class="svg-wire"/>
+        <text x="472" y="156" class="svg-lbl">t</text>
+        <text x="48" y="20" class="svg-lbl" text-anchor="end">v_C(t)</text>
+
+        <!-- Steady-state V line -->
+        <line x1="55" y1="36" x2="450" y2="36" class="svg-grid-line" stroke-dasharray="5 4"/>
+        <text x="48" y="40" class="svg-lbl" text-anchor="end">V</text>
+
+        <!-- Charging Curve -->
+        <path d="M 55 152 C 95 75, 165 44, 445 37" class="svg-wire-accent" fill="none" stroke-width="2.5"/>
+        <text x="275" y="54" class="svg-lbl-accent">Charging: V(1 − e^(−t/τ))</text>
+
+        <!-- Discharging Curve -->
+        <path d="M 55 36 C 95 112, 165 144, 445 150" class="svg-wire-red" fill="none" stroke-width="2.2" stroke-dasharray="6 3"/>
+        <text x="275" y="136" class="svg-lbl-red">Discharging: V·e^(−t/τ)</text>
+
+        <!-- t = tau vertical guide -->
+        <line x1="130" y1="152" x2="130" y2="79" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <circle cx="130" cy="79" r="4" class="svg-fill-accent"/>
+        <text x="130" y="168" class="svg-lbl-accent" text-anchor="middle">τ = RC</text>
+        <text x="138" y="76" class="svg-lbl-accent">0.632 V (63.2%)</text>
+
+        <text x="380" y="168" class="svg-lbl-muted" text-anchor="middle">5τ (99.3% Steady State)</text>
+      </svg>`
+    },
+
+    // AC Sinusoid & Phasor Leading/Lagging Diagram
+    'fig-ac-phasor': {
+      caption: 'Fig. 6.1: AC Sinusoidal Waveform (V_m, V_rms = 0.707 V_m) & R-L-C Impedance/Phasor Triangle',
+      svg: `<svg viewBox="0 0 530 175" class="eee-svg" role="img" aria-label="AC Sinusoid and Impedance Triangle">
+        <!-- Left: Sine Wave -->
+        <line x1="26" y1="88" x2="265" y2="88" class="svg-wire"/>
+        <line x1="36" y1="22" x2="36" y2="154" class="svg-wire"/>
+        <path d="M 36 88 Q 88 12, 140 88 T 244 88" class="svg-wire-accent" fill="none" stroke-width="2.4"/>
+        <line x1="36" y1="50" x2="244" y2="50" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <text x="88" y="38" class="svg-lbl-accent" text-anchor="middle">V_m</text>
+        <text x="248" y="48" class="svg-lbl-muted">V_rms</text>
+        <text x="140" y="104" class="svg-lbl" text-anchor="middle">π</text>
+        <text x="244" y="104" class="svg-lbl" text-anchor="middle">2π (T)</text>
+        <text x="140" y="166" class="svg-fig-sub" text-anchor="middle">v(t) = V_m sin(ωt)</text>
+
+        <!-- Right: Impedance Triangle -->
+        <polygon points="325,138 475,138 475,44" class="svg-tri-fill"/>
+        <line x1="325" y1="138" x2="475" y2="138" class="svg-wire"/>
+        <line x1="475" y1="138" x2="475" y2="44" class="svg-wire-accent"/>
+        <line x1="325" y1="138" x2="475" y2="44" class="svg-wire-red" stroke-width="2.4"/>
+        <text x="400" y="154" class="svg-lbl" text-anchor="middle">Resistance R</text>
+        <text x="484" y="95" class="svg-lbl-accent">X = X_L − X_C</text>
+        <text x="382" y="82" class="svg-lbl-red" text-anchor="middle">Z = √(R² + X²)</text>
+        <text x="358" y="131" class="svg-lbl-accent">φ</text>
+        <text x="410" y="168" class="svg-fig-sub" text-anchor="middle">Impedance Triangle (cos φ = R/Z)</text>
+      </svg>`
+    },
+
+    // AC Power Triangle & Power Factor Correction
+    'fig-power-triangle': {
+      caption: 'Fig. 7.1: AC Power Triangle & Capacitor Bank PF Improvement (Q_c = P(tan φ₁ − tan φ₂))',
+      svg: `<svg viewBox="0 0 460 185" class="eee-svg" role="img" aria-label="AC Power Triangle and PF Correction">
+        <line x1="50" y1="145" x2="345" y2="145" class="svg-wire" stroke-width="2.2"/>
+        <line x1="345" y1="145" x2="345" y2="30" class="svg-wire-red" stroke-width="2.2"/>
+        <line x1="50" y1="145" x2="345" y2="30" class="svg-wire-red" stroke-width="2"/>
+        <!-- Improved S2 -->
+        <line x1="50" y1="145" x2="345" y2="92" class="svg-wire-accent" stroke-width="2.4"/>
+        <line x1="354" y1="30" x2="354" y2="92" class="svg-wire-accent" stroke-dasharray="4 2"/>
+        <text x="195" y="164" class="svg-lbl" text-anchor="middle">Active Power P = VI cos φ (kW)</text>
+        <text x="180" y="76" class="svg-lbl-red">Old S₁ (kVA)</text>
+        <text x="215" y="112" class="svg-lbl-accent">New S₂ (kVA)</text>
+        <text x="364" y="64" class="svg-lbl-accent">Q_c (Capacitor kVAR)</text>
+        <text x="356" y="122" class="svg-lbl">Q₂</text>
+        <text x="108" y="138" class="svg-lbl-accent">φ₂</text>
+        <text x="128" y="126" class="svg-lbl-red">φ₁</text>
+      </svg>`
+    },
+
+    // Series RLC Resonance Bell Curve (I vs f, Half-Power Points f1, f2)
+    'fig-rlc-resonance': {
+      caption: 'Fig. 8.1: Series RLC Resonance Curve — Peak Current I_max = V/R at f₀, Half-Power Points (0.707 I_max) define BW = f₂ − f₁',
+      svg: `<svg viewBox="0 0 480 185" class="eee-svg" role="img" aria-label="Series RLC Resonance Bell Curve">
+        <line x1="48" y1="148" x2="445" y2="148" class="svg-wire"/>
+        <line x1="48" y1="148" x2="48" y2="20" class="svg-wire"/>
+        <text x="454" y="152" class="svg-lbl">f</text>
+        <text x="42" y="18" class="svg-lbl" text-anchor="end">I</text>
+
+        <!-- Bell Curve -->
+        <path d="M 55 144 C 130 140, 175 30, 235 30 C 295 30, 340 140, 425 144" class="svg-wire-accent" fill="none" stroke-width="2.6"/>
+
+        <!-- Center f0 -->
+        <line x1="235" y1="30" x2="235" y2="148" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <circle cx="235" cy="30" r="4" class="svg-fill-accent"/>
+        <text x="235" y="164" class="svg-lbl-accent" text-anchor="middle">f₀ = 1/(2π√LC)</text>
+        <text x="235" y="21" class="svg-lbl-accent" text-anchor="middle">I_max = V/R</text>
+
+        <!-- 0.707 I_max Half-Power line -->
+        <line x1="48" y1="68" x2="320" y2="68" class="svg-wire-red" stroke-dasharray="4 3"/>
+        <line x1="186" y1="68" x2="186" y2="148" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <line x1="284" y1="68" x2="284" y2="148" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <circle cx="186" cy="68" r="3.5" class="svg-fill-red"/>
+        <circle cx="284" cy="68" r="3.5" class="svg-fill-red"/>
+        <text x="115" y="62" class="svg-lbl-red" text-anchor="middle">0.707 I_max (−3 dB)</text>
+        <text x="186" y="164" class="svg-lbl" text-anchor="middle">f₁</text>
+        <text x="284" y="164" class="svg-lbl" text-anchor="middle">f₂</text>
+        <text x="235" y="96" class="svg-lbl-red" text-anchor="middle">← BW = f₀/Q →</text>
+      </svg>`
+    },
+
+    // 3-Phase Balanced Star (Y) & Delta (Δ) Connections
+    'fig-three-phase': {
+      caption: 'Fig. 9.1: Balanced 3-Phase Star (V_L = √3 V_p, I_L = I_p) vs. Delta (V_L = V_p, I_L = √3 I_p)',
+      svg: `<svg viewBox="0 0 540 175" class="eee-svg" role="img" aria-label="Three Phase Star and Delta Connections">
+        <!-- Star -->
+        <text x="125" y="18" class="svg-fig-sub" text-anchor="middle">3-Phase Star (Y)</text>
+        <line x1="125" y1="32" x2="125" y2="92" class="svg-wire"/>
+        <line x1="125" y1="92" x2="65" y2="132" class="svg-wire"/>
+        <line x1="125" y1="92" x2="185" y2="132" class="svg-wire"/>
+        <line x1="125" y1="92" x2="210" y2="92" class="svg-grid-line" stroke-dasharray="4 3"/>
+        ${nodeDot(125, 32, 'R', 0, -8)}
+        ${nodeDot(65, 132, 'Y', -11, 5)}
+        ${nodeDot(185, 132, 'B', 11, 5)}
+        ${nodeDot(125, 92, 'N', -11, -6)}
+        <text x="125" y="164" class="svg-lbl-accent" text-anchor="middle">V_L = √3 V_p | I_L = I_p</text>
+
+        <line x1="265" y1="20" x2="265" y2="165" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Delta -->
+        <text x="405" y="18" class="svg-fig-sub" text-anchor="middle">3-Phase Delta (Δ)</text>
+        <polygon points="405,34 340,134 470,134" class="svg-wire" fill="none"/>
+        ${nodeDot(405, 34, 'R', 0, -8)}
+        ${nodeDot(340, 134, 'Y', -11, 5)}
+        ${nodeDot(470, 134, 'B', 11, 5)}
+        <text x="405" y="164" class="svg-lbl-accent" text-anchor="middle">V_L = V_p | I_L = √3 I_p</text>
+      </svg>`
+    },
+
+    // Two-Port Network General Model (V1, I1, V2, I2)
+    'fig-two-port': {
+      caption: 'Fig. 10.1: General Two-Port Network (Port 1: V₁, I₁ | Port 2: V₂, I₂) — Z, Y, h & ABCD Parameter Conventions',
+      svg: `<svg viewBox="0 0 460 155" class="eee-svg" role="img" aria-label="Two-Port Network Diagram">
+        <!-- Center Box -->
+        <rect x="145" y="34" width="170" height="86" rx="10" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="230" y="72" class="svg-lbl-accent" text-anchor="middle" font-size="14">Linear Two-Port</text>
+        <text x="230" y="92" class="svg-lbl-muted" text-anchor="middle">Z / Y / h / ABCD</text>
+
+        <!-- Port 1 -->
+        <line x1="55" y1="54" x2="145" y2="54" class="svg-wire"/>
+        <line x1="55" y1="100" x2="145" y2="100" class="svg-wire"/>
+        <circle cx="55" cy="54" r="4" class="svg-term"/>
+        <circle cx="55" cy="100" r="4" class="svg-term"/>
+        <text x="98" y="45" class="svg-lbl-accent" text-anchor="middle">I₁ →</text>
+        <text x="36" y="81" class="svg-lbl" text-anchor="middle">+ V₁ −</text>
+
+        <!-- Port 2 -->
+        <line x1="315" y1="54" x2="405" y2="54" class="svg-wire"/>
+        <line x1="315" y1="100" x2="405" y2="100" class="svg-wire"/>
+        <circle cx="405" cy="54" r="4" class="svg-term"/>
+        <circle cx="405" cy="100" r="4" class="svg-term"/>
+        <text x="360" y="45" class="svg-lbl-accent" text-anchor="middle">← I₂</text>
+        <text x="424" y="81" class="svg-lbl" text-anchor="middle">+ V₂ −</text>
+
+        <text x="230" y="142" class="svg-lbl-muted" text-anchor="middle">Reciprocal: Z₁₂ = Z₂₁ &amp; AD − BC = 1 | Symmetric: Z₁₁ = Z₂₂ &amp; A = D</text>
+      </svg>`
+    }
+  };
+
+  window.EEEDiagrams = {
+    getSvg: (id) => DIAGRAMS[id] || null,
+    listIds: () => Object.keys(DIAGRAMS)
+  };
+})();

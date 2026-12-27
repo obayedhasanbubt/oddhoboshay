@@ -3585,3 +3585,231 @@ body.mobile-drawer-open {
     font-size: 38px;
   }
 }
+
+
+/* ============================================================================
+   B.L. THERAJA / SADIKU TEXTBOOK MATH TYPESETTING & VECTOR SVG CIRCUITS
+   ============================================================================ */
+:root {
+  --font-math: 'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif Bengali', 'Noto Sans Bengali', serif;
+  --math-ans-color: #a62639;
+  --math-ans-bg: rgba(166, 38, 57, 0.09);
+}
+
+[data-theme="dark"] {
+  --math-ans-color: #34d399;
+  --math-ans-bg: rgba(52, 211, 153, 0.14);
+}
+
+.theraja-math-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3.5px solid var(--primary);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-top: 8px;
+  font-family: var(--font-math);
+  font-size: calc(15.5px * var(--reading-scale));
+  line-height: 1.82;
+  color: var(--ink);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.theraja-math-box.theraja-compact {
+  background: transparent;
+  border: none;
+  border-left: none;
+  padding: 2px 0 0;
+  margin-top: 4px;
+  font-size: calc(14.5px * var(--reading-scale));
+  line-height: 1.75;
+}
+
+.m-spacer {
+  height: 7px;
+}
+
+.m-line {
+  margin: 2px 0;
+  overflow-wrap: anywhere;
+}
+
+.m-given-hdr,
+.m-step-hdr,
+.m-formula-hdr {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 13.5px;
+  margin-top: 9px;
+  margin-bottom: 3px;
+  letter-spacing: 0.01em;
+}
+
+.m-given-hdr { color: var(--blue); }
+.m-step-hdr { color: var(--primary); }
+.m-formula-hdr { color: var(--amber); }
+
+.m-eq-line {
+  font-family: var(--font-math);
+  font-size: calc(16.2px * var(--reading-scale));
+  padding-left: 14px;
+  color: var(--navy);
+}
+
+.m-eq-line.m-indent {
+  padding-left: 26px;
+}
+
+.m-eq-line.m-eq-cont {
+  padding-left: 42px;
+}
+
+.m-prose-line,
+.m-bullet-line {
+  font-family: var(--font-sans);
+  font-size: calc(14.5px * var(--reading-scale));
+  color: var(--ink-soft);
+}
+
+.m-bullet-line {
+  padding-left: 10px;
+}
+
+.m-note-line {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: var(--amber);
+  background: var(--amber-soft);
+  padding: 6px 10px;
+  border-radius: 7px;
+  margin-top: 6px;
+}
+
+.m-ans-line {
+  margin-top: 8px;
+  padding: 7px 11px;
+  border-radius: 8px;
+  background: var(--math-ans-bg);
+  color: var(--math-ans-color);
+  font-weight: 700;
+  font-size: calc(15.8px * var(--reading-scale));
+}
+
+.m-ans {
+  display: inline-block;
+  color: var(--math-ans-color);
+  background: var(--math-ans-bg);
+  font-weight: 800;
+  padding: 0 6px;
+  border-radius: 5px;
+}
+
+.m-sym {
+  color: var(--primary);
+  font-weight: 700;
+  padding: 0 2px;
+}
+
+/* True Vertical Stacked Fraction (B.L. Theraja Style: numerator over denominator bar!) */
+.m-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  line-height: 1.12;
+  font-family: var(--font-math);
+  font-size: 0.92em;
+}
+
+.m-num {
+  display: block;
+  padding: 0 4px 2px;
+  border-bottom: 1.4px solid currentColor;
+  text-align: center;
+}
+
+.m-den {
+  display: block;
+  padding: 2px 4px 0;
+  text-align: center;
+}
+
+.m-inline-code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--surface-alt);
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+
+.theraja-math-box sub,
+.theraja-math-box sup,
+.formula-code sub,
+.formula-code sup {
+  font-size: 0.74em;
+  line-height: 0;
+}
+
+/* Vector SVG Circuit & Graph Diagrams */
+.eee-diagram-figure {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 11px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.eee-diagram-canvas {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  justify-content: center;
+}
+
+.eee-svg {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  display: block;
+}
+
+.eee-diagram-caption {
+  margin-top: 7px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--math-ans-color);
+  font-family: var(--font-sans);
+}
+
+.svg-wire { stroke: var(--ink); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.svg-wire-thick { stroke: var(--ink); stroke-width: 2.8; stroke-linecap: round; fill: none; }
+.svg-wire-accent { stroke: var(--primary); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.svg-wire-red { stroke: var(--red); stroke-width: 2; stroke-linecap: round; fill: none; }
+.svg-grid-line { stroke: var(--ink-muted); stroke-width: 1.2; opacity: 0.65; }
+.svg-comp { fill: var(--surface); stroke: var(--primary); stroke-width: 2; }
+.svg-term { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+.svg-node { fill: var(--ink); }
+.svg-fill-accent { fill: var(--primary); }
+.svg-fill-red { fill: var(--red); }
+.svg-tri-fill { fill: var(--primary-soft); opacity: 0.7; }
+.svg-lbl { fill: var(--ink); font-family: var(--font-math); font-size: 12.5px; font-weight: 600; }
+.svg-lbl-accent { fill: var(--primary); font-family: var(--font-math); font-size: 12.5px; font-weight: 700; }
+.svg-lbl-red { fill: var(--red); font-family: var(--font-math); font-size: 12.5px; font-weight: 700; }
+.svg-lbl-muted { fill: var(--ink-muted); font-family: var(--font-sans); font-size: 11px; font-weight: 600; }
+.svg-node-lbl { fill: var(--math-ans-color); font-family: var(--font-math); font-size: 13px; font-weight: 700; font-style: italic; }
+.svg-fig-sub { fill: var(--navy); font-family: var(--font-sans); font-size: 11.5px; font-weight: 700; }
+.svg-sign { fill: var(--primary); font-family: var(--font-sans); font-size: 13px; font-weight: 800; }
+
+@media (max-width: 640px) {
+  .theraja-math-box {
+    padding: 11px 10px;
+    font-size: 14.5px;
+  }
+  .m-eq-line { padding-left: 6px; font-size: 15px; }
+  .m-eq-line.m-indent { padding-left: 14px; }
+  .m-eq-line.m-eq-cont { padding-left: 24px; }
+}
