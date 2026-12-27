@@ -514,6 +514,322 @@
 
         <text x="230" y="142" class="svg-lbl-muted" text-anchor="middle">Reciprocal: Z₁₂ = Z₂₁ &amp; AD − BC = 1 | Symmetric: Z₁₁ = Z₂₂ &amp; A = D</text>
       </svg>`
+    },
+
+    // ==================== ELECTRICAL MACHINES VECTOR SVG DIAGRAMS ====================
+    'fig-dc-gen-types': {
+      caption: 'Fig. M1.1: DC Shunt Generator (I_a = I_L + I_sh, E_g = V + I_a R_a) vs. DC Series Generator (I_a = I_se = I_L)',
+      svg: `<svg viewBox="0 0 560 175" class="eee-svg" role="img" aria-label="DC Shunt and Series Generator Circuits">
+        <!-- Shunt Generator -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">DC Shunt Generator</text>
+        <polyline points="68,142 68,36 220,36 220,60" class="svg-wire" fill="none"/>
+        <circle cx="68" cy="88" r="20" class="svg-comp"/>
+        <text x="68" y="93" class="svg-lbl-accent" text-anchor="middle">G</text>
+        <text x="42" y="92" class="svg-lbl-accent" text-anchor="end">E_g</text>
+        <text x="78" y="54" class="svg-lbl">R_a</text>
+        <line x1="145" y1="36" x2="145" y2="62" class="svg-wire"/>
+        ${vRes(145, 62, 'R_sh', false)}
+        <line x1="145" y1="112" x2="145" y2="142" class="svg-wire"/>
+        ${vRes(220, 62, 'Load', true)}
+        <polyline points="220,112 220,142 68,142" class="svg-wire" fill="none"/>
+        ${nodeDot(145, 36, '')}
+        <text x="108" y="30" class="svg-lbl-accent" text-anchor="middle">I_a →</text>
+        <text x="186" y="30" class="svg-lbl-accent" text-anchor="middle">I_L →</text>
+        <text x="135" y="164" class="svg-lbl-muted" text-anchor="middle">I_a = I_L + I_sh | E_g = V + I_a R_a</text>
+
+        <line x1="286" y1="16" x2="286" y2="165" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Series Generator -->
+        <text x="425" y="18" class="svg-fig-sub" text-anchor="middle">DC Series Generator</text>
+        <polyline points="348,142 348,36 396,36" class="svg-wire" fill="none"/>
+        <circle cx="348" cy="88" r="20" class="svg-comp"/>
+        <text x="348" y="93" class="svg-lbl-accent" text-anchor="middle">G</text>
+        <text x="322" y="92" class="svg-lbl-accent" text-anchor="end">E_g</text>
+        ${hRes(396, 36, 'R_se', true)}
+        <polyline points="446,36 492,36 492,62" class="svg-wire" fill="none"/>
+        ${vRes(492, 62, 'Load', true)}
+        <polyline points="492,112 492,142 348,142" class="svg-wire" fill="none"/>
+        <text x="425" y="164" class="svg-lbl-muted" text-anchor="middle">I_a = I_se = I_L | E_g = V + I_a(R_a + R_se)</text>
+      </svg>`
+    },
+
+    'fig-dc-motor-char': {
+      caption: 'Fig. M2.1: DC Motor Characteristics — Torque vs. Armature Current (T–I_a) & Speed vs. Torque (N–T)',
+      svg: `<svg viewBox="0 0 540 185" class="eee-svg" role="img" aria-label="DC Motor Torque and Speed Characteristics">
+        <!-- Left: T vs Ia -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">Torque vs. I_a (T_a ∝ Φ I_a)</text>
+        <line x1="42" y1="148" x2="235" y2="148" class="svg-wire"/>
+        <line x1="42" y1="148" x2="42" y2="30" class="svg-wire"/>
+        <text x="242" y="152" class="svg-lbl">I_a</text>
+        <text x="35" y="34" class="svg-lbl" text-anchor="end">T</text>
+        <!-- Shunt straight line -->
+        <line x1="42" y1="148" x2="215" y2="56" class="svg-wire-accent" stroke-width="2.2"/>
+        <text x="218" y="55" class="svg-lbl-accent">Shunt (T ∝ I_a)</text>
+        <!-- Series parabolic then straight -->
+        <path d="M 42 148 Q 115 144, 175 38" class="svg-wire-red" fill="none" stroke-width="2.4"/>
+        <text x="150" y="34" class="svg-lbl-red">Series (T ∝ I_a²)</text>
+
+        <line x1="274" y1="18" x2="274" y2="170" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: N vs T -->
+        <text x="410" y="18" class="svg-fig-sub" text-anchor="middle">Speed vs. Load Torque (N–T)</text>
+        <line x1="315" y1="148" x2="505" y2="148" class="svg-wire"/>
+        <line x1="315" y1="148" x2="315" y2="30" class="svg-wire"/>
+        <text x="512" y="152" class="svg-lbl">T</text>
+        <text x="308" y="34" class="svg-lbl" text-anchor="end">N</text>
+        <!-- Shunt nearly constant speed -->
+        <line x1="315" y1="84" x2="495" y2="96" class="svg-wire-accent" stroke-width="2.4"/>
+        <text x="462" y="84" class="svg-lbl-accent" text-anchor="middle">Shunt (≈Const.)</text>
+        <!-- Series hyperbolic runaway at no-load! -->
+        <path d="M 328 32 C 334 95, 365 128, 495 140" class="svg-wire-red" fill="none" stroke-width="2.4"/>
+        <text x="415" y="46" class="svg-lbl-red" text-anchor="middle">Series (No-Load Runaway!)</text>
+        <text x="410" y="170" class="svg-lbl-muted" text-anchor="middle">Never start DC Series Motor without load!</text>
+      </svg>`
+    },
+
+    'fig-xfmr-equiv': {
+      caption: 'Fig. M3.1: Approximate Equivalent Circuit of 1-Phase Transformer Referred to Primary (R_01 = R₁ + a²R₂, X_01 = X₁ + a²X₂)',
+      svg: `<svg viewBox="0 0 540 165" class="eee-svg" role="img" aria-label="Transformer Approximate Equivalent Circuit">
+        <polyline points="52,136 52,42 204,42" class="svg-wire" fill="none"/>
+        ${acSource(52, 89, 'V₁')}
+        <!-- Shunt No-Load Branch R0 || jXm -->
+        ${nodeDot(125, 42, '')}
+        <polyline points="125,42 125,60 100,60 100,64" class="svg-wire" fill="none"/>
+        ${vRes(100, 64, 'R₀', false)}
+        <polyline points="100,114 100,122 125,122 125,136" class="svg-wire" fill="none"/>
+        <polyline points="125,60 152,60 152,68" class="svg-wire" fill="none"/>
+        <path d="M 152 68 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10 a 5 5 0 0 1 0 10" class="svg-wire"/>
+        <text x="163" y="92" class="svg-lbl">jX_m</text>
+        <polyline points="152,108 152,122 125,122" class="svg-wire" fill="none"/>
+        <text x="125" y="32" class="svg-lbl-accent" text-anchor="middle">I₀↓</text>
+
+        <!-- Series R01 + jX01 -->
+        ${hRes(204, 42, 'R_01', true)}
+        <line x1="254" y1="42" x2="282" y2="42" class="svg-wire"/>
+        ${hInd(282, 42, 'jX_01')}
+        <polyline points="334,42 435,42 435,64" class="svg-wire" fill="none"/>
+        <text x="380" y="34" class="svg-lbl-accent" text-anchor="middle">I₂' →</text>
+
+        <!-- Referred Load Z_L' -->
+        <rect x="417" y="64" width="36" height="50" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="435" y="93" class="svg-lbl-accent" text-anchor="middle">Z_L'</text>
+        <text x="466" y="93" class="svg-lbl">V₂'</text>
+        <polyline points="435,114 435,136 52,136" class="svg-wire" fill="none"/>
+
+        <text x="270" y="158" class="svg-lbl-muted" text-anchor="middle">R_01 = R₁ + R₂/K² | X_01 = X₁ + X₂/K² | Z_L' = Z_L/K² (K = N₂/N₁)</text>
+      </svg>`
+    },
+
+    'fig-xfmr-oc-sc': {
+      caption: 'Fig. M4.1: Transformer Open-Circuit Test (LV Side → Core Loss P_i, R₀, X_m) & Short-Circuit Test (HV Side → Copper Loss P_cu, R_01, X_01)',
+      svg: `<svg viewBox="0 0 560 165" class="eee-svg" role="img" aria-label="Transformer OC and SC Test Diagrams">
+        <!-- OC Test -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">OC Test (Rated V on LV Side)</text>
+        <rect x="148" y="42" width="58" height="86" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="177" y="79" class="svg-lbl-accent" text-anchor="middle">LV | HV</text>
+        <text x="177" y="98" class="svg-lbl-muted" text-anchor="middle">OPEN</text>
+        <polyline points="46,122 46,48 148,48" class="svg-wire" fill="none"/>
+        <polyline points="46,122 148,122" class="svg-wire" fill="none"/>
+        ${acSource(46, 85, 'V_rated')}
+        <circle cx="96" cy="48" r="11" class="svg-comp"/><text x="96" y="52" class="svg-lbl-accent" text-anchor="middle">W</text>
+        <circle cx="228" cy="54" r="4" class="svg-term"/><circle cx="228" cy="116" r="4" class="svg-term"/>
+        <line x1="206" y1="54" x2="224" y2="54" class="svg-wire"/><line x1="206" y1="116" x2="224" y2="116" class="svg-wire"/>
+        <text x="135" y="156" class="svg-lbl-accent" text-anchor="middle">W_oc ≈ Core Loss P_i (I₀ ≈ 2–5%)</text>
+
+        <line x1="280" y1="16" x2="280" y2="160" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- SC Test -->
+        <text x="425" y="18" class="svg-fig-sub" text-anchor="middle">SC Test (5–10% V on HV Side)</text>
+        <rect x="426" y="42" width="58" height="86" rx="6" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="455" y="79" class="svg-lbl-red" text-anchor="middle">HV | LV</text>
+        <text x="455" y="98" class="svg-lbl-muted" text-anchor="middle">SHORT</text>
+        <polyline points="324,122 324,48 426,48" class="svg-wire" fill="none"/>
+        <polyline points="324,122 426,122" class="svg-wire" fill="none"/>
+        ${acSource(324, 85, 'V_sc')}
+        <circle cx="374" cy="48" r="11" class="svg-comp"/><text x="374" y="52" class="svg-lbl-accent" text-anchor="middle">W</text>
+        <polyline points="484,54 510,54 510,116 484,116" class="svg-wire-red" stroke-width="2.4" fill="none"/>
+        <text x="425" y="156" class="svg-lbl-red" text-anchor="middle">W_sc ≈ Full-Load Copper Loss P_cu</text>
+      </svg>`
+    },
+
+    'fig-auto-xfmr': {
+      caption: 'Fig. M4.2: Step-Down Autotransformer — Single Shared Winding (Copper Saving = K, Conductive Power = K·S, Inductive Power = (1−K)·S)',
+      svg: `<svg viewBox="0 0 460 170" class="eee-svg" role="img" aria-label="Autotransformer Circuit">
+        <line x1="70" y1="28" x2="180" y2="28" class="svg-wire"/>
+        <line x1="70" y1="142" x2="365" y2="142" class="svg-wire"/>
+        <circle cx="70" cy="28" r="4" class="svg-term"/><circle cx="70" cy="142" r="4" class="svg-term"/>
+        <text x="48" y="88" class="svg-lbl-accent" text-anchor="middle">V₁</text>
+        <text x="125" y="21" class="svg-lbl-accent" text-anchor="middle">I₁ →</text>
+
+        <!-- Winding A-B (Series) -->
+        <path d="M 180 28 a 7 6 0 0 1 0 12 a 7 6 0 0 1 0 12 a 7 6 0 0 1 0 12 a 7 6 0 0 1 0 12" class="svg-wire"/>
+        <text x="155" y="58" class="svg-lbl" text-anchor="end">N₁−N₂</text>
+        ${nodeDot(180, 76, 'B', -12, 4)}
+        <!-- Winding B-C (Common) -->
+        <path d="M 180 76 a 7 6 0 0 1 0 13 a 7 6 0 0 1 0 13 a 7 6 0 0 1 0 13 a 7 6 0 0 1 0 13 l 0 14" class="svg-wire-accent"/>
+        <text x="158" y="114" class="svg-lbl-accent" text-anchor="end">I₂−I₁↑</text>
+
+        <!-- Output V2 -->
+        <line x1="180" y1="76" x2="365" y2="76" class="svg-wire"/>
+        <circle cx="365" cy="76" r="4" class="svg-term"/><circle cx="365" cy="142" r="4" class="svg-term"/>
+        <text x="275" y="68" class="svg-lbl-accent" text-anchor="middle">I₂ →</text>
+        <text x="388" y="112" class="svg-lbl-red" text-anchor="start">V₂ (Load)</text>
+        <text x="230" y="162" class="svg-lbl-muted" text-anchor="middle">W_auto / W_2w = 1 − K | Saving = K × 100% (K = V_L / V_H)</text>
+      </svg>`
+    },
+
+    'fig-3ph-xfmr-vec': {
+      caption: 'Fig. M5.1: 3-Phase Distribution Transformer (Δ–Y / Dyn11) & Open-Delta (V–V) 57.7% Emergency Operation',
+      svg: `<svg viewBox="0 0 540 168" class="eee-svg" role="img" aria-label="Three Phase Transformer Delta-Star and Open-Delta">
+        <!-- Delta-Star -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">Δ–Y (Dyn11 — 11kV / 400V)</text>
+        <polygon points="82,42 36,124 128,124" class="svg-wire" fill="none"/>
+        <text x="82" y="102" class="svg-lbl-accent" text-anchor="middle">Δ HV</text>
+        <text x="155" y="88" class="svg-lbl-accent" text-anchor="middle">∥</text>
+        <line x1="215" y1="40" x2="215" y2="92" class="svg-wire-accent"/>
+        <line x1="215" y1="92" x2="172" y2="124" class="svg-wire-accent"/>
+        <line x1="215" y1="92" x2="258" y2="124" class="svg-wire-accent"/>
+        ${nodeDot(215, 92, 'N', 12, -2)}
+        <text x="135" y="154" class="svg-lbl-muted" text-anchor="middle">Neutral N supplies 230V 1-Ph + 400V 3-Ph</text>
+
+        <line x1="285" y1="18" x2="285" y2="160" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Open Delta V-V -->
+        <text x="415" y="18" class="svg-fig-sub" text-anchor="middle">Open-Delta (V–V: 1 Unit Faulted)</text>
+        <polyline points="355,126 415,42 475,126" class="svg-wire-red" stroke-width="2.4" fill="none"/>
+        <line x1="355" y1="126" x2="475" y2="126" class="svg-grid-line" stroke-dasharray="5 4"/>
+        ${nodeDot(415, 42, 'A', 0, -9)}
+        ${nodeDot(355, 126, 'B', -12, 4)}
+        ${nodeDot(475, 126, 'C', 12, 4)}
+        <text x="415" y="114" class="svg-lbl-muted" text-anchor="middle">(3rd Unit Removed)</text>
+        <text x="415" y="154" class="svg-lbl-red" text-anchor="middle">S_VV = 57.7% of S_ΔΔ (Utilization = 86.6%)</text>
+      </svg>`
+    },
+
+    'fig-im-equiv-power': {
+      caption: 'Fig. M6.1: 3-Phase Induction Motor Power Flow Stages — Golden Ratio P_ag : P_rcu : P_m = 1 : s : (1 − s)',
+      svg: `<svg viewBox="0 0 580 155" class="eee-svg" role="img" aria-label="Induction Motor Power Flow Diagram">
+        <!-- Boxes -->
+        <rect x="14" y="34" width="96" height="54" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="62" y="57" class="svg-lbl-accent" text-anchor="middle">Stator Input</text>
+        <text x="62" y="75" class="svg-lbl" text-anchor="middle">P_in</text>
+
+        <line x1="110" y1="61" x2="152" y2="61" class="svg-wire-accent"/>
+        <line x1="131" y1="61" x2="131" y2="112" class="svg-wire-red"/>
+        <text x="131" y="128" class="svg-lbl-red" text-anchor="middle">P_scu + P_i</text>
+
+        <rect x="152" y="34" width="106" height="54" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="205" y="57" class="svg-lbl-accent" text-anchor="middle">Air-Gap Power</text>
+        <text x="205" y="75" class="svg-lbl" text-anchor="middle">P_ag (1)</text>
+
+        <line x1="258" y1="61" x2="306" y2="61" class="svg-wire-accent"/>
+        <line x1="282" y1="61" x2="282" y2="112" class="svg-wire-red"/>
+        <text x="282" y="128" class="svg-lbl-red" text-anchor="middle">P_rcu = s·P_ag</text>
+
+        <rect x="306" y="34" width="114" height="54" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="363" y="57" class="svg-lbl-accent" text-anchor="middle">Gross Mech.</text>
+        <text x="363" y="75" class="svg-lbl" text-anchor="middle">P_m = (1−s)P_ag</text>
+
+        <line x1="420" y1="61" x2="464" y2="61" class="svg-wire-accent"/>
+        <line x1="442" y1="61" x2="442" y2="112" class="svg-wire-red"/>
+        <text x="442" y="128" class="svg-lbl-red" text-anchor="middle">P_f+w</text>
+
+        <rect x="464" y="34" width="102" height="54" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2.2"/>
+        <text x="515" y="57" class="svg-lbl-accent" text-anchor="middle">Shaft Output</text>
+        <text x="515" y="75" class="svg-lbl" text-anchor="middle">P_out</text>
+
+        <text x="290" y="148" class="svg-lbl-muted" text-anchor="middle">Rotor Efficiency η_rotor = P_m / P_ag = 1 − s | Gross Torque T_g = P_ag / ω_s</text>
+      </svg>`
+    },
+
+    'fig-im-torque-slip': {
+      caption: 'Fig. M7.1: 3-Phase Induction Motor Torque–Slip Curve (T_max at s_m = R₂/X_20; Adding R_ext shifts peak left without changing T_max!)',
+      svg: `<svg viewBox="0 0 500 185" class="eee-svg" role="img" aria-label="Induction Motor Torque Slip Curve">
+        <line x1="55" y1="145" x2="455" y2="145" class="svg-wire"/>
+        <line x1="55" y1="145" x2="55" y2="22" class="svg-wire"/>
+        <text x="462" y="149" class="svg-lbl">s (1 → 0)</text>
+        <text x="48" y="26" class="svg-lbl" text-anchor="end">T</text>
+
+        <!-- Low R2 curve (normal cage) -->
+        <path d="M 62 114 C 165 102, 295 36, 342 36 C 378 36, 408 92, 435 145" class="svg-wire-accent" fill="none" stroke-width="2.5"/>
+        <!-- High R2 curve (added rotor resistance) -->
+        <path d="M 62 36 C 140 36, 285 68, 435 145" class="svg-wire-red" fill="none" stroke-width="2" stroke-dasharray="5 3"/>
+
+        <line x1="55" y1="36" x2="355" y2="36" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <circle cx="342" cy="36" r="4" class="svg-fill-accent"/>
+        <line x1="342" y1="36" x2="342" y2="145" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <text x="342" y="25" class="svg-lbl-accent" text-anchor="middle">T_max (Independent of R₂!)</text>
+        <text x="342" y="162" class="svg-lbl-accent" text-anchor="middle">s_m = R₂/X_20</text>
+        <text x="62" y="162" class="svg-lbl" text-anchor="middle">s = 1 (Start)</text>
+        <text x="435" y="162" class="svg-lbl" text-anchor="middle">s = 0 (N_s)</text>
+        <text x="155" y="54" class="svg-lbl-red">R₂ = X_20 ⇒ T_st = T_max</text>
+        <text x="90" y="128" class="svg-lbl-accent">T_st (Normal)</text>
+      </svg>`
+    },
+
+    'fig-sync-gen-phasor': {
+      caption: 'Fig. M8.1: Synchronous Generator (Alternator) Equivalent Circuit & Lagging PF Phasor Diagram (E_f = V + I_a R_a + j I_a X_s)',
+      svg: `<svg viewBox="0 0 540 175" class="eee-svg" role="img" aria-label="Synchronous Generator Equivalent Circuit and Phasor Diagram">
+        <!-- Left: Equiv Circuit -->
+        <text x="125" y="18" class="svg-fig-sub" text-anchor="middle">Per-Phase Equivalent</text>
+        <polyline points="48,136 48,46 84,46" class="svg-wire" fill="none"/>
+        ${acSource(48, 91, 'E_f')}
+        ${hRes(84, 46, 'R_a', true)}
+        <line x1="134" y1="46" x2="148" y2="46" class="svg-wire"/>
+        ${hInd(148, 46, 'jX_s')}
+        <line x1="200" y1="46" x2="230" y2="46" class="svg-wire"/>
+        <circle cx="230" cy="46" r="4" class="svg-term"/>
+        <line x1="48" y1="136" x2="230" y2="136" class="svg-wire"/>
+        <circle cx="230" cy="136" r="4" class="svg-term"/>
+        <text x="242" y="95" class="svg-lbl-accent">V_t</text>
+
+        <line x1="278" y1="18" x2="278" y2="162" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: Lagging PF Phasor -->
+        <text x="412" y="18" class="svg-fig-sub" text-anchor="middle">Lagging PF Phasor (E_f > V)</text>
+        <!-- V horizontal -->
+        <line x1="315" y1="115" x2="430" y2="115" class="svg-wire" stroke-width="2.4"/>
+        <text x="372" y="132" class="svg-lbl" text-anchor="middle">V (Ref 0°)</text>
+        <!-- Ia lagging by phi -->
+        <line x1="315" y1="115" x2="390" y2="148" class="svg-wire-accent" stroke-width="2"/>
+        <text x="398" y="154" class="svg-lbl-accent">I_a (lag φ)</text>
+        <!-- Ia Ra -->
+        <line x1="430" y1="115" x2="452" y2="124" class="svg-wire"/>
+        <!-- j Ia Xs perpendicular to Ia -->
+        <line x1="452" y1="124" x2="484" y2="44" class="svg-wire-accent" stroke-width="2"/>
+        <text x="492" y="88" class="svg-lbl-accent">jI_a X_s</text>
+        <!-- Ef resultant -->
+        <line x1="315" y1="115" x2="484" y2="44" class="svg-wire-red" stroke-width="2.5"/>
+        <text x="392" y="72" class="svg-lbl-red">E_f∠δ</text>
+        <text x="358" y="108" class="svg-lbl-red">δ</text>
+      </svg>`
+    },
+
+    'fig-sync-vcurve': {
+      caption: 'Fig. M9.1: Synchronous Motor V-Curves (I_a vs. I_f) — Under-Excited (Lagging), Unity PF (Min I_a) & Over-Excited (Leading / Condenser)',
+      svg: `<svg viewBox="0 0 490 185" class="eee-svg" role="img" aria-label="Synchronous Motor V Curves">
+        <line x1="55" y1="148" x2="450" y2="148" class="svg-wire"/>
+        <line x1="55" y1="148" x2="55" y2="20" class="svg-wire"/>
+        <text x="458" y="152" class="svg-lbl">I_f</text>
+        <text x="46" y="25" class="svg-lbl" text-anchor="end">I_a</text>
+
+        <!-- Full load V -->
+        <path d="M 105 32 Q 250 132, 415 32" class="svg-wire-red" fill="none" stroke-width="2.2"/>
+        <text x="420" y="36" class="svg-lbl-red">Full Load</text>
+        <!-- Half load V -->
+        <path d="M 125 56 Q 245 144, 390 56" class="svg-wire-accent" fill="none" stroke-width="2.2"/>
+        <text x="395" y="60" class="svg-lbl-accent">Half Load</text>
+        <!-- No load V -->
+        <path d="M 150 86 Q 238 158, 360 86" class="svg-wire" fill="none" stroke-width="2"/>
+        <text x="366" y="90" class="svg-lbl">No Load</text>
+
+        <!-- Unity PF Locus -->
+        <line x1="238" y1="145" x2="256" y2="34" class="svg-grid-line" stroke-dasharray="5 3"/>
+        <text x="256" y="25" class="svg-lbl-accent" text-anchor="middle">Unity PF Locus (Min I_a)</text>
+
+        <text x="145" y="168" class="svg-lbl-red" text-anchor="middle">← Under-Excited (Lagging PF)</text>
+        <text x="362" y="168" class="svg-lbl-accent" text-anchor="middle">Over-Excited (Leading / Condenser) →</text>
+      </svg>`
     }
   };
 
