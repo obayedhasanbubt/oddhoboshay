@@ -4181,6 +4181,227 @@
         <text x="430" y="114" class="svg-lbl-accent" text-anchor="middle">Content</text>
         <text x="430" y="175" class="svg-lbl-muted" text-anchor="middle">box-sizing: border-box includes pad+bdr</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // BANK & IBA BOOK 1: BANK MATH MASTER — ENGLISH MEDIUM (8 SVGs)
+    // =========================================================================
+    'fig-bm-number-div': {
+      caption: 'Fig. BM1.1: Number System, Cyclicity (2, 3, 7, 8 → Period 4), LCM × HCF = a × b & Fraction LCM/HCF Rules',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Number Properties Cyclicity and LCM HCF">
+        <rect x="20" y="24" width="252" height="68" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="146" y="44" class="svg-fig-sub" text-anchor="middle">LCM × HCF Identity</text>
+        <text x="146" y="64" class="svg-lbl-accent" text-anchor="middle">LCM(a,b) × HCF(a,b) = a × b</text>
+        <text x="146" y="81" class="svg-lbl-muted" text-anchor="middle">Only valid for TWO positive integers!</text>
+
+        <rect x="288" y="24" width="252" height="68" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="414" y="44" class="svg-fig-sub" text-anchor="middle">Fraction LCM &amp; HCF</text>
+        <text x="414" y="63" class="svg-lbl-red" text-anchor="middle">LCM = LCM(Num) / HCF(Den)</text>
+        <text x="414" y="80" class="svg-lbl" text-anchor="middle">HCF = HCF(Num) / LCM(Den)</text>
+
+        <rect x="20" y="106" width="520" height="66" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="280" y="126" class="svg-fig-sub" text-anchor="middle">Unit Digit Cyclicity (Divide Exponent by Cycle)</text>
+        <text x="280" y="145" class="svg-lbl" text-anchor="middle">Cycle 1: {0, 1, 5, 6}  •  Cycle 2: {4 → 4,6;  9 → 9,1}  •  Cycle 4: {2, 3, 7, 8}</text>
+        <text x="280" y="162" class="svg-lbl-red" text-anchor="middle">Trailing zeros in n! = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ...  |  72 = 8×9,  88 = 8×11</text>
+      </svg>`
+    },
+
+    'fig-bm-pct-chain': {
+      caption: 'Fig. BM2.1: Fraction ↔ Percentage Speed Ladder & Successive % Change (Net = x + y + xy/100)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Fraction to Percentage Speed Ladder">
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">High-Speed Fraction ↔ Percentage Benchmarks (BB AD Essential)</text>
+        <rect x="22" y="30" width="98" height="44" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="71" y="49" class="svg-lbl-accent" text-anchor="middle">1/2 = 50%</text><text x="71" y="65" class="svg-lbl-muted" text-anchor="middle">1/4 = 25%</text>
+        <rect x="128" y="30" width="98" height="44" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="177" y="49" class="svg-lbl" text-anchor="middle">1/3 = 33.33%</text><text x="177" y="65" class="svg-lbl-muted" text-anchor="middle">2/3 = 66.67%</text>
+        <rect x="234" y="30" width="98" height="44" rx="5" class="svg-tri-fill" stroke="var(--red)"/><text x="283" y="49" class="svg-lbl-red" text-anchor="middle">1/6 = 16.67%</text><text x="283" y="65" class="svg-lbl-muted" text-anchor="middle">5/6 = 83.33%</text>
+        <rect x="340" y="30" width="98" height="44" rx="5" class="svg-comp" stroke="var(--red)"/><text x="389" y="49" class="svg-lbl-red" text-anchor="middle">1/8 = 12.5%</text><text x="389" y="65" class="svg-lbl-muted" text-anchor="middle">3/8 = 37.5%</text>
+        <rect x="446" y="30" width="94" height="44" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="493" y="49" class="svg-lbl-accent" text-anchor="middle">1/7 = 14.28%</text><text x="493" y="65" class="svg-lbl-muted" text-anchor="middle">1/9 = 11.11%</text>
+
+        <rect x="22" y="88" width="252" height="82" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="148" y="109" class="svg-lbl-accent" text-anchor="middle">Successive % Change</text>
+        <text x="148" y="129" class="svg-lbl-red" text-anchor="middle">Net % = x + y + (x × y) / 100</text>
+        <text x="148" y="148" class="svg-lbl-muted" text-anchor="middle">+x% then −x% ⇒ Always −(x²/100)%</text>
+        <text x="148" y="162" class="svg-lbl-muted" text-anchor="middle">Use multiplier: 1.20 × 0.85 = 1.02 (+2%)</text>
+
+        <rect x="288" y="88" width="252" height="82" rx="6" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="414" y="109" class="svg-lbl-red" text-anchor="middle">Base Shifting (Consumption)</text>
+        <text x="414" y="129" class="svg-lbl" text-anchor="middle">Price +R% ⇒ Cut = R/(100+R) × 100%</text>
+        <text x="414" y="148" class="svg-lbl-muted" text-anchor="middle">+25% (1/4) ⇒ −20% (1/5) to stay same</text>
+        <text x="414" y="162" class="svg-lbl-muted" text-anchor="middle">Election: Track Total vs Valid Votes!</text>
+      </svg>`
+    },
+
+    'fig-bm-ratio-mix': {
+      caption: 'Fig. BM5.1: Partnership Capital × Time Ratio & Repeated Replacement Formula (Pure Remaining = V × (1 − x / V)ⁿ)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Partnership Ratio and Repeated Replacement">
+        <rect x="22" y="26" width="248" height="142" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.7"/>
+        <text x="146" y="48" class="svg-fig-sub" text-anchor="middle">(a) Partnership Profit Split</text>
+        <text x="146" y="74" class="svg-lbl-accent" text-anchor="middle">P₁ : P₂ = (C₁ × T₁) : (C₂ × T₂)</text>
+        <line x1="42" y1="88" x2="250" y2="88" class="svg-wire" opacity="0.4"/>
+        <text x="146" y="108" class="svg-lbl-muted" text-anchor="middle">• Active Partner salary deducted FIRST</text>
+        <text x="146" y="126" class="svg-lbl-muted" text-anchor="middle">• Mid-year change: split into monthly</text>
+        <text x="146" y="141" class="svg-lbl-muted" text-anchor="middle">  capital-month blocks &amp; sum</text>
+        <text x="146" y="159" class="svg-lbl-red" text-anchor="middle">Always use SAME time unit (months)</text>
+
+        <rect x="290" y="26" width="248" height="142" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.7"/>
+        <text x="414" y="48" class="svg-fig-sub" text-anchor="middle">(b) Repeated Replacement</text>
+        <rect x="364" y="60" width="100" height="44" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="414" y="79" class="svg-lbl-red" text-anchor="middle">Draw x L</text>
+        <text x="414" y="95" class="svg-lbl-muted" text-anchor="middle">Replace × n times</text>
+        <text x="414" y="126" class="svg-lbl-accent" text-anchor="middle">Pure Left = V × (1 − x / V)ⁿ</text>
+        <text x="414" y="145" class="svg-lbl-muted" text-anchor="middle">Ratio Pure/Total = (1 − x / V)ⁿ</text>
+        <text x="414" y="160" class="svg-lbl-muted" text-anchor="middle">Adding water only ⇒ Milk stays FIXED</text>
+      </svg>`
+    },
+
+    'fig-bm-work-pipes': {
+      caption: 'Fig. BM6.1: Time & Work LCM Unit Method (Total Work = LCM(A, B)), MDH Chain Rule & Pipes (+Inlet / −Outlet)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Time and Work LCM Method and Pipes">
+        <!-- Tank with inlet and outlet -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) Pipes &amp; Cisterns (+ / − Rate)</text>
+        <line x1="60" y1="48" x2="108" y2="48" class="svg-wire-accent" stroke-width="3"/>
+        <text x="54" y="44" class="svg-lbl-accent" text-anchor="end">In +1/x</text>
+        <rect x="108" y="38" width="106" height="92" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2.2"/>
+        <text x="161" y="80" class="svg-fig-sub" text-anchor="middle">LCM Units</text>
+        <text x="161" y="99" class="svg-lbl-muted" text-anchor="middle">Net = +1/x − 1/y</text>
+        <line x1="214" y1="116" x2="256" y2="116" stroke="var(--red)" stroke-width="3"/>
+        <text x="234" y="108" class="svg-lbl-red" text-anchor="middle">Out −1/y</text>
+        <text x="146" y="156" class="svg-lbl" text-anchor="middle">Positive = Fill  |  Negative = Empty/Leak</text>
+        <text x="146" y="172" class="svg-lbl-muted" text-anchor="middle">Total Work = LCM(time₁, time₂)</text>
+
+        <line x1="286" y1="14" x2="286" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) MDH &amp; Efficiency Laws</text>
+        <rect x="304" y="32" width="234" height="42" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="421" y="50" class="svg-lbl-accent" text-anchor="middle">MDH Chain Rule</text>
+        <text x="421" y="66" class="svg-lbl" text-anchor="middle">(M₁·D₁·H₁) / W₁ = (M₂·D₂·H₂) / W₂</text>
+
+        <rect x="304" y="84" width="234" height="40" rx="6" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="421" y="101" class="svg-lbl-red" text-anchor="middle">Efficiency ∝ 1 / Time</text>
+        <text x="421" y="116" class="svg-lbl-muted" text-anchor="middle">Eff 5:4 ⇒ Time 4:5 (Inverse!)</text>
+
+        <rect x="304" y="132" width="234" height="40" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="421" y="149" class="svg-lbl" text-anchor="middle">Wages ∝ Work Done (not days!)</text>
+        <text x="421" y="164" class="svg-lbl-muted" text-anchor="middle">Alternate Days: compute 2-day cycle</text>
+      </svg>`
+    },
+
+    'fig-bm-train-circular': {
+      caption: 'Fig. BM7.1: Relative Speed (Opposite: S₁+S₂, Same: ∣S₁−S₂∣), Train Crossing Distance & Circular Track Meetings',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Train Relative Speed and Circular Track">
+        <text x="160" y="18" class="svg-fig-sub" text-anchor="middle">(a) Train Crossing Distances</text>
+        <!-- Opposite trains -->
+        <rect x="26" y="34" width="110" height="24" rx="4" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="81" y="50" class="svg-lbl-accent" text-anchor="middle">Train L₁ → S₁</text>
+        <rect x="176" y="34" width="110" height="24" rx="4" class="svg-comp" stroke="var(--red)"/>
+        <text x="231" y="50" class="svg-lbl-red" text-anchor="middle">S₂ ← Train L₂</text>
+        <text x="156" y="74" class="svg-lbl" text-anchor="middle">Opposite: T = (L₁ + L₂) / (S₁ + S₂)</text>
+
+        <!-- Same direction -->
+        <rect x="26" y="90" width="110" height="24" rx="4" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="81" y="106" class="svg-lbl-accent" text-anchor="middle">L₁ → S₁</text>
+        <rect x="176" y="90" width="110" height="24" rx="4" class="svg-comp" stroke="var(--primary)"/>
+        <text x="231" y="106" class="svg-lbl" text-anchor="middle">L₂ → S₂</text>
+        <text x="156" y="130" class="svg-lbl-red" text-anchor="middle">Same Dir: T = (L₁ + L₂) / ∣S₁ − S₂∣</text>
+
+        <rect x="26" y="144" width="260" height="28" rx="5" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="156" y="162" class="svg-lbl-muted" text-anchor="middle">km/h × (5/18) = m/s  |  Pole: L  |  Bridge: L+B</text>
+
+        <line x1="306" y1="14" x2="306" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="434" y="18" class="svg-fig-sub" text-anchor="middle">(b) Circular Track (Len C)</text>
+        <circle cx="434" cy="82" r="46" fill="none" stroke="var(--primary)" stroke-width="2.2"/>
+        <circle cx="434" cy="36" r="4.5" fill="var(--red)"/>
+        <text x="434" y="54" class="svg-lbl-red" text-anchor="middle">Start</text>
+        <text x="434" y="80" class="svg-lbl-accent" text-anchor="middle">1st Meet:</text>
+        <text x="434" y="96" class="svg-lbl" text-anchor="middle">C / S_rel</text>
+        <text x="434" y="148" class="svg-lbl" text-anchor="middle">Meet at Start = LCM(C/S₁, C/S₂)</text>
+        <text x="434" y="166" class="svg-lbl-muted" text-anchor="middle">Early/Late: D = [S₁S₂ / ∣S₁−S₂∣] × Δt</text>
+      </svg>`
+    },
+
+    'fig-bm-algebra-age': {
+      caption: 'Fig. BM8.1: Age Difference Invariant Timeline (t − k → t → t + k), Two-Digit Numbers & Vieta’s Quadratic Roots',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Age Timeline and Quadratic Vieta Formulas">
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(a) Ages Timeline (Difference (A − B) NEVER Changes!)</text>
+        <line x1="56" y1="54" x2="504" y2="54" class="svg-wire-accent" stroke-width="2.4"/>
+        <circle cx="112" cy="54" r="6" fill="var(--primary)"/><text x="112" y="40" class="svg-lbl-muted" text-anchor="middle">k yrs ago (t − k)</text>
+        <circle cx="280" cy="54" r="7" fill="var(--red)"/><text x="280" y="40" class="svg-lbl-red" text-anchor="middle">Present (t)</text>
+        <circle cx="448" cy="54" r="6" fill="var(--primary)"/><text x="448" y="40" class="svg-lbl-muted" text-anchor="middle">k yrs hence (t + k)</text>
+        <text x="280" y="75" class="svg-lbl-accent" text-anchor="middle">Equalize ratio gap!  (A − B) stays constant across ALL years</text>
+
+        <rect x="24" y="96" width="248" height="74" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="148" y="116" class="svg-lbl-accent" text-anchor="middle">Two-Digit Word Problem</text>
+        <text x="148" y="135" class="svg-lbl" text-anchor="middle">N = 10x + y  •  Reversed = 10y + x</text>
+        <text x="148" y="154" class="svg-lbl-muted" text-anchor="middle">Sum = 11(x+y)  |  Diff = 9∣x − y∣</text>
+
+        <rect x="288" y="96" width="248" height="74" rx="6" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="412" y="116" class="svg-lbl-red" text-anchor="middle">Quadratic ax² + bx + c = 0</text>
+        <text x="412" y="135" class="svg-lbl" text-anchor="middle">α + β = −b/a   •   αβ = c/a</text>
+        <text x="412" y="154" class="svg-lbl-muted" text-anchor="middle">Roots: (−b ± √(b² − 4ac)) / (2a)</text>
+      </svg>`
+    },
+
+    'fig-bm-geom-mens': {
+      caption: 'Fig. BM9.1: Rectangular Garden Path Area, Inscribed Circle in Square (d = a) & 3D Melting / Recasting Volume Conservation',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Garden Path Inscribed Circle and Volume Conservation">
+        <!-- Garden Path -->
+        <text x="98" y="18" class="svg-fig-sub" text-anchor="middle">(a) Path Width w</text>
+        <rect x="30" y="34" width="136" height="92" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <rect x="50" y="54" width="96" height="52" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="98" y="84" class="svg-lbl-accent" text-anchor="middle">L × B</text>
+        <text x="98" y="47" class="svg-lbl-red" text-anchor="middle">w</text>
+        <text x="98" y="148" class="svg-lbl" text-anchor="middle">Out: 2w(L + B + 2w)</text>
+        <text x="98" y="164" class="svg-lbl-muted" text-anchor="middle">In: 2w(L + B − 2w)</text>
+
+        <!-- Inscribed Circle -->
+        <text x="278" y="18" class="svg-fig-sub" text-anchor="middle">(b) Square + Circle</text>
+        <rect x="232" y="34" width="92" height="92" class="svg-comp" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="278" cy="80" r="46" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/>
+        <text x="278" y="84" class="svg-lbl-red" text-anchor="middle">d = a</text>
+        <text x="278" y="148" class="svg-lbl" text-anchor="middle">In-circle: r = a/2</text>
+        <text x="278" y="164" class="svg-lbl-muted" text-anchor="middle">Circum-circle: R = a√2 / 2</text>
+
+        <!-- Melting Conservation -->
+        <text x="458" y="18" class="svg-fig-sub" text-anchor="middle">(c) Melt &amp; Recast</text>
+        <circle cx="406" cy="80" r="28" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="406" y="84" class="svg-lbl-accent" text-anchor="middle">V_old</text>
+        <text x="452" y="84" class="svg-lbl-red" text-anchor="middle">→</text>
+        <rect x="470" y="54" width="54" height="52" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <text x="497" y="84" class="svg-lbl-red" text-anchor="middle">n·V_new</text>
+        <text x="458" y="148" class="svg-lbl-accent" text-anchor="middle">n = V_big / V_small</text>
+        <text x="458" y="164" class="svg-lbl-muted" text-anchor="middle">Total Volume CONSERVED!</text>
+      </svg>`
+    },
+
+    'fig-bm-prob-di': {
+      caption: 'Fig. BM10.1: Data Interpretation Pie Chart (360° ↔ 100% ⇒ 1% = 3.6°), YoY Growth % & Complementary Probability P(≥1) = 1 − P(0)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Pie Chart Conversion and Complementary Probability">
+        <!-- Pie chart -->
+        <text x="145" y="18" class="svg-fig-sub" text-anchor="middle">(a) DI Pie Chart (360° = 100%)</text>
+        <circle cx="145" cy="88" r="54" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <path d="M 145 88 L 145 34 A 54 54 0 0 1 197 102 Z" fill="var(--red)" opacity="0.30" stroke="var(--red)" stroke-width="1.6"/>
+        <path d="M 145 88 L 197 102 A 54 54 0 0 1 110 129 Z" fill="var(--primary)" opacity="0.26" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="168" y="72" class="svg-lbl-red" text-anchor="middle">30%</text>
+        <text x="158" y="120" class="svg-lbl-accent" text-anchor="middle">35%</text>
+        <text x="114" y="84" class="svg-lbl" text-anchor="middle">35%</text>
+        <text x="145" y="162" class="svg-lbl-accent" text-anchor="middle">1% = 3.6°   •   10% = 36°   •   25% = 90°</text>
+        <text x="145" y="176" class="svg-lbl-muted" text-anchor="middle">YoY % = [(New − Old) / Old] × 100%</text>
+
+        <line x1="274" y1="14" x2="274" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Counting &amp; Probability Rules</text>
+        <rect x="292" y="30" width="248" height="36" rx="5" class="svg-comp" stroke="var(--primary)"/>
+        <text x="416" y="46" class="svg-lbl-accent" text-anchor="middle">P(at least one) = 1 − P(none)</text>
+        <text x="416" y="59" class="svg-lbl-muted" text-anchor="middle">Fastest hack for Bank Prob MCQs!</text>
+
+        <rect x="292" y="74" width="248" height="36" rx="5" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="416" y="90" class="svg-lbl-red" text-anchor="middle">Word Arrange: n! / (p! · q! · r!)</text>
+        <text x="416" y="103" class="svg-lbl-muted" text-anchor="middle">Vowels Together ⇒ tie into 1 super-letter</text>
+
+        <rect x="292" y="118" width="248" height="50" rx="5" class="svg-comp" stroke="var(--primary)"/>
+        <text x="416" y="137" class="svg-lbl" text-anchor="middle">Handshakes = n(n − 1) / 2 = ⁿC₂</text>
+        <text x="416" y="155" class="svg-lbl-muted" text-anchor="middle">Circular Arr: (n−1)!  |  Necklace: (n−1)!/2</text>
+      </svg>`
     }
   };
 
