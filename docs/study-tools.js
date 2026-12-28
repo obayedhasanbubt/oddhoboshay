@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v45';
+  const ASSET_VER = '20261229v46';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -317,6 +317,9 @@
       'job-solution': 'subject-care',
       'exam-tracks': 'subject-care',
       'bookmarks': 'subject-care',
+      'career-guide': 'subject-care',
+      'viva-hub': 'subject-care',
+      'written-archive': 'subject-care',
       'custom-exam': 'custom-exam',
       'mistake-bank': 'custom-exam',
       'leaderboard': 'custom-exam',

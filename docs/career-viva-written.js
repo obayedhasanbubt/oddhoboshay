@@ -1,0 +1,990 @@
+// অধ্যবসায় — Phase 2 UI Controller:
+// 1) View 19: Complete Govt Job & BCS Career Guide (26 Cadres, 8 Agencies, Interactive Pay Scale 2015 & Pension Calculator)
+// 2) View 20: Probable / Model Viva Experience Hub (6 Boards, Read Mode & 45s Interactive Mock Viva Drill +15 XP)
+// 3) View 21: Segregated Written Exam Archive (BCS 34th–46th + Specialized Tracks + Live Sync to 896 Subject Care Written Problems)
+
+(function () {
+  const ASSET_VER = '20261229v46';
+
+  const st = {
+    // Lazy caches
+    careerData: null,
+    vivaData: null,
+    writtenData: null,
+    catalogData: null,
+    subjectWrittenCache: {},
+
+    // Career Guide UI state
+    careerTab: 'intro', // 'intro' | 'cadres' | 'agencies' | 'calculator'
+    cadreCat: 'all',
+    cadreSearch: '',
+    openCadreId: null,
+    activeAgencyId: null,
+    calc: {
+      grade: 9,
+      location: 'dhaka', // 'dhaka' | 'metro' | 'other'
+      increments: 0,
+      serviceYears: 25
+    },
+
+    // Viva Hub UI state
+    vivaCat: 'bcs-viva',
+    vivaShowGuide: false,
+    activeSessionId: null,
+    vivaMode: 'read', // 'read' | 'mock'
+    mockIdx: 0,
+    mockRevealed: false,
+    mockTimer: 45,
+    mockInterval: null,
+    mockGood: 0,
+    mockRetry: 0,
+    mockDone: false,
+
+    // Written Archive UI state
+    writtenMode: 'papers', // 'papers' | 'vault'
+    writtenCat: 'bcs-written',
+    activePaperId: 'bcs-45w',
+    writtenSubjFilter: 'all',
+    writtenSearch: '',
+    openSolIds: {},
+    vaultSubjectId: 'gk-bd-constitution',
+    vaultSearch: ''
+  };
+
+  function esc(str = '') {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function fmtInline(s) {
+    return window.MathRender?.formatInlineMath ? window.MathRender.formatInlineMath(s) : esc(s);
+  }
+
+  function fmtBlock(s) {
+    return window.MathRender?.renderMathBlock ? window.MathRender.renderMathBlock(s) : `<pre class="written-solution-pre">${esc(s)}</pre>`;
+  }
+
+  function fmtTk(n) {
+    return '৳' + Math.round(Number(n || 0)).toLocaleString('en-IN');
+  }
+
+  function notify(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.remove('hidden');
+    clearTimeout(el._t);
+    el._t = setTimeout(() => el.classList.add('hidden'), 2800);
+  }
+
+  async function ensureCareer() {
+    if (st.careerData) return st.careerData;
+    const res = await fetch(`./data/career-guide.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    st.careerData = await res.json();
+    if (!st.activeAgencyId && st.careerData.otherAgencies?.[0]) {
+      st.activeAgencyId = st.careerData.otherAgencies[0].id;
+    }
+    return st.careerData;
+  }
+
+  async function ensureViva() {
+    if (st.vivaData) return st.vivaData;
+    const res = await fetch(`./data/viva-hub.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    st.vivaData = await res.json();
+    return st.vivaData;
+  }
+
+  async function ensureWritten() {
+    if (st.writtenData) return st.writtenData;
+    const res = await fetch(`./data/written-archive.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    st.writtenData = await res.json();
+    if (st.writtenData.papers?.length && !st.writtenData.papers.some(p => p.id === st.activePaperId)) {
+      st.activePaperId = st.writtenData.papers[0].id;
+    }
+    return st.writtenData;
+  }
+
+  async function ensureCatalog() {
+    if (st.catalogData) return st.catalogData;
+    const res = await fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    st.catalogData = await res.json();
+    return st.catalogData;
+  }
+
+  // ==================== VIEW 19: CAREER & JOB GUIDE ====================
+  function computeSalaryAndPension(gradeRow, location, increments, serviceYears) {
+    const baseMin = Number(gradeRow?.basicMin || 22000);
+    const baseMax = Number(gradeRow?.basicMax || baseMin);
+    const isFixed = baseMin === baseMax;
+    const basic = isFixed ? baseMin : Math.min(baseMax, Math.round(baseMin * Math.pow(1.05, Math.max(0, increments)) / 10) * 10);
+
+    // National Pay Scale 2015 House Rent tiering (approx official bands)
+    let hrPct = 0.40;
+    let hrMin = 3000;
+    if (location === 'dhaka') {
+      if (basic <= 9700) { hrPct = 0.65; hrMin = 5600; }
+      else if (basic <= 16000) { hrPct = 0.60; hrMin = 6400; }
+      else if (basic <= 35500) { hrPct = 0.55; hrMin = 9600; }
+      else { hrPct = 0.50; hrMin = 19500; }
+    } else if (location === 'metro') {
+      if (basic <= 9700) { hrPct = 0.55; hrMin = 5000; }
+      else if (basic <= 16000) { hrPct = 0.50; hrMin = 5400; }
+      else if (basic <= 35500) { hrPct = 0.45; hrMin = 8000; }
+      else { hrPct = 0.40; hrMin = 16000; }
+    } else {
+      if (basic <= 9700) { hrPct = 0.50; hrMin = 4500; }
+      else if (basic <= 16000) { hrPct = 0.45; hrMin = 4800; }
+      else if (basic <= 35500) { hrPct = 0.40; hrMin = 7000; }
+      else { hrPct = 0.35; hrMin = 14000; }
+    }
+
+    const houseRent = Math.max(hrMin, Math.round(basic * hrPct));
+    const medical = 1500;
+    const tiffin = gradeRow.grade >= 11 ? 200 : 0;
+    const grossMonthly = basic + houseRent + medical + tiffin;
+    const festivalBonus = basic; // 100% basic x2 per year
+    const noboborsho = Math.round(basic * 0.20);
+
+    // Pension calculation (National Pay Scale 2015 / standard 25y+ formula)
+    const yrs = Math.min(35, Math.max(5, Number(serviceYears || 25)));
+    let pensionRate = 0.90;
+    if (yrs < 25) {
+      // Approx linear slab table: 5y=21%, 10y=36%, 15y=54%, 20y=72%, 25y+=90%
+      pensionRate = Math.min(0.90, Math.max(0.21, Number((0.036 * yrs).toFixed(3))));
+    }
+    const grossPension = Math.round(basic * pensionRate);
+    const surrenderedHalf = Math.round(grossPension * 0.5);
+    const lumpSumFactor = yrs >= 20 ? 230 : (yrs >= 15 ? 245 : 260);
+    const lumpSumGratuity = surrenderedHalf * lumpSumFactor;
+    const monthlyPension = (grossPension - surrenderedHalf) + 1500; // + medical allowance
+
+    return { basic, hrPct: Math.round(hrPct * 100), houseRent, medical, tiffin, grossMonthly, festivalBonus, noboborsho, pensionRate: Math.round(pensionRate * 100), lumpSumFactor, lumpSumGratuity, monthlyPension };
+  }
+
+  async function renderCareer() {
+    const el = document.getElementById('careerGuideContainer');
+    if (!el) return;
+    if (!st.careerData) {
+      el.innerHTML = `<div class="empty-state">🏛️ ক্যারিয়ার গাইড লোড হচ্ছে...</div>`;
+    }
+    let data;
+    try {
+      data = await ensureCareer();
+    } catch {
+      el.innerHTML = `<div class="trap-card">ক্যারিয়ার গাইড লোড করতে সমস্যা হয়েছে। রিফ্রেশ করে আবার চেষ্টা করুন।</div>`;
+      return;
+    }
+
+    el.innerHTML = `
+      <div class="hero-banner bn-text" style="margin-bottom:18px;">
+        <h2>🏛️ বাংলাদেশ সরকারি চাকরি ও বিসিএস পূর্ণাঙ্গ ক্যারিয়ার গাইড</h2>
+        <p>নতুনদের জন্য A–Z গাইড: BCS ২৬টি ক্যাডার, প্রমোশন টাইমলাইন, ক্ষমতা বনাম সীমাবদ্ধতা (BB, NSI, DGFI, ভোক্তা অধিকার AD, IBA, BUET IICT) ও জাতীয় বেতন স্কেল ২০১৫ ক্যালকুলেটর।</p>
+      </div>
+
+      <div class="chip-group" style="margin-bottom:16px;">
+        <button type="button" class="chip ${st.careerTab === 'intro' ? 'active' : ''}" data-ctab="intro">🏛️ BCS পরিচিতি (A–Z)</button>
+        <button type="button" class="chip ${st.careerTab === 'cadres' ? 'active' : ''}" data-ctab="cadres">📋 ২৬টি BCS ক্যাডার (${(data.bcsCadres || []).length})</button>
+        <button type="button" class="chip ${st.careerTab === 'agencies' ? 'active' : ''}" data-ctab="agencies">🏢 সব সরকারি ও শীর্ষ চাকরি (${(data.otherAgencies || []).length})</button>
+        <button type="button" class="chip ${st.careerTab === 'calculator' ? 'active' : ''}" data-ctab="calculator">💰 বেতন ও পেনশন ক্যালকুলেটর</button>
+      </div>
+
+      <div id="careerTabBody"></div>
+    `;
+
+    el.querySelectorAll('[data-ctab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        st.careerTab = btn.dataset.ctab;
+        renderCareer();
+      });
+    });
+
+    const body = el.querySelector('#careerTabBody');
+    if (st.careerTab === 'intro') renderCareerIntro(body, data);
+    else if (st.careerTab === 'cadres') renderCadresTab(body, data);
+    else if (st.careerTab === 'agencies') renderAgenciesTab(body, data);
+    else renderCalculatorTab(body, data);
+  }
+
+  function renderCareerIntro(body, data) {
+    const info = data.bcsIntro || {};
+    body.innerHTML = `
+      <div class="card-panel bn-text" style="margin-bottom:16px;">
+        <h3 style="margin:0 0 8px;color:var(--navy);">${esc(info.headline || 'BCS কী ও কেন দেবেন?')}</h3>
+        <p style="line-height:1.75;">${esc(info.summary || '')}</p>
+        <div class="career-kv-grid" style="margin-top:14px;">
+          <div class="career-kv-box"><strong>⚖️ পরীক্ষা কে নেয়?</strong><p>${esc(info.whoConducts || '')}</p></div>
+          <div class="career-kv-box"><strong>📜 সুপারিশ ও নিয়োগ</strong><p>${esc(info.whoRecommendsAndAppoints || '')}</p></div>
+          <div class="career-kv-box"><strong>🎓 বয়স ও যোগ্যতা</strong><p>${esc(info.ageAndEligibility || '')}</p></div>
+          <div class="career-kv-box"><strong>📋 নন-ক্যাডার মূল্যায়ন</strong><p>${esc(info.nonCadreRules || '')}</p></div>
+        </div>
+      </div>
+
+      <div class="card-panel bn-text" style="margin-bottom:16px;">
+        <h3 style="margin:0 0 12px;color:var(--navy);">🎯 BCS পরীক্ষার ধাপসমূহ (শুরু থেকে গেজেট পর্যন্ত)</h3>
+        <div class="career-stages-grid">
+          ${(info.howExamWorks || []).map((step, i) => `
+            <div class="career-stage-card">
+              <div class="row-gap" style="justify-content:space-between;">
+                <span class="bcs-tag">ধাপ ${i + 1}</span>
+                <span class="small muted"><strong>${esc(step.marks || '')}</strong></span>
+              </div>
+              <strong style="display:block;margin:6px 0 4px;color:var(--navy);font-size:15px;">${esc(step.stage || '')}</strong>
+              <p class="small" style="margin:0;line-height:1.6;">${esc(step.details || '')}</p>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="card-panel bn-text" style="margin-bottom:16px;">
+        <h3 style="margin:0 0 12px;color:var(--navy);">🚀 মাঠ প্রশাসনে প্রমোশন ও পোস্টিং টাইমলাইন (উদাহরণ: BCS Admin)</h3>
+        <div class="promo-timeline">
+          ${(info.promotionMilestones || []).map(m => `
+            <div class="promo-step">
+              <div class="promo-dot"></div>
+              <div class="promo-content">
+                <div class="row-gap" style="justify-content:space-between;">
+                  <strong style="color:var(--navy);">${esc(m.post || '')}</strong>
+                  <span class="bcs-tag">${esc(m.timeline || '')}</span>
+                </div>
+                <p class="small muted" style="margin:3px 0 0;">${esc(m.note || '')}</p>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="career-kv-grid bn-text">
+        <div class="card-panel">
+          <h4 style="margin:0 0 6px;color:var(--primary);">💵 বেতন-ভাতা ও সুবিধাসমূহ</h4>
+          <p class="small" style="line-height:1.7;margin:0;">${esc(info.salaryOverview || '')}</p>
+        </div>
+        <div class="card-panel">
+          <h4 style="margin:0 0 6px;color:var(--navy);">🌅 অবসর বয়স ও পেনশন হিসাব</h4>
+          <p class="small" style="line-height:1.7;margin:0;">${esc(info.retirementAndPension || '')}</p>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderCadresTab(body, data) {
+    const all = data.bcsCadres || [];
+    const cats = ['all', 'General', 'Technical/Professional', 'Both'];
+    const q = st.cadreSearch.trim().toLowerCase();
+    const filtered = all.filter(c => {
+      if (st.cadreCat !== 'all' && c.category !== st.cadreCat) return false;
+      if (!q) return true;
+      return `${c.nameBn} ${c.nameEn} ${c.entryPost} ${c.topPost} ${c.powersAndRole} ${c.typicalPosting}`.toLowerCase().includes(q);
+    });
+
+    body.innerHTML = `
+      <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;">
+        <div class="chip-group" style="margin:0;">
+          ${cats.map(c => {
+            const lbl = c === 'all' ? `All (${all.length})` : c;
+            return `<button type="button" class="chip ${st.cadreCat === c ? 'active' : ''}" data-ccat="${esc(c)}">${esc(lbl)}</button>`;
+          }).join('')}
+        </div>
+        <input type="text" id="cadreSearchInput" class="text-input" style="max-width:260px;" value="${esc(st.cadreSearch)}" placeholder="ক্যাডার খুঁজুন (Admin, Police, EEE...)" />
+      </div>
+
+      <div class="cadre-grid bn-text">
+        ${filtered.map(c => {
+          const isOpen = st.openCadreId === c.id;
+          return `
+            <div class="cadre-card ${isOpen ? 'is-open' : ''}">
+              <div class="cadre-card-head" data-cid="${esc(c.id)}">
+                <div>
+                  <div class="row-gap" style="margin-bottom:4px;">
+                    <span class="bcs-tag">${esc(c.category)}</span>
+                    <span class="small muted">${esc(c.typicalPosting || '')}</span>
+                  </div>
+                  <strong style="font-size:15.5px;color:var(--navy);">${esc(c.nameBn)}</strong>
+                  <div class="small muted">${esc(c.nameEn)}</div>
+                </div>
+                <span class="small" style="font-weight:800;color:var(--primary);">${isOpen ? '▲ বন্ধ' : '▼ বিস্তারিত'}</span>
+              </div>
+              <div class="cadre-mini-meta">
+                <span><strong>প্রবেশ পদ:</strong> ${esc(c.entryPost)}</span>
+                <span>→</span>
+                <span><strong>সর্বোচ্চ পদ:</strong> ${esc(c.topPost)}</span>
+              </div>
+              ${isOpen ? `
+                <div class="cadre-details">
+                  <div class="promo-ladder-strip">
+                    ${(c.promotionLadder || []).map((step, si) => `<span class="ladder-pill">${esc(step)}</span>${si < c.promotionLadder.length - 1 ? '<span class="ladder-arrow">→</span>' : ''}`).join('')}
+                  </div>
+                  <p class="small"><strong>⚖️ ক্ষমতা ও মূল কাজ:</strong> ${esc(c.powersAndRole)}</p>
+                  <p class="small" style="color:var(--primary);"><strong>✅ সুবিধাসমূহ:</strong> ${esc(c.benefits)}</p>
+                  <p class="small" style="color:#b45309;"><strong>⚠️ চ্যালেঞ্জ ও অসুবিধা:</strong> ${esc(c.challenges)}</p>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('')}
+      </div>
+    `;
+
+    body.querySelectorAll('[data-ccat]').forEach(btn => {
+      btn.addEventListener('click', () => { st.cadreCat = btn.dataset.ccat; renderCadresTab(body, data); });
+    });
+    body.querySelector('#cadreSearchInput')?.addEventListener('input', (e) => {
+      st.cadreSearch = e.target.value;
+      renderCadresTab(body, data);
+    });
+    body.querySelectorAll('.cadre-card-head').forEach(head => {
+      head.addEventListener('click', () => {
+        st.openCadreId = st.openCadreId === head.dataset.cid ? null : head.dataset.cid;
+        renderCadresTab(body, data);
+      });
+    });
+  }
+
+  function renderAgenciesTab(body, data) {
+    const agencies = data.otherAgencies || [];
+    const active = agencies.find(a => a.id === st.activeAgencyId) || agencies[0];
+    if (!active) return;
+
+    body.innerHTML = `
+      <div class="topic-pills-row" style="margin-bottom:14px;">
+        ${agencies.map(a => `
+          <button type="button" class="topic-pill-btn ${a.id === active.id ? 'active' : ''}" data-aid="${esc(a.id)}">
+            ${esc(a.icon || '🏢')} ${esc(a.nameBn.split('(')[0].trim())}
+          </button>
+        `).join('')}
+      </div>
+
+      <div class="card-panel bn-text">
+        <div class="row-gap" style="justify-content:space-between;align-items:flex-start;margin-bottom:10px;">
+          <div>
+            <h3 style="margin:0;color:var(--navy);">${esc(active.icon || '🏢')} ${esc(active.nameBn)}</h3>
+            <div class="small muted">${esc(active.nameEn || '')} • নিয়ন্ত্রক কর্তৃপক্ষ: <strong>${esc(active.authority || '')}</strong></div>
+          </div>
+          <span class="bcs-tag">${esc(active.startingSalary || '')}</span>
+        </div>
+
+        <div class="career-kv-grid" style="margin:12px 0;">
+          <div class="career-kv-box"><strong>🚪 প্রবেশ পদসমূহ</strong><p>${esc(active.entryPosts || '')}</p></div>
+          <div class="career-kv-box"><strong>📍 পোস্টিং লোকেশন</strong><p>${esc(active.postingLocations || '')}</p></div>
+          <div class="career-kv-box" style="grid-column:1/-1;"><strong>📝 পরীক্ষার ধরন ও প্রস্তুতি</strong><p>${esc(active.examPattern || '')}</p></div>
+        </div>
+
+        <h4 style="margin:12px 0 6px;color:var(--navy);">🪜 পদসোপান (Promotion Ladder)</h4>
+        <div class="promo-ladder-strip" style="margin-bottom:14px;">
+          ${(active.promotionLadder || []).map((step, si) => `<span class="ladder-pill">${esc(step)}</span>${si < active.promotionLadder.length - 1 ? '<span class="ladder-arrow">→</span>' : ''}`).join('')}
+        </div>
+
+        <div class="power-limit-grid">
+          <div class="power-box">
+            <h4>✅ কী কী ক্ষমতা ও কাজ করতে পারবেন</h4>
+            <ul>${(active.powersAndAuthority || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+          </div>
+          <div class="limit-box">
+            <h4>⛔ কী করতে পারবেন না / আইনি সীমাবদ্ধতা</h4>
+            <ul>${(active.whatYouCannotDo || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+          </div>
+        </div>
+
+        <div class="power-limit-grid" style="margin-top:12px;">
+          <div class="pros-box">
+            <h4>🌟 সুবিধা (Pros)</h4>
+            <ul>${(active.pros || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+          </div>
+          <div class="cons-box">
+            <h4>⚠️ চ্যালেঞ্জ ও সীমাবদ্ধতা (Cons)</h4>
+            <ul>${(active.cons || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+          </div>
+        </div>
+      </div>
+    `;
+
+    body.querySelectorAll('[data-aid]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        st.activeAgencyId = btn.dataset.aid;
+        renderAgenciesTab(body, data);
+      });
+    });
+  }
+
+  function renderCalculatorTab(body, data) {
+    const scales = data.payScale2015 || [];
+    const gradeRow = scales.find(g => g.grade === Number(st.calc.grade)) || scales[8] || scales[0];
+    const res = computeSalaryAndPension(gradeRow, st.calc.location, st.calc.increments, st.calc.serviceYears);
+
+    body.innerHTML = `
+      <div class="card-panel bn-text" style="margin-bottom:18px;">
+        <h3 style="margin:0 0 12px;color:var(--navy);">🧮 আনুমানিক বেতন, বোনাস ও পেনশন ক্যালকুলেটর (জাতীয় বেতন স্কেল ২০১৫)</h3>
+        <div class="form-grid-4">
+          <div>
+            <label class="form-label">গ্রেড (Grade 1–20)</label>
+            <select id="calcGrade" class="select-input">
+              ${scales.map(g => `<option value="${g.grade}" ${Number(st.calc.grade) === g.grade ? 'selected' : ''}>Grade ${g.grade} (${fmtTk(g.basicMin)})</option>`).join('')}
+            </select>
+          </div>
+          <div>
+            <label class="form-label">কর্মস্থল (Location)</label>
+            <select id="calcLoc" class="select-input">
+              <option value="dhaka" ${st.calc.location === 'dhaka' ? 'selected' : ''}>ঢাকা সিটি কর্পোরেশন</option>
+              <option value="metro" ${st.calc.location === 'metro' ? 'selected' : ''}>অন্যান্য সিটি / সাভার / নারায়ণগঞ্জ</option>
+              <option value="other" ${st.calc.location === 'other' ? 'selected' : ''}>জেলা / উপজেলা / অন্যান্য</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label">বার্ষিক ইনক্রিমেন্ট বছর (0–15)</label>
+            <input type="number" id="calcInc" class="text-input" min="0" max="15" value="${st.calc.increments}" />
+          </div>
+          <div>
+            <label class="form-label">চাকরির মেয়াদ (অবসর পেনশন)</label>
+            <input type="number" id="calcYears" class="text-input" min="5" max="35" value="${st.calc.serviceYears}" />
+          </div>
+        </div>
+
+        <div class="kpi-6-grid" style="margin-top:16px;">
+          <div class="kpi-card"><div class="kpi-label">মূল বেতন (Basic)</div><div class="kpi-val">${fmtTk(res.basic)}</div></div>
+          <div class="kpi-card kpi-blue"><div class="kpi-label">বাড়ি ভাড়া (${res.hrPct}%)</div><div class="kpi-val">${fmtTk(res.houseRent)}</div></div>
+          <div class="kpi-card"><div class="kpi-label">চিকিৎসা (+টিফিন)</div><div class="kpi-val">${fmtTk(res.medical + res.tiffin)}</div></div>
+          <div class="kpi-card kpi-green"><div class="kpi-label">মাসিক গ্রস বেতন</div><div class="kpi-val">${fmtTk(res.grossMonthly)}</div></div>
+          <div class="kpi-card kpi-amber"><div class="kpi-label">এককালীন আনুতোষিক (${res.pensionRate}%)</div><div class="kpi-val">${fmtTk(res.lumpSumGratuity)}</div></div>
+          <div class="kpi-card kpi-green"><div class="kpi-label">আজীবন মাসিক পেনশন</div><div class="kpi-val">${fmtTk(res.monthlyPension)}</div></div>
+        </div>
+        <p class="small muted" style="margin:10px 0 0;">
+          💡 উৎসব ভাতা: বছরে ২টি × ${fmtTk(res.festivalBonus)} | বাংলা নববর্ষ ভাতা: ${fmtTk(res.noboborsho)} | উদাহরণ পদ: <strong>${esc(gradeRow.examplePosts || '')}</strong>। *(হিসাবটি আনুমানিক শিক্ষাগত ধারণা — চূড়ান্ত হিসাব আইবিএএস++ ও সর্বশেষ সরকারি প্রজ্ঞাপন অনুযায়ী নির্ধারিত।)*
+        </p>
+      </div>
+
+      <div class="card-panel bn-text">
+        <h3 style="margin:0 0 10px;color:var(--navy);">📊 জাতীয় বেতন স্কেল ২০১৫ — পূর্ণাঙ্গ ২০টি গ্রেডের তালিকা</h3>
+        <div class="table-scroll">
+          <table class="blueprint-table" style="margin:0;">
+            <thead>
+              <tr><th>গ্রেড</th><th>মূল বেতন স্কেল (৳)</th><th>শ্রেণি / ধরন</th><th>উল্লেখযোগ্য পদসমূহ</th></tr>
+            </thead>
+            <tbody>
+              ${scales.map(g => `
+                <tr class="${Number(st.calc.grade) === g.grade ? 'is-calc-active' : ''}">
+                  <td><strong>Grade ${g.grade}</strong></td>
+                  <td><strong>${g.basicMin === g.basicMax ? fmtTk(g.basicMin) + ' (নির্ধারিত)' : fmtTk(g.basicMin) + ' – ' + fmtTk(g.basicMax)}</strong></td>
+                  <td><span class="bcs-tag">${esc(g.classLabel || '')}</span></td>
+                  <td class="small">${esc(g.examplePosts || '')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+
+    body.querySelector('#calcGrade')?.addEventListener('change', (e) => { st.calc.grade = Number(e.target.value); renderCalculatorTab(body, data); });
+    body.querySelector('#calcLoc')?.addEventListener('change', (e) => { st.calc.location = e.target.value; renderCalculatorTab(body, data); });
+    body.querySelector('#calcInc')?.addEventListener('input', (e) => { st.calc.increments = Math.max(0, Math.min(15, Number(e.target.value || 0))); renderCalculatorTab(body, data); });
+    body.querySelector('#calcYears')?.addEventListener('input', (e) => { st.calc.serviceYears = Math.max(5, Math.min(35, Number(e.target.value || 25))); renderCalculatorTab(body, data); });
+  }
+
+  // ==================== VIEW 20: VIVA EXPERIENCE HUB ====================
+  function stopMockTimer() {
+    if (st.mockInterval) {
+      clearInterval(st.mockInterval);
+      st.mockInterval = null;
+    }
+  }
+
+  function startMockTimer() {
+    stopMockTimer();
+    st.mockTimer = 45;
+    st.mockInterval = setInterval(() => {
+      st.mockTimer--;
+      const tEl = document.getElementById('vivaMockTimer');
+      if (tEl) tEl.textContent = `⏱ ${Math.max(0, st.mockTimer)}s`;
+      if (st.mockTimer <= 0) {
+        stopMockTimer();
+        st.mockRevealed = true;
+        renderViva();
+      }
+    }, 1000);
+  }
+
+  async function renderViva() {
+    const el = document.getElementById('vivaHubContainer');
+    if (!el) return;
+    if (!st.vivaData) {
+      el.innerHTML = `<div class="empty-state">🎤 ভাইভা এক্সপেরিয়েন্স হাব লোড হচ্ছে...</div>`;
+    }
+    let data;
+    try {
+      data = await ensureViva();
+    } catch {
+      el.innerHTML = `<div class="trap-card">ভাইভা হাব লোড করতে সমস্যা হয়েছে।</div>`;
+      return;
+    }
+
+    // Active Board Session Viewer
+    if (st.activeSessionId) {
+      const sess = (data.sessions || []).find(s => s.id === st.activeSessionId);
+      if (sess) {
+        renderVivaSessionRoom(el, sess);
+        return;
+      }
+      st.activeSessionId = null;
+    }
+
+    const cats = data.categories || [];
+    const sessions = (data.sessions || []).filter(s => s.categoryId === st.vivaCat);
+    const guide = data.etiquetteGuide || {};
+
+    el.innerHTML = `
+      <div class="hero-banner bn-text" style="margin-bottom:14px;">
+        <h2>🎤 Viva Experience Hub — সম্ভাব্য / মডেল ভাইভা বোর্ড</h2>
+        <p>BCS, NSI, BJS (Judge), BPSC Non-Cadre, IBA (DU) ও Bank/Power Sector-এর পূর্ণাঙ্গ বোর্ড সিমুলেশন — Read Mode ও ৪৫ সেকেন্ডের লাইভ Mock Viva Drill!</p>
+      </div>
+
+      <div class="viva-disclaimer-banner bn-text">
+        ${esc(data.disclaimer || '')}
+      </div>
+
+      <div class="row-gap" style="justify-content:space-between;margin:14px 0;flex-wrap:wrap;">
+        <div class="chip-group" style="margin:0;">
+          ${cats.map(c => `<button type="button" class="chip ${st.vivaCat === c.id ? 'active' : ''}" data-vcat="${esc(c.id)}">${esc(c.icon)} ${esc(c.name)}</button>`).join('')}
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="btnToggleVivaGuide">👔 Dress Code ও Golden Rules ${st.vivaShowGuide ? '▲' : '▼'}</button>
+      </div>
+
+      ${st.vivaShowGuide ? `
+        <div class="card-panel bn-text" style="margin-bottom:16px;">
+          <div class="power-limit-grid">
+            <div class="career-kv-box">
+              <strong>👔 ছেলেদের ড্রেস কোড</strong>
+              <ul>${(guide.dressCodeMen || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+            </div>
+            <div class="career-kv-box">
+              <strong>👗 মেয়েদের ড্রেস কোড</strong>
+              <ul>${(guide.dressCodeWomen || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+            </div>
+          </div>
+          <div class="power-limit-grid" style="margin-top:12px;">
+            <div class="power-box">
+              <h4>🌟 ভাইভার ১০টি গোল্ডেন রুলস</h4>
+              <ul>${(guide.tenGoldenRules || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+            </div>
+            <div class="limit-box">
+              <h4>⚠️ সাধারণ ট্র্যাপ ও বাঁচার কৌশল</h4>
+              <ul>${(guide.commonTraps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+            </div>
+          </div>
+        </div>
+      ` : ''}
+
+      <div class="viva-session-grid bn-text">
+        ${sessions.map(s => `
+          <div class="viva-session-card" data-sid="${esc(s.id)}">
+            <div class="row-gap" style="justify-content:space-between;margin-bottom:6px;">
+              <span class="bcs-tag">${esc(s.badge || 'সম্ভাব্য / মডেল বোর্ড')}</span>
+              <span class="small muted">${esc(s.difficulty || 'Moderate')} • ${s.durationMin || 15} min</span>
+            </div>
+            <h3 style="margin:4px 0;font-size:16.5px;color:var(--navy);">${esc(s.title)}</h3>
+            <div class="small muted" style="margin-bottom:8px;">🎯 ${esc(s.targetPost)}</div>
+            <div class="small" style="margin-bottom:10px;">
+              <span>👥 ${esc(s.boardComposition)}</span><br/>
+              <span>🗣 ${esc(s.language)} • 💬 ${(s.exchanges || []).length}টি প্রশ্নোত্তর</span>
+            </div>
+            <div class="row-gap">
+              <button type="button" class="btn btn-primary btn-sm btn-open-viva-read" data-sid="${esc(s.id)}">📖 পড়ুন</button>
+              <button type="button" class="btn btn-outline btn-sm btn-open-viva-mock" data-sid="${esc(s.id)}">🎙️ Mock Drill (45s)</button>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+
+    el.querySelectorAll('[data-vcat]').forEach(btn => {
+      btn.addEventListener('click', () => { st.vivaCat = btn.dataset.vcat; renderViva(); });
+    });
+    el.querySelector('#btnToggleVivaGuide')?.addEventListener('click', () => { st.vivaShowGuide = !st.vivaShowGuide; renderViva(); });
+    el.querySelectorAll('.btn-open-viva-read').forEach(btn => {
+      btn.addEventListener('click', () => {
+        stopMockTimer();
+        st.activeSessionId = btn.dataset.sid;
+        st.vivaMode = 'read';
+        renderViva();
+      });
+    });
+    el.querySelectorAll('.btn-open-viva-mock').forEach(btn => {
+      btn.addEventListener('click', () => {
+        st.activeSessionId = btn.dataset.sid;
+        st.vivaMode = 'mock';
+        st.mockIdx = 0;
+        st.mockRevealed = false;
+        st.mockGood = 0;
+        st.mockRetry = 0;
+        st.mockDone = false;
+        startMockTimer();
+        renderViva();
+      });
+    });
+  }
+
+  function renderVivaSessionRoom(el, sess) {
+    const exchanges = sess.exchanges || [];
+    el.innerHTML = `
+      <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-outline btn-sm" id="btnBackVivaList">← All Viva Boards</button>
+        <div class="chip-group" style="margin:0;">
+          <button type="button" class="chip ${st.vivaMode === 'read' ? 'active' : ''}" id="btnVivaReadMode">📖 Read Full Board</button>
+          <button type="button" class="chip ${st.vivaMode === 'mock' ? 'active' : ''}" id="btnVivaMockMode">🎙️ Mock Viva Drill (45s)</button>
+        </div>
+      </div>
+
+      <div class="hero-banner bn-text" style="padding:18px 22px;margin-bottom:16px;">
+        <span class="notice-badge" style="margin-bottom:6px;display:inline-block;">${esc(sess.badge || 'সম্ভাব্য / মডেল বোর্ড')}</span>
+        <h2 style="font-size:20px;margin:2px 0;">${esc(sess.title)}</h2>
+        <p style="font-size:13px;margin:4px 0 0;">🎯 ${esc(sess.targetPost)} &nbsp;|&nbsp; 👥 ${esc(sess.boardComposition)} &nbsp;|&nbsp; 🗣 ${esc(sess.language)}</p>
+      </div>
+
+      ${st.vivaMode === 'read' ? `
+        <div class="viva-dialogue-list bn-text">
+          ${exchanges.map((ex, i) => `
+            <div class="viva-turn-card">
+              <div class="viva-speaker-row">
+                <span class="speaker-pill spk-${esc(String(ex.speaker || '').toLowerCase().replace(/[^a-z0-9]/g, ''))}">👤 ${esc(ex.speaker || 'Chairman')} • Q${i + 1}</span>
+              </div>
+              <div class="viva-q">“${esc(ex.q)}”</div>
+              <div class="viva-ans"><strong>✅ আদর্শ উত্তর:</strong> ${esc(ex.idealAnswer)}</div>
+              ${ex.boardTip ? `<div class="viva-tip"><strong>💡 বোর্ড টিপস:</strong> ${esc(ex.boardTip)}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
+        ${sess.verdictNote ? `<div class="framework-card bn-text" style="margin-top:14px;"><strong>🏁 বোর্ড পর্যবেক্ষণ:</strong> ${esc(sess.verdictNote)}</div>` : ''}
+      ` : renderMockVivaStage(exchanges, sess)}
+    `;
+
+    el.querySelector('#btnBackVivaList')?.addEventListener('click', () => {
+      stopMockTimer();
+      st.activeSessionId = null;
+      renderViva();
+    });
+    el.querySelector('#btnVivaReadMode')?.addEventListener('click', () => {
+      stopMockTimer();
+      st.vivaMode = 'read';
+      renderViva();
+    });
+    el.querySelector('#btnVivaMockMode')?.addEventListener('click', () => {
+      st.vivaMode = 'mock';
+      st.mockIdx = 0;
+      st.mockRevealed = false;
+      st.mockGood = 0;
+      st.mockRetry = 0;
+      st.mockDone = false;
+      startMockTimer();
+      renderViva();
+    });
+    el.querySelector('#btnRevealMockAns')?.addEventListener('click', () => {
+      stopMockTimer();
+      st.mockRevealed = true;
+      renderViva();
+    });
+    const advance = (good) => {
+      stopMockTimer();
+      if (good) st.mockGood++;
+      else st.mockRetry++;
+      if (st.mockIdx + 1 >= exchanges.length) {
+        st.mockDone = true;
+        if (window.BCSCloud?.isLoggedIn?.()) window.BCSCloud.awardXp?.(15, 'viva_mock');
+        else notify('🎉 Mock Viva সেশন সম্পন্ন! দারুণ অনুশীলন!');
+      } else {
+        st.mockIdx++;
+        st.mockRevealed = false;
+        startMockTimer();
+      }
+      renderViva();
+    };
+    el.querySelector('#btnMockGood')?.addEventListener('click', () => advance(true));
+    el.querySelector('#btnMockRetry')?.addEventListener('click', () => advance(false));
+    el.querySelector('#btnMockRestart')?.addEventListener('click', () => {
+      st.mockIdx = 0;
+      st.mockRevealed = false;
+      st.mockGood = 0;
+      st.mockRetry = 0;
+      st.mockDone = false;
+      startMockTimer();
+      renderViva();
+    });
+  }
+
+  function renderMockVivaStage(exchanges, sess) {
+    if (st.mockDone) {
+      return `
+        <div class="card-panel bn-text" style="text-align:center;padding:30px;">
+          <div style="font-size:44px;">🎤</div>
+          <h3 style="margin:6px 0;color:var(--navy);">Mock Viva সম্পন্ন!</h3>
+          <p class="muted">ভালো হয়েছে: <strong>${st.mockGood}</strong>টি &nbsp;|&nbsp; আবার প্র্যাকটিস: <strong>${st.mockRetry}</strong>টি (মোট ${exchanges.length}টি প্রশ্ন)</p>
+          ${sess.verdictNote ? `<div class="framework-card" style="text-align:left;max-width:600px;margin:12px auto;">${esc(sess.verdictNote)}</div>` : ''}
+          <button type="button" class="btn btn-primary" id="btnMockRestart">↺ আবার Mock Drill দিন</button>
+        </div>
+      `;
+    }
+    const ex = exchanges[st.mockIdx];
+    return `
+      <div class="card-panel bn-text">
+        <div class="omr-bar" style="position:static;margin-bottom:14px;">
+          <div>👤 <strong>${esc(ex.speaker)}</strong> • প্রশ্ন <strong>${st.mockIdx + 1}/${exchanges.length}</strong></div>
+          <div id="vivaMockTimer" style="font-weight:800;font-size:16px;">⏱ ${st.mockTimer}s</div>
+        </div>
+        <div class="viva-mock-q">“${esc(ex.q)}”</div>
+        ${!st.mockRevealed ? `
+          <div style="text-align:center;margin:18px 0;">
+            <p class="small muted">আগে নিজে মনে মনে বা জোরে উত্তর দিন — তারপর আদর্শ উত্তর দেখুন!</p>
+            <button type="button" class="btn btn-primary" id="btnRevealMockAns">👁 আদর্শ উত্তর দেখুন</button>
+          </div>
+        ` : `
+          <div class="viva-ans" style="margin-top:12px;"><strong>✅ আদর্শ উত্তর:</strong> ${esc(ex.idealAnswer)}</div>
+          ${ex.boardTip ? `<div class="viva-tip"><strong>💡 বোর্ড টিপস:</strong> ${esc(ex.boardTip)}</div>` : ''}
+          <div class="row-gap" style="justify-content:center;margin-top:16px;">
+            <button type="button" class="btn btn-danger-soft" id="btnMockRetry">↺ আবার প্র্যাকটিস</button>
+            <button type="button" class="btn btn-primary" id="btnMockGood">✓ ভালো হয়েছে → পরের প্রশ্ন</button>
+          </div>
+        `}
+      </div>
+    `;
+  }
+
+  // ==================== VIEW 21: WRITTEN EXAM ARCHIVE ====================
+  async function renderWritten() {
+    const el = document.getElementById('writtenArchiveContainer');
+    if (!el) return;
+    if (!st.writtenData) {
+      el.innerHTML = `<div class="empty-state">✍️ লিখিত পরীক্ষার আর্কাইভ লোড হচ্ছে...</div>`;
+    }
+    let data, cat;
+    try {
+      [data, cat] = await Promise.all([ensureWritten(), ensureCatalog()]);
+    } catch {
+      el.innerHTML = `<div class="trap-card">লিখিত আর্কাইভ লোড করতে সমস্যা হয়েছে।</div>`;
+      return;
+    }
+
+    el.innerHTML = `
+      <div class="hero-banner bn-text" style="margin-bottom:14px;">
+        <h2>✍️ Written Exam Archive — BCS ৩৪তম–৪৬তম ও স্পেশাল ট্র্যাক</h2>
+        <p>আলাদা আলাদা লিখিত প্রশ্নপত্র (Bangla, English, BD/Intl Affairs, Math, Science/ICT, EEE Power, Bank, IT/CSE, NSI/IBA) এবং আমাদের ২৫টি বইয়ের <strong>৮৯৬টি</strong> লিখিত সমাধান এক জায়গায়!</p>
+      </div>
+
+      <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;">
+        <div class="chip-group" style="margin:0;">
+          <button type="button" class="chip ${st.writtenMode === 'papers' ? 'active' : ''}" id="btnWModePapers">📜 বিগত ও মডেল প্রশ্নপত্র (${(data.papers || []).length})</button>
+          <button type="button" class="chip ${st.writtenMode === 'vault' ? 'active' : ''}" id="btnWModeVault">📚 সাবজেক্টভিত্তিক লিখিত ভল্ট (৮৯৬+)</button>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="btnPrintWritten">🖨 Print Paper</button>
+      </div>
+
+      <div id="writtenModeBody"></div>
+    `;
+
+    el.querySelector('#btnWModePapers')?.addEventListener('click', () => { st.writtenMode = 'papers'; renderWritten(); });
+    el.querySelector('#btnWModeVault')?.addEventListener('click', () => { st.writtenMode = 'vault'; renderWritten(); });
+    el.querySelector('#btnPrintWritten')?.addEventListener('click', () => window.print());
+
+    const body = el.querySelector('#writtenModeBody');
+    if (st.writtenMode === 'papers') renderWrittenPapers(body, data);
+    else await renderWrittenVault(body, cat);
+  }
+
+  function renderWrittenPapers(body, data) {
+    const cats = data.categories || [];
+    const papersInCat = (data.papers || []).filter(p => p.categoryId === st.writtenCat);
+    const activePaper = papersInCat.find(p => p.id === st.activePaperId) || papersInCat[0];
+    if (activePaper) st.activePaperId = activePaper.id;
+
+    const subjects = activePaper ? [...new Set((activePaper.questions || []).map(q => q.subject))] : [];
+    const qStr = st.writtenSearch.trim().toLowerCase();
+    const visibleQs = (activePaper?.questions || []).filter(q => {
+      if (st.writtenSubjFilter !== 'all' && q.subject !== st.writtenSubjFilter) return false;
+      if (!qStr) return true;
+      return `${q.subject} ${q.question} ${q.modelAnswer} ${q.framework}`.toLowerCase().includes(qStr);
+    });
+
+    body.innerHTML = `
+      <div class="viva-disclaimer-banner bn-text" style="margin-bottom:12px;">${esc(data.disclaimer || '')}</div>
+
+      <div class="chip-group" style="margin-bottom:10px;">
+        ${cats.map(c => `<button type="button" class="chip ${st.writtenCat === c.id ? 'active' : ''}" data-wcat="${esc(c.id)}">${esc(c.name)}</button>`).join('')}
+      </div>
+
+      <div class="topic-pills-row" style="margin-bottom:12px;">
+        ${papersInCat.map(p => `
+          <button type="button" class="topic-pill-btn ${activePaper?.id === p.id ? 'active' : ''}" data-pid="${esc(p.id)}">
+            ${esc(p.examLabel)} ${p.year ? `(${esc(p.year)})` : ''}
+          </button>
+        `).join('')}
+      </div>
+
+      ${activePaper ? `
+        <div class="card-panel bn-text" style="margin-bottom:14px;">
+          <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;">
+            <div>
+              <h3 style="margin:0;color:var(--navy);">${esc(activePaper.examLabel)}</h3>
+              <div class="small muted">পূর্ণমান: <strong>${activePaper.totalMarks}</strong> • সময়: <strong>${esc(activePaper.duration)}</strong> • মাধ্যম: <strong>${esc(activePaper.language)}</strong></div>
+              ${activePaper.note ? `<div class="small" style="margin-top:4px;color:var(--primary);">${esc(activePaper.note)}</div>` : ''}
+            </div>
+            <div class="row-gap">
+              <select id="writtenSubjSelect" class="select-input" style="width:auto;">
+                <option value="all">All Subjects (${activePaper.questions.length})</option>
+                ${subjects.map(s => `<option value="${esc(s)}" ${st.writtenSubjFilter === s ? 'selected' : ''}>${esc(s)}</option>`).join('')}
+              </select>
+              <input type="text" id="writtenSearchInput" class="text-input" style="max-width:200px;" value="${esc(st.writtenSearch)}" placeholder="প্রশ্ন খুঁজুন..." />
+            </div>
+          </div>
+        </div>
+
+        ${visibleQs.map((q, i) => {
+          const solKey = `${activePaper.id}_${q.id || i}`;
+          const isOpen = Boolean(st.openSolIds[solKey]);
+          return `
+            <div class="written-card bn-text">
+              <div class="row-gap" style="justify-content:space-between;margin-bottom:6px;">
+                <span class="written-type">✍️ Q${i + 1} • ${esc(q.subject)}</span>
+                <span class="bcs-tag">${esc(q.marks)} নম্বর</span>
+              </div>
+              <div class="written-prompt" style="margin-bottom:8px;">${fmtInline(q.question)}</div>
+              ${q.framework ? `<div class="small muted" style="margin-bottom:8px;"><strong>📐 উত্তর কাঠামো:</strong> ${esc(q.framework)}</div>` : ''}
+              <button type="button" class="btn btn-sm ${isOpen ? 'btn-outline' : 'btn-primary'} btn-toggle-warch" data-skey="${esc(solKey)}">
+                ${isOpen ? '▲ মডেল উত্তর লুকান' : '👁 মডেল উত্তর ও সমাধান দেখুন'}
+              </button>
+              ${isOpen ? `
+                <div class="written-solution-wrap">${fmtBlock(q.modelAnswer)}</div>
+                ${q.examinerTip ? `<div class="viva-tip" style="margin-top:8px;"><strong>🎯 Examiner's Tip:</strong> ${esc(q.examinerTip)}</div>` : ''}
+              ` : ''}
+            </div>
+          `;
+        }).join('')}
+      ` : `<div class="empty-state">এই ক্যাটাগরিতে কোনো প্রশ্নপত্র পাওয়া যায়নি।</div>`}
+    `;
+
+    body.querySelectorAll('[data-wcat]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        st.writtenCat = btn.dataset.wcat;
+        st.writtenSubjFilter = 'all';
+        const first = (data.papers || []).find(p => p.categoryId === st.writtenCat);
+        st.activePaperId = first?.id || '';
+        renderWrittenPapers(body, data);
+      });
+    });
+    body.querySelectorAll('[data-pid]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        st.activePaperId = btn.dataset.pid;
+        st.writtenSubjFilter = 'all';
+        renderWrittenPapers(body, data);
+      });
+    });
+    body.querySelector('#writtenSubjSelect')?.addEventListener('change', (e) => {
+      st.writtenSubjFilter = e.target.value;
+      renderWrittenPapers(body, data);
+    });
+    body.querySelector('#writtenSearchInput')?.addEventListener('input', (e) => {
+      st.writtenSearch = e.target.value;
+      renderWrittenPapers(body, data);
+    });
+    body.querySelectorAll('.btn-toggle-warch').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.skey;
+        st.openSolIds[k] = !st.openSolIds[k];
+        renderWrittenPapers(body, data);
+      });
+    });
+  }
+
+  async function renderWrittenVault(body, cat) {
+    const subjects = (cat.subjects || []).filter(s => s.status === 'live');
+    const activeMeta = subjects.find(s => s.id === st.vaultSubjectId) || subjects[0];
+    if (!activeMeta) return;
+    st.vaultSubjectId = activeMeta.id;
+
+    if (!st.subjectWrittenCache[activeMeta.id]) {
+      body.innerHTML = `<div class="empty-state">📚 ${esc(activeMeta.name)} লিখিত সমাধান লোড হচ্ছে...</div>`;
+      const mod = await fetch(`./data/study/${activeMeta.file}?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
+      const items = [];
+      (mod.topics || []).forEach((t, ti) => {
+        (t.written || []).forEach((w, wi) => {
+          items.push({ ...w, topicTitle: t.title, topicIdx: ti, key: `v_${activeMeta.id}_${ti}_${wi}` });
+        });
+      });
+      st.subjectWrittenCache[activeMeta.id] = items;
+    }
+
+    const q = st.vaultSearch.trim().toLowerCase();
+    const list = st.subjectWrittenCache[activeMeta.id].filter(w => {
+      if (!q) return true;
+      return `${w.topicTitle} ${w.title || ''} ${w.question || w.q || ''} ${w.solution || w.modelAnswer || ''}`.toLowerCase().includes(q);
+    });
+
+    body.innerHTML = `
+      <div class="card-panel bn-text" style="margin-bottom:14px;">
+        <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;">
+          <select id="vaultSubjSelect" class="select-input" style="max-width:340px;">
+            ${subjects.map(s => `<option value="${esc(s.id)}" ${s.id === activeMeta.id ? 'selected' : ''}>${esc(s.icon)} ${esc(s.name)}</option>`).join('')}
+          </select>
+          <input type="text" id="vaultSearchInput" class="text-input" style="max-width:240px;" value="${esc(st.vaultSearch)}" placeholder="লিখিত প্রশ্ন খুঁজুন..." />
+        </div>
+        <div class="small muted" style="margin-top:6px;">মোট <strong>${list.length}</strong>টি যাচাইকৃত লিখিত সমাধান (${esc(activeMeta.name)})</div>
+      </div>
+
+      ${list.map((w, i) => {
+        const isOpen = Boolean(st.openSolIds[w.key]);
+        const prompt = w.question || w.q || '';
+        const sol = w.solution || w.modelAnswer || '';
+        return `
+          <div class="written-card bn-text">
+            <div class="row-gap" style="justify-content:space-between;margin-bottom:6px;">
+              <span class="written-type">✍️ #${i + 1} • ${esc(w.topicTitle)}</span>
+              <button type="button" class="mcq-act-pill mcq-act-src btn-vault-jump" data-sid="${esc(activeMeta.id)}" data-tidx="${w.topicIdx}">📖 অধ্যায়ে যান →</button>
+            </div>
+            ${w.title ? `<div class="small" style="font-weight:700;color:var(--navy);margin-bottom:4px;">${esc(w.title)}</div>` : ''}
+            <div class="written-prompt" style="margin-bottom:8px;">${fmtInline(prompt)}</div>
+            <button type="button" class="btn btn-sm ${isOpen ? 'btn-outline' : 'btn-primary'} btn-toggle-warch" data-skey="${esc(w.key)}">
+              ${isOpen ? '▲ সমাধান লুকান' : '👁 ধাপে ধাপে সমাধান দেখুন'}
+            </button>
+            ${isOpen ? `<div class="written-solution-wrap">${fmtBlock(sol)}</div>` : ''}
+          </div>
+        `;
+      }).join('')}
+    `;
+
+    body.querySelector('#vaultSubjSelect')?.addEventListener('change', (e) => {
+      st.vaultSubjectId = e.target.value;
+      renderWrittenVault(body, cat);
+    });
+    body.querySelector('#vaultSearchInput')?.addEventListener('input', (e) => {
+      st.vaultSearch = e.target.value;
+      renderWrittenVault(body, cat);
+    });
+    body.querySelectorAll('.btn-vault-jump').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (window.openStudySubjectTopic) window.openStudySubjectTopic(btn.dataset.sid, Number(btn.dataset.tidx || 0));
+      });
+    });
+    body.querySelectorAll('.btn-toggle-warch').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.skey;
+        st.openSolIds[k] = !st.openSolIds[k];
+        renderWrittenVault(body, cat);
+      });
+    });
+  }
+
+  // ==================== WIRE NAVIGATION ====================
+  document.querySelectorAll('.nav-item').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const v = btn.dataset.view;
+      if (v === 'career-guide') renderCareer();
+      if (v === 'viva-hub') renderViva();
+      if (v === 'written-archive') renderWritten();
+    });
+  });
+
+  window.CareerVivaWritten = {
+    renderCareer,
+    renderViva,
+    renderWritten
+  };
+})();

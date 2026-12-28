@@ -1,0 +1,1671 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29",
+  "disclaimer": "📌 স্বচ্ছতা ঘোষণা: এই ভাইভা সেশনগুলো কোনো ব্যক্তির গোপন ব্যক্তিগত ট্রান্সক্রিপ্ট নয় — বরং বাস্তব বিসিএস, এনএসআই, বিজেএস, বিপিএসসি, আইবিএ, ব্যাংক ও পাওয়ার সেক্টর ভাইভা বোর্ডের সিলেবাস, ধরন ও প্রশ্ন-কৌশলের ওপর ভিত্তি করে তৈরি 'সম্ভাব্য / মডেল ভাইভা বোর্ড' অনুশীলন।",
+  "etiquetteGuide": {
+    "dressCodeMen": [
+      "সলিড সাদা বা হালকা আকাশী রঙের ফর্মাল ফুল-হাতা শার্ট (ভালোভাবে ইস্ত্রি করা এবং সম্পূর্ণ বাটন আটকানো, টাই পরলে স্লিম বা স্ট্যান্ডার্ড নট)।",
+      "নেভি ব্লু, চারকোল গ্রে বা কালো ফর্মাল স্যুট/ব্লেজার ও ম্যাচিং ট্রাউজার (গরমে বা নন-ব্লেজার বোর্ডে ডার্ক প্যান্ট + মার্জিত টাই যথেষ্ট, তবে BCS/BJS/IBA বোর্ডে স্যুট-ব্লেজার উত্তম)।",
+      "মার্জিত একরঙা বা সূক্ষ্ম স্ট্রাইপ টাই — বেল্ট বাকল পর্যন্ত ঝুলবে, উজ্জ্বল বা ফ্ল্যাশি রঙ পরিহার করুন।",
+      "ভালোভাবে পালিশ করা কালো বা ডার্ক ব্রাউন অক্সফোর্ড/ডার্বি লেদার ফর্মাল জুতা এবং প্যান্টের রঙের সাথে মানানসই লম্বা মোজা।",
+      "পরিপাটি চুল-দাড়ি (ক্লিন শেভ বা সুন্দরভাবে ট্রিম করা দাড়ি), ছাঁটা নখ এবং হালকা/নিউট্রাল বডি স্প্রে (তীব্র পারফিউম বোর্ডরুমে অস্বস্তিকর)।",
+      "সিম্পল অ্যানালগ ঘড়ি, স্বচ্ছ ফোল্ডার বা লেদার ফাইল, এবং অতিরিক্ত আংটি/ব্রেসলেট/জমকালো অ্যাক্সেসরিজ সম্পূর্ণ পরিহার করুন।"
+    ],
+    "dressCodeWomen": [
+      "সফট ও মার্জিত রঙের সুতি, টাঙ্গাইল, জামদানি বা কটন-সিল্ক শাড়ি (হালকা নীল, অফ-হোয়াইট, পেস্ট, হালকা গোলাপি বা ক্রিম) অথবা শালীনভাবে পরিহিত ফর্মাল থ্রি-পিস/সালোয়ার-কামিজ (বোর্ডের প্রকৃতি অনুযায়ী)।",
+      "শাড়ি হলে ম্যাচিং ফুল বা থ্রি-কোয়ার্টার হাতার ব্লাউজ, সুন্দরভাবে পিনআপ করা আঁচল এবং অতিরিক্ত জরির কাজ বা ভারী পার্টির সাজ পরিহার করুন।",
+      "যারা হিজাব পরেন, তারা পোশাকের সাথে সামঞ্জস্যপূর্ণ একরঙা মার্জিত হিজাব সহজ ও নিরাপদভাবে পিনআপ করে পরবেন।",
+      "লো-হিল বা ফ্ল্যাট ক্লোজড ফর্মাল জুতা/ব্যালেরিনা (হাঁটার সময় যেন জোরে শব্দ না হয়)।",
+      "মিনিমাল গয়না (ছোট কানের দুল, সিম্পল ঘড়ি) এবং ন্যাচারাল/নো-মেকআপ লুক — উজ্জ্বল লিপস্টিক বা ভারী কাজল এড়িয়ে চলুন।",
+      "সব মূল কাগজপত্র ক্রমানুসারে স্বচ্ছ ফাইলে সাজিয়ে নিন এবং চুল পরিপাটি করে বেঁধে বা খোপা করে রাখুন যেন কথার সময় মুখে না পড়ে।"
+    ],
+    "tenGoldenRules": [
+      "১. অনুমতি নিয়ে প্রবেশ ও বসুন: দরজায় মৃদু নক করে 'আসতে পারি, স্যার?' বলুন; চেয়ারম্যান ইশারা বা অনুমতি না দেওয়া পর্যন্ত বসবেন না এবং বসার পর ধন্যবাদ দিন।",
+      "২. প্রথম ৬০ সেকেন্ডে আস্থা তৈরি করুন: আই কনট্যাক্ট, শান্ত কণ্ঠস্বর, সোজা দেহভঙ্গি এবং মৃদু হাসি আপনার অর্ধেক ইমপ্রেশন তৈরি করে ফেলে।",
+      "৩. ভাষার ভারসাম্য রক্ষা করুন: বোর্ড যে ভাষায় প্রশ্ন করবে, সেই ভাষায় উত্তর দিন; বাংলায় ইংরেজি টেকনিক্যাল টার্ম স্বাভাবিকভাবে মিশিয়ে বলুন, তবে অপ্রয়োজনীয় ভাঁজামো বা আঞ্চলিক টান এড়ান।",
+      "৪. না জানলে সততার সাথে স্বীকার করুন: ভুল অনুমান বা ব্লাফ করা ভাইভা বোর্ডে সবচেয়ে বড় অপরাধ। বিনয়ের সাথে বলুন—'দুঃখিত স্যার, এই মুহূর্তে সুনির্দিষ্ট তথ্যটি আমার স্মরণে আসছে না, আমি পরে জেনে নেব।' ",
+      "৫. উত্তর রাখুন কাঠামোবদ্ধ ও সংক্ষিপ্ত (৩০-৬০ সেকেন্ড): প্রথমে সরাসরি মূল উত্তর (Conclusion), তারপর ২-৩টি কারণ/তথ্য/ধারা, এবং শেষে বাস্তবমুখী উপসংহার।",
+      "৬. সংবিধান, আইন ও নৈতিকতায় অবিচল থাকুন: বিতর্কিত বা রাজনৈতিক প্রশ্নে দলনিরপেক্ষ, সংবিধানসম্মত এবং রাষ্ট্রীয় স্বার্থকেন্দ্রিক ভারসাম্যপূর্ণ অবস্থান নিন।",
+      "৭. ক্যাডার/পদের পছন্দ ও নিজের বিষয়ের সংযোগ জানুন: আপনার পড়াশোনা, নিজ জেলা, পছন্দের প্রথম ক্রম এবং কাজের পরিধির মধ্যে যুক্তিসঙ্গত সেতুবন্ধন তৈরি করে রাখুন।",
+      "৮. প্রশ্নকর্তার দিকে তাকান, বাকি সদস্যদেরও সম্মান দিন: মূল উত্তর প্রশ্নকর্তাকে লক্ষ্য করে দিন, তবে দীর্ঘ উত্তরে মাঝেমধ্যে চেয়ারম্যান ও অন্য সদস্যদের প্রতি সংক্ষিপ্ত আই কনট্যাক্ট রাখুন।",
+      "৯. মানসিক চাপের মুহূর্তে ধৈর্য হারাবেন না: বোর্ড ইচ্ছাকৃতভাবে আপনাকে চাপে ফেলতে পারে, কথা কেটে দিতে পারে বা তর্ক করতে পারে—উত্তেজিত না হয়ে শান্ত স্বরে যুক্তি দিন বা ভুল হলে মেনে নিন।",
+      "১০. শালীন বিদায় নিন: বোর্ড শেষ ঘোষণা করলে উঠে দাঁড়িয়ে কাগজপত্র গুছিয়ে নিন, সকলকে সালাম/ধন্যবাদ জানিয়ে শান্তভাবে চেয়ার সরিয়ে শব্দহীনভাবে বের হন।"
+    ],
+    "commonTraps": [
+      "ট্র্যাপ ১ — ব্লাফিং বা অজানা তথ্যে আন্দাজে উত্তর দেওয়া: 'মনে হয় ১৮৫০ সালে...' ধরনের অনুমান বিপজ্জনক। বাঁচার উপায়: সরাসরি বিনয়ে বলুন যে সঠিক সাল/তথ্যটি জানা নেই, তবে কাছাকাছি সংশ্লিষ্ট ধারণাটি জানা থাকলে অনুমতি নিয়ে বলতে পারেন।",
+      "ট্র্যাপ ২ — 'কেন আপনাকে অন্যের বদলে নেব?' (Self-praise Trap): অতিরিক্ত অহংকার বা অন্যদের ছোট করা নেতিবাচক। বাঁচার উপায়: নিজের ২-৩টি যাচাইযোগ্য দক্ষতা ও বাস্তব উদাহরণ দিন এবং বলুন এগুলো পদের দায়িত্ব পালনে কীভাবে কাজে লাগবে।",
+      "ট্র্যাপ ৩ — আবেগী/রাজনৈতিক পক্ষপাতমূলক প্রশ্ন: সমসাময়িক ইস্যুতে উসকানিমূলক প্রশ্ন করে ভারসাম্য যাচাই করা হয়। বাঁচার উপায়: কোনো ব্যক্তি বা দলের পক্ষ না নিয়ে সংবিধান, আইনের শাসন, মানবাধিকার ও জনস্বার্থের কাঠামোতে উভয় দিক বিশ্লেষণ করে উত্তর দিন।",
+      "ট্র্যাপ ৪ — প্রথম পছন্দের ক্যাডার/পোস্ট ছেড়ে অন্য প্রশ্নে ফাঁদ: যেমন EEE পড়ে কেন অ্যাডমিন? বা ব্যাংক ছেড়ে কেন বিসিএস? বাঁচার উপায়: পূর্ববর্তী অভিজ্ঞতা/পড়াশোনাকে অসম্মান না করে বলুন, নতুন দায়িত্বে সেই বিশ্লেষণী দক্ষতা বৃহত্তর জনস্বার্থে কাজে লাগাতে চান।",
+      "ট্র্যাপ ৫ — দ্রুতগতির স্ট্রেস ইন্টারাপশন (কথা শেষ না করতে দেওয়া): বোর্ড ইচ্ছাকৃতভাবে মাঝপথে থামিয়ে দেয়। বাঁচার উপায়: থেমে যান, বিরক্ত হবেন না, 'জি স্যার' বলে নতুন প্রশ্ন মন দিয়ে শুনুন; আগের কথার জন্য তর্ক জুড়বেন না।",
+      "ট্র্যাপ ৬ — নিজ জেলা, মুক্তিযুদ্ধ বা সংবিধানের মৌলিক প্রশ্নে অস্পষ্টতা: উচ্চতর টেকনিক্যাল উত্তর দিলেও মৌলিক জাতীয় তথ্যে ভুল করলে বড় নম্বর কাটা যায়। বাঁচার উপায়: নিজ জেলার ইতিহাস-ঐতিহ্য-সমস্যা, মুক্তিযুদ্ধের ১১টি সেক্টর/বঙ্গবন্ধু ও সংবিধানের মূল অনুচ্ছেদসমূহ নখদর্পণে রাখুন।"
+    ]
+  },
+  "categories": [
+    {
+      "id": "bcs-viva",
+      "icon": "🏛️",
+      "name": "BCS Cadre Viva",
+      "desc": "প্রশাসন, পুলিশ, পররাষ্ট্র ও কারিগরি/উভয় ক্যাডারের বাস্তবসম্মত বিপিএসসি মডেল ভাইভা বোর্ড।"
+    },
+    {
+      "id": "nsi-viva",
+      "icon": "🕵️",
+      "name": "NSI Viva",
+      "desc": "গোয়েন্দা বিশ্লেষণ, ভূ-রাজনীতি, জাতীয় নিরাপত্তা, নৈতিকতা ও স্ট্রেস হ্যান্ডলিং কেন্দ্রিক এনএসআই বোর্ড।"
+    },
+    {
+      "id": "bjs-viva",
+      "icon": "⚖️",
+      "name": "BJS (Judge) Viva",
+      "desc": "সাংবিধানিক আইন, রিট, ফৌজদারি ও দেওয়ানি কার্যবিধি এবং বিচারিক নৈতিকতার উচ্চতর বিজেএস বোর্ড।"
+    },
+    {
+      "id": "bpsc-viva",
+      "icon": "📋",
+      "name": "BPSC Non-Cadre Viva",
+      "desc": "৯ম গ্রেড জেনারেল/মন্ত্রণালয়, সহকারী প্রকৌশলী এবং ১০ম-১২তম গ্রেড আইসিটি/অফিস পদের মডেল বোর্ড।"
+    },
+    {
+      "id": "iba-viva",
+      "icon": "🎓",
+      "name": "IBA (DU) Viva",
+      "desc": "ডিইউ আইবিএ এমবিএ/ইএমবিএ বিজনেস কেস, নেতৃত্ব, অর্থনীতি, গেস্টিমেট ও স্ট্রেস ডিফেন্স বোর্ড।"
+    },
+    {
+      "id": "bank-power-viva",
+      "icon": "🏦",
+      "name": "Bank, Power & IT Viva",
+      "desc": "বাংলাদেশ ব্যাংক এডি, সমন্বিত ব্যাংক এসও, পিজিসিবি/বিপিডিবি ইইই প্রোটেকশন এবং ব্যাংক আইটি/এপি বোর্ড।"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "bcs-admin-1st-choice",
+      "categoryId": "bcs-viva",
+      "title": "BCS Administration (1st Choice) — Field Governance & Policy Board",
+      "targetPost": "Assistant Commissioner & Executive Magistrate (BCS Admin)",
+      "boardComposition": "Chairman (BPSC Member), Member 1 (Former Senior Secretary / Admin Expert), Member 2 (University Professor / External Expert)",
+      "durationMin": 18,
+      "language": "Bangla / English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন, বসুন। আপনার পরিচয় দিন এবং কোন যুক্তিতে বিসিএস প্রশাসন ক্যাডারকে প্রথম পছন্দ দিয়েছেন সংক্ষেপে বলুন।",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। ধন্যবাদ। আমি [নাম], আমার নিজ জেলা [জেলা]। আমি [বিশ্ববিদ্যালয়] থেকে [বিষয়]-এ স্নাতক সম্পন্ন করেছি। স্যার, প্রশাসন ক্যাডার রাষ্ট্রের নির্বাহী শাখার মেরুদণ্ড হিসেবে মাঠ পর্যায়ে সরাসরি সাধারণ মানুষের সাথে কাজ করার, সরকারি নীতি বাস্তবায়নের এবং আন্তঃদপ্তর সমন্বয়ের অনন্য সুযোগ দেয়। শিক্ষা, স্বাস্থ্য, ভূমি, দুর্যোগ ব্যবস্থাপনা ও মোবাইল কোর্টের মাধ্যমে নাগরিক সেবা নিশ্চিত করার এই বহুমাত্রিক পরিসরই আমাকে প্রশাসন ক্যাডারকে প্রথম পছন্দ দিতে উদ্বুদ্ধ করেছে।",
+          "boardTip": "পরিচয়ে অপ্রয়োজনীয় পারিবারিক বিবরণ না দিয়ে শিক্ষা, জেলা ও পদের সাথে যুক্তিযুক্ত সংযোগ ৩০-৪০ সেকেন্ডে দিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "একজন Assistant Commissioner এবং Executive Magistrate-এর দুটি প্রধান দায়িত্ব কী? Judicial Magistrate থেকে তাঁর মূল পার্থক্য কোথায়?",
+          "idealAnswer": "স্যার, Assistant Commissioner হিসেবে তিনি জেলা/উপজেলা প্রশাসনে ভূমি ব্যবস্থাপনা, উন্নয়ন প্রকল্পের তদারকি, প্রটোকল ও সাধারণ প্রশাসন পরিচালনা করেন। আর Executive Magistrate হিসেবে ফৌজদারি কার্যবিধি (CrPC, 1898)-এর আওতায় আইনশৃঙ্খলা রক্ষা, মোবাইল কোর্ট আইন ২০০৯ অনুযায়ী ভ্রাম্যমাণ আদালত পরিচালনা এবং নিবারণমূলক ব্যবস্থা (যেমন ধারা ১৪৪) গ্রহণ করেন। মূল পার্থক্য হলো—Executive Magistrate নির্বাহী বিভাগের অধীনে জনশৃঙ্খলা ও তাৎক্ষণিক প্রতিকার দেখেন, কিন্তু দীর্ঘমেয়াদি বিচারিক তদন্ত, সাক্ষ্যগ্রহণ ও দণ্ড প্রদানের এখতিয়ার (বিশেষ করে কারাদণ্ড ও চূড়ান্ত বিচার) স্বাধীন বিচার বিভাগের অধীনে Judicial Magistrate-এর। এটি সংবিধানের ২২ অনুচ্ছেদ (বিচার বিভাগ পৃথকীকরণ)-এর সাথে সামঞ্জস্যপূর্ণ।",
+          "boardTip": "আইন, অনুচ্ছেদ ২২ ও বাস্তব ক্ষমতার সীমারেখা স্পষ্টভাবে আলাদা করে বললে বোর্ড অত্যন্ত সন্তুষ্ট হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "সংবিধানের কোন অনুচ্ছেদে প্রজাতন্ত্রের কর্মচারীদের চাকরির শর্তাবলি এবং কোন অনুচ্ছেদে জনস্বার্থে বদলি বা শৃঙ্খলামূলক সুরক্ষা উল্লেখ আছে?",
+          "idealAnswer": "স্যার, বাংলাদেশের সংবিধানের নবম ভাগের প্রথম পরিচ্ছেদে প্রজাতন্ত্রের কর্মের কথা বলা হয়েছে। অনুচ্ছেদ ১৩৩ অনুযায়ী সংসদ আইন দ্বারা প্রজাতন্ত্রের কর্মে নিয়োগ ও কর্মের শর্তাবলি নিয়ন্ত্রণ করতে পারবে। অনুচ্ছেদ ১৩৪-এ বলা আছে, সংবিধান অন্যথায় বিধান না করলে রাষ্ট্রপতির সন্তোষানুযায়ী কর্মচারীগণ পদে বহাল থাকবেন। আর অনুচ্ছেদ ১৩৫-এ শৃঙ্খলামূলক সুরক্ষা দেওয়া হয়েছে—যাতে নিয়োগকারী কর্তৃপক্ষের অধস্তন কোনো কর্তৃপক্ষ কাউকে বরখাস্ত বা পদাবনতি করতে না পারে এবং কারণ দর্শানোর যুক্তিসঙ্গত সুযোগ ছাড়া শাস্তি দেওয়া না যায় (নির্দিষ্ট ব্যতিক্রম সাপেক্ষে)।",
+          "boardTip": "অনুচ্ছেদ ১৩৩, ১৩৪ ও ১৩৫—তিনটি পরপর মনে রাখলে প্রশাসন বোর্ডের ক্লাসিক প্রশ্নে পূর্ণ নম্বর পাওয়া যায়।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ধরুন আপনি ইউএনও (UNO)। গভীর রাতে খবর পেলেন একটি দুর্গম চরে বাঁধ ভেঙে পানি ঢুকছে এবং একই সময়ে পাশের বাজারে অগ্নিকাণ্ডের ঘটনা ঘটেছে। আপনি কীভাবে রেসপন্স করবেন?",
+          "idealAnswer": "স্যার, প্রথমত আমি দুটো জরুরি পরিস্থিতিরই জীবনহানির ঝুঁকি মূল্যায়ন করব এবং একই সাথে কন্ট্রোল রুম চালু করব। এক: অগ্নিকাণ্ডে তাৎক্ষণিক ফায়ার সার্ভিস, থানা পুলিশ ও বিদ্যুৎ অফিস (লাইন বিচ্ছিন্ন করার জন্য) ডিসপ্যাচ করে স্থানীয় স্বেচ্ছাসেবকদের সমন্বয় করব, পাশাপাশি উপজেলা স্বাস্থ্য কর্মকর্তাকে প্রস্তুত রাখব। দুই: বাঁধ ভাঙনের ক্ষেত্রে পানি উন্নয়ন বোর্ড, স্থানীয় ইউনিয়ন চেয়ারম্যান, সিপিপি/রেড ক্রিসেন্ট ভলান্টিয়ার ও নৌ-পুলিশকে জানিয়ে মানুষকে নিরাপদ আশ্রয়কেন্দ্রে সরিয়ে নেওয়ার নির্দেশ দেব এবং জরুরি ত্রাণ (শুকনো খাবার, বিশুদ্ধ পানি) বরাদ্দের প্রক্রিয়া শুরু করব। তিন: আমি নিজে যে ঘটনাস্থলে তাৎক্ষণিক জীবনহানির ঝুঁকি বেশি সেখানে যাব এবং দ্বিতীয় ঘটনাস্থলে AC (Land) বা পিআইওকে আমার প্রতিনিধি হিসেবে পাঠিয়ে জেলা প্রশাসক মহোদয়কে নিয়মিত আপডেট দেব।",
+          "boardTip": "সিচুয়েশনাল প্রশ্নে 'আমি একা সব করব' না বলে ডেলিগেশন, আন্তঃদপ্তর সমন্বয় ও জীবনরক্ষার অগ্রাধিকার দেখান।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "বাংলাদেশের মুক্তিযুদ্ধের সময় মুজিবনগর সরকারের প্রশাসনিক কাঠামো ও মাঠ প্রশাসনে এর প্রভাব সম্পর্কে কিছু বলুন।",
+          "idealAnswer": "স্যার, ১৯৭১ সালের ১০ এপ্রিল গঠিত ও ১৭ এপ্রিল শপথ নেওয়া মুজিবনগর সরকার ছিল বাংলাদেশের প্রথম সাংবিধানিক সরকার। এর কাঠামোতে রাষ্ট্রপতি, উপ-রাষ্ট্রপতি, প্রধানমন্ত্রীসহ ১২টি মন্ত্রণালয়/বিভাগ (যেমন প্রতিরক্ষা, পররাষ্ট্র, অর্থ, স্বরাষ্ট্র, তথ্য ও বেতার ইত্যাদি) এবং একটি পরিকল্পনা কমিশন ছিল। প্রশাসনিকভাবে সমগ্র দেশকে ১১টি সেক্টরের পাশাপাশি ১১টি প্রশাসনিক জোনে (জোনাল কাউন্সিল) ভাগ করা হয়েছিল—যেগুলোর দায়িত্বে ছিলেন নির্বাচিত জনপ্রতিনিধি ও বাঙালি সিভিল সার্ভেন্টরা। তারা শরণার্থী ব্যবস্থাপনা, সরবরাহ শৃঙ্খলা, বেসামরিক শাসন এবং স্বাধীনতার সপক্ষে আন্তর্জাতিক জনমত গঠনে কার্যকর ভূমিকা রাখেন, যা স্বাধীনোত্তর বাংলাদেশের সিভিল প্রশাসনের ভিত্তি গড়ে দেয়।",
+          "boardTip": "সেক্টর আর জোনাল কাউন্সিলের পার্থক্য উল্লেখ করলে গভীর প্রস্তুতির পরিচয় ফুটে ওঠে।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একজন প্রভাবশালী স্থানীয় নেতা আপনাকে ফোন করে একটি সরকারি খাস জমি থেকে অবৈধ দখলদার উচ্ছেদ অভিযান বন্ধ করতে চাপ দিচ্ছেন। আপনার অবস্থান কী হবে?",
+          "idealAnswer": "স্যার, আমি অত্যন্ত বিনয়ী ও দৃঢ়ভাবে তাঁর কথা শুনব এবং স্পষ্ট করব যে সরকারি খাস জমি রক্ষা করা এবং আদালতের নির্দেশ বা আইনি প্রক্রিয়া অনুযায়ী উচ্ছেদ অভিযান পরিচালনা করা আমার সাংবিধানিক ও আইনগত দায়িত্ব। তবে কোনো প্রকৃত ভূমিহীন ও অসহায় পরিবার যদি সেখানে থাকে, তাহলে আইনের আওতায় পুনর্বাসন বা আশ্রয়ণ প্রকল্পে যাচাইয়ের আশ্বাস দেব—কিন্তু অবৈধ দখলদারিত্বের প্রশ্নে কোনো ছাড় দেব না। একই সাথে পরিস্থিতি সংবেদনশীল মনে হলে লিখিত নথি সংরক্ষণ করে ঊর্ধ্বতন কর্তৃপক্ষ, অর্থাৎ জেলা প্রশাসক মহোদয়কে অবহিত রাখব।",
+          "boardTip": "রাজনৈতিক চাপে সরাসরি সংঘাতে না গিয়ে 'ভদ্রতা + আইনগত দৃঢ়তা + নথিপত্র সংরক্ষণ + ঊর্ধ্বতনকে অবহিতকরণ' ফর্মুলা ব্যবহার করুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "What is the difference between 'Rule of Law' and 'Rule by Law'? Explain briefly in the context of Bangladesh public administration.",
+          "idealAnswer": "Thank you, sir. 'Rule of Law' means that no one is above the law—including the government and administrators themselves. Laws must be transparent, fair, accountable, and aligned with constitutional rights, as envisaged in Articles 27 and 31 of our Constitution. On the other hand, 'Rule by Law' treats law merely as an instrument of control used by authority, often without accountability or equal protection. In public administration, practicing Rule of Law requires impartial service delivery, respecting due process before passing orders, and being answerable to citizens, audit bodies, and courts.",
+          "boardTip": "ইংরেজি প্রশ্নের উত্তর ইংরেজিতেই দিন; তাত্ত্বিক সংজ্ঞার সাথে সংবিধানের অনুচ্ছেদ ২৭ ও ৩১ যুক্ত করা দারুণ প্লাস পয়েন্ট।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "আপনার নিজ জেলার প্রধান দুটি আর্থ-সামাজিক সমস্যা কী এবং প্রশাসক হলে কোন স্বল্পমেয়াদি সমাধান নেবেন?",
+          "idealAnswer": "স্যার, আমার জেলার প্রধান দুটি সমস্যা হলো—প্রথমত, বর্ষাকালে জলাবদ্ধতা ও নদীভাঙনজনিত কৃষি ক্ষতি; দ্বিতীয়ত, শিক্ষিত তরুণদের দক্ষতা-ভিত্তিক কর্মসংস্থানের অভাব। স্বল্পমেয়াদি পদক্ষেপ হিসেবে আমি স্থানীয় খাল ও ড্রেনেজ অবৈধ দখলমুক্ত করে নিয়মিত সংস্কার, এবং স্থানীয় জনপ্রতিনিধিদের সাথে মিলে খানা-ভিত্তিক ঝুঁকি ম্যাপিং করব। আর তরুণদের জন্য উপজেলা পর্যায়ে যুব উন্নয়ন, এটুআই ও বিডা-র সমন্বয়ে ফ্রিল্যান্সিং, কৃষি-প্রক্রিয়াজাতকরণ ও কারিগরি প্রশিক্ষণ কর্মশালা বাড়ানোর উদ্যোগ নেব।",
+          "boardTip": "নিজ জেলার ক্ষেত্রে সাধারণ মুখস্থ কথা না বলে বাস্তবসম্মত, বাজেট-সচেতন ও স্থানীয়ভাবে প্রয়োগযোগ্য আইডিয়া বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "নাগরিক সেবা সহজ করতে 'ডিজিটাল গভর্ন্যান্স' এবং 'ই-নামজারি'-র সুবিধা যেমন আছে, তেমন কিছু বাস্তব চ্যালেঞ্জও আছে। দুটি চ্যালেঞ্জ ও সমাধান বলুন।",
+          "idealAnswer": "স্যার, দুটি বড় চ্যালেঞ্জ হলো—এক: ডিজিটাল ডিভাইড ও সাধারণ মানুষের অসচেতনতা, যার সুযোগ নিয়ে অনেক ক্ষেত্রে দালাল চক্র বা অনানুষ্ঠানিক মধ্যস্বত্বভোগী সক্রিয় থাকে। দুই: সার্ভার ডাউনটাইম, পুরোনো হাতে লেখা খতিয়ান/মৌজা ম্যাপের ডিজিটাল রূপান্তরের অসম্পূর্ণতা ও সাইবার নিরাপত্তা ঝুঁকি। সমাধান হিসেবে ইউনিয়ন ডিজিটাল সেন্টারকে (UDC) জবাবদিহিতার আওতায় আনা, স্পষ্ট সিটিজেন চার্টার ও নির্ধারিত ফি-বোর্ড প্রদর্শন, নিয়মিত সিস্টেম অডিট এবং সহজ বাংলায় এসএমএস ট্র্যাকিং চালু রাখা জরুরি।",
+          "boardTip": "সরকারি উদ্যোগের সমালোচনা নয়—বরং 'উপকারিতা + বাস্তবায়ন চ্যালেঞ্জ + গঠনমূলক সমাধান' কাঠামোতে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "মোবাইল কোর্ট পরিচালনায় অনেক সময় মানবাধিকার ও ন্যায়বিচারের প্রশ্ন ওঠে। মোবাইল কোর্ট আইন ২০০৯-এর কোন সীমাবদ্ধতা মেনে চলা আবশ্যক?",
+          "idealAnswer": "স্যার, মোবাইল কোর্ট আইন ২০০৯-এর আওতায় নির্বাহী ম্যাজিস্ট্রেট কেবল আইনের তফসিলে অন্তর্ভুক্ত নির্দিষ্ট অপরাধের তাৎক্ষণিক বিচার করতে পারেন। প্রথমত, দোষ স্বীকারোক্তি (confession) ছাড়া কোনো ব্যক্তিকে দণ্ড দেওয়া যায় না—দোষ স্বীকার না করলে মামলাটি নিয়মিত আদালতে পাঠাতে হয়। দ্বিতীয়ত, সর্বোচ্চ দুই বছর পর্যন্ত কারাদণ্ডের সীমা রয়েছে এবং যেকোনো আদেশের বিরুদ্ধে আপিলের অধিকার সংরক্ষিত। তৃতীয়ত, অভিযুক্তকে তাঁর বিরুদ্ধে আনীত অভিযোগ জানানো এবং বক্তব্য শোনার ন্যায্য সুযোগ দেওয়া ন্যায়বিচারের (natural justice) অপরিহার্য শর্ত।",
+          "boardTip": "ধারা ৬ ও তফসিলভুক্ত অপরাধ এবং 'confession ছাড়া সাজা নয়'—এই দুটি বিষয় স্পষ্টভাবে বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ধন্যবাদ। শেষ প্রশ্ন—সুশাসন নিশ্চিত করতে একজন নবীন কর্মকর্তার মধ্যে কোন একটি নৈতিক গুণ সবচেয়ে বেশি থাকা উচিত বলে মনে করেন?",
+          "idealAnswer": "স্যার, আমি 'Integrity' বা সততা ও নৈতিক অখণ্ডতাকে সবচেয়ে গুরুত্বপূর্ণ মনে করি। কারণ একজন কর্মকর্তার দক্ষতা, মেধা বা নেতৃত্বগুণ তখনই জনস্বার্থে কাজ করবে যখন তার পেছনে অটল সততা ও স্বচ্ছতা থাকবে। সততা থাকলে আর্থিক অনিয়মের বাইরেও সময়ানুবর্তিতা, নিরপেক্ষতা ও ক্ষমতার অপব্যবহার রোধ—সবকিছুই স্বাভাবিকভাবে নিশ্চিত হয়।",
+          "boardTip": "একটি গুণ বেছে নিয়ে সেটিকে সংক্ষিপ্ত ও বাস্তবসম্মত যুক্তিতে বেঁধে দিন; তালিকায় হারিয়ে যাবেন না।"
+        }
+      ],
+      "verdictNote": "বোর্ড সাধারণত এই সেশনে প্রার্থীর সংবিধান-দখল, ক্রাইসিস ম্যানেজমেন্ট, রাজনৈতিক নিরপেক্ষতা এবং আন্তঃদপ্তর সমন্বয় বোঝার ক্ষমতা মূল্যায়ন করে। শান্ত ও যুক্তিনির্ভর উত্তর দিলে প্রশাসন ক্যাডারে উচ্চ নম্বর প্রত্যাশিত।"
+    },
+    {
+      "id": "bcs-police-field-order",
+      "categoryId": "bcs-viva",
+      "title": "BCS Police — Law & Order, Investigation & Community Policing Board",
+      "targetPost": "Assistant Superintendent of Police (ASP — BCS Police)",
+      "boardComposition": "Chairman (BPSC Member), Member 1 (Retired IGP / Addl. IGP), Member 2 (Law & Public Policy Professor)",
+      "durationMin": 17,
+      "language": "Bangla / English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। আপনি প্রশাসন না দিয়ে পুলিশ ক্যাডার কেন প্রথম পছন্দ দিলেন? পুলিশের কাজ তো অনেক ঝুঁকিপূর্ণ ও চাপের।",
+          "idealAnswer": "স্যার, আইনশৃঙ্খলা ছাড়া কোনো উন্নয়নই টেকসই হয় না। একজন এএসপি হিসেবে অপরাধ দমন, নিরপেক্ষ তদন্তের মাধ্যমে ভুক্তভোগীকে ন্যায়বিচার পাইয়ে দেওয়া এবং সংকটকালে নাগরিকদের প্রথম ভরসার আশ্রয়স্থল হিসেবে কাজ করা আমাকে গভীরভাবে আকৃষ্ট করে। শৃঙ্খলাবদ্ধ পরিবেশ, দ্রুত সিদ্ধান্ত নেওয়ার চ্যালেঞ্জ এবং সরাসরি ফিল্ড-লেভেল নেতৃত্ব দেওয়ার সুযোগ—এই তিন কারণেই পুলিশ ক্যাডার আমার প্রথম পছন্দ।",
+          "boardTip": "বীরত্বের রোমান্টিক গল্প নয়, পেশাগত দায়িত্ব, আইনশৃঙ্খলা ও নাগরিক সেবার ভারসাম্যপূর্ণ দৃষ্টিভঙ্গি দেখান।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "পুলিশ আইন ১৮৬১-এর মূল উদ্দেশ্য কী ছিল, আর বর্তমান আধুনিক বাংলাদেশের পুলিশিংয়ের সাথে এর মৌলিক দৃষ্টিভঙ্গির পার্থক্য কোথায়?",
+          "idealAnswer": "স্যার, ১৮৫৭ সালের সিপাহী বিদ্রোহের পর ঔপনিবেশিক ব্রিটিশ শাসনকে সুসংহত ও নিয়ন্ত্রণমূলক রাখতে ১৮৬১ সালের পুলিশ আইন প্রণীত হয়েছিল—যার মূল দর্শন ছিল 'Force' বা শাসকের আদেশ কার্যকর করা। অন্যদিকে স্বাধীন ও গণতান্ত্রিক বাংলাদেশে পুলিশকে 'Force' থেকে 'Service' বা জনবান্ধব পুলিশিংয়ে রূপান্তরের চেষ্টা চলছে, যেখানে মানবাধিকার রক্ষা, কমিউনিটি পুলিশিং, স্বচ্ছ তদন্ত, ফরেনসিক ও সাইবার সক্ষমতা এবং জনগণের প্রতি জবাবদিহিতা মূল লক্ষ্য।",
+          "boardTip": "'Colonial Force' থেকে 'Democratic Service'-এর রূপান্তরটি সুন্দরভাবে তুলে ধরলে সাবেক পুলিশ কর্মকর্তারা খুবই পছন্দ করেন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "CrPC-তে FIR এবং GD-এর মধ্যে আইনগত পার্থক্য কী? আর পুলিশ কি Non-Cognizable অপরাধে বিনা পরোয়ানায় গ্রেপ্তার করতে পারে?",
+          "idealAnswer": "স্যার, FIR (First Information Report) বা এজাহার CrPC-এর ১৫৪ ধারা অনুযায়ী কেবল আমলযোগ্য (Cognizable) অপরাধের ক্ষেত্রে দায়ের করা হয়; এতে পুলিশ সরাসরি তদন্ত শুরু করতে পারে। অন্যদিকে GD (General Diary) পুলিশ আইন ১৮৬১-এর ৪৪ ধারা ও PRB অনুযায়ী সাধারণ ঘটনা, নিখোঁজ সংবাদ বা আমল-অযোগ্য (Non-Cognizable) অপরাধের তথ্য লিপিবদ্ধ করতে ব্যবহৃত হয় (CrPC ১৫৫ ধারা)। Non-Cognizable অপরাধে পুলিশ ম্যাজিস্ট্রেটের অনুমতি বা পরোয়ানা ছাড়া সাধারণত গ্রেপ্তার বা তদন্ত করতে পারে না, তবে CrPC ৪২ ধারা অনুযায়ী কেউ নাম-ঠিকানা দিতে অস্বীকার করলে বা মিথ্যা দিলে পরিচয় নিশ্চিত করার স্বার্থে গ্রেপ্তার করা যেতে পারে।",
+          "boardTip": "ধারা ১৫৪, ১৫৫ এবং ব্যতিক্রম হিসেবে ধারা ৪২ উল্লেখ করতে পারলে আইনি নির্ভুলতা দারুণভাবে প্রমাণিত হয়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ধরুন একটি সড়ক দুর্ঘটনায় একজন পথচারী নিহত হয়েছেন এবং উত্তেজিত জনতা সড়ক অবরোধ করে থানায় হামলা চালাতে উদ্যত হয়েছে। আপনি একজন এএসপি হিসেবে কীভাবে পরিস্থিতি নিয়ন্ত্রণ করবেন?",
+          "idealAnswer": "স্যার, আমার প্রথম লক্ষ্য হবে প্রাণহানি এড়ানো ও পরিস্থিতি প্রশমন (de-escalation)। এক: নিরাপদ দূরত্বে ফোর্স মোতায়েন করে অবরোধকারীদের সামনে মেগাফোন বা শান্ত ভাষায় কথা বলব এবং তাঁদের প্রতি সমবেদনা জানিয়ে আশ্বস্ত করব যে দায়ী চালককে শনাক্ত ও আইনগত ব্যবস্থা নেওয়া হচ্ছে। দুই: স্থানীয় জনপ্রতিনিধি, ইমাম, শিক্ষক ও পরিবহন নেতাদের সাথে দ্রুত যোগাযোগ করে মধ্যস্থতার মাধ্যমে জনতাকে শান্ত করব। তিন: একই সময়ে আহতদের দ্রুত চিকিৎসা এবং বিকল্প রুট দিয়ে অ্যাম্বুলেন্স ও জরুরি যানবাহন চলাচল নিশ্চিত করব। চার: সহিংসতা বা সরকারি সম্পত্তি ধ্বংসের উপক্রম হলে CrPC ১২৭-১২৯ ধারা অনুসরণ করে যথাযথ সতর্কীকরণ দিয়ে ন্যূনতম ও সমানুপাতিক বল (minimum proportionate force) প্রয়োগ করব।",
+          "boardTip": "সরাসরি লাঠিচার্জ/গুলি নয়—'De-escalation → Stakeholder Mediation → Minimum Proportionate Force' ক্রম অনুসরণ করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "মুক্তিযুদ্ধে বাংলাদেশ পুলিশের অবদান বিশেষভাবে স্মরণীয় কেন?",
+          "idealAnswer": "স্যার, ১৯৭১ সালের ২৫ মার্চ কালরাতে 'অপারেশন সার্চলাইট'-এর সময় রাজারবাগ পুলিশ লাইন্সে বাঙালি পুলিশ সদস্যরাই পাকিস্তানি হানাদার বাহিনীর বিরুদ্ধে প্রথম সশস্ত্র প্রতিরোধ গড়ে তোলেন। তাঁরা সাধারণ থ্রি-নট-থ্রি রাইফেল নিয়ে আধুনিক ট্যাংক ও ভারী অস্ত্রের মোকাবিলা করেন এবং সারা দেশে মুক্তিযুদ্ধের প্রথম বার্তা ছড়িয়ে দিতে ওয়্যারলেস ব্যবহার করেন। এছাড়াও হাজার হাজার পুলিশ সদস্য যুদ্ধে অংশ নেন ও শহীদ হন—যা পুলিশ বাহিনীকে মুক্তিযুদ্ধের গর্বিত অংশীদারে পরিণত করেছে।",
+          "boardTip": "রাজারবাগ প্রতিরোধ ও ওয়্যারলেস মেসেজ—পুলিশ ক্যাডার ভাইভায় এই তথ্যটি অবশ্যই স্পষ্টভাবে জানা থাকা উচিত।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "হেফাজতে মৃত্যু বা নির্যাতন প্রতিরোধে বাংলাদেশে কী আইন রয়েছে এবং সংবিধানের কোন অনুচ্ছেদ এটি নিষিদ্ধ করে?",
+          "idealAnswer": "স্যার, বাংলাদেশের সংবিধানের অনুচ্ছেদ ৩৫(৫) স্পষ্টভাবে বলে যে কোনো ব্যক্তিকে যন্ত্রণা দেওয়া যাবে না কিংবা নিষ্ঠুর, অমানুষিক বা লাঞ্ছনাকর দণ্ড দেওয়া যাবে না। এছাড়া এর বাস্তবায়নে 'নির্যাতন এবং হেফাজতে মৃত্যু (নিবারণ) আইন, ২০১৩' প্রণীত হয়েছে। এই আইনে আইন-শৃঙ্খলা রক্ষাকারী বাহিনীর সদস্য কর্তৃক শারীরিক বা মানসিক নির্যাতনকে শাস্তিযোগ্য অপরাধ ঘোষণা করা হয়েছে এবং ফৌজদারি কার্যবিধির ৫৪ ও ১৬৭ ধারা প্রয়োগে উচ্চ আদালতের নির্দেশনা (ব্লাস্ট বনাম বাংলাদেশ মামলা) অনুসরণ করা বাধ্যতামূলক।",
+          "boardTip": "সংবিধানের অনুচ্ছেদ ৩৫(৫), ২০১৩ সালের আইন এবং ব্লাস্ট মামলার নির্দেশনা—এই তিনটি উল্লেখ করলে বিচারিক ও মানবাধিকার সচেতনতা প্রকাশ পায়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "What is 'Community Policing' and 'Beat Policing'? How can they reduce petty crime and public mistrust?",
+          "idealAnswer": "Sir, Community Policing is a philosophy where police collaborate proactively with local citizens, elders, teachers, and youth committees to identify root causes of crime before incidents happen. Beat Policing is the structured operational tool of this philosophy—dividing a thana area into small geographic 'beats' assigned to dedicated officers. When residents know their Beat Officer by name, trust grows, intelligence flows faster, response time drops, and minor disputes are resolved early before escalating into serious crimes.",
+          "boardTip": "দুটি ধারণার মধ্যে 'দর্শন বনাম বাস্তবায়ন টুল' পার্থক্যটি স্পষ্ট রাখুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "সাইবার অপরাধ, অনলাইন প্রতারণা ও ডিপফেক বর্তমানে বড় চ্যালেঞ্জ। মাঠ পর্যায়ের একজন কর্মকর্তা হিসেবে আপনি কীভাবে প্রমাণ (Digital Evidence) সংরক্ষণ করবেন?",
+          "idealAnswer": "স্যার, ডিজিটাল এভিডেন্স অত্যন্ত ভঙ্গুর (volatile)। তাই প্রথমত আমি 'Chain of Custody' বজায় রাখব—ডিভাইস সিজ করার সময় ফারাডে ব্যাগ বা নেটওয়ার্ক-বিচ্ছিন্ন অবস্থায় রাখব যেন দূর থেকে ডেটা মুছে না ফেলা যায়। দ্বিতীয়ত, মূল ডেটার সরাসরি পরিবর্তন না করে ফরেনসিক ইমেজিং ও হ্যাশ ভ্যালু (SHA-256) নেওয়ার জন্য সিআইডি সাইবার ফরেনসিক বা ডিবির বিশেষজ্ঞ টিমের সহায়তা নেব। তৃতীয়ত, স্ক্রিনশটের পাশাপাশি URL, IP লগ ও মেটাডেটা সংরক্ষণের জন্য সংশ্লিষ্ট সার্ভিস প্রোভাইডার ও বিটিআরসির সাথে আইনগত প্রক্রিয়ায় যোগাযোগ করব এবং সাক্ষ্য আইন (সংশোধিত ২০২২)-এর আওতায় ডিজিটাল সাক্ষ্য আদালতে গ্রহণযোগ্যভাবে উপস্থাপন করব।",
+          "boardTip": "সাক্ষ্য আইন ২০২২ সংশোধনী ও 'Chain of Custody' উল্লেখ করলে আধুনিক তদন্ত জ্ঞান দারুণভাবে ফুটে ওঠে।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "যদি দেখেন আপনার থানার একজন অভিজ্ঞ সাব-ইন্সপেক্টর দীর্ঘদিন ধরে অর্থের বিনিময়ে মামলা প্রভাবিত করছেন, আপনার পদক্ষেপ কী হবে?",
+          "idealAnswer": "স্যার, আমি আবেগ বা গুজবের ওপর ভিত্তি করে ব্যবস্থা নেব না; প্রথমে গোপনীয় ও নিরপেক্ষভাবে তথ্য-প্রমাণ যাচাই করব। অভিযোগের প্রাথমিক সত্যতা মিললে কোনো সহকর্মী-প্রীতি না দেখিয়ে লিখিত প্রতিবেদন তৈরি করে পুলিশ সুপার (SP) মহোদয়ের মাধ্যমে বিভাগীয় তদন্ত ও শৃঙ্খলামূলক ব্যবস্থা (যেমন PRB অনুযায়ী ক্লোজড করা বা Departmental Proceedings) নেওয়ার সুপারিশ করব এবং অপরাধের মাত্রা ফৌজদারি হলে প্রচলিত আইনে দুদক বা আদালতে প্রেরণের প্রক্রিয়া অনুসরণ করব।",
+          "boardTip": "সততা ও নিয়মতান্ত্রিক তদন্ত—দুটিই একসাথে বজায় রেখে উত্তর দিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "তদন্তে 'Charge Sheet' ও 'Final Report'-এর মধ্যে পার্থক্য বলুন।",
+          "idealAnswer": "স্যার, তদন্ত শেষে যদি অভিযুক্তের বিরুদ্ধে অপরাধের প্রাথমিক সত্যতা (prima facie evidence) পাওয়া যায়, তবে পুলিশ CrPC-এর ১৭৩ ধারা অনুযায়ী আদালতে Charge Sheet (অভিযোগপত্র) দাখিল করে। আর যদি অভিযোগ প্রমাণিত না হয়, মিথ্যা বলে প্রতীয়মান হয় বা অপরাধীর হদিস না পাওয়া যায়, তবে Final Report (চূড়ান্ত প্রতিবেদন—যেমন FRT, FRM, FRN ইত্যাদি) দাখিল করা হয়। তবে আদালত পুলিশের চূড়ান্ত প্রতিবেদন মানতে বাধ্য নন; বাদীর 'নারাজি' আবেদনের ভিত্তিতে পুনঃতদন্ত বা বিচারিক অনুসন্ধানের নির্দেশ দিতে পারেন।",
+          "boardTip": "বাদীর 'নারাজি' অধিকার এবং আদালতের চূড়ান্ত এখতিয়ার যোগ করলে উত্তরটি পূর্ণাঙ্গ হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "পুলিশ ক্যাডারে শারীরিক ও মানসিক ফিটনেসের পাশাপাশি সবচেয়ে বড় চ্যালেঞ্জ কী মনে করেন?",
+          "idealAnswer": "স্যার, সবচেয়ে বড় চ্যালেঞ্জ হলো ২৪ ঘণ্টা চাপের মধ্যে কাজ করেও মানসিক ভারসাম্য, নিরপেক্ষতা ও মানবিক সহানুভূতি অটুট রাখা। দিনের পর দিন নেতিবাচক ও অপরাধমূলক ঘটনার মুখোমুখি হয়েও যাতে একজন কর্মকর্তা সহনশীল, ধৈর্যশীল ও আইনের প্রতি অনুগত থাকেন—সেটিই আমি সবচেয়ে বড় পেশাগত চ্যালেঞ্জ মনে করি।",
+          "boardTip": "মানবিক ভারসাম্য ও পেশাগত স্থিতিস্থাপকতার ওপর জোর দিলে সিনিয়র অফিসাররা ইতিবাচক মূল্যায়ন করেন।"
+        }
+      ],
+      "verdictNote": "পুলিশ বোর্ডে আইনি নির্ভুলতা (CrPC/PRB/সংবিধান), তাৎক্ষণিক সংকট নিয়ন্ত্রণ ক্ষমতা, মানবাধিকার সংবেদনশীলতা এবং চাপের মুখে শান্ত থাকার দক্ষতা মূল বিচার্য।"
+    },
+    {
+      "id": "bcs-foreign-affairs-english",
+      "categoryId": "bcs-viva",
+      "title": "BCS Foreign Affairs — English Diplomacy & Geopolitics Board",
+      "targetPost": "Assistant Secretary (BCS Foreign Affairs)",
+      "boardComposition": "Chairman (BPSC Member), Member 1 (Former Ambassador / Career Diplomat), Member 2 (International Relations Professor)",
+      "durationMin": 18,
+      "language": "English (with brief Bangla check)",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "Good morning. Please introduce yourself briefly and tell us why you believe you are suited for the Bangladesh Foreign Service.",
+          "idealAnswer": "Good morning, sir. Thank you for the opportunity. I am [Name], graduating in [Subject] from [University]. I believe diplomacy requires three core traits: analytical clarity, cultural empathy, and calm articulation of national interest. Through my academic research, debating/organizational roles, and keen interest in global affairs, I have trained myself to represent complex viewpoints objectively under pressure. Serving as a diplomat allows me to defend Bangladesh's sovereignty, promote economic diplomacy, and protect our expatriate citizens worldwide.",
+          "boardTip": "ইংরেজিতে উচ্চারণ পরিষ্কার, গতি স্বাভাবিক এবং শব্দচয়ন শালীন রাখুন; অতিরঞ্জিত জটিল শব্দ ব্যবহার করে জড়িয়ে যাবেন না।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Explain Bangladesh's core foreign policy principle: 'Friendship to all, malice towards none.' Is this policy still realistic in today's polarized multipolar world?",
+          "idealAnswer": "Sir, this principle—inspired by Bangabandhu's 1974 UNGA vision and reflected in Article 25 of our Constitution—is fundamentally about strategic autonomy, peaceful coexistence, and non-alignment. Today's multipolar competition between major powers makes it more challenging, yes, but also more relevant. Bangladesh cannot afford to join hostile military blocs because our priority is economic growth, climate resilience, and trade diversification. Remaining pragmatically balanced—engaging China for infrastructure, India for connectivity and regional stability, and the US/EU for export markets and technology—is not neutrality out of weakness; it is active hedging rooted in national interest.",
+          "boardTip": "'Active hedging' ও 'strategic autonomy' ব্যবহার করলে আধুনিক কূটনৈতিক পরিপক্বতা প্রকাশ পায়।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "How should Bangladesh balance its relations between India and China without alienating either neighbor?",
+          "idealAnswer": "Sir, Bangladesh's relationship with India is historical, geographic, and socio-cultural—rooted in our Liberation War, shared borders, and 54 transboundary rivers. Our relationship with China is primarily driven by development financing, infrastructure, defense procurement, and trade. The key to balance is transparency and red-line clarity: reassuring India that Bangladeshi soil will never be used against its security interests, while maintaining our sovereign right to partner with any country for development without entering exclusive geopolitical alliances.",
+          "boardTip": "কোনো রাষ্ট্রকে ছোট বা সমালোচনা না করে 'history/geography vs development/trade' ফ্রেমওয়ার্কে নিরপেক্ষভাবে বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "After Bangladesh graduates from the UN LDC status in 2026, what will be the biggest diplomatic challenges for our Ministry of Foreign Affairs?",
+          "idealAnswer": "Sir, LDC graduation marks a proud milestone, but it phases out preferential market access like EBA/duty-free tariff regimes and concessional loans. Our diplomats will need to pivot intensely toward Economic Diplomacy: first, negotiating Free Trade Agreements (FTAs) and Comprehensive Economic Partnership Agreements (CEPAs) with key partners; second, securing GSP+ transition frameworks with the EU by demonstrating compliance on labor rights and governance; third, promoting export diversification beyond RMG (pharmaceuticals, IT, leather, light engineering); and fourth, strengthening brand image to attract quality FDI.",
+          "boardTip": "অর্থনৈতিক কূটনীতি (FTA, CEPA, GSP+, FDI, export diversification)—এই ৪ স্তম্ভ গুছিয়ে বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "The Rohingya crisis remains unresolved after years. Outline a realistic diplomatic strategy Bangladesh can pursue going forward.",
+          "idealAnswer": "Sir, Bangladesh has fulfilled its humanitarian duty extraordinarily well, but permanent hosting is unsustainable. A multi-track diplomatic strategy is essential: first, keeping international attention alive through UNGA resolutions and supporting international accountability mechanisms like the ICJ and ICC; second, engaging Myanmar's neighbors—especially China, India, and ASEAN—to leverage constructive pressure for safe, voluntary, and dignified repatriation; third, securing sustained humanitarian funding to ease burden on host communities in Cox's Bazar; and fourth, maintaining pragmatic engagement with evolving ground realities inside Rakhine so that any future window for repatriation can be utilized.",
+          "boardTip": "আন্তর্জাতিক ন্যায়বিচার (ICJ/ICC) + আঞ্চলিক মধ্যস্থতা (China/India/ASEAN) + হোস্ট কমিউনিটি সুরক্ষা—এই তিন ট্র্যাক স্পষ্টভাবে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "বাংলাদেশে পররাষ্ট্রনীতির সাংবিধানিক ভিত্তি অনুচ্ছেদ ২৫-এ কী কী মূলনীতি বলা আছে? বাংলায় সংক্ষেপে বলুন।",
+          "idealAnswer": "স্যার, সংবিধানের ২৫ অনুচ্ছেদে আন্তর্জাতিক শান্তি, নিরাপত্তা ও সংহতির উন্নয়নের লক্ষ্য ঘোষণা করা হয়েছে। এর মূল নীতিগুলো হলো: জাতীয় সার্বভৌমত্ব ও সমতার প্রতি শ্রদ্ধা, অন্যান্য রাষ্ট্রের অভ্যন্তরীণ বিষয়ে হস্তক্ষেপ না করা, আন্তর্জাতিক বিরোধের শান্তিপূর্ণ সমাধান, আন্তর্জাতিক আইন ও জাতিসংঘের সনদে বর্ণিত নীতিগুলোর প্রতি শ্রদ্ধা, বলপ্রয়োগ পরিহার ও সাধারণ ও সম্পূর্ণ নিরস্ত্রীকরণের চেষ্টা এবং সাম্রাজ্যবাদ, ঔপনিবেশিকতাবাদ ও বর্ণবৈষম্যের বিরুদ্ধে বিশ্বের নিপীড়িত জনগণের ন্যায়সঙ্গত সংগ্রামকে সমর্থন।",
+          "boardTip": "ফরেন অ্যাফেয়ার্স বোর্ডে মাঝেমধ্যে হঠাৎ বাংলায় প্রশ্ন করে মাতৃভাষায় স্পষ্টতা ও সংবিধান দখল যাচাই করা হয়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "What is 'Track II Diplomacy' and how can it help resolve sensitive bilateral disputes like water sharing?",
+          "idealAnswer": "Sir, Track II Diplomacy refers to informal, non-governmental dialogues among retired diplomats, academics, hydrologists, think tanks, and civil society leaders from conflicting or neighboring countries. Because participants do not speak under official political constraints, they can float creative, technically sound compromises—such as joint basin management or seasonal data sharing on transboundary rivers—that build mutual trust and pave the way for formal Track I government negotiations.",
+          "boardTip": "Track I (Official), Track II (Unofficial experts) এবং চাইলে Track 1.5 এক লাইনে ছুঁয়ে দিতে পারেন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Imagine you are a Third Secretary at a Bangladesh Embassy in the Middle East. A Bangladeshi worker calls late at night saying his employer confiscated his passport and hasn't paid wages for four months. How do you handle it?",
+          "idealAnswer": "Sir, protecting our diaspora is a top priority of consular service. First, I would calm the worker, take exact details (location, employer info, passport/visa copy, emergency contact), and ensure he is physically safe—offering shelter at the Mission safe-home if needed. Second, I would log the case immediately and escalate it to the Labour Welfare Wing and Head of Chancery. Third, the next morning, I would initiate formal communication with the host country's Ministry of Labour/Police to recover the passport and claim unpaid dues while ensuring legal representation if needed. Fourth, I would keep the worker's family in Bangladesh appropriately reassured without making unrealistic promises.",
+          "boardTip": "সাহানুভূতি, তৎক্ষণাৎ সেফটি, কনস্যুলার প্রোটোকল ও লেবার ওয়েলফেয়ার উইংয়ের সমন্বয় দেখান।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Explain the difference between 'Soft Power', 'Hard Power', and 'Smart Power'. Which one is Bangladesh's strongest diplomatic asset?",
+          "idealAnswer": "Sir, Hard Power relies on military force and economic coercion. Soft Power, coined by Joseph Nye, is the ability to attract and persuade through culture, values, diplomacy, and positive global reputation. Smart Power combines both strategically. Bangladesh's strongest diplomatic asset is undeniably Soft Power—our leading contribution to UN Peacekeeping operations, remarkable socio-economic progress in women's empowerment and disaster management, hospitality toward Rohingya refugees, and rich cultural heritage including International Mother Language Day (21st February).",
+          "boardTip": "Joseph Nye-এর নাম এবং বাংলাদেশের ৪টি বাস্তব Soft Power উদাহরণ যোগ করলে উত্তরটি বিশ্বমানের শোনায়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "What is the role of 'Climate Diplomacy' for a deltaic country like Bangladesh?",
+          "idealAnswer": "Sir, Bangladesh contributes minimally to global carbon emissions yet remains one of the most climate-vulnerable nations. Climate diplomacy turns vulnerability into moral and legal leadership: first, advocating effectively for operationalizing the Loss and Damage Fund and fair climate finance—not just debt-heavy loans; second, leading coalitions like the Climate Vulnerable Forum (CVF) to hold major emitters accountable for the 1.5°C Paris Agreement goal; and third, securing green technology transfer to support sustainable energy transition and Delta Plan 2100 implementation.",
+          "boardTip": "'Adaptation + Loss & Damage Fund + CVF leadership' উল্লেখ করতে ভুলবেন না।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "One last question: If you are posted to a remote, hardship mission with poor living conditions and heavy workload, how will you respond?",
+          "idealAnswer": "Sir, diplomacy is a privilege to carry the flag of Bangladesh anywhere on earth. Hardship postings often teach the deepest resilience, cross-cultural understanding, and operational independence. I would embrace it wholeheartedly as an opportunity to serve our citizens there and grow as a well-rounded officer.",
+          "boardTip": "পররাষ্ট্র ক্যাডারে পোস্টিং সম্পর্কে কোনো শর্ত বা সংকোচ প্রকাশ করা যাবে না—পূর্ণ মানসিক প্রস্তুতি দেখান।"
+        }
+      ],
+      "verdictNote": "বোর্ড ইংরেজিতে সাবলীলতা, কূটনৈতিক সংযম, ভারসাম্যপূর্ণ ভূ-রাজনৈতিক বিশ্লেষণ এবং বাংলাদেশের জাতীয় স্বার্থকে শান্তভাবে উপস্থাপনের দক্ষতা মূল্যায়ন করে।"
+    },
+    {
+      "id": "bcs-eee-technical-both",
+      "categoryId": "bcs-viva",
+      "title": "BCS EEE Technical / Both Cadre — Engineering & Public Service Board",
+      "targetPost": "BCS General Cadre (Admin/Police) & Technical Cadre (EEE/PWD/REB)",
+      "boardComposition": "Chairman (BPSC Member), Member 1 (Professor of EEE, BUET/DU), Member 2 (Senior Bureaucrat)",
+      "durationMin": 16,
+      "language": "Bangla / English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আপনি বিএসসি ইলেকট্রিক্যাল অ্যান্ড ইলেকট্রনিক ইঞ্জিনিয়ারিং (EEE) পড়ে প্রশাসনকে প্রথম পছন্দ দিয়েছেন—দেশের প্রকৌশল খাতে মেধার অপচয় হচ্ছে না কি?",
+          "idealAnswer": "স্যার, এটি অত্যন্ত যুক্তিসঙ্গত একটি প্রশ্ন। তবে আমি মনে করি আধুনিক জনপ্রশাসন এখন ব্যাপকভাবে টেকনোলজি-নির্ভর—যেমন স্মার্ট গ্রিড, জ্বালানি পরিকল্পনা, সাইবার সিকিউরিটি, ডিজিটাল ভূমি ব্যবস্থাপনা ও বৃহৎ অবকাঠামো প্রকল্প। একজন ইইই স্নাতক হিসেবে আমার বিশ্লেষণী চিন্তাশক্তি (analytical thinking), ডেটা-ভিত্তিক সিদ্ধান্ত গ্রহণ ও সিস্টেম ডিজাইনের অভিজ্ঞতা প্রশাসন ও নীতি-নির্ধারণী পর্যায়ে অপচয় নয়, বরং মূল্য সংযোজন (value addition) করবে। আর কারিগরি ক্যাডার পেলেও আমি একই নিষ্ঠায় দেশের বিদ্যুৎ ও অবকাঠামো খাতে কাজ করতে প্রস্তুত।",
+          "boardTip": "ইঞ্জিনিয়ারিংকে অবমূল্যায়ন করবেন না, আবার জেনারাল ক্যাডারের প্রতি অতি-লোভও দেখাবেন না—'Analytical Synergy' দিয়ে উত্তর দিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "বাংলাদেশের পাওয়ার গ্রিডে বর্তমানে 'Peak Demand', 'Installed Capacity' এবং 'Reserve Margin' নিয়ে আলোচনা হয়। এই তিনটি টার্ম ব্যাখ্যা করুন এবং আমাদের গ্রিডের একটি বড় চ্যালেঞ্জ বলুন।",
+          "idealAnswer": "স্যার, Installed Capacity হলো দেশের সব বিদ্যুৎকেন্দ্রের তাত্ত্বিক সর্বোচ্চ উৎপাদন ক্ষমতার যোগফল। Peak Demand হলো দিনের বা মৌসুমের কোনো নির্দিষ্ট সময়ে সর্বোচ্চ চাহিদা। আর Reserve Margin হলো (Installed Capacity − Peak Demand) / Peak Demand × 100%, যা রক্ষণাবেক্ষণ ও আকস্মিক ট্রিপ সামাল দেওয়ার নিরাপত্তা বাফার। আমাদের অন্যতম বড় চ্যালেঞ্জ হলো প্রাথমিক জ্বালানির আমদানিনির্ভরতা ও ক্যাপাসিটি চার্জ, পাশাপাশি ট্রান্সমিশন ও ডিস্ট্রিবিউশন নেটওয়ার্কের আধুনিকায়ন এবং নবায়নযোগ্য শক্তির অনিশ্চয়তা (intermittency) মোকাবিলা।",
+          "boardTip": "নির্দিষ্ট অস্থির পরিসংখ্যান অনুমান করে ভুল না বলে সঠিক সংজ্ঞা ও কাঠামোগত চ্যালেঞ্জ বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ট্রান্সমিশন লাইনে কেন হাই ভোল্টেজ (যেমন 230 kV বা 400 kV) ব্যবহার করা হয়? এবং ACSR কন্ডাক্টরে স্টিল কোর কেন দেওয়া হয়?",
+          "idealAnswer": "স্যার, নির্দিষ্ট পাওয়ার (P = √3 × V × I × cos φ) প্রেরণের ক্ষেত্রে ভোল্টেজ V বাড়ালে লাইন কারেন্ট I কমে যায়। যেহেতু লাইন লস P_loss = I²R, তাই কারেন্ট কমলে তামা/অ্যালুমিনিয়াম লস ও ভোল্টেজ ড্রপ নাটকীয়ভাবে কমে যায় এবং সরু কন্ডাক্টর ব্যবহার করে খরচ সাশ্রয় হয়। আর ACSR (Aluminium Conductor Steel Reinforced)-এ বাইরে অ্যালুমিনিয়াম থাকে উচ্চ পরিবাহিতা ও হালকা ওজনের জন্য (পাশাপাশি Skin Effect-এ কারেন্ট বাইরের স্তর দিয়েই যায়), এবং ভেতরে স্টিল কোর থাকে প্রয়োজনীয় টেনসাইল স্ট্রেংথ দেওয়ার জন্য যেন দীর্ঘ স্প্যানে তার ছিঁড়ে না যায় বা অতিরিক্ত স্যাগ (sag) না হয়।",
+          "boardTip": "Skin Effect + Tensile Strength দুটি কারণ একসাথে বললে ইইই শিক্ষকরা খুবই খুশি হন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Power Factor কাকে বলে? ইন্ডাস্ট্রিয়াল লোডে Power Factor কমে গেলে কী ক্ষতি হয় এবং কীভাবে উন্নত করা যায়?",
+          "idealAnswer": "স্যার, Power Factor হলো Active Power (kW) ও Apparent Power (kVA)-এর অনুপাত, অর্থাৎ cos φ। ইন্ডাকটিভ লোড (মোটর, ট্রান্সফরমার) বেশি থাকলে কারেন্ট ভোল্টেজের চেয়ে পিছিয়ে পড়ে এবং Power Factor কমে যায়। এর ফলে একই রিয়েল পাওয়ার পেতে বেশি কারেন্ট প্রবাহিত হয়, লাইন লস ও ভোল্টেজ ড্রপ বাড়ে, ট্রান্সফরমার ও কেবল ওভারলোড হয় এবং ইউটিলিটি থেকে জরিমানা গুনতে হয়। এটি উন্নত করতে লোড-এন্ডে Shunt Capacitor Bank, Synchronous Condenser বা স্বয়ংক্রিয় PFI (Power Factor Improvement) প্যানেল ব্যবহার করা হয়।",
+          "boardTip": "রিয়েল পাওয়ার, রিঅ্যাক্টিভ পাওয়ার ও ক্যাপাসিটর ব্যাংকের প্রভাব সংক্ষেপে পরিষ্কারভাবে বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র রূপপুর (Rooppur NPP)-এর প্রযুক্তি ও বেস-লোড সুবিধা কী, এবং সেফটি নিয়ে সাধারণ মানুষের উদ্বেগ দূর করবেন কীভাবে?",
+          "idealAnswer": "স্যার, রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে রাশিয়ার Generation III+ প্রযুক্তির VVER-1200 (Pressurized Water Reactor) ব্যবহার করা হয়েছে, যার দুটি ইউনিটে মোট ২৪০০ মেগাওয়াট উৎপাদন সক্ষমতা রয়েছে। এটি ২৪ ঘণ্টা নির্ভরযোগ্য ও প্রায় শূন্য কার্বন নিঃসরণকারী বেস-লোড বিদ্যুৎ দেয়। নিরাপত্তার জন্য এতে ৫-স্তরের ডিফেন্স-ইন-ডেপথ (Defense-in-Depth), কোর ক্যাচার (Core Catcher) ও প্যাসিভ সেফটি সিস্টেম আছে যা বিদ্যুৎ সংযোগ বিচ্ছিন্ন হলেও কাজ করে। জনগণের উদ্বেগ দূর করতে স্বচ্ছ জনসচেতনতা, IAEA-এর তদারকি ও স্পেন্ট ফুয়েল ফেরত পাঠানোর দ্বিপাক্ষিক চুক্তির বিষয়গুলো সহজভাবে প্রচার করা জরুরি।",
+          "boardTip": "VVER-1200, Core Catcher, Defense-in-Depth এবং IAEA—এই ৪টি কী-ওয়ার্ড যেন অবশ্যই থাকে।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Difference between MCB, MCCB, and VCB (Vacuum Circuit Breaker)? কোথায় কোনটি ব্যবহার হয়?",
+          "idealAnswer": "স্যার, MCB (Miniature Circuit Breaker) লো-ভোল্টেজ ও সাধারণত 100A পর্যন্ত আবাসিক/অফিস সার্কিটে ওভারলোড ও শর্ট-সার্কিট প্রোটেকশনে ব্যবহৃত হয়; এর ট্রিপ রেটিং ফিক্সড থাকে। MCCB (Moulded Case Circuit Breaker) ইন্ডাস্ট্রিয়াল লো-ভোল্টেজ লাইনে উচ্চ কারেন্ট রেটিং (প্রায় 100A থেকে 1600A+ বা 2500A) এবং অ্যাডজাস্টেবল ট্রিপ সেটিংসহ ব্যবহৃত হয়। আর VCB (Vacuum Circuit Breaker) মিডিয়াম-ভোল্টেজ (যেমন 11 kV থেকে 33 kV) সাবস্টেশনে ব্যবহৃত হয়, যেখানে ভ্যাকুয়াম ইন্টারাপ্টারের মাধ্যমে আর্ক নিভানো হয়—এর অগ্নিঝুঁকি কম ও রক্ষণাবেক্ষণ সহজ।",
+          "boardTip": "কারেন্ট/ভোল্টেজ রেঞ্জ ও আর্ক কোয়েনচিং মাধ্যমসহ তুলনা করলে প্র্যাকটিক্যাল ইঞ্জিনিয়ারিং দক্ষতা প্রমাণ হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একজন সরকারি প্রকৌশলী হিসেবে আপনার কাছে কোনো ঠিকাদার নিম্নমানের কেবল সরবরাহ করে বিল পাস করার জন্য কমিশনের প্রস্তাব দিল। আপনি কী করবেন?",
+          "idealAnswer": "স্যার, আমি প্রস্তাবটি সরাসরি প্রত্যাখ্যান করব এবং টেস্ট রিপোর্ট অনুযায়ী স্পেসিফিকেশন না মিললে কোনো অবস্থাতেই বিল অনুমোদন করব না। নিম্নমানের কেবল শুধু আর্থিক ক্ষতি নয়, অগ্নিকাণ্ড ও প্রাণহানির ঝুঁকিও তৈরি করে। আমি বিষয়টি লিখিতভাবে নোট করব, পুনঃপরীক্ষার (re-test) নির্দেশ দেব এবং ঠিকাদারের অনৈতিক প্রস্তাবের বিষয়ে যথাযথ প্রক্রিয়ায় ঊর্ধ্বতন কর্তৃপক্ষকে অবহিত করব।",
+          "boardTip": "টেকনিক্যাল নৈতিকতা ও জননিরাপত্তাকে সামনে রেখে স্পষ্ট 'No Compromise' অবস্থান নিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "AC বনাম DC—উভয়ের মধ্যে HVDC (High Voltage Direct Current) ট্রান্সমিশন কখন বেশি সুবিধাজনক?",
+          "idealAnswer": "স্যার, দীর্ঘ দূরত্বের ওভারহেড লাইনে (সাধারণত ৫০০-৬০০ কিমির বেশি), সাবমেরিন কেবলের ক্ষেত্রে (যেখানে AC-এর চার্জিং কারেন্ট ও রিঅ্যাক্টিভ লস অনেক বেশি), এবং দুটি ভিন্ন ফ্রিকোয়েন্সির বা অ্যাসিঙ্ক্রোনাস গ্রিডকে যুক্ত করতে (যেমন বাংলাদেশ-ভারত ব্যাক-টু-ব্যাক HVDC লিংক) HVDC অত্যন্ত সুবিধাজনক। কারণ HVDC-তে Skin Effect নেই, রিঅ্যাক্টিভ পাওয়ার লস নেই এবং দুটি কন্ডাক্টর দিয়েই কাজ চলে—তবে কনভার্টার স্টেশনের প্রাথমিক খরচ বেশি।",
+          "boardTip": "বাংলাদেশ-ভারত ভেড়ামারা HVDC লিংকের বাস্তব উদাহরণ যোগ করা অসাধারণ ইম্প্রেশন তৈরি করে।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "বাংলাদেশে স্মার্ট মিটারিং ও প্রিপেইড মিটার নিয়ে গ্রাহকদের মাঝেমধ্যে ক্ষোভ দেখা যায়। একজন প্রশাসক/প্রকৌশলী হিসেবে কীভাবে এই সমস্যার সমাধান করবেন?",
+          "idealAnswer": "স্যার, প্রিপেইড মিটার সিস্টেম লস ও বকেয়া বিল কমাতে অত্যন্ত কার্যকর। তবে গ্রাহকের ক্ষোভ দূর করতে তিনটি কাজ জরুরি: প্রথমত, ডিমান্ড চার্জ, ভ্যাট ও ট্যারিফ স্ল্যাব কীভাবে কাটা হচ্ছে তা সহজ বাংলা এসএমএস ও অ্যাপে স্বচ্ছভাবে দেখানো; দ্বিতীয়ত, ইমার্জেন্সি ব্যালেন্স ও ছুটির দিনে সংযোগ বিচ্ছিন্ন না হওয়ার সুবিধা নিশ্চিত করা; তৃতীয়ত, মিটারের রিডিং নিয়ে অভিযোগ এলে দ্রুত ক্রস-চেক করে গ্রাহককে প্রমাণ দেখানো।",
+          "boardTip": "প্রযুক্তির উপকারিতা বজায় রেখে 'গ্রাহক স্বচ্ছতা ও অভিযোগ নিষ্পত্তি' সমাধানটি তুলে ধরুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ট্রান্সফরমারের ক্যালকুলেশন: একটি ট্রান্সফরমার রেটিং kW-এর বদলে kVA-তে কেন লেখা হয়?",
+          "idealAnswer": "স্যার, ট্রান্সফরমারের দুটি প্রধান লস হলো—কপার লস (I²R) যা কারেন্টের ওপর নির্ভর করে, এবং কোর লস যা ভোল্টেজের ওপর নির্ভর করে। এই দুটি লস লোডের Power Factor (cos φ)-এর ওপর নির্ভরশীল নয়। যেহেতু উৎপাদনকারী প্রতিষ্ঠান আগে থেকে জানে না গ্রাহক কী ধরনের লোড (রেজিস্টিভ না ইন্ডাকটিভ) লাগাবে, তাই ট্রান্সফরমারের তাপীয় সীমা ও ক্ষমতা kVA (V × I)-তে প্রকাশ করা হয়।",
+          "boardTip": "অন্যতম জনপ্রিয় ক্লাসিক প্রশ্ন—লস দুটির নির্ভরশীলতা দিয়ে ৩ লাইনে ক্রিস্প উত্তর দিন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "ধন্যবাদ। শেষ প্রশ্ন: আপনি যদি টেকনিক্যাল ক্যাডার পান এবং নন-টেকনিক্যাল অ্যাডমিন ক্যাডারের সাথে সমন্বয় করে কাজ করতে হয়, কোনো সমস্যা হবে কি?",
+          "idealAnswer": "স্যার, মোটেও না। রাষ্ট্রের উন্নয়ন একটি টিমওয়ার্ক—যেখানে নীতিনির্ধারণী সমন্বয় ও কারিগরি দক্ষতা পরস্পরের পরিপূরক। আমি পারস্পরিক সম্মান, স্পষ্ট যোগাযোগ এবং জনস্বার্থকে সর্বোচ্চ প্রাধান্য দিয়ে যেকোনো ক্যাডারের সাথেই কার্যকরভাবে কাজ করতে পারব।",
+          "boardTip": "ইন্টার-ক্যাডার সমন্বয়ের প্রশ্নে কোনো পক্ষপাত বা বিদ্বেষ না দেখিয়ে পূর্ণ টিম-স্পিরিট প্রকাশ করুন।"
+        }
+      ],
+      "verdictNote": "উভয় ক্যাডার বোর্ডে প্রকৌশলীর বেসিক কনসেপ্ট, জননিরাপত্তা-সংক্রান্ত নৈতিকতা এবং ইঞ্জিনিয়ারিং ডিগ্রিকে জনপ্রশাসনে কাজে লাগানোর যুক্তি সবচেয়ে বেশি যাচাই করা হয়।"
+    },
+    {
+      "id": "nsi-ad-geopolitics-security",
+      "categoryId": "nsi-viva",
+      "title": "NSI Assistant Director — Geopolitics, National Security & Intelligence",
+      "targetPost": "Assistant Director (AD — NSI)",
+      "boardComposition": "Chairman (Director / Senior Official, NSI), Member 1 (Security & Strategic Affairs Expert), Member 2 (External Academic / Former Bureaucrat)",
+      "durationMin": 18,
+      "language": "Bangla / English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "বসুন। NSI-এর কাজ অত্যন্ত গোপনীয়, প্রচারবিমুখ এবং কখনো কখনো ঝুঁকিপূর্ণ। আপনি পরিচিতি ও ক্ষমতার বদলে 'নীরব সেবা' (Silent Service)-তে আসতে চান কেন?",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। রাষ্ট্রের নিরাপত্তা ও স্থিতিশীলতা বজায় না থাকলে কোনো দৃশ্যমান উন্নয়নই টিকে থাকে না। আমার কাছে প্রকৃত সাফল্যের মাপকাঠি সামাজিক প্রচারণা নয়, বরং অদেখা থেকে বড় কোনো জাতীয় সংকট আগেই প্রতিরোধ করতে পারা। বিশ্লেষণাত্মক চিন্তা, তথ্য যাচাই এবং রাষ্ট্রীয় স্বার্থে নীরবে ও দায়িত্বশীলভাবে কাজ করার মানসিকতাই আমাকে এনএসআই-তে আসতে উদ্বুদ্ধ করেছে।",
+          "boardTip": "এনএসআই বোর্ডে 'power/glamour' বা জেমস বন্ড সুলভ কথা সম্পূর্ণ নিষিদ্ধ—গাম্ভীর্য, সততা ও প্রচারবিমুখতা দেখান।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ইন্টেলিজেন্স (Intelligence) এবং ইনফরমেশন (Information)-এর মধ্যে মূল পার্থক্য কী? 'Intelligence Cycle'-এর ধাপগুলো বলুন।",
+          "idealAnswer": "স্যার, Information হলো কাঁচা, অযাচাইকৃত উপাত্ত বা সংবাদ। আর সেই উপাত্ত যখন নির্ভরযোগ্য উৎস থেকে সংগ্রহ, যাচাই, বিশ্লেষণ ও প্রাসঙ্গিকীকরণের মাধ্যমে নীতিনির্ধারকদের সিদ্ধান্ত গ্রহণের উপযোগী (actionable insight) হয়, তখন তাকে Intelligence বলে। Intelligence Cycle-এর সাধারণত ৫টি মূল ধাপ: (১) Planning & Direction, (২) Collection, (৩) Processing & Exploitation, (৪) Analysis & Production, এবং (৫) Dissemination & Feedback।",
+          "boardTip": "প্রথম ধাপ থেকে ফিডব্যাক লুপ পর্যন্ত পরিষ্কারভাবে বলুন; এটাই এনএসআই ভাইভার ভিত্তি প্রশ্ন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "বাংলাদেশের বর্তমান প্রধান দুটি প্রথাগত (traditional) এবং দুটি অপ্রথাগত (non-traditional) নিরাপত্তা হুমকি কী বলে আপনি মনে করেন?",
+          "idealAnswer": "স্যার, প্রথাগত নিরাপত্তা হুমকির মধ্যে রয়েছে—দীর্ঘ ও সংবেদনশীল সীমান্তে (বিশেষত মিয়ানমার সীমান্তে আরাকান আর্মি ও রাখাইন পরিস্থিতিজনিত) অস্থিরতা এবং বঙ্গোপসাগর ও ইন্দো-প্যাসিফিক অঞ্চলে বড় শক্তিগুলোর কৌশলগত প্রতিযোগিতা। আর অপ্রথাগত হুমকির মধ্যে রয়েছে—প্রথমত, সাইবার হামলা, ডিসইনফরমেশন ও গুরুত্বপূর্ণ অবকাঠামোর (CII) ঝুঁকি; দ্বিতীয়ত, জলবায়ু পরিবর্তনজনিত অভ্যন্তরীণ বাস্তুচ্যুতি, মাদক/মানবপাচার ও দীর্ঘায়িত রোহিঙ্গা সংকটজনিত সামাজিক অস্থিতিশীলতা।",
+          "boardTip": "Traditional (Military/Border) ও Non-traditional (Cyber, Climate, Trafficking, Disinfo) বিভাজন স্পষ্ট রাখুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "What is 'Gray Zone Warfare' or 'Hybrid Threat' in the modern intelligence context? Give one practical example.",
+          "idealAnswer": "Sir, Hybrid Threat or Gray Zone Warfare refers to coordinated hostile actions that fall below the threshold of open conventional war—combining cyberattacks, disinformation campaigns, economic coercion, proxy agitation, and covert subversion to destabilize a target state while maintaining plausible deniability. A practical example would be using coordinated fake news networks and bot farms during a national crisis or election period to polarize citizens, erode trust in institutions, and trigger domestic unrest without firing a single bullet.",
+          "boardTip": "'Plausible deniability' ও 'below threshold of conventional war' দুটি শব্দ ব্যবহার করলে উত্তরটি পেশাদার হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "বঙ্গোপসাগর এবং 'Indo-Pacific Strategy'-র প্রেক্ষাপটে বাংলাদেশের ভূ-কৌশলগত গুরুত্ব ব্যাখ্যা করুন।",
+          "idealAnswer": "স্যার, বঙ্গোপসাগর ভারত মহাসাগর ও প্রশান্ত মহাসাগরের সংযোগস্থলের অন্যতম গুরুত্বপূর্ণ সামুদ্রিক বাণিজ্য পথ (SLOC), যার মাধ্যমে দক্ষিণ এশিয়ার স্থলবেষ্টিত অংশ (যেমন উত্তর-পূর্ব ভারত, নেপাল, ভুটান) সমুদ্রে প্রবেশ করতে পারে। বাংলাদেশের গভীর সমুদ্রবন্দর (মাতারবাড়ী), বর্ধিত সমুদ্রসীমা (সুনীল অর্থনীতি) এবং দ্রুত বর্ধনশীল বাজার আমাদেরকে আঞ্চলিক কানেক্টিভিটি হাব হিসেবে গড়ে তুলেছে। আমাদের কৌশলগত নীতি হলো—কোনো সামরিক জোটে না জড়িয়ে শান্তিপূর্ণ, অন্তর্ভুক্তিমূলক ও অর্থনৈতিকভাবে লাভজনক ইন্দো-প্যাসিফিক দৃষ্টিভঙ্গি বজায় রাখা।",
+          "boardTip": "SLOC, মাতারবাড়ী, ব্লু-ইকোনমি ও 'ফ্রি, ওপেন, ইনক্লুসিভ' অবস্থান—এই চারটি পয়েন্ট যুক্ত করুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "NSI এবং অন্যান্য নিরাপত্তা/গোয়েন্দা সংস্থার (যেমন DGFI, SB, CID) কাজের পরিধির মৌলিক পার্থক্য কোথায়?",
+          "idealAnswer": "স্যার, এনএসআই (National Security Intelligence) হলো বাংলাদেশের প্রধান বেসামরিক জাতীয় গোয়েন্দা সংস্থা—যা প্রধানত অভ্যন্তরীণ নিরাপত্তা, কাউন্টার-ইন্টেলিজেন্স, অর্থনৈতিক ও রাজনৈতিক স্থিতিশীলতা, ভিভিআইপি নিরাপত্তা এবং প্রাসঙ্গিক বাহ্যিক গোয়েন্দা তথ্য বিশ্লেষণ করে সরকারের সর্বোচ্চ পর্যায়ে প্রতিবেদন দেয়। DGFI মূলত প্রতিরক্ষা ও সামরিক গোয়েন্দা কার্যক্রমে যুক্ত। SB (Special Branch) পুলিশের নিজস্ব গোয়েন্দা শাখা যা আইনশৃঙ্খলা, পাসপোর্ট ভেরিফিকেশন ও অভ্যন্তরীণ পুলিশিং সহায়তা দেয়। আর CID ফৌজদারি মামলার বিশেষায়িত তদন্ত ও ফরেনসিক কাজ করে।",
+          "boardTip": "সবগুলো সংস্থাকে সম্মানের সাথে রেখে কাজের মূল ম্যান্ডেট (Civilian Strategic vs Military vs Policing vs Investigation) আলাদা করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "OSINT (Open Source Intelligence) এবং HUMINT (Human Intelligence) বলতে কী বোঝায়? কোনটি বেশি নির্ভরযোগ্য?",
+          "idealAnswer": "স্যার, OSINT হলো উন্মুক্ত উৎস—যেমন সংবাদমাধ্যম, সোশ্যাল মিডিয়া, স্যাটেলাইট ইমেজ, সরকারি রিপোর্ট ও একাডেমিক প্রকাশনা থেকে বৈধভাবে তথ্য সংগ্রহ ও বিশ্লেষণ। আর HUMINT হলো মানব উৎস বা ফিল্ড এজেন্টের মাধ্যমে সংগৃহীত গোপন তথ্য। এককভাবে কোনোটিই শতভাগ স্বয়ংসম্পূর্ণ নয়: OSINT দ্রুত, সাশ্রয়ী ও প্রাথমিক ট্রেন্ড ধরতে কার্যকর (তবে ডিসইনফরমেশন ঝুঁকি থাকে), আর HUMINT গভীর অভিপ্রায় ও গোপন পরিকল্পনা জানতে অপরিহার্য (তবে সময়সাপেক্ষ ও সোর্স-বায়াসের ঝুঁকি থাকে)। সর্বোত্তম ফলাফল আসে Multi-Source Intelligence বা ক্রস-ভেরিফিকেশনের মাধ্যমে।",
+          "boardTip": "একটি পদ্ধতিকে সেরা ঘোষণা না করে ক্রস-ভেরিফিকেশন (cross-verification) বা All-source fusion-এর কথা বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "ধরুন সামাজিক যোগাযোগমাধ্যমে একটি গুজব ছড়িয়ে পড়েছে যে নির্দিষ্ট একটি এলাকায় বড় ধরনের সাম্প্রদায়িক হামলা হতে যাচ্ছে। একজন AD হিসেবে আপনি কী করবেন?",
+          "idealAnswer": "স্যার, প্রথমত আমি গুজবের উৎস, ব্যবহৃত ছবি/ভিডিও (রিভার্স ইমেজ সার্চ/মেটাডেটা) এবং ছড়িয়ে পড়ার প্যাটার্ন দ্রুত যাচাই করব। দ্বিতীয়ত, মাঠ পর্যায়ের টিমের মাধ্যমে সংশ্লিষ্ট এলাকায় বাস্তব পরিস্থিতি ক্রস-চেক করব—সত্যিই কোনো উত্তেজনা আছে নাকি এটি সংঘবদ্ধ প্রোপাগান্ডা। তৃতীয়ত, ঝুঁকি বিবেচনায় তাৎক্ষণিকভাবে আমার ঊর্ধ্বতন কর্তৃপক্ষের মাধ্যমে সংশ্লিষ্ট জেলা প্রশাসন ও আইনশৃঙ্খলা বাহিনীকে সতর্ক করব যেন প্রতিরোধমূলক ব্যবস্থা নেওয়া যায়। চতুর্থত, আমি নিজে কোনো অনানুষ্ঠানিক পোস্ট বা মন্তব্য করব না—গুজব খণ্ডনের প্রয়োজন হলে যথাযথ কর্তৃপক্ষের মাধ্যমেই তথ্য দেওয়া হবে।",
+          "boardTip": "গোয়েন্দা কর্মকর্তা নিজে অ্যাকশন/গ্রেপ্তার করেন না বা সোশ্যাল মিডিয়ায় পোস্ট দেন না—তাঁর কাজ 'যাচাই + বিশ্লেষণ + সতর্কীকরণ'।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "‘Economic Intelligence’ বলতে কী বোঝায় এবং বাংলাদেশের মতো উন্নয়নশীল দেশের জন্য এটি কেন গুরুত্বপূর্ণ?",
+          "idealAnswer": "স্যার, অর্থনৈতিক গোয়েন্দাগিরি হলো রাষ্ট্রের আর্থিক নিরাপত্তা ও অর্থনৈতিক স্থিতিশীলতা রক্ষায় ব্যবহৃত বিশ্লেষণী তথ্য—যেমন হুন্ডি ও অর্থপাচার (money laundering), বৈদেশিক মুদ্রার রিজার্ভে কারসাজি, সিন্ডিকেট বা কৃত্রিম বাজার সংকট, শুল্ক ফাঁকি এবং কৌশলগত বিনিয়োগে লুকানো জাতীয় নিরাপত্তা ঝুঁকি শনাক্ত করা। এটি গুরুত্বপূর্ণ কারণ আধুনিক বিশ্বে অর্থনৈতিক অস্থিতিশীলতাই সরাসরি জাতীয় নিরাপত্তা ও জননিরাপত্তাকে বিপন্ন করতে পারে।",
+          "boardTip": "মানিলন্ডারিং, সিন্ডিকেট ও সাপ্লাই-চেইন ঝুঁকির উদাহরণ দিলে সমসাময়িক প্রাসঙ্গিকতা বাড়ে।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "আপনি যদি গুরুত্বপূর্ণ কোনো রাষ্ট্রীয় নিরাপত্তা তথ্য আপনার ঘনিষ্ঠ আত্মীয় বা বন্ধুর কাছেও প্রকাশ না করতে বাধ্য হন, ব্যক্তিগত জীবনে এতে কোনো চাপ তৈরি হবে কি?",
+          "idealAnswer": "স্যার, একদমই না। গোপনীয়তা রক্ষা কেবল পেশাগত নিয়ম নয়, এটি রাষ্ট্রের প্রতি শপথ ও নৈতিক অঙ্গীকার ('Need-to-Know' নীতি)। আমার পরিবারকে প্রথম থেকেই স্পষ্ট করে জানাব যে পেশাগত নিরাপত্তাজনিত কারণে কাজের বিষয় আমি বাসায় আলোচনা করি না—এতে তাদেরও নিরাপত্তা নিশ্চিত থাকে এবং আমার পেশাগত অখণ্ডতাও অটুট থাকে।",
+          "boardTip": "'Need-to-Know principle' উল্লেখ করুন এবং ব্যক্তিগত সীমারেখা টানার স্পষ্ট আত্মবিশ্বাস দেখান।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ধন্যবাদ। রাষ্ট্রীয় নিরাপত্তা আর নাগরিকের ব্যক্তিগত গোপনীয়তা (Right to Privacy—অনুচ্ছেদ ৪৩)-এর মধ্যে ভারসাম্য কীভাবে দেখেন?",
+          "idealAnswer": "স্যার, সংবিধানের ৪৩ অনুচ্ছেদ অনুযায়ী নাগরিকের যোগাযোগের গোপনীয়তা মৌলিক অধিকার, যা 'রাষ্ট্রের নিরাপত্তা, জনশৃঙ্খলা ও নৈতিকতার স্বার্থে' যুক্তিসঙ্গত আইনি সীমার অধীন। একজন পেশাদার গোয়েন্দা কর্মকর্তার দায়িত্ব হলো অপ্রয়োজনীয় নজরদারি পরিহার করে কেবল আইনসম্মত, আনুপাতিক (proportionate) ও সুনির্দিষ্ট জাতীয় নিরাপত্তা হুমকির ক্ষেত্রেই তথ্য সংগ্রহ করা। তাহলেই সংবিধান ও নিরাপত্তা—দুটিই একসাথে সুরক্ষিত থাকে।",
+          "boardTip": "সংবিধানের অনুচ্ছেদ ৪৩-এর যুক্তিসঙ্গত বিধিনিষেধ এবং আইনি আনুপাতিকতার কথা বললে বোর্ড অত্যন্ত মুগ্ধ হয়।"
+        }
+      ],
+      "verdictNote": "এনএসআই এডি বোর্ডে প্রার্থীর গোপনীয়তা-বোধ, বিশ্লেষণী মানসিকতা, ভূ-রাজনৈতিক পরিপক্বতা এবং প্ররোচনামুক্ত নিরপেক্ষতা সর্বোচ্চ গুরুত্ব পায়।"
+    },
+    {
+      "id": "nsi-ad-stress-ethics",
+      "categoryId": "nsi-viva",
+      "title": "NSI AD Stress, Situation & Intelligence Ethics Board",
+      "targetPost": "Assistant Director (AD — NSI)",
+      "boardComposition": "Chairman (Director General Representative), Member 1 (Psychologist / Assessment Expert), Member 2 (Senior Field Intelligence Officer)",
+      "durationMin": 16,
+      "language": "Bangla / English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Member 1",
+          "q": "আপনার সিভি দেখে মনে হচ্ছে আপনি খুবই সাধারণ একটি ব্যাকগ্রাউন্ডের এবং বড় কোনো নেতৃত্বের অভিজ্ঞতা নেই। আমাদের মতো এলিট এজেন্সিতে আপনাকে নেওয়ার যুক্তি কী?",
+          "idealAnswer": "স্যার, আমার ব্যাকগ্রাউন্ড সাধারণ হলেও এর ফলে সাধারণ মানুষ ও মাঠ পর্যায়ের বাস্তবতা বোঝার স্বাভাবিক ক্ষমতা আমার রয়েছে, যা গোয়েন্দা তথ্য সংগ্রহে অত্যন্ত সহায়ক। আর নেতৃত্ব মানে কেবল বড় মঞ্চে ভাষণ দেওয়া নয়—নিজের কাজের প্রতি অটল শৃঙ্খলা, চাপের মধ্যে দ্রুত শেখার ক্ষমতা ও টিমকে নীরবে সহযোগিতা করার মানসিকতাও নেতৃত্বের অংশ। আমি সেই ধারাবাহিকতা নিয়েই কাজ করতে চাই।",
+          "boardTip": "স্ট্রেস প্রশ্নে আবেগী বা রক্ষণাত্মক হবেন না—শান্তভাবে অপূর্ণতা মেনে নিয়ে শক্তিকে যুক্তি দিয়ে উপস্থাপন করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "হঠাৎ ধরুন আপনার ঊর্ধ্বতন কর্মকর্তা আপনাকে এমন একটি প্রতিবেদন পরিবর্তন করতে বললেন যা আপনার সংগৃহীত মাঠ-তথ্যের সম্পূর্ণ বিপরীত এবং তিনি তা নীতিনির্ধারণী মহলে পাঠাবেন। আপনি কী করবেন?",
+          "idealAnswer": "স্যার, একজন গোয়েন্দা বিশ্লেষকের প্রথম ও প্রধান দায়িত্ব হলো 'Speaking truth to power'—অর্থাৎ নির্মোহ ও প্রমাণভিত্তিক তথ্য ঊর্ধ্বতনের কাছে তুলে ধরা। আমি বিনয়ের সাথে তাঁর সাথে দেখা করে আমার সোর্সের বিশ্বাসযোগ্যতা ও তথ্য-প্রমাণের ভিত্তি ব্যাখ্যা করব। তবুও যদি তিনি ভিন্ন ব্যাখ্যা বা সম্পাদনা চান, আমি তাঁকে তাঁর মন্তব্যসহ আলাদাভাবে যুক্ত করতে অনুরোধ করব এবং আমার মূল কাঁচা প্রতিবেদনটি (original draft/source note) নিয়মতান্ত্রিক ফাইলে সংরক্ষণ করব। ব্যক্তিগত ইগো নয়, পেশাগত সততা ও প্রক্রিয়াগত স্বচ্ছতাই আমার পথ।",
+          "boardTip": "'Speaking truth to power' নীতি ও লিখিত নথি সংরক্ষণের ভারসাম্যপূর্ণ কৌশলটি এনএসআই বোর্ডে গোল্ড-স্ট্যান্ডার্ড উত্তর।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "আপনার ভাইভা এখন পর্যন্ত খুবই গড়পড়তা হচ্ছে—মনে হচ্ছে আপনি মুখস্থ উত্তর দিচ্ছেন। আপনি কি সত্যিই চাপে না পড়ে ভাবতে পারেন?",
+          "idealAnswer": "স্যার, আপনার সরাসরি মূল্যায়নের জন্য ধন্যবাদ। আমি হয়তো প্রাথমিক জড়তায় উত্তরগুলো বেশি গুছিয়ে বলতে গিয়ে কিছুটা আনুষ্ঠানিক হয়ে পড়েছি। আপনি আমাকে যেকোনো অপ্রস্তুত বা বাস্তব পরিস্থিতিভিত্তিক প্রশ্ন করুন, আমি নিজস্ব বিশ্লেষণ থেকে স্বাভাবিকভাবে উত্তর দেওয়ার চেষ্টা করব।",
+          "boardTip": "এটি ক্লাসিক স্ট্রেস-টেস্ট! মুখ লাল না করে, তর্ক না করে বিনয়ের সাথে গ্রহণ করুন ও শান্ত থাকুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ঠিক আছে, ধরুন আপনি একটি সংবেদনশীল অ্যাসাইনমেন্টে একটি শহরে আছেন। হঠাৎ জানলেন আপনার মা খুব অসুস্থ হয়ে হাসপাতালে ভর্তি, কিন্তু ওই মুহূর্তে আপনার হাতে একটি জরুরি সময়সীমাবদ্ধ নিরাপত্তা তথ্য যাচাইয়ের কাজ আছে। আপনি কী করবেন?",
+          "idealAnswer": "স্যার, এটি যেকোনো মানুষের জন্যই কঠিন মানসিক পরীক্ষা। আমি প্রথমে নিজেকে স্থির করব এবং ১-২ মিনিটে পরিবারের অন্য সদস্য বা কাছের বিশ্বস্ত কাউকে মায়ের পাশে যাওয়ার ব্যবস্থা নিশ্চিত করব। এরপর আমার তাৎক্ষণিক নিরাপত্তা তথ্যটি যাচাই করে জরুরি রিপোর্টটি সিনিয়রের কাছে হস্তান্তর করব এবং দায়িত্বের বিকল্প ব্যবস্থা (handover) চেয়ে ছুটি নেব—কারণ দায়িত্বের জায়গা থেকে অসম্পূর্ণ অবস্থায় সরে গেলে বহু মানুষের জীবন ও জাতীয় নিরাপত্তা ঝুঁকিতে পড়তে পারে।",
+          "boardTip": "মানবিক সংবেদনশীলতা ও রাষ্ট্রীয় দায়িত্বের মধ্যে বাস্তবসম্মত সমন্বয় (family backup + handover) দেখান।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "আপনার কাছে একটি সোর্স খুব মূল্যবান তথ্য দিয়েছে, কিন্তু পরে জানতে পারলেন সেই সোর্স নিজেই একটি স্থানীয় অপরাধী চক্রের সাথে জড়িত। আপনি কি তার তথ্য নেওয়া বন্ধ করে দেবেন?",
+          "idealAnswer": "স্যার, আমি একসাথে দুটো কাজ করব—অতিরিক্ত সতর্কতা অবলম্বন এবং ক্রস-ভেরিফিকেশন। গোয়েন্দা জগতে সবসময় নিখুঁত সোর্স পাওয়া যায় না, কিন্তু অপরাধীর সাথে জড়িত সোর্সের উদ্দেশ্য (motivation) ও ভুল তথ্য ছড়িয়ে ফাঁদে ফেলার (disinformation/double-agent risk) সম্ভাবনা থাকে। তাই তার কোনো তথ্য আমি এককভাবে বিশ্বাস করব না এবং তাকে কোনো গোপন তথ্য বা অভয়ও দেব না। বিষয়টি ঊর্ধ্বতন কর্মকর্তাকে অবহিত করে 'Risk-Benefit' মূল্যায়ন ও আইনি সীমার ভেতরে সিদ্ধান্ত নেব।",
+          "boardTip": "'Source evaluation + motivation check + cross-verification + no immunity compromise'—চমৎকার বিশ্লেষণী কাঠামো।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একজন গোয়েন্দা কর্মকর্তার 'Confirmative Bias' বা পূর্বধারণার পক্ষপাত কতটা বিপজ্জনক? একটি বাস্তব উদাহরণ দিন।",
+          "idealAnswer": "স্যার, Confirmation Bias হলো নিজের পূর্বের ধারণাকে সমর্থন করে এমন তথ্যই কেবল গ্রহণ করা এবং বিপরীত তথ্য উপেক্ষা করা। গোয়েন্দা বিশ্লেষণে এটি ভয়াবহ বিপজ্জনক—কারণ এতে বড় ধরনের কৌশলগত ভুল সিদ্ধান্ত হতে পারে (যেমন ২০০৩ সালে ইরাকে WMD সংক্রান্ত গোয়েন্দা ব্যর্থতা)। এর প্রতিকার হিসেবে আমরা ACH (Analysis of Competing Hypotheses) পদ্ধতি বা Red Teaming ব্যবহার করতে পারি, যেখানে ইচ্ছাকৃতভাবে বিকল্প মতামতগুলোকে শক্তিশালী যুক্তি দিয়ে পরীক্ষা করা হয়।",
+          "boardTip": "ইতিহাসসম্মত উদাহরণ এবং ACH (Analysis of Competing Hypotheses) বললে অসাধারণ গভীরতা প্রকাশ পায়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "If a foreign diplomat informally invites you to an exclusive dinner and asks friendly questions about internal cabinet mood and upcoming tenders, how do you handle it without being rude?",
+          "idealAnswer": "Sir, I would maintain courtesy without ever crossing professional boundaries. First, I would politely decline or redirect any unsolicited inquiry about internal matters, reminding them warmly that those issues fall outside my mandate and directing them to official channels. Second, I must report any unusual or persistent foreign contact immediately to my Counter-Intelligence/Supervisory wing as per protocol, because even casual conversations can be a form of soft elicitation.",
+          "boardTip": "'Polite redirection + immediate counter-intelligence reporting'—কখনোই অতিরিক্ত কৌতূহল বা অসাবধানী তথ্য দেবেন না।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "আপনার ব্যক্তিগত ফেসবুক/সোশ্যাল মিডিয়া প্রোফাইল কতটা গোপন থাকা উচিত বলে মনে করেন? একজন NSI অফিসার কি রাজনীতি বা ধর্ম নিয়ে প্রকাশ্যে তর্ক করতে পারেন?",
+          "idealAnswer": "স্যার, একজন এনএসআই কর্মকর্তার ডিজিটাল ফুটপ্রিন্ট ন্যূনতম এবং অত্যন্ত সংযত হওয়া উচিত। প্রকাশ্যে অবস্থান, পরিবারের বিস্তারিত তথ্য, কর্মস্থলের পরিচয় বা সংবেদনশীল ছবি শেয়ার করা অপারেশনাল নিরাপত্তার (OPSEC) পরিপন্থী। আর রাজনৈতিক বা ধর্মীয় তর্কে জড়ানো পেশাগত নিরপেক্ষতাকে ক্ষুণ্ন করে এবং শত্রুপক্ষের প্রোফাইলিং (OSINT targeting)-এর সুযোগ তৈরি করে।",
+          "boardTip": "OPSEC (Operational Security) এবং OSINT targeting—এই দুটি আধুনিক ধারণা যোগ করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "ধরুন আপনার ওপর একটি মিথ্যা ও মানহানিকর গুজব রটানো হয়েছে মিডিয়ায়, কিন্তু সংস্থার নিয়ম অনুযায়ী আপনি প্রকাশ্যে জবাব দিতে পারবেন না। মানসিকভাবে কীভাবে সামলাবেন?",
+          "idealAnswer": "স্যার, এমন পরিস্থিতি নিঃসন্দেহে কষ্টদায়ক, কিন্তু সংস্থায় যোগ দেওয়ার আগেই আমাকে এই শৃঙ্খলা মেনে নিতে হবে। আমি ব্যক্তিগতভাবে কোনো সংবাদমাধ্যমে জবাব না দিয়ে ঊর্ধ্বতন কর্তৃপক্ষকে বিষয়টি আনুষ্ঠানিকভাবে জানাব এবং নিজস্ব শৃঙ্খলা ও তথ্যের ওপর আস্থা রাখব। নীরবতা এখানে দুর্বলতা নয়, বরং রাষ্ট্রীয় প্রোটোকলের প্রতি শ্রদ্ধা।",
+          "boardTip": "ব্যক্তিগত ইমেজের চেয়ে প্রাতিষ্ঠানিক শৃঙ্খলাকে ওপরে রাখার মানসিক পরিপক্বতা দেখান।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "একটি সফল গোয়েন্দা রিপোর্টের তিনটি অপরিহার্য বৈশিষ্ট্য কী কী?",
+          "idealAnswer": "স্যার, তিনটি অপরিহার্য বৈশিষ্ট্য হলো—প্রথমত, Accuracy ও Objectivity (তথ্য ও অনুমান স্পষ্টভাবে আলাদা করা); দ্বিতীয়ত, Timeliness (সময় পার হয়ে গেলে সবচেয়ে সঠিক তথ্যও অকার্যকর); এবং তৃতীয়ত, Clarity ও Actionability (অপ্রয়োজনীয় বাহুল্য ছাড়া স্পষ্ট সারসংক্ষেপ ও সম্ভাব্য ঝুঁকির চিত্র তুলে ধরা)।",
+          "boardTip": "তথ্য (Fact) এবং বিশ্লেষণ/অনুমান (Assessment) আলাদা রাখা—এই বিষয়টি অবশ্যই উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "বেশ, আজ এই পর্যন্তই। বের হওয়ার আগে বলুন—যদি আজ আমরা আপনাকে সিলেক্ট না করি, আপনি কী করবেন?",
+          "idealAnswer": "স্যার, আমি অবশ্যই কিছুটা হতাশ হব, কারণ এখানে কাজ করার আমার গভীর আগ্রহ রয়েছে। তবে সেটিকে ব্যর্থতা হিসেবে না নিয়ে নিজের সীমাবদ্ধতাগুলো চিহ্নিত করার সুযোগ হিসেবে নেব, আরও পরিশ্রম করে নিজেকে প্রস্তুত করব এবং অন্য কোনো সম্মানজনক মাধ্যমে দেশের সেবা চালিয়ে যাওয়ার চেষ্টা করব। ধন্যবাদ, স্যার।",
+          "boardTip": "আত্মসম্মান, স্থিতিশীলতা এবং ইতিবাচক মানসিকতা বজায় রেখে শান্তভাবে বিদায় নিন।"
+        }
+      ],
+      "verdictNote": "এই সেশনে মূলত মানসিক স্থিরতা (emotional stability), নৈতিক মেরুদণ্ড, OPSEC সচেতনতা এবং প্রচণ্ড চাপেও ভদ্র ও যৌক্তিক থাকার ক্ষমতা যাচাই করা হয়।"
+    },
+    {
+      "id": "nsi-field-officer-practical",
+      "categoryId": "nsi-viva",
+      "title": "NSI Field Officer — Practical Observation, Local Knowledge & Reporting",
+      "targetPost": "Field Officer (FO — NSI)",
+      "boardComposition": "Chairman (Deputy Director / Director, NSI), Member 1 (District/Field Operations Specialist), Member 2 (Administration Officer)",
+      "durationMin": 14,
+      "language": "Bangla",
+      "difficulty": "Moderate",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। একজন ফিল্ড অফিসারের প্রধান কাজ কী বলে আপনি মনে করেন? এটি কি ডেস্ক জব?",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। না, এটি ডেস্ক জব নয়—একজন ফিল্ড অফিসার মূলত সংস্থার 'চোখ ও কান'। তাঁর প্রধান কাজ হলো নির্দিষ্ট এলাকায় সাধারণ মানুষের সাথে মিশে শান্তিপূর্ণভাবে তথ্য সংগ্রহ, প্রাত্যহিক ঘটনাপ্রবাহ পর্যবেক্ষণ, সংগৃহীত তথ্য প্রাথমিক যাচাই এবং সময়মতো নির্ভুল ও নিরপেক্ষ প্রতিবেদন ঊর্ধ্বতন কর্মকর্তার কাছে পাঠানো।",
+          "boardTip": "মাঠের বাস্তব কাজকে সহজ ও স্পষ্টভাবে ব্যাখ্যা করুন; অযথা বড় তাত্ত্বিক জার্গন এড়িয়ে চলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "আপনি যে জেলা থেকে এসেছেন, সেখানে সম্প্রতি কোনো সামাজিক, অর্থনৈতিক বা আইনশৃঙ্খলা-সংক্রান্ত উল্লেখযোগ্য প্রবণতা বা সমস্যা চোখে পড়েছে কি?",
+          "idealAnswer": "স্যার, আমার জেলায় দুটি প্রবণতা লক্ষ্য করেছি—প্রথমত, তরুণদের মধ্যে অনলাইন জুয়া ও মাদকের প্রতি ঝুঁকি বাড়ছে যা পারিবারিক অশান্তি ও ছোটখাটো অপরাধের জন্ম দিচ্ছে; দ্বিতীয়ত, মৌসুমি কৃষিপণ্যের পরিবহনে কিছু স্থানে অনানুষ্ঠানিক চাঁদাবাজি ও বাজার সিন্ডিকেটের অভিযোগ রয়েছে, যা পণ্যের দাম বাড়াচ্ছে। এসব বিষয়ে নিয়মিত ও নিরপেক্ষ তথ্য-সংগ্রহ প্রশাসনের জন্য সহায়ক হতে পারে।",
+          "boardTip": "নিজ জেলার নাম, উপজেলা সংখ্যা, সীমান্ত/নদী, বড় শিল্প ও স্থানীয় সমস্যাগুলো আগে থেকে ঝালিয়ে নিন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ধরুন আপনাকে রাত ২টায় হঠাৎ দুর্গম একটি উপজেলায় গিয়ে একটি সমাবেশ বা ঘটনার সত্যতা যাচাই করে রিপোর্ট করতে বলা হলো। আপনি প্রস্তুত তো?",
+          "idealAnswer": "স্যার, অবশ্যই। চাকরির বিজ্ঞপ্তি দেখার সময়ই আমি মানসিকভাবে প্রস্তুত ছিলাম যে এটি ২৪/৭ দায়িত্বশীল একটি ক্ষেত্র। শারীরিক সক্ষমতা, স্থানীয় পরিবেশে মানিয়ে নেওয়া এবং যেকোনো সময় নীরবে দায়িত্ব পালনের পূর্ণ মানসিক প্রস্তুতি আমার রয়েছে।",
+          "boardTip": "কোনো শর্ত (যেমন 'ঢাকায় থাকতে চাই' বা 'রাতে অসুবিধা') কখনোই বলবেন না।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "আপনার এলাকার চায়ের দোকানে বসে দেখলেন কয়েকজন অপরিচিত ব্যক্তি অস্বাভাবিক ভাষা ও ইঙ্গিতে সন্দেহজনক কিছুর পরিকল্পনা করছে। আপনি কী করবেন?",
+          "idealAnswer": "স্যার, আমি কখনোই সরাসরি নিজেকে পরিচয় দিয়ে জেরা বা সংঘাতে জড়াব না। বরং একজন সাধারণ ক্রেতার মতোই শান্ত থেকে তাদের সংখ্যা, আনুমানিক বয়স, পোশাক, উচ্চারণ, আলোচনার মূল শব্দ এবং ব্যবহৃত যানবাহনের ধরন/নম্বর নীরবে লক্ষ করব। নিরাপদ দূরত্বে গিয়ে তথ্যগুলো লিখে রাখব এবং প্রয়োজনমতো ঊর্ধ্বতন কর্মকর্তাকে তাৎক্ষণিকভাবে জানাব, যাতে যথাযথ টিম নজরদারি বা ব্যবস্থা নিতে পারে।",
+          "boardTip": "পর্যবেক্ষণ দক্ষতা, নিরপেক্ষ আচরণ (blending in) ও আত্মপ্রকাশ না করা—ফিল্ড অফিসারের মূল গুণ।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একজন ফিল্ড অফিসারকে কখনই 'গুজব' এবং 'সত্য তথ্য' গুলিয়ে ফেলা উচিত নয়। আপনি তথ্য যাচাইয়ের ক্ষেত্রে কোন সহজ সূত্র ব্যবহার করবেন?",
+          "idealAnswer": "স্যার, আমি সাধারণত '5W1H' (Who, What, When, Where, Why, How) সূত্র ব্যবহার করব এবং একক উৎসের ওপর নির্ভর না করে অন্তত ২-৩টি ভিন্ন ও পরস্পর-স্বাধীন উৎস থেকে তথ্যটি মিলিয়ে দেখব। রিপোর্টে স্পষ্ট করে লিখব কোন অংশ আমি নিজ চোখে দেখেছি, কোন অংশ অন্যের কাছ থেকে শুনেছি এবং সোর্সের পূর্ববর্তী বিশ্বাসযোগ্যতা কেমন।",
+          "boardTip": "'5W1H' এবং 'প্রত্যক্ষদর্শী বনাম শ্রুত তথ্য' আলাদা করার কৌশলটি খুবই বাস্তবসম্মত।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "স্থানীয় এক প্রভাবশালী ব্যক্তি আপনার কাজ দেখে খুব খাতির জমালেন এবং নিয়মিত আপনাকে উপহার বা টাকা দেওয়ার চেষ্টা করছেন। আপনার আচরণ কী হবে?",
+          "idealAnswer": "স্যার, আমি কোনো অবস্থাতেই কারও কাছ থেকে উপহার বা আর্থিক সুবিধা নেব না, কারণ এটি আমাকে নিরপেক্ষতা থেকে বিচ্যুত ও আপসকামী (compromised) করে তুলবে। অত্যন্ত শালীন কিন্তু দৃঢ় ভাষায় তা প্রত্যাখ্যান করব এবং বিষয়টি গুরুত্বপূর্ণ মনে হলে আমার ঊর্ধ্বতন কর্মকর্তাকে অবহিত রাখব।",
+          "boardTip": "উপহার গ্রহণ = ভবিষ্যতে ব্ল্যাকমেইল বা তথ্য প্রভাবিত হওয়ার ঝুঁকি। এ বিষয়ে স্পষ্ট অবস্থান নিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "কম্পিউটার বা স্মার্টফোন ব্যবহারে আপনার দক্ষতা কেমন? ফিল্ড রিপোর্ট পাঠাতে কী কী সাবধানতা নেবেন?",
+          "idealAnswer": "স্যার, আমি বাংলা (বিজয়/অভ্র) ও ইংরেজিতে দ্রুত টাইপিং, এমএস ওয়ার্ড, এক্সেল এবং ইন্টারনেট গবেষণায় দক্ষ। সংবেদনশীল ফিল্ড রিপোর্ট পাঠানোর ক্ষেত্রে আমি কখনোই সাধারণ পাবলিক ওয়াই-ফাই বা অননুমোদিত মেসেজিং অ্যাপ ব্যবহার করব না—সংস্থার নির্ধারিত নিরাপদ ও এনক্রিপ্টেড চ্যানেল ব্যবহার করব, ফোনে শক্তিশালী পাসওয়ার্ড রাখব এবং কাজ শেষে অপ্রয়োজনীয় কপি ডিলিট করে দেব।",
+          "boardTip": "প্রযুক্তিগত দক্ষতার পাশাপাশি বেসিক ডিজিটাল নিরাপত্তা (পাবলিক ওয়াই-ফাই এড়ানো, নির্ধারিত চ্যানেল) উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "ধরুন আপনার বাড়ির পাশের এলাকারই একজন আত্মীয় একটি নিষিদ্ধ বা আইনবিরোধী কাজে যুক্ত বলে আপনি নির্ভরযোগ্য সূত্রে জানতে পারলেন। কী করবেন?",
+          "idealAnswer": "স্যার, এখানে ব্যক্তিগত সম্পর্ক নয়, রাষ্ট্রীয় নিরাপত্তা ও আইনের শাসনই সর্বোচ্চ। আমি আবেগের বশবর্তী না হয়ে বা তাকে আগেভাগে সতর্ক না করে নির্মোহভাবে তথ্য যাচাই করব এবং স্বচ্ছতার স্বার্থে ঊর্ধ্বতন কর্মকর্তাকে জানিয়ে প্রয়োজনে ওই তদন্ত/মনিটরিং থেকে নিজেকে সরিয়ে রাখার (recusal) আবেদন করব, যাতে নিরপেক্ষভাবে ব্যবস্থা নেওয়া যায়।",
+          "boardTip": "'সতর্ক না করা + ঊর্ধ্বতনকে জানানো + স্বার্থের সংঘাতে Recusal চাওয়া'—সেরা উত্তর।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "বাংলাদেশের সীমান্ত দৈর্ঘ্য কত? কোন দুটি দেশের সাথে আমাদের সীমান্ত রয়েছে এবং কোন জেলাগুলো মিয়ানমারের সাথে যুক্ত?",
+          "idealAnswer": "স্যার, বাংলাদেশের সাথে ভারত ও মিয়ানমার—এই দুটি দেশের আন্তর্জাতিক স্থল ও নদী সীমান্ত রয়েছে। মোট সীমান্ত দৈর্ঘ্য প্রায় ৪,৪২৭ কিলোমিটার (ভারতের সাথে প্রায় ৪,১৫৬ কিমি এবং মিয়ানমারের সাথে প্রায় ২৭১ কিমি; এর বাইরে বঙ্গোপসাগরে প্রায় ৭১১ কিমি উপকূলরেখা আছে)। বাংলাদেশের ৩২টি সীমান্তবর্তী জেলার মধ্যে ৩০টি ভারতের সাথে এবং ৩টি মিয়ানমারের সাথে যুক্ত। মিয়ানমারের সাথে যুক্ত জেলা ৩টি হলো—রাঙ্গামাটি, বান্দরবান ও কক্সবাজার। এর মধ্যে রাঙ্গামাটি একমাত্র জেলা যার সাথে ভারত ও মিয়ানমার—উভয় দেশেরই সীমান্ত রয়েছে।",
+          "boardTip": "সহজ সূত্র মনে রাখুন: ৩০ (ভারত) + ৩ (মিয়ানমার) − ১ (রাঙ্গামাটি কমন) = ৩২টি সীমান্তবর্তী জেলা।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "মোটরসাইকেল চালাতে পারেন কি? আর জনসমাগমপূর্ণ এলাকায় নজরদারি চালানোর সময় নিজের পরিচয় কীভাবে স্বাভাবিক রাখবেন?",
+          "idealAnswer": "স্যার, হ্যাঁ/প্রয়োজনে শিখে নিতে প্রস্তুত [বাস্তব অবস্থান অনুযায়ী সত্য বলুন]। আর নজরদারির সময় সাধারণ ও পরিচ্ছন্ন পোশাক পরব, অকারণে চোখ-মুখ ঘোরাব না বা অতিরিক্ত প্রশ্ন করব না—যাতে পরিবেশের সাথে স্বাভাবিকভাবে মিশে থাকা যায়। সাধারণ মানুষের সাথে সহজ আচরণই সেরা আড়াল।",
+          "boardTip": "মোটরসাইকেল চালানো বা সাঁতারের বিষয়ে কখনো মিথ্যা বলবেন না—যা সত্য তাই বিনয়ের সাথে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "শেষ প্রশ্ন: আপনার মতে একজন ভালো ফিল্ড অফিসারের সবচেয়ে বড় গুণ কী?",
+          "idealAnswer": "স্যার, আমি বলব 'সততা ও তীক্ষ্ণ পর্যবেক্ষণ ক্ষমতা'। কারণ তথ্য বিকৃত না করে যেমন দেখেছেন ঠিক তেমনই তুলে ধরার সততা না থাকলে সংস্থার সিদ্ধান্ত ভুল পথে যেতে পারে; আর তীক্ষ্ণ পর্যবেক্ষণ ছাড়া ক্ষুদ্র কিন্তু গুরুত্বপূর্ণ ইঙ্গিতগুলো চোখ এড়িয়ে যাবে।",
+          "boardTip": "ছোট, স্পষ্ট ও বাস্তবমুখী সমাপ্তি ফিল্ড অফিসার বোর্ডে সবচেয়ে ভালো কাজ করে।"
+        }
+      ],
+      "verdictNote": "ফিল্ড অফিসার বোর্ডে সাধারণ জ্ঞান, নিজ জেলার বাস্তবচিত্র, মানসিক/শারীরিক নমনীয়তা, সততা ও সহজ-সরল পর্যবেক্ষণ ক্ষমতা বিশেষভাবে যাচাই করা হয়।"
+    },
+    {
+      "id": "bjs-constitutional-writ",
+      "categoryId": "bjs-viva",
+      "title": "BJS (Assistant Judge) — Constitutional Law, Writ & Judicial Review",
+      "targetPost": "Assistant Judge / Judicial Magistrate (Bangladesh Judicial Service)",
+      "boardComposition": "Chairman (BJSC Chairman / Senior Justice), Member 1 (Justice, High Court Division), Member 2 (Dean/Professor of Law)",
+      "durationMin": 18,
+      "language": "Bangla / English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন, বসুন। একজন আইনজীবী না হয়ে আপনি বিচারক হতে চান কেন? আপনার দৃষ্টিতে বিচারকের আসনের সবচেয়ে বড় দায়িত্ব কী?",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। ধন্যবাদ। আইনজীবী পক্ষের হয়ে ন্যায়বিচারের পক্ষে যুক্তি দেন, আর বিচারক নিরপেক্ষভাবে উভয় পক্ষের বক্তব্য, সাক্ষ্য ও আইন বিশ্লেষণ করে ন্যায়বিচার নিশ্চিত করেন। আমার নির্মোহ বিশ্লেষণী মানসিকতা, আইন পড়ার গভীর আগ্রহ এবং সংবিধান ও আইনের শাসনের প্রতি দায়বদ্ধতা থেকেই আমি বিচার বিভাগকে বেছে নিতে চাই। বিচারকের আসনের সবচেয়ে বড় দায়িত্ব হলো—'ভয় বা অনুগ্রহ, অনুরাগ বা বিরাগের বশবর্তী না হয়ে' প্রত্যেকের প্রতি আইন অনুযায়ী সমান সুবিচার করা।",
+          "boardTip": "বিচারকের শপথের মূল সুর—'without fear or favour, affection or ill-will'—সংক্ষেপে ও বিনয়ে তুলে ধরুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "সংবিধানের অনুচ্ছেদ ১০২ অনুযায়ী হাইকোর্ট বিভাগ কী কী ধরনের রিট (Writ) জারি করতে পারেন? এদের মধ্যে 'Writ of Mandamus' ও 'Writ of Certiorari'-এর মূল পার্থক্য কী?",
+          "idealAnswer": "স্যার, অনুচ্ছেদ ১০২(২)-এর আওতায় সংবিধানের ভাষায় 'রিট' শব্দটি সরাসরি না থাকলেও পাঁচ ধরনের প্রচলিত রিট আদেশ জারি করা যায়: (১) Prohibition (নিষেধাজ্ঞা), (২) Mandamus (পরমাদেশ), (৩) Certiorari (উৎপ্রেষণ), (৪) Habeas Corpus (বন্দী প্রদর্শন) এবং (৫) Quo Warranto (অধিকার পৃচ্ছা)। মূল পার্থক্য হলো—Mandamus দিয়ে কোনো সরকারি কর্তৃপক্ষ বা ব্যক্তিকে আইনগত দায়িত্ব পালনে বাধ্য করা হয় বা বেআইনি কাজ থেকে বিরত থাকতে বলা হয়। অন্যদিকে Certiorari দিয়ে কোনো অধস্তন আদালত বা ট্রাইব্যুনালের এখতিয়ার-বহির্ভূত, বেআইনি বা প্রাকৃতিক ন্যায়বিচার লঙ্ঘনকারী আদেশ/রায় বাতিল (quash) করা হয়।",
+          "boardTip": "অনুচ্ছেদ ১০২(২)-এর ৫টি রিট ও সংক্ষিপ্ত ল্যাটিন-বাংলা অর্থ বিজেএস ভাইভায় অবশ্যই নখদর্পণে রাখুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "What is the 'Basic Structure Doctrine' in Bangladesh's constitutional jurisprudence? Cite the landmark case.",
+          "idealAnswer": "Sir, the Basic Structure Doctrine holds that Parliament's amending power under Article 142 is not unlimited—it cannot alter or destroy the fundamental pillars or core identity of the Constitution, such as the supremacy of the Constitution, democracy, republic character, independence of the judiciary, and separation of powers. In Bangladesh, this doctrine was firmly established by the Appellate Division in the landmark 8th Amendment Case—Anwar Hossain Chowdhury vs. Bangladesh (1989, 41 DLR AD 165)—where the decentralized permanent benches of the High Court Division were struck down for violating the basic structure.",
+          "boardTip": "মামলার নাম, সাল (১৯৮৯) এবং মূল নীতি—এই তিনটি নির্ভুলভাবে বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "সংবিধানের অনুচ্ছেদ ৪৪ ও অনুচ্ছেদ ১০২(১)-এর সম্পর্ক কী? মৌলিক অধিকার বলবৎ করার জন্য কি বিকল্প প্রতিকার (alternative efficacious remedy) আগে শেষ করতে হয়?",
+          "idealAnswer": "স্যার, অনুচ্ছেদ ৪৪-এ বলা আছে যে সংবিধানের তৃতীয় ভাগে প্রদত্ত মৌলিক অধিকারসমূহ বলবৎ করার জন্য অনুচ্ছেদ ১০২(১) অনুযায়ী হাইকোর্ট বিভাগে মামলা রুজু করার অধিকারটি নিজেই একটি মৌলিক অধিকার। সাধারণত অনুচ্ছেদ ১০২(২)-এর রিট আবেদনের ক্ষেত্রে 'অন্য কোনো সমভাবে ফলপ্রসূ বিকল্প প্রতিকার না থাকলে' আদালত তা গ্রহণ করেন। কিন্তু মৌলিক অধিকার লঙ্ঘনের ক্ষেত্রে অনুচ্ছেদ ১০২(১)-এ সরাসরি হাইকোর্ট বিভাগে যাওয়ার অধিকার আছে এবং বিকল্প প্রতিকার সেখানে কোনো পূর্ণাঙ্গ বাধা (absolute bar) নয়—যদিও আদালত বিচারিক বিবেচনায় (discretion) তা পর্যালোচনা করেন।",
+          "boardTip": "অনুচ্ছেদ ১০২(১) বনাম ১০২(২)-এর সূক্ষ্ম পার্থক্য ধরতে পারা একজন ভালো বিচারপ্রার্থীর বড় প্রমাণ।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "বিচার বিভাগ পৃথকীকরণ নিয়ে ঐতিহাসিক 'মাসদার হোসেন মামলা' (Secretary, Ministry of Finance vs. Masdar Hossain)-এর মূল রায় এবং সংবিধানের কোন অনুচ্ছেদগুলোর সাথে এটি সরাসরি যুক্ত?",
+          "idealAnswer": "স্যার, ১৯৯৯ সালে আপিল বিভাগ (2000, 52 DLR AD 82) মাসদার হোসেন মামলায় ১২ দফা ঐতিহাসিক নির্দেশনা দেন। রায়ে ঘোষণা করা হয় যে বিচারিক সার্ভিস প্রশাসনিক সার্ভিসের অংশ নয়; এটি একটি স্বতন্ত্র ও স্বাধীন সার্ভিস (সংবিধানের অনুচ্ছেদ ১১৫ ও ১১৬-এর আলোকে এবং ২২ অনুচ্ছেদের নির্দেশনা বাস্তবায়নে)। ২০০৭ সালের ১ নভেম্বর এই রায়ের ধারাবাহিকতায় নির্বাহী বিভাগ থেকে নিম্ন বিচার বিভাগ পৃথক হয় এবং বাংলাদেশ জুডিশিয়াল সার্ভিস কমিশন ও পৃথক পে-কমিশন গঠনের পথ তৈরি হয়।",
+          "boardTip": "অনুচ্ছেদ ২২, ১০৯, ১১৫, ১১৬ ও ১১৬এ—এই ৫টি অনুচ্ছেদ এবং ২০০৭ সালের ১ নভেম্বর তারিখটি মনে রাখুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Explain the difference between 'Doctrine of Eclipse' and 'Doctrine of Severability' with reference to Article 26 of the Constitution.",
+          "idealAnswer": "Sir, Article 26 declares that laws inconsistent with Fundamental Rights shall be void 'to the extent of such inconsistency.' Doctrine of Severability applies when an offending provision can be cleanly separated from the valid portion of a statute—the invalid part is struck down while the rest remains operative. Doctrine of Eclipse generally applies to pre-constitutional laws that become dormant or overshadowed by Fundamental Rights upon the Constitution's commencement, rather than completely erased; if the constitutional restriction is later removed or amended, the dormant law can revive.",
+          "boardTip": "Article 26(1) (pre-existing law) ও 26(2) (future law)-এর সূক্ষ্ম সম্পর্ক উল্লেখ করলে উত্তরটি উচ্চতর মানের হয়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "সংবিধানের অনুচ্ছেদ ২৭ (আইনের দৃষ্টিতে সমতা) কি সব নাগরিকের জন্য হুবহু একই আইন প্রযোজ্য হওয়া বোঝায়? 'Reasonable Classification' বলতে কী বোঝেন?",
+          "idealAnswer": "স্যার, অনুচ্ছেদ ২৭ হুবহু যান্ত্রিক সমতা নয়, বরং 'সমশ্রেণির মধ্যে সমান আচরণ' (equals must be treated equally) নির্দেশ করে। রাষ্ট্র বিশেষ প্রয়োজনে (যেমন নারী, শিশু বা অনগ্রসর নাগরিকদের সুরক্ষায়—অনুচ্ছেদ ২৮(৪)) যুক্তিসঙ্গত শ্রেণিবিন্যাস (Reasonable Classification) করতে পারে। এর দুটি সাংবিধানিক শর্ত আছে: (১) শ্রেণিবিন্যাসটি স্পষ্ট ও বোধগম্য পার্থক্যের (intelligible differentia) ওপর ভিত্তি করে হতে হবে, এবং (২) সেই পার্থক্যের সাথে আইনের মূল উদ্দেশ্যের একটি যৌক্তিক সম্পর্ক (rational nexus) থাকতে হবে।",
+          "boardTip": "'Intelligible differentia' ও 'Rational nexus'—এই দুটি টেস্ট অবশ্যই বলবেন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "Locus Standi কী? জনস্বার্থ মামলা (PIL)-এর ক্ষেত্রে বাংলাদেশে কোন মামলায় Locus Standi-এর ধারণাটি উদার করা হয়েছিল?",
+          "idealAnswer": "স্যার, Locus Standi হলো আদালতে মামলা বা রিট দায়ের করার আইনগত অধিকার বা স্বার্থ (person aggrieved)। ঐতিহাসিকভাবে কেবল সরাসরি ক্ষতিগ্রস্ত ব্যক্তিই রিট করতে পারতেন। কিন্তু ১৯৯৬ সালে Dr. Mohiuddin Farooque vs. Bangladesh (BELA Case, 49 DLR AD 1)-এ আপিল বিভাগ রায় দেন যে জনস্বার্থসংশ্লিষ্ট, পরিবেশগত বা মৌলিক অধিকার লঙ্ঘনের ব্যাপক বিষয়ে যেকোনো সচেতন নাগরিক বা সংগঠন 'sufficient interest'-এর ভিত্তিতে জনস্বার্থে রিট (PIL) দায়ের করতে পারেন—অবশ্যই তা হতে হবে সৎ উদ্দেশ্যে (bona fide), ব্যক্তিগত বা রাজনৈতিক উদ্দেশ্যে নয়।",
+          "boardTip": "BELA কেস (Dr. Mohiuddin Farooque) এবং 'sufficient interest' + 'bona fide' শর্তটি মনে রাখুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "সংবিধানের অনুচ্ছেদ ১১১ ও ১০৯-এর গুরুত্ব কী? একজন সহকারী জজ কি হাইকোর্ট বিভাগের কোনো রায় উপেক্ষা করতে পারেন?",
+          "idealAnswer": "স্যার, কখনোই না। অনুচ্ছেদ ১১১ অনুযায়ী আপিল বিভাগের ঘোষিত আইন হাইকোর্ট বিভাগের ওপর, এবং উভয় বিভাগের ঘোষিত আইন অধস্তন সকল আদালতের ওপর অবশ্যপালনীয় (binding precedent / stare decisis)। আর অনুচ্ছেদ ১০৯ অনুযায়ী হাইকোর্ট বিভাগের অধস্তন সকল আদালত ও ট্রাইব্যুনালের ওপর তত্ত্বাবধান ও নিয়ন্ত্রণের (superintendence and control) ক্ষমতা রয়েছে। এই শৃঙ্খলা আইনের নিশ্চয়তা ও অভিন্নতা রক্ষা করে।",
+          "boardTip": "Stare Decisis এবং অধস্তন আদালতের বাধ্যবাধকতা সংবিধানের ১১১ অনুচ্ছেদে নিহিত।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "জরুরি অবস্থা (Emergency) ঘোষণা করা হলে সংবিধানের কোন কোন মৌলিক অধিকার স্থগিত হয় এবং কোন অধিকারগুলো কোনো অবস্থাতেই স্থগিত করা যায় না?",
+          "idealAnswer": "স্যার, সংবিধানের অনুচ্ছেদ ১৪১খ অনুযায়ী জরুরি অবস্থা চলাকালে অনুচ্ছেদ ৩৬, ৩৭, ৩৮, ৩৯, ৪০ এবং ৪২-এ বর্ণিত ছয়টি মৌলিক অধিকারের বিধিনিষেধ স্বয়ংক্রিয়ভাবে শিথিল/স্থগিত হয়। আর অনুচ্ছেদ ১৪১গ অনুযায়ী রাষ্ট্রপতির আদেশে মৌলিক অধিকার বলবৎ করার অধিকার স্থগিত করা যেতে পারে। তবে জীবন ও ব্যক্তি-স্বাধীনতার অধিকার (অনুচ্ছেদ ৩২), বিচার ও দণ্ড সম্পর্কে রক্ষণ (অনুচ্ছেদ ৩৫—যেমন নির্যাতন নিষিদ্ধকরণ ও Ex-post facto আইন থেকে সুরক্ষা)-সহ অন্যান্য অনুচ্ছেদগুলো স্থগিত করা সাংবিধানিক নয় (অনুচ্ছেদ ১৪১খ-এর আওতার বাইরে থাকায় বিশেষ সুরক্ষিত)।",
+          "boardTip": "১৪১খ-এর ৬টি অনুচ্ছেদ (৩৬-৪০, ৪২) সংখ্যায় মনে রাখলে বিজেএস বোর্ডে তাৎক্ষণিক প্রশংসা পাওয়া যায়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "শেষ প্রশ্ন: 'Justice delayed is justice denied' এবং 'Justice hurried is justice buried'—একজন নবীন বিচারক হিসেবে আপনি এই দুটির মধ্যে কীভাবে ভারসাম্য রাখবেন?",
+          "idealAnswer": "স্যার, আমি সময় ব্যবস্থাপনা ও কঠোর কেস ম্যানেজমেন্টের মাধ্যমে এই ভারসাম্য রাখব। অপ্রয়োজনীয় মুলতবি (adjournment) নিরুৎসাহিত করা, সমন ও সাক্ষ্যগ্রহণ নির্দিষ্ট সময়সূচিতে রাখা এবং ADR (Alternative Dispute Resolution) উৎসাহিত করার মাধ্যমে মামলার জট কমাব। আবার একই সাথে কোনো পক্ষের ন্যায্য শুনানি (Audi Alteram Partem) ও সাক্ষ্য যাচাইয়ের অধিকার ক্ষুণ্ন করে তাড়াহুড়ো করে রায় দেব না। গতি থাকবে প্রক্রিয়ায়, ধৈর্য থাকবে বিচারিক বিবেচনায়।",
+          "boardTip": "'গতি থাকবে প্রক্রিয়ায়, ধৈর্য থাকবে বিচারিক বিবেচনায়'—এ ধরনের পরিমিত উক্তি বিচারক বোর্ডে দারুণ দাগ কাটে।"
+        }
+      ],
+      "verdictNote": "বিজেএস সাংবিধানিক বোর্ডে অনুচ্ছেদের নির্ভুল নম্বর, ল্যান্ডমার্ক মামলার নাম, আইনের শাসনের সূক্ষ্ম পার্থক্য এবং বিচারিক পরিমিতিবোধ মূল্যায়িত হয়।"
+    },
+    {
+      "id": "bjs-criminal-law-evidence",
+      "categoryId": "bjs-viva",
+      "title": "BJS (Judge) — Criminal Law (CrPC, Penal Code & Evidence Act)",
+      "targetPost": "Judicial Magistrate / Assistant Judge (BJS)",
+      "boardComposition": "Chairman (BJSC Member), Member 1 (District & Sessions Judge / Retd. Justice), Member 2 (Criminal Law Expert)",
+      "durationMin": 17,
+      "language": "Bangla / English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। ফৌজদারি কার্যবিধি (CrPC, 1898)-তে 'Acquittal' (খালাস) এবং 'Discharge' (অব্যাহতি)-এর মধ্যে পার্থক্য কী?",
+          "idealAnswer": "স্যার, Discharge (ধারা ২৪১ক বা ২৬৫গ) দেওয়া হয় অভিযোগ গঠনের (Charge Framing) পূর্বে—যখন বিচারক নথিপত্র ও শুনানি শেষে দেখেন যে অভিযুক্তের বিরুদ্ধে অভিযোগ গঠনের পর্যাপ্ত ভিত্তি নেই। এতে পরবর্তী সময়ে নতুন তথ্য-প্রমাণ পাওয়া গেলে পুনরায় মামলা চলতে পারে এবং Double Jeopardy (CrPC ৪০৩ ধারা) প্রযোজ্য হয় না। অন্যদিকে Acquittal বা খালাস দেওয়া হয় অভিযোগ গঠন ও বিচার/সাক্ষ্যগ্রহণ শেষে, যখন অভিযোগ সন্দেহাতীতভাবে প্রমাণিত হয় না। একই অপরাধে খালাসপ্রাপ্ত ব্যক্তির বিরুদ্ধে পুনরায় বিচার করা যায় না।",
+          "boardTip": "Charge Framing-এর আগে/পরে এবং ধারা ৪০৩ (Double Jeopardy)-এর প্রভাব স্পষ্টভাবে আলাদা করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "পেনাল কোডের ধারা ২৯৯ (Culpable Homicide) এবং ধারা ৩০০ (Murder)-এর মধ্যে মূল সূক্ষ্ম পার্থক্য কী? বিখ্যাত উক্তিটি মনে আছে?",
+          "idealAnswer": "স্যার, স্যার মেলভিল (R. vs. Govinda মামলায়) বলেছিলেন: 'All murders are culpable homicide, but all culpable homicides are not murder.' মূল পার্থক্য হলো অপরাধী অভিপ্রায় (mens rea) ও মৃত্যু ঘটানোর সম্ভাব্যতার মাত্রা (degree of probability)। ধারা ২৯৯-এ মৃত্যু ঘটানোর সম্ভাবনা থাকে 'likely to cause death', আর ধারা ৩০০-তে তা প্রায় নিশ্চিত বা 'sufficient in the ordinary course of nature to cause death' কিংবা ধারা ৩০০-এর ৪টি ক্লজের অন্তর্ভুক্ত এবং ৫টি ব্যতিক্রমের (যেমন grave and sudden provocation, exceeding right of private defense ইত্যাদি) বাইরে হতে হয়।",
+          "boardTip": "R. vs. Govinda মামলার মূলনীতি ও 'probability degree'—ক্রিমিনাল ল' বোর্ডের সবচেয়ে পছন্দের প্রশ্ন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Common Intention (Section 34) এবং Common Object (Section 149) of Penal Code-এর মধ্যে তিনটি মূল পার্থক্য বলুন।",
+          "idealAnswer": "স্যার, প্রথমত, ধারা ৩৪-এ অন্তত ২ জন ব্যক্তি যথেষ্ট, আর ধারা ১৪৯-এ বেআইনি সমাবেশের (Section 141) জন্য ন্যূনতম ৫ জন ব্যক্তি আবশ্যক। দ্বিতীয়ত, ধারা ৩৪ নিজে কোনো স্বতন্ত্র অপরাধ (substantive offence) নয়—এটি যৌথ দায়বদ্ধতার একটি নীতি (rule of evidence/joint liability); কিন্তু ধারা ১৪৯ নিজেই একটি স্বতন্ত্র অপরাধ। তৃতীয়ত, ধারা ৩৪-এ পূর্বপরিকল্পনা (pre-arranged plan বা ঘটনার মুহূর্তে সৃষ্ট meeting of minds) ও অপরাধমূলক কাজে সক্রিয় অংশগ্রহণ জরুরি; আর ধারা ১৪৯-এ বেআইনি সমাবেশের সদস্য হওয়া এবং সাধারণ উদ্দেশ্য (common object) জানলেই দায় বর্তায়।",
+          "boardTip": "সংখ্যা (২ বনাম ৫), স্বতন্ত্র অপরাধ (না বনাম হ্যাঁ) এবং অংশগ্রহণ—এই ৩ পয়েন্টে সাজিয়ে বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "একজন ম্যাজিস্ট্রেট হিসেবে আপনি CrPC ধারা ১৬৪-এর অধীনে একজন আসামির দোষ স্বীকারোক্তিমূলক জবানবন্দি (Confessional Statement) রেকর্ড করছেন। কোন অপরিহার্য শর্তগুলো না মানলে ওই স্বীকারোক্তি মূল্যহীন হবে?",
+          "idealAnswer": "স্যার, ধারা ১৬৪ এবং ৩৬৪ কঠোরভাবে অনুসরণ করতে হবে। প্রথমত, আসামিকে পুলিশের হেফাজত থেকে সরিয়ে নিয়ে অন্তত ৩ ঘণ্টা নিরিবিলি পরিবেশে চিন্তা করার (reflection time) সুযোগ দিতে হবে। দ্বিতীয়ত, আসামিকে স্পষ্টভাবে জানাতে হবে যে তিনি স্বীকারোক্তি দিতে বাধ্য নন এবং দিলে তা তাঁর বিরুদ্ধেই সাক্ষ্য হিসেবে ব্যবহৃত হতে পারে। তৃতীয়ত, পুলিশ বা ভয়ভীতির কোনো প্রভাব নেই—তা নিশ্চিত হতে হবে এবং স্বেচ্ছাপ্রণোদিত (voluntary) বলে ম্যাজিস্ট্রেট সন্তুষ্ট হলেই জবানবন্দি রেকর্ড করবেন। চতুর্থত, জবানবন্দিটি পড়ে শুনিয়ে আসামির স্বাক্ষর ও ম্যাজিস্ট্রেটের নির্ধারিত সনদ (memorandum) যুক্ত করতে হবে।",
+          "boardTip": "reflection time (পুলিশমুক্ত পরিবেশ) + সতর্কবাণী + voluntariness + ধারা ৩৬৪ সনদ—সবগুলো ক্রমানুসারে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "সাক্ষ্য আইন, ১৮৭২-এ (Evidence Act) 'Admission' এবং 'Confession'-এর মধ্যে পার্থক্য কী? আর ২০২২ সালের সংশোধনীতে সবচেয়ে গুরুত্বপূর্ণ কী পরিবর্তন এসেছে?",
+          "idealAnswer": "স্যার, Admission (ধারা ১৭) দেওয়ানি ও ফৌজদারি উভয় মামলায় কোনো প্রাসঙ্গিক ঘটনার স্বীকৃতি হতে পারে; এটি সবসময় সম্পূর্ণ দোষ স্বীকার নয়। অন্যদিকে Confession কেবল ফৌজদারি মামলায় অভিযুক্ত ব্যক্তির সরাসরি ও নিঃশর্ত দোষ স্বীকার (ধারা ২৪-২৯ অনুযায়ী)। সব Confession-ই Admission, কিন্তু সব Admission Confession নয়। আর Evidence Act (Amendment) Act, 2022-এর দুটি যুগান্তকারী পরিবর্তন হলো: (১) ডিজিটাল বা ইলেকট্রনিক রেকর্ডকে (ধারা ৩, ৬৫ক, ৬৫খ ও ৪৫ক) আনুষ্ঠানিকভাবে সাক্ষ্য হিসেবে গ্রহণযোগ্য করা ও ফরেনসিক পরীক্ষার বিধান, এবং (২) ধর্ষণ বা যৌন সহিংসতার মামলায় ভুক্তভোগীর চরিত্রগত প্রশ্ন নিষিদ্ধ করে ধারা ১৫৫(৪) বিলুপ্ত করা।",
+          "boardTip": "২০২২ সালের সংশোধনী (ডিজিটাল সাক্ষ্য + ধারা ১৫৫(৪) বাতিল) উল্লেখ করা বিজেএস বোর্ডে অসাধারণ আধুনিক আপডেট।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "What is 'Dying Declaration' under Section 32(1) of the Evidence Act? Can a conviction be based solely on an uncorroborated dying declaration?",
+          "idealAnswer": "Sir, under Section 32(1), a statement made by a person as to the cause of his death, or any circumstances of the transaction resulting in his death, is relevant even if he is dead and cannot be cross-examined—provided his death is in question. Unlike English law, under our Evidence Act the declarant need not be under expectation of death at the time of making the statement. Yes, a conviction can legally be based solely on a dying declaration if the court is completely satisfied that it is true, voluntary, coherent, and free from tutoring—because of the principle 'nemo moriturus praesumitur mentiri' (a dying person is presumed not to meet his Maker with a lie).",
+          "boardTip": "'Expectation of death জরুরি নয়' (ইংরেজি আইনের সাথে পার্থক্য)—এই পয়েন্টটি অনেকেই মিস করেন, বললে দারুণ নম্বর পাবেন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "পুলিশের কাছে দেওয়া আসামির স্বীকারোক্তি কি আদালতে গ্রহণযোগ্য? Evidence Act-এর কোন ধারা এর ব্যতিক্রম দেয়?",
+          "idealAnswer": "স্যার, ধারা ২৫ অনুযায়ী পুলিশ কর্মকর্তার নিকট প্রদত্ত কোনো স্বীকারোক্তি আসামির বিরুদ্ধে প্রমাণ করা যাবে না, এবং ধারা ২৬ অনুযায়ী পুলিশ হেফাজতে থাকাকালীন ম্যাজিস্ট্রেটের সরাসরি উপস্থিতি ছাড়া অন্য কারো কাছে দেওয়া স্বীকারোক্তিও অগ্রহণযোগ্য। তবে এর গুরুত্বপূর্ণ ব্যতিক্রম হলো ধারা ২৭ (Doctrine of Confirmation by Subsequent Facts)—যদি পুলিশ হেফাজতে থাকা আসামির দেওয়া তথ্যের ভিত্তিতে নতুন কোনো বস্তু বা ঘটনা (যেমন লুকানো হত্যার অস্ত্র) বাস্তবে আবিষ্কৃত হয়, তবে কেবল সেই আবিষ্কারের সাথে প্রত্যক্ষভাবে সম্পর্কিত তথ্যটুকু আদালতে প্রমাণ করা যাবে।",
+          "boardTip": "ধারা ২৫, ২৬ ও ব্যতিক্রম ২৭—তিনটির সংযোগ স্পষ্ট ও নিখুঁতভাবে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "CrPC ধারা ৪৯৬, ৪৯৭ ও ৪৯৮-এর আওতায় জামিন (Bail) দেওয়ার ক্ষেত্রে একজন ম্যাজিস্ট্রেটের মূল বিবেচ্য বিষয় কী কী?",
+          "idealAnswer": "স্যার, ধারা ৪৯৬ অনুযায়ী জামিনযোগ্য (bailable) অপরাধে জামিন পাওয়া অভিযুক্তের আইনগত অধিকার। ধারা ৪৯৭ অনুযায়ী জামিন-অযোগ্য (non-bailable) অপরাধে জামিন আদালতের বিচারিক বিবেচনাধীন (judicial discretion)—তবে নারী, শিশু (১৬ বছরের নিচে), অসুস্থ বা অক্ষম ব্যক্তির ক্ষেত্রে উদার বিধান রয়েছে। বিবেচ্য বিষয়গুলো হলো: অভিযোগের গুরুত্ব ও সাজা, আসামির পলায়নের ঝুঁকি (flight risk), সাক্ষী প্রভাবিত বা প্রমাণ নষ্ট করার আশঙ্কা, প্রাথমিক সাক্ষ্যের (prima facie case) শক্তি এবং বিচার-পূর্ব দীর্ঘ কারাবাস। আর ধারা ৪৯৮ হাইকোর্ট বিভাগ ও দায়রা জজের বিশেষ/আগাম জামিন ক্ষমতা নির্দেশ করে।",
+          "boardTip": "'Bail is the rule, jail is the exception'—তবে অপরাধের গুরুত্ব ও সাক্ষী প্রভাবিত হওয়ার ঝুঁকি ভারসাম্যসহ বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "‘Burden of Proof’ (Section 101) এবং ‘Onus of Proof’-এর মধ্যে পার্থক্য কী? ফৌজদারি মামলায় এটি কখনো কি আসামির ওপর বর্তায়?",
+          "idealAnswer": "স্যার, Burden of Proof বা ধারা ১০১ অনুযায়ী মূল অভিযোগ সন্দেহাতীতভাবে প্রমাণের দায়ভার সবসময় প্রসিকিউশন বা বাদীর ওপর থাকে এবং তা কখনো স্থানান্তরিত হয় না। অন্যদিকে Onus of Proof (ধারা ১০২) সাক্ষ্য প্রমাণের অগ্রগতির সাথে সাথে এক পক্ষ থেকে অন্য পক্ষে স্থানান্তরিত হতে পারে। ফৌজদারি মামলায় মূল দায় প্রসিকিউশনের হলেও ধারা ১০৫ অনুযায়ী আসামি যদি কোনো সাধারণ বা বিশেষ ব্যতিক্রম (যেমন আত্মরক্ষা বা উন্মাদনা—Section 84) দাবি করেন, তবে সেই ব্যতিক্রম প্রমাণের দায় আসামির ওপর বর্তায়; এবং ধারা ১০৬ অনুযায়ী বিশেষভাবে কারো জানা ঘটনা প্রমাণের দায় তার ওপরই থাকে।",
+          "boardTip": "ধারা ১০১, ১০২, ১০৫ ও ১০৬-এর সংক্ষেপে সঠিক বিন্যাস বিচারিক গভীরতা প্রমাণ করে।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ধরুন একজন জুডিশিয়াল ম্যাজিস্ট্রেট হিসেবে আপনি দেখলেন মামলার তদন্ত কর্মকর্তা ইচ্ছাকৃতভাবে দুর্বল তদন্ত করেছেন এবং মূল আসামির নাম চার্জশিট থেকে বাদ দিয়েছেন। আপনার কী করণীয়?",
+          "idealAnswer": "স্যার, আদালত পুলিশের তদন্তের কাছে নীরব দর্শক নয়। প্রথমত, আমি বাদীর নারাজি আবেদন বা নথিপত্রের ভিত্তিতে CrPC ১৭৩(৩খ) ধারা অনুযায়ী অধিকতর তদন্তের (further investigation) নির্দেশ দিতে পারি অথবা ধারা ১৯০/২০০-২০২ অনুযায়ী বিচারিক অনুসন্ধান ও আমলে নেওয়ার ক্ষমতা প্রয়োগ করতে পারি। দ্বিতীয়ত, যদি চার্জশিট-পরবর্তী বিচারের সময় সাক্ষ্যে অন্য কারো জড়িত থাকার শক্ত প্রমাণ মেলে, তবে CrPC-তে সংশ্লিষ্ট ক্ষমতা অনুযায়ী পদক্ষেপ এবং দায়িত্বে অবহেলার জন্য সংশ্লিষ্ট তদন্ত কর্মকর্তার বিরুদ্ধে বিভাগীয় ব্যবস্থার সুপারিশ করে পর্যবেক্ষণ দিতে পারি।",
+          "boardTip": "বিচারের ক্ষেত্রে 'Neutral Umpire' হয়েও আইনের আওতায় ন্যায়বিচার রক্ষার সক্রিয় ক্ষমতা স্পষ্ট করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "শেষ প্রশ্ন: ফৌজদারি বিচারব্যবস্থায় 'Presumption of Innocence' কেন এত গুরুত্বপূর্ণ?",
+          "idealAnswer": "স্যার, 'Presumption of Innocence' (যতক্ষণ না দোষ প্রমাণিত হচ্ছে, ততক্ষণ নির্দোষ) এবং 'Blackstone's ratio' নাগরিককে রাষ্ট্রের অযৌক্তিক শক্তি প্রয়োগ থেকে রক্ষা করে। এটি সংবিধানের ৩৫ অনুচ্ছেদের ন্যায়বিচারের চেতনাকে সমুন্নত রাখে এবং প্রমাণ করে যে দণ্ড দেওয়ার আগে সন্দেহাতীত সত্যে পৌঁছানোই সভ্য বিচারব্যবস্থার ভিত্তি।",
+          "boardTip": "তত্ত্ব ও সংবিধানের অনুচ্ছেদ ৩৫-এর সংযোগ ঘটিয়ে দৃঢ় ও সংক্ষিপ্ত সমাপ্তি দিন।"
+        }
+      ],
+      "verdictNote": "ক্রিমিনাল ল' বোর্ডে CrPC, Penal Code ও Evidence Act (সংশোধনী ২০২২)-এর মূল ধারাগুলো, প্র্যাকটিক্যাল জবানবন্দি প্রক্রিয়া এবং নিরপেক্ষ বিচারিক দৃষ্টিভঙ্গি বিশেষভাবে দেখা হয়।"
+    },
+    {
+      "id": "bjs-civil-law-ethics",
+      "categoryId": "bjs-viva",
+      "title": "BJS (Judge) — Civil Procedure (CPC), Specific Relief & Judicial Ethics",
+      "targetPost": "Assistant Judge (Bangladesh Judicial Service)",
+      "boardComposition": "Chairman (BJSC Member), Member 1 (Senior District Judge), Member 2 (Professor of Civil & Jurisprudence Law)",
+      "durationMin": 16,
+      "language": "Bangla / English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। একজন সহকারী জজের প্রধান দেওয়ানি এখতিয়ার (Pecuniary Jurisdiction) কত? ২০২১ সালের সংশোধনী (Civil Courts Amendment Act) অনুযায়ী পরিবর্তনটি বলুন।",
+          "idealAnswer": "স্যার, Civil Courts (Amendment) Act, 2021 অনুযায়ী একজন Assistant Judge (সহকারী জজ) ১৫ লাখ টাকা পর্যন্ত মূল্যমানের দেওয়ানি মোকদ্দমা বিচার করতে পারেন। Senior Assistant Judge (সিনিয়র সহকারী জজ) ১৫ লাখ ১ টাকা থেকে ২৫ লাখ টাকা পর্যন্ত, এবং Joint District Judge (যুগ্ম জেলা জজ) ২৫ লাখ ১ টাকা থেকে সীমাহীন (unlimited) মূল্যমানের মোকদ্দমা বিচার করেন। এছাড়া District Judge-এর আপিল এখতিয়ার ৫ লাখ থেকে বাড়িয়ে ৫ কোটি টাকা করা হয়েছে।",
+          "boardTip": "২০২১ সংশোধনীর চারটি অঙ্ক (১৫ লাখ, ২৫ লাখ, সীমাহীন ও ৫ কোটি আপিল)—কোনোভাবেই পুরোনো অঙ্ক বলবেন না!"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "CPC-এর ধারা ১০ (Res Sub-Judice) এবং ধারা ১১ (Res Judicata)-এর মধ্যে মূল পার্থক্য কী?",
+          "idealAnswer": "স্যার, ধারা ১০ (Res Sub-Judice) কোনো বিচারাধীন মামলার ক্ষেত্রে প্রযোজ্য—একই পক্ষ ও একই বিষয়বস্তু নিয়ে আগে থেকে একটি মামলা চলমান থাকলে পরের মামলাটির বিচার কার্যক্রম স্থগিত (stay) রাখা হয়। অন্যদিকে ধারা ১১ (Res Judicata) ইতোমধ্যে চূড়ান্তভাবে নিষ্পত্তিকৃত মামলার ক্ষেত্রে প্রযোজ্য—যাতে একই পক্ষ ও একই বিষয়ে দ্বিতীয়বার মামলা করা সম্পূর্ণ বারিত (bar) হয়। উভয়ের মূল লক্ষ্য হলো পরস্পরবিরোধী রায় এড়ানো এবং আদালতের সময় ও পক্ষগুলোর হয়রানি কমানো।",
+          "boardTip": "'Stay of subsequent suit' (ধারা ১০) বনাম 'Bar to subsequent suit' (ধারা ১১)—স্পষ্ট শব্দ দুটি ব্যবহার করুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "দেওয়ানি মামলায় Order 7 Rule 11 (Rejection of Plaint) এবং Order 7 Rule 10 (Return of Plaint)-এর মধ্যে পার্থক্য বলুন।",
+          "idealAnswer": "স্যার, Order 7 Rule 10 (আরজি ফেরত) তখন দেওয়া হয় যখন দেখা যায় আদালতে মামলার এখতিয়ার (territorial বা pecuniary jurisdiction) নেই; তখন সঠিক আদালতে দাখিল করার জন্য আরজি ফেরত দেওয়া হয়। আর Order 7 Rule 11 (আরজি প্রত্যাখ্যান) দেওয়া হয় যখন আরজিতে কোনো 'cause of action' না থাকে, দাবির মূল্য কম দেখানো হয় বা কোর্ট ফি কম দেওয়া হয় এবং সময় দিলেও তা পূরণ করা না হয়, অথবা আইন দ্বারা মামলাটি বারিত (যেমন তামাদি বা Limitation Act দ্বারা বারিত) হয়। Rule 11-এর আদেশ একটি 'Decree' হিসেবে গণ্য হয় এবং এর বিরুদ্ধে আপিল চলে, আর Rule 10-এর আদেশ কেবল 'Appealable Order'।",
+          "boardTip": "Rule 11 = Decree (আপিল চলে, নির্ধারিত শর্ত সাপেক্ষে নতুন মামলা করা যায় Order 7 Rule 13-এ)—এই সূক্ষ্ম তথ্যটি দারুণ প্লাস পয়েন্ট।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Specific Relief Act, 1877 অনুযায়ী 'Temporary Injunction' এবং 'Perpetual Injunction' কোথায় দেওয়া হয়? অস্থায়ী নিষেধাজ্ঞা দেওয়ার তিনটি মূল শর্ত কী?",
+          "idealAnswer": "স্যার, Specific Relief Act-এর ধারা ৫৩ অনুযায়ী Temporary Injunction (অস্থায়ী নিষেধাজ্ঞা) CPC-এর Order 39 Rule 1 ও 2 দ্বারা নিয়ন্ত্রিত হয় এবং এটি মামলার যেকোনো পর্যায়ে অন্তর্বর্তীকালীন সুরক্ষা হিসেবে দেওয়া হয়। আর Perpetual Injunction (স্থায়ী নিষেধাজ্ঞা) ধারা ৫৪ অনুযায়ী চূড়ান্ত শুনানি শেষে ডিক্রির মাধ্যমে দেওয়া হয়। অস্থায়ী নিষেধাজ্ঞার তিনটি ক্লাসিক শর্ত হলো: (১) Prima facie arguable case (মামলার প্রাথমিক শক্ত ভিত্তি), (২) Balance of convenience and inconvenience (সুবিধা-অসুবিধার ভারসাম্য), এবং (৩) Irreparable loss or injury (অপূরণীয় ক্ষতি, যা অর্থ দিয়ে পূরণ সম্ভব নয়)।",
+          "boardTip": "তিনটি শর্তকে অবশ্যই একই ক্রমে পরিষ্কারভাবে বলুন; এগুলো দেওয়ানি ভাইভার হৃদপিণ্ড।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "ধারা ৪২ (Declaratory Decree)-এর আওতায় কেবল ঘোষণা চেয়ে মামলা করা কি সবসময় গ্রহণযোগ্য?",
+          "idealAnswer": "স্যার, না—ধারা ৪২-এর Proviso অনুযায়ী যদি বাদী ঘোষণার পাশাপাশি কোনো 'further relief' (যেমন দখল পুনরুদ্ধার) পাওয়ার যোগ্য হন কিন্তু ইচ্ছাকৃতভাবে তা না চান, তাহলে আদালত কেবল ঘোষণামূলক ডিক্রি দেবেন না। কারণ আদালতের নীতি হলো খণ্ডিত বা অসম্পূর্ণ প্রতিকার না দিয়ে সম্পূর্ণ বিরোধের নিষ্পত্তি নিশ্চিত করা।",
+          "boardTip": "'Further relief'-এর শর্ত এবং এর বাস্তব উদাহরণ (স্বত্বের সাথে দখল না থাকা অবস্থায় দখল পুনরুদ্ধার না চাওয়া) বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "What is the distinction between 'Decree', 'Order', and 'Judgment' under Section 2 of the CPC?",
+          "idealAnswer": "Sir, under Section 2(9), a 'Judgment' is the statement given by the judge outlining the grounds of a decree or order. Under Section 2(2), a 'Decree' is the formal expression of an adjudication that conclusively determines the rights of parties regarding matters in controversy in a suit (it may be preliminary or final). Under Section 2(14), an 'Order' is the formal expression of any decision of a civil court that is not a decree. Every decree is appealable unless barred, whereas only specific orders listed under Section 104 and Order 43 Rule 1 are appealable.",
+          "boardTip": "Section 2(2), 2(9), 2(14) এবং আপিলযোগ্যতার পার্থক্য—তিনটি একসাথে বললে পূর্ণ নম্বর।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "দেওয়ানি মামলার দীর্ঘসূত্রিতা কমাতে CPC-এর ধারা 89A (Mediation / মধ্যস্থতা)-এর বাস্তব প্রয়োগ ও চ্যালেঞ্জ কী?",
+          "idealAnswer": "স্যার, ধারা 89A অনুযায়ী লিখিত জবাব দাখিলের পর আদালত পক্ষগুলোকে মধ্যস্থতার মাধ্যমে বিরোধ নিষ্পত্তির জন্য বাধ্যতামূলকভাবে পাঠান। এটি দ্রুত, কম খরচে ও পরস্পরের সম্পর্ক বজায় রেখে বিরোধ মিটিয়ে দেয়। তবে বাস্তব চ্যালেঞ্জগুলো হলো—আইনজীবী ও পক্ষগুলোর মধ্যে আস্থাহীনতা, ফি-সংক্রান্ত অনাগ্রহ এবং অনেক সময় দীর্ঘ বিচারিক জটের মানসিকতা। একজন সহকারী জজ হিসেবে আমি পক্ষগুলোকে সহজ বাংলায় মধ্যস্থতার সুবিধা বুঝিয়ে সক্রিয় ও নিরপেক্ষ ভূমিকা রাখব।",
+          "boardTip": "দেওয়ানি আদালতে ADR-কে সফল করার জন্য বিচারকের ব্যক্তিগত উদ্যোগের গুরুত্ব উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একজন সহকারী জজ হিসেবে আপনি নতুন জেলায় যোগ দিলেন। একদিন শুনানি শেষে দেখলেন একটি জমিজমা মামলার বাদী আপনার দূরসম্পর্কের চাচা। আপনি কী করবেন?",
+          "idealAnswer": "স্যার, আমি অবিলম্বে ওই মামলাটি শুনানি ও বিচার করা থেকে নিজেকে প্রত্যাহার (recusal) করব। কারণ বিচারিক নৈতিকতার স্বর্ণসূত্র হলো—'Justice must not only be done, but must also be seen to be done.' আমি বিষয়টি লিখিতভাবে জেলা জজ মহোদয়ের নজরে আনব যেন মামলাটি অন্য কোনো উপযুক্ত আদালতে বদলি করা হয়। এই প্রক্রিয়ায় কারো পক্ষ থেকে নিরপেক্ষতা নিয়ে কোনো প্রশ্নই উঠবে না।",
+          "boardTip": "'Nemo judex in causa sua' (নিজের মামলায় নিজে বিচারক নয়) এবং Recusal—উত্তরটিকে নিখুঁত করে তোলে।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Inherent Power of Civil Court (Section 151 CPC) বলতে কী বোঝায়? কোনো স্পষ্ট আইনি বিধান থাকলে কি ধারা ১৫১ ব্যবহার করা যায়?",
+          "idealAnswer": "স্যার, ধারা ১৫১ অনুযায়ী ন্যায়বিচার নিশ্চিত করা (ends of justice) এবং আদালতের প্রক্রিয়ার অপব্যবহার রোধ (abuse of the process of court) করতে দেওয়ানি আদালতের সহজাত ক্ষমতা রয়েছে। তবে এটি কোনো অসীম ক্ষমতা নয়—যদি CPC-তে কোনো সুনির্দিষ্ট বিধান বা নিষেধাজ্ঞা থাকে, তবে সেই বিধানকে পাশ কাটিয়ে ধারা ১৫১ ব্যবহার করা যাবে না। এটি কেবল আইনের শূন্যতা বা বিশেষ জরুরি পরিস্থিতির পরিপূরক হিসেবে ব্যবহৃত হয়।",
+          "boardTip": "'Cannot override express provisions of the Code'—এই সীমাবদ্ধতা উল্লেখ করতে ভুলবেন না।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "তামাদি আইন, ১৯০৮ (Limitation Act)-এর ধারা ৩ ও ধারা ৫-এর পার্থক্য বলুন। মূল দেওয়ানি মামলা দায়েরের ক্ষেত্রে কি ধারা ৫-এ বিলম্ব মওকুফ পাওয়া যায়?",
+          "idealAnswer": "স্যার, ধারা ৩ অনুযায়ী তামাদি মেয়াদ পেরিয়ে গেলে মামলা, আপিল বা আবেদন (বিপক্ষের আপত্তি না থাকলেও) আদালত স্বপ্রণোদিতভাবে খারিজ করতে বাধ্য। ধারা ৫-এ 'sufficient cause' দেখালে আপিল বা নির্ধারিত আবেদনের ক্ষেত্রে বিলম্ব মওকুফ (condonation of delay) করা যায়। কিন্তু মূল দেওয়ানি মামলা (original suit) বা ডিক্রি জারির আবেদনের (execution application) ক্ষেত্রে ধারা ৫ প্রযোজ্য নয়।",
+          "boardTip": "'Original suit-এ Section 5 চলে না'—এই একটি লাইনই বিজেএস পরীক্ষায় নম্বর বাঁচিয়ে দেয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "ধন্যবাদ। শেষ প্রশ্ন—বিচারকের জন্য কোড অব কনডাক্ট অনুযায়ী সামাজিক যোগাযোগমাধ্যম বা জনসমাগমে কেমন আচরণ করা উচিত?",
+          "idealAnswer": "স্যার, বিচারকের মর্যাদা ও নিরপেক্ষতা রক্ষার্থে জনসমাগম ও সামাজিক যোগাযোগমাধ্যমে অত্যন্ত সংযত ও দূরত্বপূর্ণ (aloofness with dignity) আচরণ বজায় রাখা উচিত। কোনো বিতর্কিত রাজনৈতিক বা সামাজিক আলোচনায় মন্তব্য করা, পক্ষ-সংশ্লিষ্ট কারো সাথে ব্যক্তিগত সখ্যতা গড়ে তোলা কিংবা ব্যক্তিগত জীবনের অতিরিক্ত তথ্য প্রকাশ করা বিচার বিভাগের প্রতি জনগণের আস্থাকে ক্ষুণ্ন করতে পারে।",
+          "boardTip": "ব্যাঙ্গালোর প্রিন্সিপালস অব জুডিশিয়াল কন্ডাক্ট (Bangalore Principles)-এর 'Propriety' ও 'Impartiality' নাম উল্লেখ করলে অতিরিক্ত প্রশংসা পাবেন।"
+        }
+      ],
+      "verdictNote": "সিভিল ল' বোর্ডে ২০২১ সংশোধিত এখতিয়ার, CPC-এর মৌলিক বিধান (ধারা ১০, ১১, ১৫১, Order 7), Specific Relief ও তামাদি আইনের নির্ভুল প্রয়োগ এবং বিচারিক নৈতিকতা মূল লক্ষ্য।"
+    },
+    {
+      "id": "bpsc-noncadre-9th-ministry",
+      "categoryId": "bpsc-viva",
+      "title": "BPSC Non-Cadre 9th Grade — General / Ministry Administrative Board",
+      "targetPost": "Assistant Director / Administrative Officer / Research Officer (Grade 9)",
+      "boardComposition": "Chairman (BPSC Member), Member 1 (Joint Secretary, Relevant Ministry), Member 2 (Public Administration Specialist)",
+      "durationMin": 15,
+      "language": "Bangla / English",
+      "difficulty": "Moderate",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। আপনি যে ৯ম গ্রেড নন-ক্যাডার পদের জন্য আবেদন করেছেন, এই মন্ত্রণালয়/দপ্তরের মূল কাজ কী এবং আপনি কেন এখানে যুক্ত হতে চান?",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। [মন্ত্রণালয়/দপ্তরের নাম] মূলত সরকারের [নির্দিষ্ট খাত—যেমন নীতি প্রণয়ন, প্রকল্প তদারকি, গবেষণা বা নাগরিক সেবা] কার্যক্রম পরিচালনা করে। আমি বিশ্বাস করি নন-ক্যাডার ৯ম গ্রেডের পদগুলো মাঠ ও সচিবালয়ে কাজের গভীর বিশেষায়িত ধারাবাহিকতা বজায় রাখে। আমার [শিক্ষাগত বিষয়]-এর গবেষণা ও বিশ্লেষণী দক্ষতা আমি এই দপ্তরের দীর্ঘমেয়াদি পরিকল্পনা ও দক্ষ প্রশাসনিক সেবায় কাজে লাগাতে চাই।",
+          "boardTip": "ভাইভায় যাওয়ার আগে সংশ্লিষ্ট মন্ত্রণালয় বা অধিদপ্তরের ওয়েবসাইট থেকে Mission, Vision ও ৩টি চলমান ফ্ল্যাগশিপ প্রকল্প পড়ে নিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "বাংলাদেশ সরকারের 'সচিবালয় নির্দেশমালা (Secretariat Instructions)' অনুযায়ী নথি ব্যবস্থাপনার দুটি মূল ধাপ এবং 'নোট' ও 'ড্রাফট'-এর পার্থক্য বলুন।",
+          "idealAnswer": "স্যার, সচিবালয় নির্দেশমালা অনুযায়ী কোনো পত্র প্রাপ্তির পর তা ডায়েরিভুক্ত করে সংশ্লিষ্ট শাখায় উপস্থাপন ও নথির (File) নোট-শিটে প্রস্তাব আকারে তুলে ধরা হয়। 'নোট' (Note) হলো ফাইলের বাম পাশে লেখা বিশ্লেষণী অংশ—যেখানে পূর্ববর্তী নজির, প্রাসঙ্গিক আইন/বিধি ও কর্মকর্তার মতামত থাকে। আর 'ড্রাফট' (Draft) বা খসড়া পত্র হলো সিদ্ধান্ত অনুমোদিত হওয়ার পর বাইরে প্রেরণের জন্য প্রস্তুতকৃত চিঠির খসড়া, যা ফাইলের ডান পাশে (পত্রাংশে) থাকে।",
+          "boardTip": "নোট (বাম পাশ) বনাম পত্রাংশ/ড্রাফট (ডান পাশ)—এই প্র্যাকটিক্যাল অফিস জ্ঞান নন-ক্যাডার বোর্ডে বিশাল প্লাস পয়েন্ট।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "সরকারি কর্মকর্তা-কর্মচারীদের জন্য 'APA' (Annual Performance Agreement) এবং 'NIS' (National Integrity Strategy) কী? এগুলো কীভাবে সুশাসন বাড়ায়?",
+          "idealAnswer": "স্যার, APA বা বার্ষিক কর্মসম্পাদন চুক্তি হলো মন্ত্রিপরিষদ বিভাগের সাথে মন্ত্রণালয়/দপ্তরের একটি ফলাফলভিত্তিক চুক্তি, যেখানে নির্দিষ্ট লক্ষ্যমাত্রা, সূচক ও সময়সীমা নির্ধারিত থাকে—এর ফলে কাজের জবাবদিহিতা ও গতি বাড়ে। আর NIS বা জাতীয় শুদ্ধাচার কৌশল হলো দুর্নীতি প্রতিরোধ, নৈতিকতা চর্চা ও স্বচ্ছ সরকারি সেবা নিশ্চিত করার একটি প্রাতিষ্ঠানিক কাঠামো (যেমন ই-জিপি, তথ্য অধিকার ও অভিযোগ নিষ্পত্তি ব্যবস্থা)।",
+          "boardTip": "APA (ফলাফল ও জবাবদিহিতা) এবং NIS (নৈতিকতা ও দুর্নীতি প্রতিরোধ)—সংক্ষেপে দুটির সংযোগ তুলে ধরুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "সরকারি ক্রয় ব্যবস্থাপনায় PPR 2008 (Public Procurement Rules) এবং e-GP (Electronic Government Procurement)-এর মূল উদ্দেশ্য কী?",
+          "idealAnswer": "স্যার, PPA 2006 ও PPR 2008-এর মূল উদ্দেশ্য হলো সরকারি অর্থ ব্যয়ে স্বচ্ছতা, প্রতিযোগিতা, ন্যায্যতা ও 'Value for Money' নিশ্চিত করা। e-GP সিস্টেম চালু হওয়ায় অনলাইনে দরপত্র আহ্বান, জমা ও মূল্যায়ন করা সম্ভব হচ্ছে—যা সিন্ডিকেট, টেন্ডার ছিনতাই, সময়ক্ষেপণ ও মানবিক হস্তক্ষেপজনিত দুর্নীতি অনেকাংশে কমিয়ে এনেছে।",
+          "boardTip": "'Value for Money', স্বচ্ছতা ও প্রতিযোগিতা—এই ৩টি মূলনীতির নাম অবশ্যই উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একজন নন-ক্যাডার ৯ম গ্রেড কর্মকর্তার ক্ষেত্রে পদোন্নতির সুযোগ তুলনামূলক সীমিত হতে পারে। কয়েক বছর পর হতাশ হয়ে চাকরি ছেড়ে দেবেন না তো?",
+          "idealAnswer": "স্যার, আমি জেনেই আবেদন করেছি। আমার কাছে একটি স্থিতিশীল ও বিশেষায়িত পদে দীর্ঘদিন কাজ করে খাতভিত্তিক গভীর দক্ষতা অর্জন করাও বড় পেশাগত অর্জন। পাশাপাশি বর্তমানে সরকারের বিভিন্ন অর্গানোগ্রাম সংস্কারে নন-ক্যাডার পদোন্নতির পথও উন্নত হচ্ছে। আমি হতাশার বদলে নিজের কাজের মান ও দক্ষতা দিয়ে প্রতিষ্ঠানে অপরিহার্য অবদান রাখতে চাই।",
+          "boardTip": "পদোন্নতি নিয়ে নেতিবাচক অভিযোগ নয়, স্থিতিশীল অবদান ও শেখার আগ্রহ দেখান।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "তথ্য অধিকার আইন, ২০০৯ (Right to Information Act) অনুযায়ী একজন নাগরিক কীভাবে তথ্য চাইতে পারেন এবং কোন কোন তথ্য প্রকাশে বাধ্যবাধকতা নেই?",
+          "idealAnswer": "স্যার, যেকোনো নাগরিক দপ্তরের 'দায়িত্বপ্রাপ্ত কর্মকর্তা' (Designated Officer)-এর কাছে লিখিত বা ইলেকট্রনিকভাবে নির্ধারিত আবেদন করে তথ্য চাইতে পারেন; সাধারণত ২০ কার্যদিবসের মধ্যে (একাধিক ইউনিট যুক্ত হলে ৩০ দিন, আর জীবন-মৃত্যু/মুক্তি সংক্রান্ত হলে ২৪ ঘণ্টার মধ্যে) তথ্য দিতে হয়। তবে ধারা ৭ অনুযায়ী রাষ্ট্রীয় নিরাপত্তা, পররাষ্ট্র সম্পর্ক, গোপনীয় তদন্ত, আদালতের বিচারাধীন বিষয় বা ব্যক্তিগত গোপনীয়তা ক্ষুণ্ন করে এমন তথ্য প্রকাশে বাধ্যবাধকতা নেই।",
+          "boardTip": "সময়সীমা (২০/৩০ দিন ও ২৪ ঘণ্টা) এবং ধারা ৭-এর ব্যতিক্রম—অত্যন্ত গুরুত্বপূর্ণ তথ্য।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Explain the difference between 'DPP' and 'TPP' in Bangladesh government project planning.",
+          "idealAnswer": "Sir, DPP stands for Development Project Proposal—it is prepared for investment projects involving physical infrastructure, equipment, or large-scale capital development. TPP stands for Technical Assistance Project Proposal—it is prepared for advisory services, feasibility studies, capacity building, or institutional reform projects. Projects above the threshold cost are appraised by the Planning Commission and approved by ECNEC, while smaller projects can be approved by the Planning Minister.",
+          "boardTip": "DPP (বিনিয়োগ/অবকাঠামো) ও TPP (কারিগরি সহায়তা/সম্ভাব্যতা যাচাই)—মন্ত্রণালয়ের প্রকল্প তদারকিতে এটি খুবই প্রাসঙ্গিক।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "অফিসে আপনার অধস্তন একজন কর্মচারী নিয়মিত দেরি করে আসেন এবং সেবাপ্রত্যাশীদের সাথে রুক্ষ আচরণ করেন। আপনি কী পদক্ষেপ নেবেন?",
+          "idealAnswer": "স্যার, প্রথমত আমি তাঁকে আলাদাভাবে ডেকে শান্তভাবে তাঁর আচরণের নেতিবাচক প্রভাব বোঝাব এবং কোনো ব্যক্তিগত বা পারিবারিক সমস্যা আছে কি না তা শুনব। দ্বিতীয়ত, স্পষ্টভাবে প্রত্যাশিত আচরণ ও সময়সীমা নির্ধারণ করে মৌখিক সতর্কতা দেব এবং কয়েক সপ্তাহ পর্যবেক্ষণ করব। তৃতীয়ত, এর পরও পরিবর্তন না হলে সরকারি কর্মচারী (শৃঙ্খলা ও আপিল) বিধিমালা অনুযায়ী লিখিত কারণ দর্শানো ও ঊর্ধ্বতন কর্তৃপক্ষের মাধ্যমে নিয়মতান্ত্রিক ব্যবস্থা নেব।",
+          "boardTip": "মানবিক খোঁজ → মৌখিক সতর্কতা/কাউন্সেলিং → লিখিত নোটিশ ও শৃঙ্খলা বিধি—ধাপে ধাপে সমাধান দেখান।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "আপনি আপনার পড়াশোনার বিষয়ের (যেমন সমাজবিজ্ঞান/ইংরেজি/ইকোনমিকস/আইসিটি) দুটি ধারণা বলুন যা এই ৯ম গ্রেড চাকরিতে সরাসরি ব্যবহার করতে পারবেন।",
+          "idealAnswer": "স্যার, প্রথমত, গবেষণা পদ্ধতি ও ডেটা বিশ্লেষণ (Research Methodology & Data Analysis)—যা আমাকে দপ্তরের বার্ষিক প্রতিবেদন, চাহিদা নিরূপণ ও নীতিমালা পর্যালোচনায় যুক্তিনির্ভর সহায়তা দেবে। দ্বিতীয়ত, কাঠামোবদ্ধ যোগাযোগ ও রিপোর্ট রাইটিং—যার মাধ্যমে আমি জটিল বিষয়কে সংক্ষিপ্ত, নির্ভুল বাংলা ও ইংরেজিতে নীতিনির্ধারকদের সামনে উপস্থাপন করতে পারব।",
+          "boardTip": "নিজের একাডেমিক বিষয়ের বাস্তব টার্ম বসিয়ে উত্তরটি সাজিয়ে নিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ক্যাডার এবং নন-ক্যাডার ৯ম গ্রেড কর্মকর্তার মধ্যে বেতন স্কেল ও স্ট্যাটাসে কী পার্থক্য?",
+          "idealAnswer": "স্যার, জাতীয় বেতন স্কেল ২০১৫ অনুযায়ী উভয়েরই প্রারম্ভিক বেতন গ্রেড ৯ (২২,০০০−৫৩,০৬০ টাকা) এবং উভয়েই প্রথম শ্রেণির গেজেটেড কর্মকর্তা। মূল পার্থক্য হলো—ক্যাডার সার্ভিস নির্দিষ্ট ক্যাডার কম্পোজিশন ও আন্তঃমন্ত্রণালয়/মাঠ প্রশাসনের পদোন্নতি সিঁড়ি (যেমন উপসচিব পুল) দ্বারা পরিচালিত হয়, আর নন-ক্যাডার কর্মকর্তাগণ নির্দিষ্ট মন্ত্রণালয় বা দপ্তরের স্বতন্ত্র নিয়োগবিধি অনুযায়ী বিশেষায়িত দায়িত্ব পালন করেন।",
+          "boardTip": "দুটিকেই সমান সম্মানের সাথে দেখিয়ে বেতন স্কেল ও পদোন্নতি কাঠামোর পার্থক্য বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "বেশ, শেষ প্রশ্ন—'ডি-নথি' (D-Nothi) চালু হওয়ায় সরকারি কাজে কী সুবিধা হয়েছে?",
+          "idealAnswer": "স্যার, ডি-নথি বা ডিজিটাল নথি ব্যবস্থাপনার ফলে ফাইল হারিয়ে যাওয়ার ঝুঁকি কমেছে, কর্মকর্তারা যেকোনো স্থান থেকে দ্রুত নথি নিষ্পত্তি করতে পারছেন, কোন টেবিলে ফাইল কতদিন আটকে আছে তা ট্র্যাক করা যাচ্ছে এবং কাগজ-প্রিন্টিং খরচ ও সময় উভয়ই সাশ্রয় হচ্ছে। এটি জবাবদিহিতা ও পরিবেশবান্ধব স্মার্ট প্রশাসনের বড় উদাহরণ।",
+          "boardTip": "D-Nothi-র ৪টি সুবিধা (গতি, ট্র্যাকিং/জবাবদিহিতা, পেপারলেস সাশ্রয়, লোকেশন ফ্লেক্সিবিলিটি) বলুন।"
+        }
+      ],
+      "verdictNote": "৯ম গ্রেড নন-ক্যাডার বোর্ডে দাপ্তরিক নথি জ্ঞান, সচিবালয় নির্দেশমালা, PPR/e-GP, APA/NIS এবং সংশ্লিষ্ট মন্ত্রণালয় সম্পর্কিত বাস্তব প্রস্তুতি ভালো নম্বর নিশ্চিত করে।"
+    },
+    {
+      "id": "bpsc-ae-engineering-technical",
+      "categoryId": "bpsc-viva",
+      "title": "BPSC Non-Cadre Engineering — Assistant Engineer (AE) Technical Board",
+      "targetPost": "Assistant Engineer (Civil / EEE / Mechanical — Grade 9)",
+      "boardComposition": "Chairman (BPSC Member), Member 1 (Chief Engineer / Superintending Engineer), Member 2 (Engineering University Professor)",
+      "durationMin": 16,
+      "language": "Bangla / English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। একজন Assistant Engineer (AE) হিসেবে মাঠ পর্যায়ের প্রকল্পে আপনার প্রথম ও সবচেয়ে বড় দায়িত্ব কী হবে?",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। একজন সহকারী প্রকৌশলীর প্রধান দায়িত্ব হলো অনুমোদিত ড্রয়িং, ডিজাইন ও স্পেসিফিকেশন অনুযায়ী কাজের গুণগত মান (Quality Control) নিশ্চিত করা, নির্ধারিত সময়সীমা ও বাজেটের মধ্যে কাজ শেষ করা, পরিমাপ বই (MB — Measurement Book) নির্ভুলভাবে যাচাই করা এবং শ্রমিক ও জননিরাপত্তা (HSE) বজায় রাখা।",
+          "boardTip": "Quality, Time, Cost, Safety এবং MB (Measurement Book)—AE বোর্ডের মূল শব্দমালা।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "সরকারি প্রকৌশল দপ্তরে MB (Measurement Book), BOQ (Bill of Quantities) এবং Schedule of Rates-এর মধ্যে সম্পর্ক কী?",
+          "idealAnswer": "স্যার, Schedule of Rates (যেমন PWD/LGED রেট শিডিউল) হলো সরকারিভাবে নির্ধারিত প্রতিটি নির্মাণ বা ইলেকট্রো-মেকানিক্যাল আইটেমের একক মূল্য। BOQ হলো প্রকল্পের কাজের আইটেম তালিকা ও প্রাক্কলিত পরিমাণ, যার ভিত্তিতে ঠিকাদার দরপত্র দেন। আর কাজ সম্পন্ন হওয়ার পর বাস্তবে কতটুকু কাজ হলো তা সাইটে মেপে MB বা Measurement Book-এ লিপিবদ্ধ করা হয়—এই MB-ই ঠিকাদারের বিল পরিশোধের একমাত্র আইনগত প্রমাণ।",
+          "boardTip": "বাস্তব সাইট প্রসেসটি সুন্দরভাবে ব্যাখ্যা করলে প্রধান প্রকৌশলীগণ অত্যন্ত সন্তুষ্ট হন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ইলেকট্রিক্যাল/পাওয়ার সাইট ও সাবস্টেশনে 'Earthing' এবং 'Bonding'-এর পার্থক্য কী? সাবস্টেশনে সাধারণত আর্থ রেজিস্ট্যান্স কত হওয়া উচিত?",
+          "idealAnswer": "স্যার, Earthing হলো বৈদ্যুতিক যন্ত্রের নন-কারেন্ট-ক্যারিং ধাতব বডি বা নিউট্রাল পয়েন্টকে পৃথিবীর (Earth) সাথে যুক্ত করা যাতে ফল্ট কারেন্ট নিরাপদে মাটিতে চলে যায় ও ভোল্টেজ বিপজ্জনক পর্যায়ে না ওঠে। Bonding হলো দুটি ধাতব অংশকে পরস্পর যুক্ত করে সমান পটেনশিয়ালে (equipotential) রাখা, যাতে স্পর্শ করলে সম্ভাব্য শক (touch potential) না লাগে। সাধারণত আবাসিক/ছোট স্থাপনায় আর্থ রেজিস্ট্যান্স ৫ ওহমের নিচে এবং বড় পাওয়ার সাবস্টেশন বা ট্রান্সফরমার গ্রাউন্ডিংয়ে ১ ওহমের নিচে (বা নির্দিষ্ট ডিজাইন অনুযায়ী ০.৫−১ Ω) রাখা হয়।",
+          "boardTip": "Touch/Step potential এবং সাবস্টেশনে < 1 Ω রেজিস্ট্যান্স মান উল্লেখ করতে ভুলবেন না।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "একটি ভবনে বা প্রকল্পে যদি 'Variation Order' (কাজের পরিবর্তন) বা 'Time Extension' প্রয়োজন হয়, প্রকৌশলী হিসেবে কীভাবে প্রক্রিয়া চালাবেন?",
+          "idealAnswer": "স্যার, PPR 2008 অনুযায়ী কাজ শুরুর পর সাইটের বাস্তব পরিবর্তনের কারণে আইটেম কমবেশি হলে আমি প্রথমে কারিগরি যুক্তি, সংশোধিত ড্রয়িং ও আর্থিক প্রভাব বিশ্লেষণ করে লিখিত প্রস্তাব ঊর্ধ্বতন (Executive Engineer/Project Director)-এর কাছে অনুমোদনের জন্য পাঠাব। অনুমোদন ছাড়া কোনো অতিরিক্ত কাজ করব না। আর Time Extension-এর ক্ষেত্রে বিলম্বের কারণ (ঠিকাদারের গাফিলতি নাকি Force Majeure/বৃষ্টি/ডিজাইন বিলম্ব) নির্মোহভাবে নথিভুক্ত করে প্রয়োজনে Liquidated Damages (LD) সুপারিশ করব।",
+          "boardTip": "'লিখিত অনুমোদন ছাড়া অতিরিক্ত কাজ নয়' ও 'LD বনাম Force Majeure'—দুটি বাস্তব ইঞ্জিনিয়ারিং টার্ম দারুণ প্রভাব ফেলে।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "What is the difference between 'Preventive Maintenance', 'Corrective Maintenance', and 'Predictive Maintenance'?",
+          "idealAnswer": "Sir, Corrective Maintenance (breakdown maintenance) happens after a failure occurs—it causes unplanned downtime and higher cost. Preventive Maintenance is scheduled at fixed intervals (e.g., periodic oil filtering, tightening connections, servicing) regardless of actual equipment condition. Predictive Maintenance uses real-time diagnostics like infrared thermography, vibration analysis, or dissolved gas analysis (DGA) on transformers to detect early faults and intervene right before breakdown—maximizing asset life and reliability.",
+          "boardTip": "DGA ও Infrared Thermography-এর উদাহরণ যোগ করলে বাস্তব ফিল্ড নলেজ প্রমাণিত হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একটি নির্মাণকাজের সাইটে গিয়ে দেখলেন ঠিকাদার ডিজাইনে উল্লিখিত গ্রেডের বদলে কম শক্তির রড বা নিম্নমানের সুইচগিয়ার লাগিয়ে ফেলেছেন এবং বলছেন 'স্যার, একটু মানিয়ে নিন, বিলটা পাস করে দিন'। আপনি কী করবেন?",
+          "idealAnswer": "স্যার, আমি স্পষ্টভাবে না বলে দেব এবং অবিলম্বে ওই অংশের কাজ স্থগিত (Stop Work Order) করব। লিখিতভাবে NCR (Non-Conformance Report) ইস্যু করে নিম্নমানের উপকরণ অপসারণ ও স্পেসিফিকেশন অনুযায়ী পুনর্নির্মাণের নির্দেশ দেব। জননিরাপত্তা ও সরকারি অর্থের সাথে কোনো সমঝোতা করা যাবে না; বিষয়টি Executive Engineer মহোদয়কে জানিয়ে MB-তে কোনো অনুমোদন দেব না।",
+          "boardTip": "'Stop Work Order' এবং 'NCR (Non-Conformance Report)' শব্দ দুটি ব্যবহার করুন—দারুণ পেশাদার শোনায়।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "বিএনবিসি (BNBC 2020) অনুযায়ী একটি আধুনিক বহুতল ভবনে বৈদ্যুতিক ও অগ্নি-নিরাপত্তার তিনটি মৌলিক শর্ত বলুন।",
+          "idealAnswer": "স্যার, BNBC 2020 অনুযায়ী তিনটি মৌলিক শর্ত হলো—প্রথমত, অগ্নিনিরোধক/ফ্লেম-রিটার্ড্যান্ট (FR/LSZH) ও সঠিক রেটিংয়ের কেবল ও সার্কিট ব্রেকার (MCB/RCCB/RCBO) ব্যবহার; দ্বিতীয়ত, পর্যাপ্ত আর্থিং, লাইটনিং প্রোটেকশন সিস্টেম (LPS) এবং পৃথক ইমার্জেন্সি এক্সিট ও অগ্নি-সতর্কতা ব্যবস্থা (Fire Alarm, Hydrant, Sprinkler); তৃতীয়ত, সঠিক লোড ক্যালকুলেশন ও সাবস্টেশন/জেনারেটর রুমে পর্যাপ্ত ভেন্টিলেশন ও সেফটি ক্লিয়ারেন্স বজায় রাখা।",
+          "boardTip": "BNBC 2020, LSZH কেবল, RCBO এবং LPS—বাংলাদেশের বর্তমান অগ্নিকাণ্ডের প্রেক্ষাপটে এগুলো হট টপিক।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "প্রকল্পে 'Testing & Commissioning' কেন জরুরি? একটি ট্রান্সফরমার চালু করার আগে কোন তিনটি মূল টেস্ট করবেন?",
+          "idealAnswer": "স্যার, Testing & Commissioning নিশ্চিত করে যে স্থাপিত যন্ত্রটি ডিজাইন প্যারামিটার অনুযায়ী নিরাপদ ও ত্রুটিমুক্তভাবে কাজ করবে। একটি ট্রান্সফরমার চালু করার আগে কমপক্ষে: (১) Insulation Resistance (IR / Megger) টেস্ট, (২) Transformer Turns Ratio (TTR) ও Vector Group টেস্ট, এবং (৩) ট্রান্সফরমার অয়েলের BDV (Breakdown Voltage) টেস্ট ও প্রোটেকশন রিলে (যেমন Buchholz, OTI/WTI) ফাংশনাল চেক করা অপরিহার্য।",
+          "boardTip": "IR (Megger), TTR, BDV ও Buchholz চেক—অত্যন্ত বাস্তব ও সঠিক তালিকা।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "সবুজ নির্মাণ বা 'Green Building' এবং শক্তি সাশ্রয়ে (Energy Efficiency) একজন সরকারি প্রকৌশলী কী ভূমিকা রাখতে পারেন?",
+          "idealAnswer": "স্যার, সরকারি ভবনগুলোতে প্রাকৃতিক আলো-বাতাসের সর্বোচ্চ ব্যবহার, LED ও মোশন সেন্সর লাইটিং, ইনভার্টার/VRF এসি, ছাদে সোলার নেট-মিটারিং, বৃষ্টির পানি সংরক্ষণ (Rainwater Harvesting) এবং উন্নত তাপ নিরোধক (Insulation) ডিজাইনে অন্তর্ভুক্ত করতে পারেন। এর ফলে জীবনচক্রের (lifecycle) বিদ্যুৎ খরচ ও কার্বন নিঃসরণ উভয়ই কমে আসে।",
+          "boardTip": "Lifecycle cost সাশ্রয়ের ধারণাটি দিলে নীতিনির্ধারণী দৃষ্টিভঙ্গি ফুটে ওঠে।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Three-Phase সিস্টেমে Single-Phase লোড যদি অসমভাবে (unbalanced) বণ্টন করা হয়, তাহলে কী সমস্যা দেখা দেয়?",
+          "idealAnswer": "স্যার, লোড আনব্যালেন্সড হলে নিউট্রাল তার দিয়ে অতিরিক্ত কারেন্ট প্রবাহিত হয় (যা শূন্য থাকার কথা ছিল), ফলে নিউট্রাল কন্ডাক্টর ওভারহিট হয়ে জ্বলে যাওয়ার ঝুঁকি তৈরি হয়। এছাড়া ভোল্টেজ আনব্যালেন্স দেখা দেয়, ট্রান্সফরমারে অতিরিক্ত কোর/কপার লস ও ভাইব্রেশন বাড়ে এবং থ্রি-ফেজ মোটরগুলোর দক্ষতা কমে গিয়ে পুড়ে যেতে পারে।",
+          "boardTip": "নিউট্রাল কারেন্ট বৃদ্ধি ও মোটর হিটিং—সরাসরি বাস্তব ফলাফল বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "ধন্যবাদ। শেষ প্রশ্ন: আপনি যদি দুর্গম কোনো উপজেলা বা সীমান্ত এলাকায় পোস্টিং পান, কীভাবে নিজেকে মানিয়ে নেবেন?",
+          "idealAnswer": "স্যার, মাঠ পর্যায়ের পোস্টিং একজন প্রকৌশলীর জন্য সবচেয়ে ভালো শিক্ষাক্ষেত্র। দুর্গম এলাকায় অবকাঠামোর গুরুত্ব আরও বেশি। আমি স্থানীয় পরিবেশকে সম্মান করে, টিমের সাথে সুসম্পর্ক রেখে এবং প্রযুক্তির সহায়তায় ঊর্ধ্বতনদের সাথে সংযুক্ত থেকে দক্ষতার সাথে কাজ করব।",
+          "boardTip": "ইতিবাচক ও মাঠ-বান্ধব মনোভাব দিয়ে সংক্ষিপ্ত সমাপ্তি দিন।"
+        }
+      ],
+      "verdictNote": "প্রকৌশল AE বোর্ডে PPR/MB/BOQ-এর পাশাপাশি ব্যবহারিক ফিল্ড সেফটি, প্রোটেকশন/টেস্টিং বেসিক এবং ঠিকাদারের চাপ সামলে গুণগত মান রক্ষার নৈতিক দৃঢ়তা মূল বিচার্য।"
+    },
+    {
+      "id": "bpsc-10th-12th-ict-office",
+      "categoryId": "bpsc-viva",
+      "title": "BPSC 10th–12th Grade — ICT, Office Automation & Citizen Service Board",
+      "targetPost": "Sub-Assistant Engineer / Data Entry Control / Office ICT Officer (Grade 10–12)",
+      "boardComposition": "Chairman (BPSC Member), Member 1 (Systems Analyst / IT Specialist), Member 2 (Administrative Representative)",
+      "durationMin": 14,
+      "language": "Bangla / English",
+      "difficulty": "Moderate",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। আপনার কম্পিউটার দক্ষতা ও এই পদের সাথে আপনার পড়াশোনার সম্পর্ক সংক্ষেপে বলুন।",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। আমি [বিষয়] থেকে ডিপ্লোমা/স্নাতক সম্পন্ন করেছি। বাংলা (বিজয়/অভ্র) ও ইংরেজি দ্রুত টাইপিং, এমএস অফিস (ওয়ার্ড, এক্সেল ফর্মুলা ও পিভট টেবিল, পাওয়ারপয়েন্ট), ডেটাবেস ব্যবস্থাপনা (SQL বেসিক) এবং সরকারি নেটওয়ার্ক/হার্ডওয়্যার ট্রাবলশুটিংয়ে আমার বাস্তব অভিজ্ঞতা রয়েছে। ডিজিটাল ও স্বচ্ছ অফিস সেবা প্রদানে আমি সরাসরি অবদান রাখতে পারব।",
+          "boardTip": "শুধু 'কম্পিউটার জানি' নয়—নির্দিষ্ট টুল ও কাজের দক্ষতা (Pivot table, Unicode typing, basic troubleshooting) উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "অফিসে একটি সরকারি ফাইল হঠাৎ 'Corruption' বা র‍্যানসমওয়্যার (Ransomware) আক্রান্ত হলো। প্রথম ১০ মিনিটে আপনার কী করা উচিত?",
+          "idealAnswer": "স্যার, প্রথমত আক্রান্ত কম্পিউটারটিকে অবিলম্বে লোকাল নেটওয়ার্ক ও ইন্টারনেট (LAN/Wi-Fi) থেকে বিচ্ছিন্ন করব যাতে অন্য পিসিতে ছড়িয়ে না পড়ে। দ্বিতীয়ত, পিসিটি সঙ্গে সঙ্গে রিস্টার্ট বা ফরম্যাট না করে আইটি সাপোর্ট/সিনিয়র কর্মকর্তাকে জানাব। তৃতীয়ত, কখনোই র‍্যানসম (মুক্তিপণ) দেওয়ার চেষ্টা করব না—বরং অফলাইন ব্যাকআপ (3-2-1 backup rule) থেকে নিরাপদে ডেটা পুনরুদ্ধারের প্রক্রিয়া নেব।",
+          "boardTip": "'Disconnect network → Don't pay ransom → Report → Restore from offline backup'—বাস্তবসম্মত সেরা উত্তর।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Microsoft Excel-এ VLOOKUP এবং XLOOKUP (বা INDEX-MATCH)-এর মধ্যে পার্থক্য কী? একটি সরকারি বেতন শিটে এটি কীভাবে কাজে লাগে?",
+          "idealAnswer": "স্যার, VLOOKUP কেবল বাম থেকে ডান দিকে ডেটা খুঁজতে পারে এবং কলাম ইনডেক্স নম্বর স্থির থাকে বলে মাঝখানে নতুন কলাম যোগ হলে সূত্র ভেঙে যেতে পারে। অন্যদিকে XLOOKUP (বা INDEX-MATCH) বাম-ডান উভয় দিকেই ডেটা খুঁজতে পারে, নতুন কলাম যোগ হলেও নষ্ট হয় না এবং ত্রুটি হলে সহজ বার্তা দেখাতে পারে। বেতন শিটে কর্মচারীর আইডি নম্বর দিয়ে স্বয়ংক্রিয়ভাবে নাম, গ্রেড বা মূল বেতন টেনে আনতে এগুলো দারুণ কার্যকর।",
+          "boardTip": "বাস্তব অফিস উদাহরণ (বেতন শিট/এমপ্লয়ি আইডি) দিয়ে বুঝালে বোর্ড খুব খুশি হয়।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ইউনিকোড (Unicode — যেমন অভ্র/নিকোষবানী) এবং ANSI (যেমন সুতন্নীএমজে / বিজয় ক্লাসিক)-এর মধ্যে পার্থক্য কী? সরকারি ওয়েবসাইটে কোনটি ব্যবহার করা উচিত?",
+          "idealAnswer": "স্যার, ANSI ফন্টের (যেমন SutonnyMJ) নির্দিষ্ট পিসিতে সেই ফন্টটি ইনস্টল না থাকলে লেখা ভেঙে যায় এবং ইন্টারনেটে সার্চ করা কঠিন। অন্যদিকে Unicode (যেমন Nikosh, Kalpurush, SolaimanLipi) হলো আন্তর্জাতিক মান—যাতে যেকোনো ডিভাইস, ব্রাউজার বা মোবাইলে বাংলা ঠিকমতো পড়া যায়, কপি-পেস্ট ও সার্চ করা যায়। তাই সরকারি ওয়েবসাইট, ডি-নথি ও ই-মেইলে অবশ্যই Unicode ব্যবহার করা উচিত।",
+          "boardTip": "বাংলাদেশ সরকারের অফিসিয়াল ফন্ট ও ডি-নথি/ওয়েবসাইট স্ট্যান্ডার্ডের সাথে সম্পর্কিত অত্যন্ত দরকারি প্রশ্ন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "IP Address এবং MAC Address-এর পার্থক্য কী? একটি অফিসে ১০টি পিসিকে একটি প্রিন্টার শেয়ার করার সহজ নেটওয়ার্ক উপায় কী?",
+          "idealAnswer": "স্যার, IP Address (Logical Address) নেটওয়ার্কের মাধ্যমে ডিভাইসের অবস্থান শনাক্ত করে এবং পরিবর্তিত হতে পারে (যেমন DHCP-তে)। আর MAC Address (Physical Address) নেটওয়ার্ক কার্ডে প্রস্তুতকারকের দেওয়া স্থায়ী ইউনিক আইডি (৪৮-বিট)। অফিসে ১০টি পিসির জন্য একটি প্রিন্টার শেয়ার করতে নেটওয়ার্ক প্রিন্টার হলে স্ট্যাটিক IP দিয়ে রাউটার/সুইচে যুক্ত করা সবচেয়ে নির্ভরযোগ্য; আর USB প্রিন্টার হলে একটি প্রধান পিসিতে যুক্ত করে LAN Printer Sharing চালু করা যায়।",
+          "boardTip": "লজিক্যাল বনাম ফিজিক্যাল এবং স্ট্যাটিক IP দিয়ে নেটওয়ার্ক প্রিন্টার শেয়ার—স্পষ্ট ও সঠিক।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "অফিসে একজন বয়স্ক নাগরিক অনলাইনে ফরম পূরণ বা সনদ নিতে এসে বুঝতে না পেরে বিরক্ত হচ্ছেন। আপনি কীভাবে সাহায্য করবেন?",
+          "idealAnswer": "স্যার, আমি শান্ত ও হাসিমুখে তাঁকে বসার অনুরোধ করব, তাঁর সমস্যাটি মনোযোগ দিয়ে শুনব এবং সহজ বাংলায় ধাপে ধাপে কী কাগজপত্র লাগবে তা বুঝিয়ে বলব। নিজে সরাসরি কাজটি করতে তাঁর অসুবিধা হলে নিয়মের মধ্যে থেকে ফর্মটি পূরণ করে দেব এবং শেষে একটি প্রিন্ট কপি/রিসিট ও ট্র্যাকিং নম্বর তাঁর হাতে তুলে দেব যেন তিনি নিশ্চিন্তে ফিরতে পারেন।",
+          "boardTip": "কারিগরি পদের চেয়েও সরকারি অফিসে 'নাগরিকবান্ধব আচরণ' অনেক বেশি নম্বর এনে দেয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "সরকারি ডেটা ও গোপনীয় ফাইল পেনড্রাইভে করে বাসায় নিয়ে কাজ করা যাবে কি?",
+          "idealAnswer": "স্যার, না—অনুমোদন ছাড়া সরকারি ডেটা ব্যক্তিগত পেনড্রাইভ বা ব্যক্তিগত জিমেইল/গুগল ড্রাইভে নেওয়া তথ্য নিরাপত্তার চরম লঙ্ঘন। এতে ম্যালওয়্যার সংক্রমণ ও ডেটা লিকের ঝুঁকি তৈরি হয়। সব কাজ কেবল অফিসিয়াল ডিভাইস, নির্ধারিত সরকারি নেটওয়ার্ক এবং ডি-নথি বা অনুমোদিত ক্লাউডে করা উচিত।",
+          "boardTip": "ব্যক্তিগত পেনড্রাইভ/জিমেইল এড়িয়ে 'Data Protection' মানসিকতা স্পষ্টভাবে তুলে ধরুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "HTTP ও HTTPS-এর পার্থক্য কী? সরকারি ওয়েব পোর্টালে কোনটি থাকা বাধ্যতামূলক এবং কেন?",
+          "idealAnswer": "স্যার, HTTP প্লেইন টেক্সটে ডেটা পাঠায় যা মাঝপথে কেউ সহজেই পড়তে বা পরিবর্তন করতে পারে (Man-in-the-Middle আক্রমণ)। আর HTTPS হলো SSL/TLS এনক্রিপশনসহ নিরাপদ সংস্করণ, যা ব্যবহারকারী ও সার্ভারের মধ্যকার তথ্য (যেমন পাসওয়ার্ড, এনআইডি, পেমেন্ট ডেটা) গোপন রাখে। তাই সব সরকারি ওয়েব পোর্টালে HTTPS বাধ্যতামূলক।",
+          "boardTip": "SSL/TLS এনক্রিপশন এবং নাগরিকের NID/পাসওয়ার্ড সুরক্ষার কথা বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "একটি অফিস ডেটাবেসে প্রতিদিন অনেক রেকর্ড এন্ট্রি হয়। 'ডেটা ভ্যালিডেশন' ও 'ব্যাকআপ' কেন জরুরি?",
+          "idealAnswer": "স্যার, ডেটা ভ্যালিডেশন ভুল এন্ট্রি (যেমন ভুল মোবাইল নম্বর, অক্ষরের জায়গায় সংখ্যা, ডুপ্লিকেট এনআইডি) শুরুতেই আটকে দেয়, ফলে রিপোর্ট নির্ভুল থাকে। আর নিয়মিত ব্যাকআপ হার্ডওয়্যার ক্র্যাশ, বিদ্যুৎ বিপর্যয় বা মানবিক ভুলে ফাইল ডিলিট হয়ে গেলেও গুরুত্বপূর্ণ সরকারি রেকর্ড পুনরুদ্ধার নিশ্চিত করে।",
+          "boardTip": "ডুপ্লিকেট এন্ট্রি ও হার্ডওয়্যার ক্র্যাশের বাস্তব ঝুঁকি উল্লেখ করলে উত্তরটি কার্যকর হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "শেষ প্রশ্ন—একটি অফিসের দুটি গুরুত্বপূর্ণ '3-2-1 Backup Rule' ও 'Two-Factor Authentication (2FA)' সংক্ষেপে বুঝিয়ে বলুন।",
+          "idealAnswer": "স্যার, 3-2-1 Backup Rule হলো গুরুত্বপূর্ণ ডেটার ৩টি কপি রাখা, ২টি ভিন্ন মাধ্যমে (যেমন লোকাল ড্রাইভ ও ক্লাউড/NAS) সংরক্ষণ করা এবং অন্তত ১টি কপি অফিসের বাইরে (offsite/offline) নিরাপদে রাখা। আর 2FA হলো পাসওয়ার্ডের পাশাপাশি দ্বিতীয় আরেকটি যাচাই স্তর (যেমন OTP বা Authenticator App)—যাতে পাসওয়ার্ড চুরি হলেও অননুমোদিত কেউ অফিসিয়াল অ্যাকাউন্টে ঢুকতে না পারে।",
+          "boardTip": "এই দুটি আন্তর্জাতিক বেস্ট প্র্যাকটিস ১০ম-১২তম গ্রেড আইসিটি বোর্ডে অসাধারণ ছাপ ফেলে।"
+        }
+      ],
+      "verdictNote": "১০ম-১২তম গ্রেড আইসিটি/অফিস বোর্ডে ব্যবহারিক অফিস দক্ষতা (Excel, Unicode, LAN), সাইবার হাইজিন এবং নাগরিকবান্ধব ধৈর্যশীল আচরণ মূল বিচার্য।"
+    },
+    {
+      "id": "iba-mba-career-business-case",
+      "categoryId": "iba-viva",
+      "title": "DU IBA MBA — Career Clarity, Motivation & Mini Business Case Board",
+      "targetPost": "MBA Admission Candidate (Institute of Business Administration, DU)",
+      "boardComposition": "Chairman (Director/Senior Professor, IBA), Member 1 (Finance/Marketing Faculty), Member 2 (Industry Alumni / Strategy Faculty)",
+      "durationMin": 12,
+      "language": "English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "Have a seat. You have roughly 45 seconds—tell us something meaningful about yourself that is NOT already written on your application form.",
+          "idealAnswer": "Thank you, sir. Beyond my engineering degree and CGPA on the form, two things define how I operate. First, I enjoy turning messy ambiguity into structured action—last year I led a four-member student team that cut our department lab procurement delay by half using a simple spreadsheet tracker. Second, I read widely on behavioral economics and Bangladeshi SMEs because I want to understand not just how systems work technically, but why real customers make the choices they do. That curiosity is what brings me to IBA today.",
+          "boardTip": "সিভি আবার মুখস্থ পড়ে শোনাবেন না; ৪৫ সেকেন্ডে একটি বাস্তব ফলাফল + একটি ব্যক্তিগত দৃষ্টিভঙ্গি দিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Why MBA right now, and why specifically IBA instead of going abroad or preparing for BCS?",
+          "idealAnswer": "Sir, my technical background taught me how to solve problems accurately, but in business the bigger question is often choosing the right problem—balancing finance, customer psychology, and unit economics. I want an MBA now to build that cross-functional toolkit early in my career. I chose IBA specifically because of its rigorous case-method peer group, strong alumni network driving Bangladesh's corporate leadership, and practical immersion in the exact local market where I plan to build my career.",
+          "boardTip": "অন্য কোনো অপশন (বিদেশ বা বিসিএস)-কে ছোট না করে 'local market immersion + peer network + structured business toolkit' বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Let's do a quick business case. A popular Dhaka specialty coffee chain has rising revenue every quarter, yet its net profit has been shrinking for three quarters. Where would you investigate first?",
+          "idealAnswer": "Sir, I would break Profit = Revenue − Costs down systematically. On the revenue side, is average ticket size falling due to heavy discounts/food-delivery app commissions, or is product mix shifting toward lower-margin drinks? On the cost side, I would check Cost of Goods Sold (imported coffee bean and milk inflation, currency depreciation, wastage) and Fixed/Operating Costs (aggressive new branch rentals, utilities, idle staff hours, or cannibalization of older outlets). My first immediate audit would be branch-level unit economics and delivery-channel margin.",
+          "boardTip": "Profit = Revenue − Cost ফ্রেমওয়ার্কে শুরু করুন, তারপর Price/Mix/Volume ও COGS/OpEx/Rental-এ ভাঙুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Follow-up: If you discover the 30% commission on food-delivery apps is destroying their margin, would you immediately pull out of those apps?",
+          "idealAnswer": "No, sir—not abruptly. Pulling out overnight could slash order volume and hand loyal customers to competitors while fixed rent remains unchanged. Instead, I would run a 60-day controlled test: create higher-margin app-exclusive bundles, adjust menu pricing carefully for delivery parity, and incentivize repeat buyers with QR-coded loyalty perks to migrate directly to our own website/pickup counter. Then I would decide based on net contribution margin per customer.",
+          "boardTip": "একতরফা সিদ্ধান্ত নয়—'test, bundle, migrate, measure contribution margin' বললে আইবিএ ফ্যাকাল্টি দারুণ খুশি হন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "If you could launch one startup in Bangladesh with BDT 15 lakh today, what would it be and how would you validate it in 30 days?",
+          "idealAnswer": "Sir, I would pilot a B2B cold-chain micro-dispatch service for mid-sized urban grocery shops sourcing perishable vegetables directly from regional farmers—addressing the huge post-harvest spoilage gap. To validate in 30 days without heavy capex, I wouldn't buy trucks; I would partner with one farmer cluster near Savar and 15 retail shops in Mirpur using rented pickups on a pre-order WhatsApp model. My validation metric would be repeat weekly orders and whether spoilage dropped enough to pay a 12% logistics fee.",
+          "boardTip": "বড় হাই-টেক ফ্যান্টাসির বদলে বাংলাদেশের বাস্তব সমস্যা + Lean MVP validation (৩০ দিনের টেস্ট) দেখান।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Tell us about a time you failed at something important. Don't give us a disguised strength like 'I work too hard.'",
+          "idealAnswer": "Sir, fair point. In my second year, I organized a campus tech-business seminar and focused almost entirely on inviting big-name speakers while neglecting marketing and ticket follow-up until the final week. As a result, barely 40% of the seats were filled—it was embarrassing for our team and sponsors. I learned two hard lessons: vanity milestones don't replace customer acquisition, and every plan needs a measurable weekly checkpoint. In the next event I led, we tracked weekly registrations and hit 110% capacity.",
+          "boardTip": "সত্যিকারের ব্যর্থতা + নিজস্ব দায় স্বীকার + কী শিখলেন + পরেরবার কী বদলালেন—এই ৪টি ধাপ অনুসরণ করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "What is the difference between 'Cash Flow' and 'Profit'? Can a profitable company still go bankrupt?",
+          "idealAnswer": "Yes, sir—absolutely. Profit is an accounting measure (Revenue minus Expenses accrued during a period), while Cash Flow tracks actual money moving in and out of the bank account. A profitable business can go bankrupt if it sells heavily on credit with slow receivables, ties too much cash into unsold inventory, or faces heavy short-term debt repayments—causing a liquidity crunch even when the income statement looks green.",
+          "boardTip": "Receivables, inventory lock-up ও debt maturity—বাস্তব ৩টি কারণ সংক্ষেপে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "Where do you see Bangladesh's economy five years from now—give us one genuine optimism and one serious structural risk.",
+          "idealAnswer": "Sir, my genuine optimism is our demographic strength combined with rapid digital adoption—mobile financial services, youth freelancing, and growing domestic consumption give us tremendous momentum in tech-enabled services and light manufacturing. The serious structural risk is export over-concentration in RMG alongside energy/FX vulnerability and banking-sector NPLs, which could slow private investment if reforms aren't sustained.",
+          "boardTip": "অতি-আশাবাদী বা অতি-হতাশ না হয়ে ১টি শক্ত সম্ভাবনা + ১টি কাঠামোগত ঝুঁকি ব্যালেন্সডভাবে বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Which Bangladeshi brand do you admire most from a strategy perspective, and why?",
+          "idealAnswer": "Sir, I admire bKash for mastering distribution and behavioral simplicity before chasing complex features. By building a hyper-accessible agent network across rural and urban Bangladesh and keeping the USSD/app interface intuitive for first-time digital users, bKash turned trust and convenience into a massive network moat that competitors still struggle to replicate.",
+          "boardTip": "bKash / Walton / Aarong / Pran—যেকোনো একটি বেছে নিয়ে 'কেন কৌশলগতভাবে সফল' (moat/distribution/pricing) বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "If you disagree strongly with a senior team member during a group case competition at IBA, how will you handle it?",
+          "idealAnswer": "Sir, I would separate the person from the hypothesis. First, I would listen fully to make sure I understood their assumptions. Then I would propose testing both viewpoints against objective data or customer logic rather than debating opinions. If time is short and the team decides differently, I would commit to executing the group's final decision professionally—while noting any major risk politely.",
+          "boardTip": "ডিজঅ্যাগ্রিমেন্টে ডেটা-ড্রিভেন আলোচনা ও 'disagree and commit' সংস্কৃতি দেখান।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "One last question: If we don't admit you in this intake, what will you do tomorrow morning?",
+          "idealAnswer": "Sir, tomorrow morning I would feel disappointed for an hour, then reflect honestly on where my communication or case structure fell short. I would continue building real workplace experience, keep reading business cases, and reapply next intake with stronger clarity and maturity. Thank you, sir.",
+          "boardTip": "আইবিএ বোর্ডে আত্মবিশ্বাস ও বিনয়ের এই সংমিশ্রণ অত্যন্ত ভালো শেষ ইমপ্রেশন দেয়।"
+        }
+      ],
+      "verdictNote": "আইবিএ এমবিএ বোর্ডে কথা বলার স্পষ্টতা, সংক্ষিপ্ত কাঠামোবদ্ধ চিন্তা, রিয়েল-লাইফ বিজনেস কমনসেন্স এবং কৃত্রিম উত্তর এড়িয়ে সত্যিকারের পরিপক্বতা সবচেয়ে বড় পার্থক্য গড়ে দেয়।"
+    },
+    {
+      "id": "iba-emba-leadership-economy",
+      "categoryId": "iba-viva",
+      "title": "DU IBA EMBA — Executive Leadership, Strategy & Macro Economy",
+      "targetPost": "EMBA Admission Candidate (Working Professional — IBA, DU)",
+      "boardComposition": "Chairman (Professor & EMBA Coordinator), Member 1 (Economics / Finance Faculty), Member 2 (HR / Leadership Faculty)",
+      "durationMin": 14,
+      "language": "English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "Welcome. You are already working full-time in a demanding role. Why take on the heavy workload of an EMBA now—and how do you realistically plan to juggle work, family, and classes?",
+          "idealAnswer": "Thank you, sir. At this stage of my career, I have gained strong execution depth in my functional domain, but moving into strategic leadership requires fluency in finance, macroeconomics, and cross-departmental trade-offs. I have already discussed my class schedule with my supervisor and family; I plan to block protected study hours early in the morning and weekends, delegate routine tasks more efficiently at work, and apply classroom frameworks directly to live office challenges so study and work reinforce each other.",
+          "boardTip": "EMBA বোর্ড জানতে চায় আপনি মাঝপথে ড্রপ-আউট করবেন কি না—পরিবার ও অফিসের বাস্তব পরিকল্পনাসহ বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Walk us through one high-stakes business or operational decision you personally led at your workplace and what measurable impact it created.",
+          "idealAnswer": "Sir, in my current organization, our vendor turnaround cycle averaged 18 days due to siloed approvals across procurement, finance, and operations. I mapped the bottleneck, introduced a single parallel-review checklist with clear SLA deadlines, and won buy-in by running a pilot with our two busiest suppliers. Within three months, cycle time fell to 9 days, emergency rush orders dropped noticeably, and stakeholder satisfaction improved—teaching me that cross-functional change relies as much on empathy and buy-in as on process design.",
+          "boardTip": "STAR ফরম্যাট (Situation, Task, Action, Result) + সংখ্যাগত ফলাফল ব্যবহার করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Inflation in Bangladesh has been stubbornly elevated even after policy rate hikes. As a manager, why doesn't higher interest rate immediately lower food prices?",
+          "idealAnswer": "Sir, monetary policy primarily cools demand-pull inflation by raising borrowing costs and curbing excess liquidity. However, a huge share of Bangladesh's food inflation is supply-side and structural—driven by exchange-rate pass-through on imported inputs (fuel, fertilizer, edible oil), seasonal supply shocks, transport friction, and inefficient middleman markets. Tightening policy rates takes several quarters to transmit and cannot by itself fix supply-chain bottlenecks or weak market governance.",
+          "boardTip": "Demand-pull (policy rate কাজ করে) বনাম Supply-side/Cost-push—ব্যবস্থাপকের ভাষায় পরিষ্কারভাবে বলুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "How do you lead a team member who is technically brilliant and hits every target, yet behaves arrogantly and damages team morale?",
+          "idealAnswer": "Sir, I would never ignore toxic behavior just because numbers look good—because one high performer can quietly push out three solid teammates. I would hold a private, factual feedback conversation highlighting specific behaviors (not labels) and their measurable cost to team velocity. I would set clear behavioral expectations alongside KPIs, offer coaching on collaborative leadership, and review progress over 60 to 90 days. Culture is defined by the worst behavior a leader is willing to tolerate.",
+          "boardTip": "'Brilliant jerk' ডিল করা EMBA নেতৃত্বের ক্লাসিক প্রশ্ন—ব্যক্তিগত নয়, আচরণভিত্তিক ফিডব্যাক ও স্পষ্ট সময়সীমা দিন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "What is the biggest strategic disruption happening in your own industry today, and how is your company adapting?",
+          "idealAnswer": "Sir, the biggest disruption is the dual pressure of automation/AI-driven efficiency and rising compliance/ESG expectations from global clients. In our operations, repetitive reporting and customer routing are rapidly shifting toward automated tools, while clients increasingly demand traceability and energy efficiency. We are adapting by upskilling mid-level staff from manual execution to exception handling and analytics, and piloting smaller digital tools before committing to expensive enterprise overhauls.",
+          "boardTip": "নিজের ইন্ডাস্ট্রির আসল ট্রেন্ড (AI, ESG, FX cost, consumer shift) নিয়ে ২টি স্পষ্ট পয়েন্ট তৈরি রাখুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Explain the difference between 'Return on Equity (ROE)' and 'Return on Assets (ROA)' in plain executive language.",
+          "idealAnswer": "Sir, ROA measures how efficiently a company generates profit from ALL the resources it controls—both debt and equity. ROE measures the return generated specifically for shareholders' own invested capital. If a company carries heavy debt (financial leverage), its ROE can look much higher than its ROA—which boosts upside in good times but also magnifies insolvency risk during downturns. A disciplined executive always inspects both together.",
+          "boardTip": "ফিন্যান্সিয়াল লিভারেজের (debt effect) প্রভাবটি উল্লেখ করলে এক্সিকিউটিভ ম্যাচিউরিটি প্রকাশ পায়।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Suppose headquarters cuts your department's budget by 20% mid-year but keeps your annual revenue target unchanged. How do you respond?",
+          "idealAnswer": "Sir, first I would avoid panic cuts—especially freezing morale or cutting high-ROI customer acquisition blindly. I would segment our expenses into three buckets: (1) low-impact 'nice-to-haves' to cut immediately, (2) vendor/contract renegotiations for quick efficiency gains, and (3) core revenue drivers to protect or double down on. Simultaneously, I would communicate transparently with my team about priorities and give leadership an honest scenario forecast—what is achievable at 80% budget and what key risk remains.",
+          "boardTip": "Triage (Cut / Renegotiate / Protect) + স্বচ্ছ যোগাযোগ + সৎ রিস্ক পূর্বাভাস—দুর্দান্ত এক্সিকিউটিভ উত্তর।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "What makes 'Manager' different from 'Leader'—and which one does a growing Bangladeshi enterprise need more right now?",
+          "idealAnswer": "Sir, management focuses on predictability, systems, budgeting, and execution efficiency—doing things right. Leadership focuses on direction, alignment, trust, and navigating change—doing the right things. A growing Bangladeshi enterprise desperately needs BOTH: many founder-led firms have visionary leadership but weak middle-management systems, while mature conglomerates often have rigid management that struggles to innovate. The EMBA bridges that exact gap.",
+          "boardTip": "দুটিই পরস্পরের পরিপূরক এবং বাংলাদেশের প্রেক্ষাপটে 'founder vision vs system discipline' উদাহরণ দিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "How can AI realistically improve productivity inside Bangladeshi companies without causing unnecessary hype or wasteful spending?",
+          "idealAnswer": "Sir, companies should start with narrow, high-friction workflows rather than grand 'AI transformation' slogans—such as Bangla/English customer query triage, invoice OCR and reconciliation, demand forecasting in retail, and automated MIS reporting. Pair small pilot budgets with clean internal data and strict privacy governance, measure hours or errors saved, and scale only what pays back within 6 to 12 months.",
+          "boardTip": "বাস্তব প্রয়োগ (OCR, triage, forecasting) + ডেটা প্রাইভেসি + ROI মেজারমেন্ট—বাজওয়ার্ড ছাড়াই কার্যকর উত্তর।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Give us one ethical dilemma common in Bangladeshi corporate sales or procurement, and how you stand firm without losing business.",
+          "idealAnswer": "Sir, informal facilitation payments or inflated gift expectations to win vendor contracts are a common pressure point. In my view, paying bribes creates hidden liability, ruins brand credibility, and attracts unethical partners. Standing firm requires clear written company compliance policies, transparent value-based proposals showing total cost of ownership (quality, warranty, reliability), and walking away from clients who demand under-the-table terms—because long-term institutional clients actively prefer compliant suppliers.",
+          "boardTip": "'Total Cost of Ownership' এবং কমপ্লায়েন্সকে প্রতিযোগিতামূলক শক্তি হিসেবে তুলে ধরুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "Final question: Two years from now, when you graduate from EMBA, how will you measure whether this degree was truly worth the investment?",
+          "idealAnswer": "Sir, I will measure ROI in three ways: first, whether I can read a financial statement, macro shift, or market entry risk with genuine boardroom confidence; second, whether I have elevated my team's decision quality at work; and third, the lasting friendships and cross-industry network built with classmates and faculty here at IBA. Thank you, sir.",
+          "boardTip": "কেবল 'বড় বেতন' না বলে দক্ষতা, নেতৃত্বের প্রভাব ও পিয়ার নেটওয়ার্ক দিয়ে ROI ব্যাখ্যা করুন।"
+        }
+      ],
+      "verdictNote": "EMBA বোর্ডে কর্মক্ষেত্রে বাস্তব নেতৃত্বের উদাহরণ, সময় ব্যবস্থাপনার বাস্তবতা, অর্থনৈতিক বোধ এবং বাজওয়ার্ডমুক্ত এক্সিকিউটিভ পরিপক্বতা মূল্যায়ন করা হয়।"
+    },
+    {
+      "id": "iba-stress-guesstimate-defense",
+      "categoryId": "iba-viva",
+      "title": "DU IBA Stress, Guesstimate & Analytical Defense Board",
+      "targetPost": "MBA / BBA Admission Candidate (IBA, DU)",
+      "boardComposition": "Chairman (Senior Professor, IBA), Member 1 (Quantitative / Analytics Faculty), Member 2 (Communication & Stress Panelist)",
+      "durationMin": 12,
+      "language": "English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Member 2",
+          "q": "Your grades are decent, nothing extraordinary, and you have no corporate internship. Honestly, why shouldn't we pick the next candidate outside who has a higher CGPA?",
+          "idealAnswer": "Sir, a higher CGPA is certainly a strong signal of academic discipline, and I respect that. What I bring alongside solid fundamentals is curiosity under ambiguity, coachability, and clear structured thinking—even without a corporate badge yet. If I am placed in an unfamiliar problem today, I don't freeze; I break it down logically and learn rapidly. I hope this interview helps you assess that potential directly.",
+          "boardTip": "স্ট্রেস শুরু হলেও কণ্ঠস্বর নরম ও ধীর রাখুন—কখনোই রেগে গিয়ে অন্য প্রার্থীকে ছোট করবেন না।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Alright, prove your structured thinking. Estimate how many cups of tea are consumed in Dhaka city in a single day.",
+          "idealAnswer": "Sir, let me think aloud step by step with clean assumptions. Assume Greater Dhaka population is roughly 20 million. Let's exclude children under 12 (about 25%), leaving 15 million potential tea drinkers. Let's segment them: roughly 30% are non-drinkers/occasional (0 cups/day on average), 50% are moderate drinkers averaging 1.5 cups/day (mostly at home or office), and 20% are heavy drinkers (students, rickshaw pullers, shopkeepers, corporate staff) averaging 3.5 cups/day. That gives: 0.50 × 15M × 1.5 = 11.25M cups, plus 0.20 × 15M × 3.5 = 10.5M cups. Adding roughly 10% for visitors/commuters brings the ballpark to about 22 to 24 million cups of tea per day. I can also sanity-check this from the supply side using number of tea stalls and household consumption if you'd like.",
+          "boardTip": "গেস্টিমেটে সঠিক সংখ্যা নয়—যুক্তিসঙ্গত ধাপ, সেগমেন্টেশন, সহজ গুণন ও Sanity Check-ই আসল নম্বর!"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Interrupting—24 million sounds way too high! Are you sure you didn't overestimate heavy drinkers?",
+          "idealAnswer": "That's a fair challenge, sir. Let's test the sensitivity on my assumption. If Dhaka's core city population is closer to 12 million rather than 20 million, and heavy drinkers are 15% averaging 3 cups while moderate drinkers are 45% at 1.2 cups, let's recompute: adults ≈ 9M → (0.45 × 9M × 1.2) + (0.15 × 9M × 3) = 4.86M + 4.05M ≈ 8.9M cups (roughly 9 to 10 million cups for core city). Notice how the key lever is simply core-city vs metro boundary—my structure holds, and the range tightens cleanly.",
+          "boardTip": "বোর্ড বাধা দিলে ভয় পাবেন না বা মুখস্থ সংখ্যা আঁকড়ে ধরবেন না; শান্তভাবে রি-ক্যালকুলেট করে দেখান।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "Sell me this ordinary ballpoint pen on the table—and you have 30 seconds. Don't tell me 'it writes smoothly.'",
+          "idealAnswer": "Sir, before pitching, may I ask one quick question—when you last signed an important document or graded a critical exam paper, did your pen ever smudge or run dry midway? (Assuming yes/pause) This isn't just ink; it's a low-friction, instant-dry backup that never lets your signature fail when credibility is on the line. Keep one clipped to your meeting folder so you never have to borrow an unreliable pen in front of a boardroom.",
+          "boardTip": "ফিচার নয়—আগে প্রশ্ন করে ব্যথা (pain point) শনাক্ত করুন, তারপর সমস্যার সমাধান হিসেবে বিক্রি করুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "You keep sounding rehearsed. Drop the polite corporate tone—tell me one genuinely unpopular opinion you hold about our education system.",
+          "idealAnswer": "Sir, speaking candidly—I believe our education system overly rewards memorization of safe answers and severely penalizes intelligent mistakes. Students fear asking 'why' or being wrong in front of a class, so even top scorers often freeze when faced with an open-ended real-world problem that has no textbook key. Encouraging structured disagreement and early practical problem-solving would transform graduate readiness.",
+          "boardTip": "সৎ ও গঠনমূলক মতামত দিন—কোনো ব্যক্তি বা প্রতিষ্ঠানকে আক্রমণ না করে সিস্টেমগত সমালোচনা করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Quick math check: A shirt costs BDT 1,000. Its price is increased by 20%, and then decreased by 20%. Is the final price still 1,000? Why?",
+          "idealAnswer": "No, sir—it is BDT 960. Increasing 1,000 by 20% brings it to 1,200. Then a 20% decrease applies to the larger base of 1,200 (which is 240), bringing the final price down to 960—a net 4% drop. As a shortcut, +x% followed by −x% always results in a net decrease of (x² / 100)%.",
+          "boardTip": "কুইক মেন্টাল ম্যাথ প্রশ্নে তাড়াহুড়ো করে 'Yes' বলার ফাঁদ এড়ান; বেস চেঞ্জের সূত্রটি স্পষ্ট করে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "If a multinational offers you a high-paying job next month AND we offer you an IBA seat, which one will you choose right now?",
+          "idealAnswer": "Sir, it genuinely depends on the role's learning curve, but right now I am sitting here because I prioritize long-term capability over a short-term paycheck. An IBA degree compounds over a 30-year career through networks, strategic rigor, and credentials—whereas an entry-level job can be joined stronger after or alongside the right program. So if admitted, I would gladly commit to IBA.",
+          "boardTip": "দ্বিধাগ্রস্ত বা অসৎ হবেন না; যুক্তি দিয়ে দীর্ঘমেয়াদি ROI-এর পক্ষে অবস্থান নিন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "What if we tell you we disagree with everything you said in the last five minutes?",
+          "idealAnswer": "Then I would genuinely appreciate knowing which part seemed weak, sir—because either my reasoning had a real flaw I need to fix, or I failed to communicate it clearly enough. Either way, getting challenged directly by people sharper than me is the exact reason I want to sit in an IBA classroom.",
+          "boardTip": "কোনো রাগ, কাঁপা কণ্ঠ বা তোষামোদ নয়—শান্ত আত্মবিশ্বাসই স্ট্রেস বোর্ডের আসল জয়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "One quick ethics test: Your best friend in the exam hall asks you to quietly pass the answer to one MCQ during an important assessment. Nobody is watching. What happens?",
+          "idealAnswer": "Sir, I wouldn't pass the answer. First, helping him cheat breaks my own integrity and is unfair to every student competing honestly. Second, if it's truly my best friend, letting him believe shortcuts work hurts him in the long run. I would happily stay up all night helping him prepare before the exam—not during it.",
+          "boardTip": "সংক্ষিপ্ত, দ্বিধাহীন ও নৈতিকভাবে স্পষ্ট অবস্থান নিন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "Thank you. Give us one single word that best describes how you want your classmates to remember you at IBA—and one sentence explaining why.",
+          "idealAnswer": "Sir, 'Reliable.' I want to be the teammate everyone trusts to show up prepared, stay calm when deadlines explode, and give honest credit to others' ideas. Thank you very much.",
+          "boardTip": "এক শব্দ + এক শক্তিশালী বাক্য—বোর্ডরুমে দীর্ঘদিন মনে থাকার মতো ক্লোজিং।"
+        }
+      ],
+      "verdictNote": "স্ট্রেস ও গেস্টিমেট বোর্ডে মূল্যায়নের কেন্দ্রবিন্দু হলো চাপের মধ্যে ধৈর্য, ভুল মেনে নিয়ে দ্রুত শুধরে নেওয়ার মানসিকতা, ও স্পষ্ট কাঠামোবদ্ধ চিন্তাশক্তি।"
+    },
+    {
+      "id": "bb-ad-monetary-macro",
+      "categoryId": "bank-power-viva",
+      "title": "Bangladesh Bank AD — Monetary Policy, Inflation, FX & Macro Board",
+      "targetPost": "Assistant Director (General — Bangladesh Bank)",
+      "boardComposition": "Chairman (Deputy Governor / Executive Director, BB), Member 1 (Chief Economist / Research Dept.), Member 2 (Banking Supervision Specialist)",
+      "durationMin": 16,
+      "language": "Bangla / English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন, বসুন। বাণিজ্যিক ব্যাংক ছেড়ে আপনি কেন কেন্দ্রীয় ব্যাংক—অর্থাৎ বাংলাদেশ ব্যাংকে আসতে চান?",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। ধন্যবাদ। বাণিজ্যিক ব্যাংক মূলত মুনাফাভিত্তিক ঋণ ও আমানত সেবা দেয়; কিন্তু বাংলাদেশ ব্যাংক দেশের সমগ্র আর্থিক ব্যবস্থার অভিভাবক ও নীতিনির্ধারক। মুদ্রাস্ফীতি নিয়ন্ত্রণ, বৈদেশিক মুদ্রার রিজার্ভ ব্যবস্থাপনা, ব্যাংকিং সুশাসন এবং আর্থিক অন্তর্ভুক্তির মাধ্যমে পুরো অর্থনীতির স্থিতিশীলতায় অবদান রাখার এই ম্যাক্রো-পর্যায়ের দায়িত্বই আমাকে বাংলাদেশ ব্যাংকে আসতে সবচেয়ে বেশি অনুপ্রাণিত করেছে।",
+          "boardTip": "বাণিজ্যিক ব্যাংক (মাইক্রো/মুনাফা) বনাম কেন্দ্রীয় ব্যাংক (ম্যাক্রো/আর্থিক স্থিতিশীলতা)—এই পার্থক্য দিয়ে উত্তর শুরু করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "বাংলাদেশ ব্যাংকের মুদ্রানীতির (Monetary Policy) তিনটি প্রধান উদ্দেশ্য ও প্রধান তিনটি হাতিয়ার (Tools) কী কী?",
+          "idealAnswer": "স্যার, মূল উদ্দেশ্যগুলো হলো—(১) মূল্যস্ফীতি নিয়ন্ত্রণ করে মূল্যস্থিতিশীলতা রক্ষা, (২) টেকসই অর্থনৈতিক প্রবৃদ্ধি ও কর্মসংস্থানে সহায়তা, এবং (৩) বিনিময় হার ও আর্থিক খাতের স্থিতিশীলতা বজায় রাখা। প্রধান তিনটি পরিমাণগত হাতিয়ার (Quantitative Tools) হলো—পলিসি/রেপো রেট (Interest Rate Corridor — Repo, SDF, SLF), CRR (Cash Reserve Ratio) ও SLR (Statutory Liquidity Ratio), এবং Open Market Operations (বন্ড/বিল ক্রয়-বিক্রয়)। এছাড়া গুণগত হাতিয়ার হিসেবে মার্জিন রিকোয়ারমেন্ট ও ক্রেডিট রেশনিং ব্যবহৃত হয়।",
+          "boardTip": "IRC (Interest Rate Corridor: Repo, SDF, SLF) উল্লেখ করলে আধুনিক মুদ্রানীতি সম্পর্কে হালনাগাদ জ্ঞান প্রমাণিত হয়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Difference between 'Repo', 'Reverse Repo' (Standing Deposit Facility - SDF), and 'Bank Rate'? When does the central bank raise the Repo rate?",
+          "idealAnswer": "Sir, Repo (Repurchase Agreement) is the policy rate at which commercial banks borrow short-term liquidity from the central bank against government securities. Reverse Repo—now aligned as the Standing Deposit Facility (SDF)—is the floor rate at which banks park excess liquidity with the central bank. Bank Rate is the longer-term benchmark/discount rate charged by the central bank without collateralized repo mechanics (also used for statutory penalty calculations). The central bank raises the Repo rate during high inflation to make borrowing costlier, mop up excess liquidity, and cool aggregate demand.",
+          "boardTip": "নীতি সুদহার বাড়ালে তারল্য কমে → ঋণের খরচ বাড়ে → চাহিদা কমে → মূল্যস্ফীতির চাপ প্রশমিত হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "বাংলাদেশে ডলার সংকট ও রিজার্ভ ব্যবস্থাপনায় 'Crawling Peg' বিনিময় হার পদ্ধতি কীভাবে কাজ করে?",
+          "idealAnswer": "স্যার, Fixed Exchange Rate ও সম্পূর্ণ Free Floating Exchange Rate-এর মধ্যবর্তী ব্যবস্থা হলো Crawling Peg। এতে কেন্দ্রীয় ব্যাংক একটি নির্দিষ্ট মধ্যম হার (mid-rate) এবং তার আশেপাশে ছোট একটি ওঠানামার সীমা (band) নির্ধারণ করে দেয়—যাতে বৈদেশিক মুদ্রার বাজার ধীরে ধীরে ও নিয়ন্ত্রিতভাবে বাস্তব চাহিদা-যোগানের সাথে সামঞ্জস্যপূর্ণ হয়। এর ফলে একদিকে হঠাৎ বড় ধরনের মুদ্রা-ধস (sharp depreciation shock) এড়ানো যায়, আবার অন্যদিকে রপ্তানি ও রেমিট্যান্স প্রবাহে প্রতিযোগিতামূলক প্রণোদনা বজায় থাকে।",
+          "boardTip": "হুন্ডি রোধ, ফর্মাল রেমিট্যান্স বৃদ্ধি ও বাজারভিত্তিক বিনিময় হারের প্রয়োজনীয়তা সংক্ষেপে যুক্ত করুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ব্যাংকিং খাতে উচ্চ খেলাপি ঋণ (NPL — Non-Performing Loan)-এর মূল তিনটি কারণ কী এবং কেন্দ্রীয় ব্যাংকের সুপারভিশন কীভাবে এটি কমাতে পারে?",
+          "idealAnswer": "স্যার, মূল তিনটি কারণ হলো—(১) দুর্বল করপোরেট গভর্ন্যান্স, নামে-বেনামে ও রাজনৈতিকভাবে প্রভাবিত ঋণ অনুমোদন, (২) জামানত মূল্যায়নে অনিয়ম ও সঠিক ঋণ-যোগ্যতা যাচাইয়ের (credit appraisal) অভাব, এবং (৩) অর্থঋণ আদালতসহ আইনি পুনরুদ্ধার প্রক্রিয়ার দীর্ঘসূত্রিতা ও ইচ্ছাকৃত ঋণখেলাপির প্রতি দুর্বল প্রয়োগ। কেন্দ্রীয় ব্যাংক Risk-Based Supervision (RBS), স্বাধীন ও পেশাদার ব্যাংক বোর্ড নিশ্চিতকরণ, কড়াকড়ি লোন ক্লাসিফিকেশন ও প্রভিশনিং, স্বচ্ছ অ্যাসেট কোয়ালিটি রিভিউ (AQR) এবং উইলফুল ডিফল্টারদের বিরুদ্ধে দ্রুত আইনি ব্যবস্থা প্রয়োগের মাধ্যমে NPL কমাতে পারে।",
+          "boardTip": "RBS, AQR এবং ইচ্ছাকৃত ঋণখেলাপি (willful defaulter) প্রতিরোধ—তিনটিই কেন্দ্রীয় ব্যাংকের বর্তমান অগ্রাধিকার।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "‘CRR’ এবং ‘SLR’-এর মধ্যে পার্থক্য বলুন। একটি বাণিজ্যিক ব্যাংক CRR পূরণে ব্যর্থ হলে কী হয়?",
+          "idealAnswer": "স্যার, CRR (Cash Reserve Ratio) হলো ব্যাংকের মোট চাহিদা ও মেয়াদি দায়ের (NDTL/Total Demand & Time Liabilities) একটি নির্দিষ্ট শতাংশ যা অবশ্যই নগদ (cash) আকারে বাংলাদেশ ব্যাংকের কাছে রাখতে হয় এবং এর ওপর সাধারণত কোনো সুদ পাওয়া যায় না। আর SLR (Statutory Liquidity Ratio) নগদ, সরকারি ট্রেজারি বিল/বন্ড বা অনুমোদিত লিকুইড সম্পদ হিসেবে ব্যাংকের নিজের কাছে/সিকিউরিটিজে রাখতে হয়, যার ওপর ইল্ড পাওয়া যায়। কোনো ব্যাংক CRR বজায় রাখতে ব্যর্থ হলে বাংলাদেশ ব্যাংক অর্ডার ১৯৭২ অনুযায়ী ব্যাংক রেটের ওপরে দণ্ডমূলক সুদ (penal interest/fine) আরোপ করে।",
+          "boardTip": "নির্দিষ্ট বর্তমান শতাংশ (যেমন CRR ৪%, SLR ১৩% প্রচলিত ব্যাংক / ৫.৫% ইসলামী ব্যাংক) সবসময় ভাইভার আগের দিন অফিশিয়াল BB সাইট থেকে যাচাই করে যাবেন!"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "Money Laundering ও Trade-Based Money Laundering (TBML) কী? বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট (BFIU) কীভাবে কাজ করে?",
+          "idealAnswer": "স্যার, অবৈধ উৎস থেকে অর্জিত অর্থকে বৈধ দেখানোর প্রক্রিয়া হলো মানি লন্ডারিং (৩টি ধাপ: Placement, Layering, Integration)। বাংলাদেশে এর বড় অংশ ঘটে TBML-এর মাধ্যমে—অর্থাৎ আমদানিতে Over-invoicing এবং রপ্তানিতে Under-invoicing করে বিদেশে অর্থ পাচার। BFIU ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলো থেকে প্রাপ্ত STR (Suspicious Transaction Report) ও CTR (Cash Transaction Report) বিশ্লেষণ করে, মানিলন্ডারিং প্রতিরোধ আইন ২০১২ অনুযায়ী ব্যাংক হিসাব স্থগিত ও তদন্তকারী সংস্থাকে (দুদক/সিআইডি) তথ্য দিয়ে প্রতিরোধমূলক ব্যবস্থা নেয়।",
+          "boardTip": "Placement-Layering-Integration এবং Over/Under-invoicing স্পষ্টভাবে বললে দারুণ প্রভাব পড়ে।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "‘CAMELS Rating’ কী? বাংলাদেশ ব্যাংক কেন ব্যাংকগুলোকে এই রেটিং দেয়?",
+          "idealAnswer": "স্যার, CAMELS হলো ব্যাংকের আর্থিক স্বাস্থ্য পরিমাপের ৬টি মানদণ্ড: C — Capital Adequacy, A — Asset Quality, M — Management Efficiency, E — Earnings, L — Liquidity, এবং S — Sensitivity to Market Risk। ১ থেকে ৫ স্কেলে রেটিং দেওয়া হয় (১ সেরা, ৫ অত্যন্ত ঝুঁকিপূর্ণ)। এর মাধ্যমে দুর্বল ব্যাংক আগেভাগেই চিহ্নিত করে সংশোধনমূলক ব্যবস্থা (Prompt Corrective Action) নেওয়া যায়।",
+          "boardTip": "CAMELS-এর প্রতিটি অক্ষরের পূর্ণরূপ এবং PCA (Prompt Corrective Action) উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "‘Financial Inclusion’ বাড়াতে বাংলাদেশ ব্যাংকের দুটি উল্লেখযোগ্য উদ্যোগ বলুন।",
+          "idealAnswer": "স্যার, প্রথমত ১০/৫০/১০০ টাকার বিশেষ নো-ফ্রিল ব্যাংক অ্যাকাউন্ট (কৃষক, শিক্ষার্থী ও প্রান্তিক জনগোষ্ঠীর জন্য) এবং মোবাইল ফিন্যান্সিয়াল সার্ভিসেস (MFS) ও এজেন্ট ব্যাংকিংয়ের প্রসার। দ্বিতীয়ত, 'বাংলা কিউআর' (Bangla QR) ও ইন্টার-অপারেবল ডিজিটাল পেমেন্ট সিস্টেম এবং গ্রিন/এসএমই রিফাইনান্স স্কিমের মাধ্যমে প্রান্তিক উদ্যোক্তাদের সহজ শর্তে অর্থায়ন।",
+          "boardTip": "এজেন্ট ব্যাংকিং, MFS, Bangla QR ও ১০ টাকার অ্যাকাউন্ট—বাংলাদেশ ব্যাংকের গৌরবময় সাফল্যগুলো গুছিয়ে বলুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "যদি একটি দুর্বল ব্যাংক হঠাৎ আমানতকারীদের টাকা ফেরত দিতে না পেরে 'Bank Run'-এর ঝুঁকিতে পড়ে, কেন্দ্রীয় ব্যাংকের 'Lender of Last Resort' ভূমিকা কী?",
+          "idealAnswer": "স্যার, যে ব্যাংকটি সাময়িক তারল্য সংকটে আছে (illiquid) কিন্তু দেউলিয়া নয় (solvent), তাকে যথাযথ জামানত ও কঠোর শর্তসাপেক্ষে জরুরি তারল্য সহায়তা দিয়ে আতঙ্ক থামানোই 'Lender of Last Resort' ভূমিকা। তবে নৈতিক ঝুঁকি (Moral Hazard) এড়াতে দুর্বল ব্যবস্থাপনাকে জবাবদিহির আওতায় আনা, ছোট আমানতকারীদের Deposit Insurance দিয়ে সুরক্ষা দেওয়া এবং প্রয়োজনে ব্যাংক মার্জার বা রেজোল্যুশন প্রক্রিয়ায় যাওয়া অপরিহার্য।",
+          "boardTip": "'Illiquid vs Insolvent' এবং 'Moral Hazard'-এর সূক্ষ্ম অর্থনৈতিক ধারণা বললে বোর্ড মুগ্ধ হবে।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "শেষ প্রশ্ন: Basel III অনুযায়ী একজন ব্যাংকের 'Capital to Risk-weighted Assets Ratio (CRAR)' কেন গুরুত্বপূর্ণ?",
+          "idealAnswer": "স্যার, CRAR নিশ্চিত করে যে অপ্রত্যাশিত ঋণ বা বাজার ক্ষতি সামাল দেওয়ার মতো পর্যাপ্ত নিজস্ব মূলধন ব্যাংকের কাছে আছে—ফলে আমানতকারীদের অর্থ সুরক্ষিত থাকে। বাংলাদেশে Basel III অনুযায়ী ন্যূনতম CRAR ১০% (এবং ২.৫% ক্যাপিটাল কনজারভেশন বাফারসহ ১২.৫%) বজায় রাখা বাধ্যতামূলক।",
+          "boardTip": "১০% + ২.৫% CCB = ১২.৫%—সঠিক সংখ্যা দিয়ে সংক্ষিপ্ত ও দৃঢ় সমাপ্তি দিন।"
+        }
+      ],
+      "verdictNote": "বাংলাদেশ ব্যাংক এডি বোর্ডে মুদ্রানীতি টুলস (IRC/CRR/SLR), বৈদেশিক মুদ্রা, NPL ও ব্যাংকিং সুপারভিশন (CAMELS/Basel III/BFIU)-এর বিশ্লেষণী দখল সর্বোচ্চ নম্বর আনে।"
+    },
+    {
+      "id": "combined-bank-so-law-npl",
+      "categoryId": "bank-power-viva",
+      "title": "Combined Bank Senior Officer (SO) — Banking Law, Credit & NPL Board",
+      "targetPost": "Senior Officer (General — Sonali/Janata/Agrani/Rupali/BKB)",
+      "boardComposition": "Chairman (General Manager / DMD Representative), Member 1 (Credit & Recovery Specialist), Member 2 (External Banking Faculty)",
+      "durationMin": 15,
+      "language": "Bangla / English",
+      "difficulty": "Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। একজন সিনিয়র অফিসার হিসেবে ব্রাঞ্চে আপনার সবচেয়ে গুরুত্বপূর্ণ দায়িত্ব কী? ব্যাংকের দুটি প্রধান কাজ বলুন।",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। বাণিজ্যিক ব্যাংকের দুটি প্রধান কাজ হলো—আমানত গ্রহণ (Accepting Deposits) এবং ঋণ প্রদান (Advancing Loans/Credit)। একজন সিনিয়র অফিসার হিসেবে আমার মূল দায়িত্ব হবে গ্রাহকদের আন্তরিক ও দ্রুত সেবা দেওয়া, সঠিক যাচাইয়ের মাধ্যমে মানসম্মত ঋণ প্রস্তাব তৈরি করা, নিয়মিত ফলো-আপের মাধ্যমে ঋণ আদায় নিশ্চিত করা এবং KYC/AML কমপ্লায়েন্স ও ব্রাঞ্চের অভ্যন্তরীণ নিয়ন্ত্রণ বজায় রাখা।",
+          "boardTip": "কমার্শিয়াল ব্যাংকের 'Deposit + Loan + Customer Service + Recovery + Compliance' পঞ্চ-স্তম্ভ স্পষ্ট রাখুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "একজন ব্যবসায়ী আপনার ব্রাঞ্চে বড় একটি ঋণের জন্য আবেদন করেছেন। ঋণ মঞ্জুরের আগে আপনি '5 C's of Credit' কীভাবে যাচাই করবেন?",
+          "idealAnswer": "স্যার, 5 C's হলো: (১) Character — গ্রাহকের সুনাম, পূর্বের ঋণ পরিশোধের ইতিহাস ও CIB রিপোর্ট; (২) Capacity — ব্যবসার প্রকৃত নগদ প্রবাহ (cash flow) ও DSCR দেখে কিস্তি পরিশোধের সক্ষমতা; (৩) Capital — ব্যবসায় উদ্যোক্তার নিজস্ব মূলধন/ইকুইটি অংশগ্রহণ; (৪) Collateral — পর্যাপ্ত, আইনগতভাবে নির্ভেজাল ও দ্রুত বিক্রিযোগ্য জামানত; এবং (৫) Conditions — সংশ্লিষ্ট খাতের বাজার চাহিদা, অর্থনৈতিক পরিস্থিতি ও ঋণের উদ্দেশ্য।",
+          "boardTip": "'Character' ও 'Cash Flow (Capacity)' জামানতের চেয়েও বেশি গুরুত্বপূর্ণ—এই বাস্তব দৃষ্টিভঙ্গি দেখান।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "চেক (Cheque) বাউন্স বা ডিজঅনার হলে কী আইনগত প্রতিকার আছে? Negotiable Instruments Act, 1881-এর ধারাটি বলুন।",
+          "idealAnswer": "স্যার, পর্যাপ্ত তহবিল না থাকার কারণে চেক ডিজঅনার হলে Negotiable Instruments Act, 1881-এর ধারা ১৩৮ অনুযায়ী এটি একটি শাস্তিযোগ্য অপরাধ। এর ধাপগুলো হলো: চেকটি ইস্যুর ৬ মাসের মধ্যে ব্যাংকে উপস্থাপন করতে হবে; ডিজঅনার হওয়ার ৩০ দিনের মধ্যে প্রাপককে লিখিত লিগ্যাল নোটিশ পাঠিয়ে টাকা দাবি করতে হবে; নোটিশ পাওয়ার পর ৩০ দিনের মধ্যে ইস্যুকারী পরিশোধ না করলে, পরবর্তী ৩০ দিনের মধ্যে উপযুক্ত আদালতে মামলা দায়ের করতে হবে (সর্বোচ্চ ১ বছর কারাদণ্ড অথবা চেকের অর্থের ৩ গুণ পর্যন্ত অর্থদণ্ড বা উভয় দণ্ড)।",
+          "boardTip": "ধারা ১৩৮ এবং তিনটি ৩০ দিনের সময়সীমা—ব্যাংক ভাইভার সবচেয়ে ক্লাসিক আইনি প্রশ্ন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "‘KYC’ এবং ‘e-KYC’ বলতে কী বোঝায়? একটি অ্যাকাউন্ট খোলার সময় কোনো গ্রাহক যদি নিজের আয়ের উৎস জানাতে অস্বীকার করেন, আপনি কী করবেন?",
+          "idealAnswer": "স্যার, KYC (Know Your Customer) হলো গ্রাহকের পরিচয়, ঠিকানা, পেশা, আয়ের উৎস ও লেনদেনের ধরন যাচাই করার বাধ্যতামূলক প্রক্রিয়া, আর e-KYC হলো এনআইডি ও বায়োমেট্রিক/ফেসিয়াল ভেরিফিকেশনের মাধ্যমে তা ডিজিটালি সম্পন্ন করা। কোনো গ্রাহক আয়ের উৎস জানাতে অস্বীকার করলে বিনয়ের সাথে ব্যাখ্যা করব যে এটি BFIU-এর বাধ্যতামূলক নিয়ম এবং গ্রাহককে ঝুঁকি থেকে বাঁচাতেই জরুরি; তবুও তথ্য না দিলে আমি অ্যাকাউন্ট খুলব না এবং আচরণ অতিরিক্ত সন্দেহজনক হলে ব্রাঞ্চ AML কমপ্লায়েন্স অফিসারের (BAMLCO) মাধ্যমে STR রিপোর্টিংয়ের কথা বিবেচনা করব।",
+          "boardTip": "BAMLCO ও STR উল্লেখ করলে বাস্তব ব্রাঞ্চ কমপ্লায়েন্স জ্ঞান প্রমাণিত হয়।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "রাষ্ট্রায়ত্ত ব্যাংকগুলোতে খেলাপি ঋণ (NPL) আদায়ের প্রধান আইনি মাধ্যম কী? অর্থঋণ আদালত আইন, ২০০৩-এর একটি কার্যকর বৈশিষ্ট্য বলুন।",
+          "idealAnswer": "স্যার, প্রধান আইনি মাধ্যম হলো অর্থঋণ আদালত আইন, ২০০৩ (Artha Rin Adalat Ain, 2003)। এর অন্যতম কার্যকর বৈশিষ্ট্য হলো—ধারা ১২ অনুযায়ী বন্ধকী স্থাবর সম্পত্তি আদালতে মামলা করার আগেই (যদি বিক্রয়/জামানত ক্ষমতা থাকে) নিলামে বিক্রির উদ্যোগ নেওয়া যায়; এছাড়া দ্রুত বিচার, বাধ্যতামূলক ADR (মধ্যস্থতা) এবং আপিল করতে হলে ডিক্রিকৃত অর্থের ন্যূনতম ৫০% নগদ জমা দেওয়ার শর্ত রয়েছে যা অহেতুক বিলম্ব কমায়।",
+          "boardTip": "ধারা ১২ (নিলাম), ADR এবং আপিলে ৫০% ডিপোজিট শর্ত—চমৎকার আইনি প্রস্তুতি।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Explain the difference between 'Lien', 'Pledge', 'Hypothecation', and 'Mortgage' with one practical example each.",
+          "idealAnswer": "Sir, Lien is the lender's right to retain a borrower's asset already in its possession until debt is paid (e.g., FDR lien). Pledge means transferring possession of movable goods to the bank as security (e.g., gold jewelry or pledged warehouse stock). Hypothecation creates a charge over movable goods while possession stays with the borrower (e.g., factory inventory, machinery, or car loan). Mortgage transfers legal interest in immovable property as security while possession usually stays with the borrower (e.g., land or apartment title deed).",
+          "boardTip": "Moveable vs Immovable এবং Possession কার কাছে থাকে—এই ২টি দিয়ে টেবিলের মতো সাজিয়ে বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "Crossing of a cheque বলতে কী বোঝায়? ‘Account Payee Only’ ক্রসিং থাকলে ব্যাংক কীভাবে টাকা পরিশোধ করবে?",
+          "idealAnswer": "স্যার, চেকের বাম দিকের ওপরে দুটি সমান্তরাল আড়াআড়ি রেখা টেনে দেওয়া হলে তাকে Crossing বলে, যা চেকের নিরাপত্তা নিশ্চিত করে। এতে কাউন্টার থেকে সরাসরি নগদ টাকা তোলা যায় না। ‘Account Payee Only’ ক্রসিং থাকলে কেবলমাত্র যে ব্যক্তি বা প্রতিষ্ঠানের নাম চেকে লেখা আছে, তাঁর নিজস্ব ব্যাংক অ্যাকাউন্টেই অর্থ জমা হবে—তৃতীয় কারো কাছে হস্তান্তর বা নগদায়ন সম্পূর্ণ নিষিদ্ধ।",
+          "boardTip": "নিরাপত্তার সুবিধা (চুরি বা জালিয়াতি রোধ) সংক্ষেপে যুক্ত করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "একজন দীর্ঘদিনের বড় গ্রাহক কাউন্টারে লাইনে না দাঁড়িয়ে সরাসরি আপনার কাছে এসে নিয়ম ভেঙে চেক পাস করতে চাপ দিচ্ছেন, অন্যদিকে সাধারণ একজন বয়স্ক গ্রাহক আগে থেকেই দাঁড়িয়ে আছেন। কী করবেন?",
+          "idealAnswer": "স্যার, আমি বড় গ্রাহককে আন্তরিক ও সম্মানের সাথে বসার অনুরোধ করব, কিন্তু লাইনে আগে দাঁড়িয়ে থাকা বয়স্ক গ্রাহকের সেবা অগ্রাধিকার দেব। নিয়ম ও শৃঙ্খলা সব গ্রাহকের জন্য সমান—তবে ব্যাংকের নিজস্ব সম্পর্ক ব্যবস্থাপনার (Relationship Management) অংশ হিসেবে অপেক্ষমাণ বড় গ্রাহককে চা দিয়ে আপ্যায়ন ও সময় নিয়ে তাঁর কাজটি পরবর্তী ক্রমেই দ্রুত সম্পন্ন করে দেব।",
+          "boardTip": "বড় গ্রাহককে অসম্মান না করেই ন্যায্যতা ও শৃঙ্খলা বজায় রাখার কৌশল।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ব্যাংকের 'Spread' এবং 'Net Interest Margin (NIM)' বলতে কী বোঝেন?",
+          "idealAnswer": "স্যার, Interest Spread হলো ব্যাংকের গড় ঋণের সুদের হার (Average Lending Rate) এবং গড় আমানতের সুদের হার (Average Deposit Rate)-এর পার্থক্য। আর NIM বা Net Interest Margin হলো (সুদ আয় − সুদ ব্যয়) ÷ মোট আয়বর্ধক সম্পদ (Average Earning Assets)। ব্যাংকের মূল পরিচালন মুনাফা কতটা দক্ষতার সাথে তৈরি হচ্ছে তা NIM দিয়ে পরিমাপ করা হয়।",
+          "boardTip": "Spread (%) ও NIM (%) দুটির সংজ্ঞা নিখুঁতভাবে আলাদা রাখুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ব্যাংকিং খাতে 'CIB Report' ও 'Single Borrower Exposure Limit' কেন জরুরি?",
+          "idealAnswer": "স্যার, CIB (Credit Information Bureau) রিপোর্ট বাংলাদেশ ব্যাংকের কেন্দ্রীয় ডেটাবেস, যা থেকে জানা যায় আবেদনকারী অন্য কোনো ব্যাংকে খেলাপি কি না বা তাঁর মোট ঋণ কত। আর Single Borrower Exposure Limit কোনো একক ব্যক্তি বা গ্রুপকে ব্যাংকের মূলধনের নির্দিষ্ট শতাংশের বেশি ঋণ দেওয়া থেকে আটকায় (Concentration Risk কমানো)—ফলে একজন বড় গ্রাহক খেলাপি হলেই পুরো ব্যাংক ঝুঁকিতে পড়ে না।",
+          "boardTip": "Concentration Risk ও Cross-bank default যাচাই—দুটি মূল শব্দ উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "শেষ প্রশ্ন: রাষ্ট্রায়ত্ত ব্যাংকের একজন কর্মকর্তা হিসেবে যদি আপনাকে দুর্গম গ্রামাঞ্চলের শাখায় পাঠানো হয়, যেখানে ডিজিটাল সুবিধা কম, কীভাবে সেবা মান ভালো রাখবেন?",
+          "idealAnswer": "স্যার, গ্রামাঞ্চলের শাখাগুলোই বাংলাদেশের কৃষি অর্থনীতি ও রেমিট্যান্সের প্রাণ। আমি গ্রাহকদের সহজ বাংলায় ব্যাংকিং ও ডিজিটাল সেবা বোঝাব, স্থানীয় SME ও কৃষক ঋণে সঠিক তদারকি করব এবং সীমিত রিসোর্সের মধ্যেও সময়ানুবর্তিতা ও সততা দিয়ে শাখার ওপর মানুষের আস্থা বাড়াব।",
+          "boardTip": "গ্রামীণ শাখা ও আর্থিক অন্তর্ভুক্তির প্রতি ইতিবাচক মনোভাব রাষ্ট্রায়ত্ত ব্যাংক বোর্ডে দারুণ প্রশংসিত হয়।"
+        }
+      ],
+      "verdictNote": "সমন্বিত ব্যাংক এসও বোর্ডে NI Act ১৩৮, অর্থঋণ আদালত আইন, KYC/AML, 5 C's of Credit এবং কাউন্টার সার্ভিসের বাস্তব কূটনীতি বিশেষভাবে মূল্যায়ন করা হয়।"
+    },
+    {
+      "id": "pgcb-bpdb-eee-protection",
+      "categoryId": "bank-power-viva",
+      "title": "PGCB / BPDB / DESCO — EEE Power System & Protection Engineering Board",
+      "targetPost": "Assistant Engineer (Electrical — PGCB / BPDB / DESCO / DPDC)",
+      "boardComposition": "Chairman (Director Engineering / Chief Engineer), Member 1 (Protection & Substation Specialist), Member 2 (Grid Operation & BUET Expert)",
+      "durationMin": 18,
+      "language": "Bangla / English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। PGCB (Power Grid Bangladesh) এবং BPDB/DESCO-এর কাজের মূল পার্থক্য কী? বাংলাদেশে গ্রিড ফ্রিকোয়েন্সি ও স্ট্যান্ডার্ড ভোল্টেজ লেভেলগুলো বলুন।",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। BPDB একক ক্রেতা হিসেবে বিদ্যুৎ উৎপাদন ও ক্রয় (এবং কিছু এলাকায় বিতরণ) করে; PGCB হলো দেশের একমাত্র হাই-ভোল্টেজ ট্রান্সমিশন সিস্টেম অপারেটর (জাতীয় গ্রিড ও NLDC পরিচালনা); আর DESCO/DPDC/BREB/WZPDCO/NESCO গ্রাহক পর্যায়ে বিতরণ (Distribution) করে। বাংলাদেশের স্ট্যান্ডার্ড গ্রিড ফ্রিকোয়েন্সি 50 Hz (স্বাভাবিক অপারেটিং ব্যান্ড 49.5–50.5 Hz বা গ্রিড কোড অনুযায়ী টাইট লিমিট)। ট্রান্সমিশন ভোল্টেজ লেভেলগুলো হলো 132 kV, 230 kV ও 400 kV (এবং ডিস্ট্রিবিউশনে 33 kV, 11 kV ও 400/230 V)।",
+          "boardTip": "Power Sector-এর Generation → Transmission → Distribution এবং ভোল্টেজ লেভেলগুলো অবশ্যই নখদর্পণে রাখুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "একটি পাওয়ার ট্রান্সফরমারের প্রধান প্রোটেকশন রিলেগুলো কী কী? Buchholz Relay কীভাবে কাজ করে এবং এটি কোথায় লাগানো থাকে?",
+          "idealAnswer": "স্যার, ট্রান্সফরমারের প্রধান ইলেকট্রিক্যাল ও মেকানিক্যাল প্রোটেকশনগুলো হলো—Differential Relay (ANSI 87T — ইন্টারনাল শর্ট সার্কিট), Overcurrent ও Earth Fault Relay (50/51, 50N/51N), Restricted Earth Fault (64REF), Buchholz Relay, Pressure Relief Device (PRD), এবং OTI/WTI (Oil/Winding Temperature Indicator)। Buchholz Relay হলো একটি গ্যাস-অপারেটেড মেকানিক্যাল রিলে যা অয়েল-টাইপ ট্রান্সফরমারের মেইন ট্যাংক ও কনজারভেটর ট্যাংকের সংযোগ পাইপে বসানো থাকে। সামান্য ইন্টারনাল আর্কে/ওভারহিটিংয়ে গ্যাস তৈরি হয়ে ওপরের ফ্লোটটি নেমে 'Alarm' দেয়, আর বড় ফল্টে তেলের তীব্র স্রোত (surge) নিচের ফ্ল্যাপটিকে ধাক্কা দিয়ে সার্কিট ব্রেকার 'Trip' করায়।",
+          "boardTip": "ANSI কোড (87T, 50/51, 64REF) ও Buchholz-এর ২টি ফ্লোট (Alarm বনাম Trip) বললে পূর্ণ নম্বর।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "CT (Current Transformer)-এর সেকেন্ডারি কখনো Open রাখা যায় না কেন, আর PT (Potential Transformer)-এর সেকেন্ডারি কখনো Short করা যায় না কেন?",
+          "idealAnswer": "স্যার, CT-এর প্রাইমারি কারেন্ট লোডের ওপর নির্ভরশীল (স্থির)। তাই সেকেন্ডারি ওপেন থাকলে ডিম্যাগনেটাইজিং এমএমএফ শূন্য হয়ে যায় এবং পুরো প্রাইমারি কারেন্টটাই ম্যাগনেটাইজিং কারেন্ট হিসেবে কোরকে চরমভাবে স্যাচুরেট করে। এর ফলে সেকেন্ডারি টার্মিনালে মারাত্মক উচ্চ ভোল্টেজ (হাজার ভোল্ট) উৎপন্ন হয় এবং কোরের হিস্টেরেসিস/এডি লস বেড়ে বিস্ফোরণ বা প্রাণহানির ঝুঁকি তৈরি হয়। অন্যদিকে PT একটি প্যারালাল ভোল্টেজ ট্রান্সফরমার—এর সেকেন্ডারি শর্ট করলে বিশাল শর্ট-সার্কিট কারেন্ট প্রবাহিত হয়ে PT পুড়ে যায়।",
+          "boardTip": "পাওয়ার সেক্টর ভাইভার #১ ক্লাসিক প্রশ্ন—'Demagnetizing MMF শূন্য হওয়া → কোর স্যাচুরেশন → মারাত্মক ভোল্টেজ' ব্যাখ্যা দিন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "‘Distance Protection Relay (ANSI 21)’ কীভাবে কাজ করে? Zone 1, Zone 2 ও Zone 3-এর সাধারণ কভারেজ ও টাইম সেটিং বলুন।",
+          "idealAnswer": "স্যার, Distance Relay লাইনের ভোল্টেজ ও কারেন্টের অনুপাত থেকে ইম্পিড্যান্স (Z = V / I) পরিমাপ করে—যেহেতু ট্রান্সমিশন লাইনের ইম্পিড্যান্স দূরত্বের সমানুপাতিক, তাই ফল্টের দূরত্ব নিখুঁতভাবে নির্ণয় করা যায়। সাধারণত: Zone 1 রক্ষা করে নিজস্ব লাইনের প্রায় 80%–85% (Instantaneous trip, 0 ms — ওভার-রিচিং এড়াতে বাকি ১৫-২০% ছাড়া হয়); Zone 2 রক্ষা করে 100% নিজস্ব লাইন + পরবর্তী সবচেয়ে ছোট লাইনের প্রায় 20%–50% (প্রায় 0.3–0.5 সেকেন্ড বিলম্ব); আর Zone 3 ব্যাকআপ হিসেবে পরবর্তী সবচেয়ে দীর্ঘ লাইনকেও (১০০%+ পরবর্তী লাইনের ১২০%) কভার করে (প্রায় 0.8–1.5 সেকেন্ড বিলম্ব)।",
+          "boardTip": "PGCB ভাইভায় 80% কেন (CT/PT/relay error margin এড়াতে) এই কারণটি উল্লেখ করলে অসাধারণ ইমপ্রেশন পড়ে।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "What is 'Grid Blackout' and what is 'Black Start'? What causes cascading tripping like Bangladesh experienced previously?",
+          "idealAnswer": "Sir, a grid blackout occurs when generation-load balance collapses across the interconnected network, forcing protective relays (under-frequency or out-of-step relays) to trip lines and generators in a rapid cascade—causing total power loss. 'Black Start' is the capability of restoring a power plant and energizing dead transmission lines without external grid supply, typically using diesel generators or hydro units (like Kaptai) to establish 'islands' that are gradually synchronized back together. Major triggers include loss of a major tie-line or bulk generator without adequate spinning reserve, slow UFLS (Under-Frequency Load Shedding), or fault clearance failure.",
+          "boardTip": "UFLS, Spinning Reserve, Islanding ও Kaptai Hydro-র Black Start ভূমিকা উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "‘SF6 Circuit Breaker’ কেন হাই-ভোল্টেজ (132/230/400 kV) সাবস্টেশনে ব্যবহৃত হয়? SF6 গ্যাসের দুটি সুবিধা ও একটি পরিবেশগত সীমাবদ্ধতা বলুন।",
+          "idealAnswer": "স্যার, SF6 (Sulphur Hexafluoride) অত্যন্ত Electronegative গ্যাস—এটি আর্কের মুক্ত ইলেকট্রন দ্রুত শোষণ করে নেয়। এর দুটি প্রধান সুবিধা: (১) বাতাসের তুলনায় এর ডাই-ইলেকট্রিক স্ট্রেংথ প্রায় ২.৫–৩ গুণ বেশি, এবং (২) আর্ক নিভানোর ক্ষমতা অসাধারণ হওয়ায় GIS (Gas Insulated Substation) খুব কম জায়গায় স্থাপন করা যায়। সীমাবদ্ধতা হলো—SF6 একটি অত্যন্ত শক্তিশালী গ্রিনহাউস গ্যাস (CO₂-এর চেয়ে প্রায় ২৩,৫০০ গুণ বেশি GWP); তাই লিকেজ মনিটরিং ও নিরাপদ হ্যান্ডলিং অপরিহার্য।",
+          "boardTip": "GWP ≈ 23,500 এবং Electronegativity—দুটি টার্ম পাওয়ার ইঞ্জিনিয়ারিংয়ের হাই-ভ্যালু পয়েন্ট।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "সাবস্টেশনে 'Busbar' কী? 'Double Busbar' বা 'Breaker-and-a-Half' স্কিমের সুবিধা কী?",
+          "idealAnswer": "স্যার, বাসবার হলো সাবস্টেশনে একাধিক ইনকামিং ও আউটগোয়িং ফিডারকে যুক্ত করার কমন হাই-কারেন্ট কন্ডাক্টর। একটি Single Busbar-এ ফল্ট বা রক্ষণাবেক্ষণে পুরো সাবস্টেশন বন্ধ করতে হয়। Double Busbar স্কিমে একটি বাসবারে কাজ চললেও লোড অন্য বাসবারে স্থানান্তর করে নিরবচ্ছিন্ন বিদ্যুৎ দেওয়া যায়। আর 230/400 kV হাই-রিলায়েবিলিটি গ্রিডে Breaker-and-a-Half স্কিমে প্রতিটি সার্কিটে গড়ে ১.৫টি ব্রেকার থাকে—ফলে যেকোনো একটি ব্রেকার বা বাসবারে ফল্ট হলেও কোনো লাইনই বন্ধ হয় না।",
+          "boardTip": "নির্ভরযোগ্যতা (Reliability) ও রক্ষণাবেক্ষণ সুবিধা তুলনা করে বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "‘Corona Effect’ এবং ‘Ferranti Effect’ কী? হাই-ভোল্টেজ লাইনে এগুলো কীভাবে নিয়ন্ত্রণ করা হয়?",
+          "idealAnswer": "স্যার, Corona Effect হলো উচ্চ ভোল্টেজে কন্ডাক্টরের চারপাশের বাতাস আয়নিত হয়ে হালকা বেগুনি আভা, হিসিং শব্দ, ওজোন গ্যাস ও পাওয়ার লস তৈরি করা; এটি কমাতে Bundle Conductor ও বড় ব্যাসের কন্ডাক্টর ব্যবহার করা হয়। আর Ferranti Effect হলো দীর্ঘ লাইট-লোডেড বা নো-লোড ট্রান্সমিশন লাইনে লাইন ক্যাপাসিট্যান্সের চার্জিং কারেন্টের কারণে Receiving-end ভোল্টেজ Sending-end ভোল্টেজের চেয়ে বেশি হয়ে যাওয়া; এটি নিয়ন্ত্রণ করতে সাবস্টেশনে Shunt Reactor যুক্ত করা হয়।",
+          "boardTip": "Corona → Bundle Conductor; Ferranti → Shunt Reactor—পাশাপাশি মনে রাখুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "সিনক্রোনাস জেনারেটর গ্রিডে 'Synchronize' করার চারটি শর্ত কী কী?",
+          "idealAnswer": "স্যার, একটি অল্টারনেটরকে লাইভ গ্রিডে সিনক্রোনাইজ করার ৪টি আবশ্যক শর্ত হলো: (১) সমান Terminal Voltage, (২) সমান Frequency (গ্রিড 50 Hz), (৩) সমান Phase Sequence (R-Y-B), এবং (৪) শূন্য Phase Angle Difference (সঠিক মুহূর্তে সিঙ্ক্রোস্কোপের ১২টার ঘরে)।",
+          "boardTip": "ভুল ফেজ অ্যাঙ্গেলে সিঙ্ক করলে মারাত্মক শর্ট-সার্কিট টর্ক তৈরি হয়ে শ্যাফট বেঁকে যেতে পারে—এক লাইনে যোগ করুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "একটি সাবস্টেশন আইসোলেটর (Isolator / Disconnector) ও সার্কিট ব্রেকার (Circuit Breaker)-এর মধ্যে অপারেশনাল ক্রম কী?",
+          "idealAnswer": "স্যার, Isolator হলো Off-load সুইচ—এতে আর্ক কোয়েনচিং মাধ্যম থাকে না। তাই লাইন বন্ধ করার ক্রম হলো: আগে Circuit Breaker ওপেন করুন → তারপর Line/Bus Isolator ওপেন করুন → শেষে প্রয়োজন হলে Earth Switch ক্লোজ করুন। আর লাইন চালু করার ক্রম ঠিক উল্টো: আগে Earth Switch ওপেন → তারপর Isolator ক্লোজ → শেষে Circuit Breaker ক্লোজ।",
+          "boardTip": "সুইচিং ক্রমে ভুল করলে মারাত্মক আর্ক-ফ্ল্যাশ দুর্ঘটনা ঘটে; এই উত্তরটি অবশ্যই শতভাগ নির্ভুল হতে হবে।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "শেষ প্রশ্ন: একজন সাবস্টেশন প্রকৌশলী হিসেবে 'LOTO' (Lockout/Tagout) এবং 'Safety Clearance' কেন জীবনের চেয়েও গুরুত্বপূর্ণ?",
+          "idealAnswer": "স্যার, হাই-ভোল্টেজ সিস্টেমে একটি অসতর্ক মুহূর্ত প্রাণঘাতী হতে পারে। LOTO ও Work Permit নিশ্চিত করে যে রক্ষণাবেক্ষণ চলাকালে কোনো লাইন ভুলবশত রি-এনার্জাইজ করা যাবে না এবং স্পষ্ট আর্থিং দিয়ে ইনডিউসড ভোল্টেজও মাটিতে পাঠানো হয়েছে। আমি বিশ্বাস করি 'No job is so urgent that it cannot be done safely.'",
+          "boardTip": "পাওয়ার সেক্টরে নিরাপত্তা-সংস্কৃতি (Zero Accident mindset) সবচেয়ে বেশি সম্মানিত।"
+        }
+      ],
+      "verdictNote": "পিজিসিবি/বিপিডিবি বোর্ডে CT/PT, Distance/Buchholz রিলে, সাবস্টেশন সুইচিং ক্রম, গ্রিড ফ্রিকোয়েন্সি ও বাস্তব সেফটি (LOTO) জ্ঞানে কোনো আপস করা হয় না।"
+    },
+    {
+      "id": "bank-it-ap-cyber-design",
+      "categoryId": "bank-power-viva",
+      "title": "Bank IT / Assistant Programmer — Cybersecurity, CBS & System Design",
+      "targetPost": "Assistant Programmer / Officer (IT) — Bangladesh Bank & Combined Banks",
+      "boardComposition": "Chairman (GM ICT / Senior Executive), Member 1 (CISO / Cybersecurity Specialist), Member 2 (Database & System Architect)",
+      "durationMin": 16,
+      "language": "Bangla / English",
+      "difficulty": "Very Hard",
+      "badge": "সম্ভাব্য / মডেল বোর্ড",
+      "exchanges": [
+        {
+          "speaker": "Chairman",
+          "q": "আসুন। একজন ব্যাংকের Core Banking System (CBS)-এ আপনার দৃষ্টিতে সবচেয়ে গুরুত্বপূর্ণ তিনটি নন-ফাংশনাল রিকোয়ারমেন্ট (NFR) কী কী?",
+          "idealAnswer": "আসসালামু আলাইকুম, স্যার। ব্যাংকের CBS-এ তিনটি শীর্ষ NFR হলো—(১) Security ও Integrity (ডেটা এনক্রিপশন, রোল-বেসড অ্যাক্সেস ও শূন্য লেনদেন গরমিল), (২) High Availability ও Disaster Recovery (৯৯.৯৯%+ আপটাইম, অ্যাক্টিভ-প্যাসিভ বা অ্যাক্টিভ-অ্যাক্টিভ DR সাইট), এবং (৩) Auditability ও Scalability (প্রতিটি লেনদেনের অপরিবর্তনীয় অডিট লগ এবং ঈদ/বেতনের মতো পিক আওয়ারে মসৃণ পারফরম্যান্স)।",
+          "boardTip": "ব্যাংকিং সফটওয়্যারে 'সুন্দর UI'-এর চেয়ে Integrity, HA/DR ও Audit Log ১০ গুণ বেশি গুরুত্বপূর্ণ।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ACID properties বলতে কী বোঝায়? ধরুন একজন গ্রাহক A-এর অ্যাকাউন্ট থেকে B-তে ১০,০০০ টাকা পাঠাচ্ছেন—মাঝপথে সার্ভার ক্র্যাশ হলে ACID কীভাবে টাকা হারানো ঠেকায়?",
+          "idealAnswer": "স্যার, ACID হলো—Atomicity (সব কাজ হবে অথবা কিছুই হবে না), Consistency (একটি বৈধ অবস্থা থেকে অন্য বৈধ অবস্থায় যাওয়া—মোট ব্যালেন্স অপরিবর্তিত), Isolation (একাধিক সমান্তরাল লেনদেন একে অপরকে প্রভাবিত করবে না), এবং Durability (Commit হওয়ার পর ক্র্যাশ হলেও ডেটা হারাবে না)। A-এর থেকে টাকা ডেবিট হওয়ার পর কিন্তু B-তে ক্রেডিট হওয়ার আগে সার্ভার ক্র্যাশ করলে Atomicity পুরো ট্রানজ্যাকশনটি Rollback করে দেয়—ফলে টাকা কখনো মাঝপথে গায়েব হয় না।",
+          "boardTip": "Debit-Credit ট্রান্সফার উদাহরণ ও Rollback প্রক্রিয়া দিয়ে ক্রিস্প ব্যাখ্যা দিন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "ব্যাংকিং ওয়েব অ্যাপে ‘SQL Injection’ এবং ‘XSS (Cross-Site Scripting)’ কীভাবে ঘটে এবং এগুলো প্রতিরোধের সেরা উপায় কী?",
+          "idealAnswer": "স্যার, SQL Injection ঘটে যখন আন-স্যানিটাইজড ইউজার ইনপুট সরাসরি SQL কোয়েরিতে কনক্যাটিনেট করা হয় (যেমন ' OR 1=1 --)—ফলে আক্রমণকারী ডেটাবেস পড়তে বা বদলাতে পারে। প্রতিরোধ: Parameterized Queries / Prepared Statements, ORM ব্যবহার ও Least Privilege DB ইউজার। আর XSS ঘটে যখন ক্ষতিকর JavaScript ব্রাউজারে রেন্ডার হয়ে গ্রাহকের সেশন কুকি/টোকেন চুরি করে। প্রতিরোধ: Output Encoding, Content Security Policy (CSP) হেডার, HttpOnly/Secure/SameSite কুকি ফ্ল্যাগ এবং ইনপুট ভ্যালিডেশন।",
+          "boardTip": "Parameterized Queries (SQLi) ও Output Encoding + CSP + HttpOnly Cookies (XSS)—সরাসরি কার্যকর সমাধান বলুন।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "RTO (Recovery Time Objective) এবং RPO (Recovery Point Objective)-এর মধ্যে পার্থক্য বলুন। একটি ব্যাংকের জন্য এই দুটি কেমন হওয়া উচিত?",
+          "idealAnswer": "স্যার, RPO মানে বিপর্যয়ের পর আমরা সর্বোচ্চ কত সময়ের ডেটা হারানোর ঝুঁকি নিতে পারি (যা ব্যাকআপ/রেপ্লিকেশন ফ্রিকোয়েন্সি ঠিক করে)। RTO মানে বিপর্যয়ের পর সিস্টেম আবার সম্পূর্ণ চালু করতে সর্বোচ্চ কত সময় লাগবে। একটি ব্যাংকের Core Banking বা RTGS/ATM সুইচের জন্য সাধারণত RPO শূন্যের কাছাকাছি (near-zero via synchronous replication) এবং RTO কয়েক মিনিট থেকে সর্বোচ্চ ১-২ ঘণ্টার মধ্যে (automated failover DR সাইটসহ) রাখার লক্ষ্য থাকে।",
+          "boardTip": "RPO = ডেটা লসের সহনশীল সময়, RTO = ডাউনটাইমের সহনশীল সময়—উল্টে ফেলবেন না!"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "Design a simple high-level architecture to prevent 'double-spending' or duplicate fund transfer when a user taps the 'Send Money' button twice on a slow network.",
+          "idealAnswer": "Sir, three layers work together: first, on the client side, disable the button after tap and generate a unique UUID 'Idempotency Key' per transaction intent. Second, on the API gateway/backend, store the Idempotency Key in a fast unique-indexed store (Redis/DB)—if the same key arrives again, return the original status instead of executing a new debit. Third, at the database layer, use optimistic/pessimistic row locking (SELECT ... FOR UPDATE) or serializable check inside an ACID transaction so balance never goes negative under race conditions.",
+          "boardTip": "Idempotency Key + Row Locking (SELECT FOR UPDATE)—সিনিয়র আর্কিটেক্ট পর্যায়ের দারুণ উত্তর!"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "What is 'Zero Trust Architecture' and 'Defense-in-Depth' in banking cybersecurity? Give an example of Bangladesh Bank's ICT Security Guideline focus.",
+          "idealAnswer": "Sir, Defense-in-Depth layers multiple independent controls—perimeter firewall, WAF, network segmentation (DMZ/VLAN), endpoint EDR, SIEM monitoring, and IAM/MFA—so breaching one layer never exposes core assets. Zero Trust goes further with 'Never trust, always verify': even internal network traffic and employees must continuously authenticate and hold least-privilege access. Under Bangladesh Bank ICT Security Guidelines, strict segregation of duties, regular VAPT (Vulnerability Assessment & Penetration Testing), isolated swift/payment zones, and immutable audit logs are core mandates.",
+          "boardTip": "'Never trust, always verify' + Segmentation + VAPT + BB ICT Guideline উল্লেখ করুন।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "SQL (RDBMS) বনাম NoSQL—ব্যাংকের মূল লেজার (General Ledger) কোনটিতে রাখা উচিত এবং কেন? NoSQL কোথায় ব্যবহার করা যেতে পারে?",
+          "idealAnswer": "স্যার, মূল লেজার ও আর্থিক লেনদেনের জন্য অবশ্যই RDBMS (যেমন Oracle, PostgreSQL, SQL Server) ব্যবহার করা উচিত—কারণ এতে কঠোর স্কিমা, জটিল JOIN, এবং সম্পূর্ণ ACID নিশ্চয়তা রয়েছে। আর NoSQL (যেমন MongoDB/Redis/Elasticsearch) ব্যবহার করা যেতে পারে উচ্চ-গতির ক্যাশিং, ইউজার সেশন টোকেন, অ্যাপ লগ/টেলিমেট্রি এবং অ-কাঠামোবদ্ধ অ্যানালিটিক্স বা চ্যাটবট ডেটার জন্য।",
+          "boardTip": "টাকা = RDBMS (ACID); ক্যাশিং/লগ/সেশন = NoSQL—স্পষ্ট ও বাস্তবসম্মত আর্কিটেকচারাল পছন্দ।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "Symmetric Encryption (যেমন AES-256) এবং Asymmetric Encryption (যেমন RSA)-এর পার্থক্য কী? HTTPS/TLS-এ দুটিই কীভাবে একসাথে কাজ করে?",
+          "idealAnswer": "স্যার, Symmetric-এ এনক্রিপ্ট ও ডিক্রিপ্ট করতে একটিই গোপন চাবি ব্যবহৃত হয়—এটি অত্যন্ত দ্রুত (যেমন ডেটাবেস এনক্রিপশন)। Asymmetric-এ একটি Public ও একটি Private key জোড়া থাকে—নিরাপদ কী-এক্সচেঞ্জ ও ডিজিটাল সিগনেচারের জন্য ভালো, তবে তুলনামূলক ধীর। TLS হ্যান্ডশেকে প্রথমে Asymmetric ক্রিপ্টোগ্রাফি দিয়ে নিরাপদে একটি সেশন-কী আদান-প্রদান ও সার্ভার যাচাই করা হয়, তারপর দ্রুতগতিতে পুরো ট্রাফিক Symmetric (AES) দিয়ে এনক্রিপ্ট করা হয়।",
+          "boardTip": "TLS-এ 'Asymmetric for handshake, Symmetric for bulk data'—এই এক লাইনটি সব সময় নম্বর এনে দেয়।"
+        },
+        {
+          "speaker": "Member 1",
+          "q": "আপনি দেখলেন একজন সিনিয়র ডেভেলপার প্রোডাকশন সার্ভারের ডেটাবেস পাসওয়ার্ড সরাসরি কোডে হার্ডকোড করে পাবলিক গিটহাবে পুশ করে ফেলেছেন। প্রথম কী করবেন?",
+          "idealAnswer": "স্যার, এটি ক্রিটিক্যাল সিকিউরিটি ইনসিডেন্ট। প্রথমত, আমি কেবল গিট কমিট ডিলিট করে থামব না (কারণ গিট হিস্ট্রিতে ও বট স্ক্যানারে তা ইতোমধ্যে চুরি হয়ে যেতে পারে)—অবিলম্বে ওই পাসওয়ার্ড/ক্রেডেনশিয়াল Rotate/Revoke করব। দ্বিতীয়ত, ইনসিডেন্টটি CISO/সিকিউরিটি টিমকে জানিয়ে অ্যাক্সেস লগ চেক করব কোনো অননুমোদিত প্রবেশ হয়েছে কি না। তৃতীয়ত, ভবিষ্যতে তা আটকাতে Secret Manager (যেমন Vault) ও প্রি-কমিট সিক্রেট স্ক্যানিং চালু করার প্রস্তাব দেব।",
+          "boardTip": "'Rotate immediately first (deleting commit isn't enough) → Check logs → Secret Manager'—অত্যন্ত বাস্তব উত্তর।"
+        },
+        {
+          "speaker": "Member 2",
+          "q": "ব্যাংকের পেমেন্ট গেটওয়ে ও ইন্টার-ব্যাংক লেনদেনে BEFTN, RTGS এবং NPSB-এর মধ্যে পার্থক্য বলুন।",
+          "idealAnswer": "স্যার, BEFTN (Bangladesh Electronic Funds Transfer Network) হলো ব্যাচ-ভিত্তিক ও কম খরচের ইলেকট্রনিক ক্লিয়ারিং (বেতন, বিল, বাল্ক পেমেন্ট—নির্ধারিত সেশনে সেটেল হয়)। RTGS (Real-Time Gross Settlement) হলো বড় অঙ্কের (সাধারণত ১ লাখ টাকা বা তার বেশি) তাৎক্ষণিক একক-ভিত্তিক গ্রস সেটেলমেন্ট। আর NPSB (National Payment Switch Bangladesh) হলো ATM, POS এবং ইন্টারনেট ব্যাংকিং/বাংলা কিউআর-এর মাধ্যমে তাৎক্ষণিক রিটেইল ইন্টার-ব্যাংক লেনদেন সুইচ।",
+          "boardTip": "Batch (BEFTN) বনাম Large Real-Time (RTGS) বনাম Retail Card/App Switch (NPSB)—তিনটি স্পষ্টভাবে আলাদা করুন।"
+        },
+        {
+          "speaker": "Chairman",
+          "q": "শেষ প্রশ্ন: IT পেশায় ব্যাংকের নিয়ম-নীতি ও অডিট কমপ্লায়েন্স কি কখনো উদ্ভাবনের গতি কমিয়ে দেয় বলে মনে করেন?",
+          "idealAnswer": "স্যার, শুরুতে একটু ধীর মনে হতে পারে, কিন্তু ব্যাংকিংয়ে 'Speed without security' হলো বড় ঝুঁকি। শক্ত কমপ্লায়েন্স ও অডিট আসলে নিরাপদ উদ্ভাবনের রেলিং তৈরি করে—যেমন ভালো ব্রেক থাকলেই একজন চালক নিরাপদে দ্রুত গাড়ি চালাতে পারেন। আমি নিরাপদ ও দ্রুত—উভয়কে DevSecOps-এর মাধ্যমে একসাথে এগিয়ে নিতে চাই।",
+          "boardTip": "গভর্ন্যান্স ও উদ্ভাবনের ভারসাম্য 'DevSecOps' উদাহরণে শেষ করলে দারুণ পেশাদারিত্ব প্রকাশ পায়।"
+        }
+      ],
+      "verdictNote": "ব্যাংক আইটি/এপি বোর্ডে ACID, SQLi/XSS, RTO/RPO, Idempotency, Zero Trust, TLS ও বাংলাদেশের পেমেন্ট সিস্টেম (BEFTN/RTGS/NPSB) সম্পর্কে স্পষ্ট ও ব্যবহারিক জ্ঞান মূল বিচার্য।"
+    }
+  ]
+}

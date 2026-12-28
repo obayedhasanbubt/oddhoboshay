@@ -4227,3 +4227,262 @@ body.mobile-drawer-open {
   .cert-metrics { grid-template-columns: repeat(2, 1fr); }
   .pwa-install-btn { padding: 5px 8px; font-size: 11px; }
 }
+
+/* ==================== PHASE 2: CAREER GUIDE, VIVA HUB & WRITTEN ARCHIVE ==================== */
+
+.career-kv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.career-kv-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.career-kv-box strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13.5px;
+  color: var(--navy);
+}
+.career-kv-box p { margin: 0; font-size: 13px; line-height: 1.6; }
+.career-kv-box ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; line-height: 1.65; }
+
+.career-stages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+.career-stage-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--primary);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.promo-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  padding-left: 20px;
+}
+.promo-timeline::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: var(--primary);
+  opacity: 0.35;
+}
+.promo-step { position: relative; }
+.promo-dot {
+  position: absolute;
+  left: -19px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary);
+  border: 2px solid var(--surface);
+  box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.25);
+}
+.promo-content {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.cadre-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 12px;
+}
+.cadre-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.cadre-card.is-open {
+  border-color: var(--primary);
+  box-shadow: 0 6px 20px rgba(15, 118, 110, 0.12);
+}
+.cadre-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+}
+.cadre-mini-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  font-size: 12.5px;
+  color: var(--ink);
+}
+.cadre-details {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.cadre-details p { margin: 6px 0; line-height: 1.65; }
+
+.promo-ladder-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.ladder-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--navy);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.ladder-arrow { color: var(--primary); font-weight: 800; font-size: 12px; }
+
+.power-limit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.power-box, .pros-box {
+  background: rgba(15, 118, 110, 0.08);
+  border: 1px solid rgba(15, 118, 110, 0.25);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.limit-box, .cons-box {
+  background: rgba(185, 28, 28, 0.06);
+  border: 1px solid rgba(185, 28, 28, 0.22);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+[data-theme="dark"] .power-box, [data-theme="dark"] .pros-box { background: rgba(20, 184, 166, 0.12); }
+[data-theme="dark"] .limit-box, [data-theme="dark"] .cons-box { background: rgba(248, 113, 113, 0.1); }
+.power-box h4, .pros-box h4 { margin: 0 0 6px; color: var(--primary); font-size: 14px; }
+.limit-box h4, .cons-box h4 { margin: 0 0 6px; color: var(--red); font-size: 14px; }
+.power-box ul, .limit-box ul, .pros-box ul, .cons-box ul {
+  margin: 0 0 0 18px;
+  padding: 0;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.blueprint-table tr.is-calc-active {
+  background: var(--primary-soft);
+  outline: 2px solid var(--primary);
+}
+
+/* Viva Experience Hub */
+.viva-disclaimer-banner {
+  background: rgba(217, 119, 6, 0.11);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  border-left: 4px solid #d97706;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: var(--ink);
+  line-height: 1.55;
+}
+.viva-session-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 14px;
+}
+.viva-session-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--primary);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.viva-session-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+.viva-dialogue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.viva-turn-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.speaker-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--primary-soft);
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+.speaker-pill.spk-chairman { background: rgba(30, 58, 138, 0.12); color: #1e3a8a; }
+.speaker-pill.spk-member1 { background: rgba(15, 118, 110, 0.12); color: #0f766e; }
+.speaker-pill.spk-member2 { background: rgba(180, 83, 9, 0.12); color: #b45309; }
+[data-theme="dark"] .speaker-pill.spk-chairman { color: #93c5fd; background: rgba(59, 130, 246, 0.18); }
+[data-theme="dark"] .speaker-pill.spk-member2 { color: #fcd34d; background: rgba(245, 158, 11, 0.18); }
+.viva-q {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.viva-ans {
+  background: var(--primary-soft);
+  border-left: 3px solid var(--primary);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+.viva-tip {
+  margin-top: 8px;
+  background: var(--surface-alt);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 8px 11px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+.viva-mock-q {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy);
+  text-align: center;
+  padding: 20px 14px;
+  line-height: 1.55;
+}
+
+@media (max-width: 860px) {
+  .career-kv-grid, .power-limit-grid { grid-template-columns: 1fr; }
+  .cadre-grid, .viva-session-grid { grid-template-columns: 1fr; }
+}

@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v45', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v45', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v45', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v45', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v45', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v46', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v46', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v46', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v46', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v46', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1367,6 +1367,9 @@ function switchView(viewName) {
   if (viewName === 'study-timer' && window.StudyTools?.renderStudyTimer) window.StudyTools.renderStudyTimer();
   if (viewName === 'quick-notes' && window.StudyTools?.renderQuickNotes) window.StudyTools.renderQuickNotes();
   if (viewName === 'flashcards' && window.FlashcardsHub?.render) window.FlashcardsHub.render();
+  if (viewName === 'career-guide' && window.CareerVivaWritten?.renderCareer) window.CareerVivaWritten.renderCareer();
+  if (viewName === 'viva-hub' && window.CareerVivaWritten?.renderViva) window.CareerVivaWritten.renderViva();
+  if (viewName === 'written-archive' && window.CareerVivaWritten?.renderWritten) window.CareerVivaWritten.renderWritten();
 
   if (window.StudyTools?.syncMobileBottomActive) window.StudyTools.syncMobileBottomActive(viewName);
 
