@@ -100,7 +100,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v47', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v48', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -108,7 +108,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v47', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v48', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -119,7 +119,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v47`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v48`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -127,7 +127,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v47`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v48`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;

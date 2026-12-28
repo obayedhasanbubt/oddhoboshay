@@ -4,7 +4,7 @@
 // 3) View 21: Segregated Written Exam Archive (BCS 34th–46th + Specialized Tracks + Live Sync to 896 Subject Care Written Problems)
 
 (function () {
-  const ASSET_VER = '20261229v47';
+  const ASSET_VER = '20261229v48';
 
   const st = {
     // Lazy caches
@@ -25,9 +25,11 @@
     agencySearch: '',
     calc: {
       grade: 9,
+      phase: 'full2026', // 'full2026' | 'phase1' | 'phase2' | 'phase3' | 'scale2015'
       location: 'dhaka', // 'dhaka' | 'metro' | 'other'
       increments: 0,
-      serviceYears: 25
+      serviceYears: 25,
+      ageOver50: false
     },
 
     // Viva Hub UI state
@@ -116,53 +118,106 @@
   }
 
   // ==================== VIEW 19: CAREER & JOB GUIDE ====================
-  function computeSalaryAndPension(gradeRow, location, increments, serviceYears) {
-    const baseMin = Number(gradeRow?.basicMin || 22000);
-    const baseMax = Number(gradeRow?.basicMax || baseMin);
-    const isFixed = baseMin === baseMax;
-    const basic = isFixed ? baseMin : Math.min(baseMax, Math.round(baseMin * Math.pow(1.05, Math.max(0, increments)) / 10) * 10);
+  function computeSalaryAndPension(g2015, g2026, calc) {
+    const grade = Number(g2015?.grade || g2026?.grade || 9);
+    const phase = calc.phase || 'full2026';
+    const location = calc.location || 'dhaka';
+    const increments = Math.max(0, Number(calc.increments || 0));
+    const serviceYears = Number(calc.serviceYears || 25);
+    const ageOver50 = Boolean(calc.ageOver50);
 
-    // National Pay Scale 2015 House Rent tiering (approx official bands)
-    let hrPct = 0.40;
-    let hrMin = 3000;
-    if (location === 'dhaka') {
-      if (basic <= 9700) { hrPct = 0.65; hrMin = 5600; }
-      else if (basic <= 16000) { hrPct = 0.60; hrMin = 6400; }
-      else if (basic <= 35500) { hrPct = 0.55; hrMin = 9600; }
-      else { hrPct = 0.50; hrMin = 19500; }
-    } else if (location === 'metro') {
-      if (basic <= 9700) { hrPct = 0.55; hrMin = 5000; }
-      else if (basic <= 16000) { hrPct = 0.50; hrMin = 5400; }
-      else if (basic <= 35500) { hrPct = 0.45; hrMin = 8000; }
-      else { hrPct = 0.40; hrMin = 16000; }
+    const calcStepBasic = (row) => {
+      const bMin = Number(row?.basicMin || 22000);
+      const bMax = Number(row?.basicMax || bMin);
+      if (bMin === bMax) return bMin;
+      return Math.min(bMax, Math.round(bMin * Math.pow(1.05, increments) / 100) * 100);
+    };
+
+    const basic2015 = calcStepBasic(g2015);
+    const basic2026Full = calcStepBasic(g2026 || g2015);
+    const diff = Math.max(0, basic2026Full - basic2015);
+
+    let basic = basic2026Full;
+    let phaseRatioLabel = '১০০% নতুন বেসিক';
+    let useNewAllowances = false;
+    if (phase === 'scale2015') {
+      basic = basic2015;
+      phaseRatioLabel = '২০১৫ স্কেল (তুলনামূলক)';
+    } else if (phase === 'phase1') {
+      const ratio = grade <= 9 ? 0.40 : 0.50;
+      basic = Math.round(basic2015 + diff * ratio);
+      phaseRatioLabel = `ধাপ ১: বৃদ্ধির ${Math.round(ratio * 100)}%`;
+    } else if (phase === 'phase2') {
+      const ratio = grade <= 9 ? 0.70 : 0.75;
+      basic = Math.round(basic2015 + diff * ratio);
+      phaseRatioLabel = `ধাপ ২: বৃদ্ধির ${Math.round(ratio * 100)}%`;
+    } else if (phase === 'phase3') {
+      basic = basic2026Full;
+      phaseRatioLabel = 'ধাপ ৩: ১০০% নতুন বেসিক (২০২৭)';
     } else {
-      if (basic <= 9700) { hrPct = 0.50; hrMin = 4500; }
-      else if (basic <= 16000) { hrPct = 0.45; hrMin = 4800; }
-      else if (basic <= 35500) { hrPct = 0.40; hrMin = 7000; }
-      else { hrPct = 0.35; hrMin = 14000; }
+      basic = basic2026Full;
+      phaseRatioLabel = 'পূর্ণাঙ্গ ৯ম পে-স্কেল ২০২৬ (২০২৮ ভাতাসহ)';
+      useNewAllowances = true;
     }
 
-    const houseRent = Math.max(hrMin, Math.round(basic * hrPct));
-    const medical = 1500;
-    const tiffin = gradeRow.grade >= 11 ? 200 : 0;
+    let hrPct = 0.40;
+    let hrMin = 0;
+    if (useNewAllowances) {
+      // Official 9th Pay Scale 2026 House Rent percentages (effective 1 Jan 2028)
+      if (location === 'dhaka') {
+        hrPct = grade >= 16 ? 0.60 : grade >= 10 ? 0.50 : grade >= 5 ? 0.45 : 0.40;
+      } else if (location === 'metro') {
+        hrPct = grade >= 16 ? 0.50 : grade >= 10 ? 0.40 : grade >= 5 ? 0.35 : 0.30;
+      } else {
+        hrPct = grade >= 16 ? 0.45 : grade >= 10 ? 0.35 : grade >= 5 ? 0.30 : 0.25;
+      }
+    } else {
+      // Pre-2028 / National Pay Scale 2015 House Rent tiering
+      if (location === 'dhaka') {
+        if (basic2015 <= 9700) { hrPct = 0.65; hrMin = 5600; }
+        else if (basic2015 <= 16000) { hrPct = 0.60; hrMin = 6400; }
+        else if (basic2015 <= 35500) { hrPct = 0.55; hrMin = 9600; }
+        else { hrPct = 0.50; hrMin = 19500; }
+      } else if (location === 'metro') {
+        if (basic2015 <= 9700) { hrPct = 0.55; hrMin = 5000; }
+        else if (basic2015 <= 16000) { hrPct = 0.50; hrMin = 5400; }
+        else if (basic2015 <= 35500) { hrPct = 0.45; hrMin = 8000; }
+        else { hrPct = 0.40; hrMin = 16000; }
+      } else {
+        if (basic2015 <= 9700) { hrPct = 0.50; hrMin = 4500; }
+        else if (basic2015 <= 16000) { hrPct = 0.45; hrMin = 4800; }
+        else if (basic2015 <= 35500) { hrPct = 0.40; hrMin = 7000; }
+        else { hrPct = 0.35; hrMin = 14000; }
+      }
+    }
+
+    const houseRent = useNewAllowances
+      ? Math.round(basic * hrPct)
+      : Math.max(hrMin, Math.round(basic2015 * hrPct));
+    const medical = useNewAllowances ? (ageOver50 ? 4000 : 3000) : 1500;
+    const tiffin = grade >= 11 ? 200 : 0;
     const grossMonthly = basic + houseRent + medical + tiffin;
     const festivalBonus = basic; // 100% basic x2 per year
-    const noboborsho = Math.round(basic * 0.20);
+    const noboborsho = Math.round(basic * (useNewAllowances ? 0.15 : 0.20));
 
-    // Pension calculation (National Pay Scale 2015 / standard 25y+ formula)
-    const yrs = Math.min(35, Math.max(5, Number(serviceYears || 25)));
+    // Pension calculation (25y+ = 90% gross pension -> 50% surrendered x 230 lump sum + 50% lifelong monthly + medical)
+    const yrs = Math.min(35, Math.max(5, serviceYears));
     let pensionRate = 0.90;
     if (yrs < 25) {
-      // Approx linear slab table: 5y=21%, 10y=36%, 15y=54%, 20y=72%, 25y+=90%
       pensionRate = Math.min(0.90, Math.max(0.21, Number((0.036 * yrs).toFixed(3))));
     }
     const grossPension = Math.round(basic * pensionRate);
     const surrenderedHalf = Math.round(grossPension * 0.5);
     const lumpSumFactor = yrs >= 20 ? 230 : (yrs >= 15 ? 245 : 260);
     const lumpSumGratuity = surrenderedHalf * lumpSumFactor;
-    const monthlyPension = (grossPension - surrenderedHalf) + 1500; // + medical allowance
+    const monthlyPension = (grossPension - surrenderedHalf) + medical;
 
-    return { basic, hrPct: Math.round(hrPct * 100), houseRent, medical, tiffin, grossMonthly, festivalBonus, noboborsho, pensionRate: Math.round(pensionRate * 100), lumpSumFactor, lumpSumGratuity, monthlyPension };
+    return {
+      basic, basic2015, basic2026Full, phaseRatioLabel, useNewAllowances,
+      hrPct: Math.round(hrPct * 100), houseRent, medical, tiffin,
+      grossMonthly, festivalBonus, noboborsho,
+      pensionRate: Math.round(pensionRate * 100), lumpSumFactor, lumpSumGratuity, monthlyPension
+    };
   }
 
   async function renderCareer() {
@@ -189,7 +244,7 @@
         <button type="button" class="chip ${st.careerTab === 'intro' ? 'active' : ''}" data-ctab="intro">🏛️ BCS পরিচিতি (A–Z)</button>
         <button type="button" class="chip ${st.careerTab === 'cadres' ? 'active' : ''}" data-ctab="cadres">📋 ২৬টি BCS ক্যাডার (${(data.bcsCadres || []).length})</button>
         <button type="button" class="chip ${st.careerTab === 'agencies' ? 'active' : ''}" data-ctab="agencies">🏢 সব সরকারি ও স্বায়ত্তশাসিত চাকরি (${(data.otherAgencies || []).length})</button>
-        <button type="button" class="chip ${st.careerTab === 'calculator' ? 'active' : ''}" data-ctab="calculator">💰 বেতন ও পেনশন ক্যালকুলেটর</button>
+        <button type="button" class="chip ${st.careerTab === 'calculator' ? 'active' : ''}" data-ctab="calculator">💰 ৯ম পে-স্কেল ২০২৬ ক্যালকুলেটর</button>
       </div>
 
       <div id="careerTabBody"></div>
@@ -515,18 +570,43 @@
   }
 
   function renderCalculatorTab(body, data) {
-    const scales = data.payScale2015 || [];
-    const gradeRow = scales.find(g => g.grade === Number(st.calc.grade)) || scales[8] || scales[0];
-    const res = computeSalaryAndPension(gradeRow, st.calc.location, st.calc.increments, st.calc.serviceYears);
+    const scales2015 = data.payScale2015 || [];
+    const scales2026 = data.payScale2026 || scales2015;
+    const meta = data.payScale2026Meta || {};
+    const g2015 = scales2015.find(g => g.grade === Number(st.calc.grade)) || scales2015[8] || scales2015[0];
+    const g2026 = scales2026.find(g => g.grade === Number(st.calc.grade)) || g2015;
+    const res = computeSalaryAndPension(g2015, g2026, st.calc);
 
     body.innerHTML = `
+      <div class="viva-disclaimer-banner bn-text" style="margin-bottom:14px;">
+        <strong>📢 আপডেট: ৯ম জাতীয় বেতন স্কেল ২০২৬</strong> — ${esc(meta.orderTitle || 'চাকরি (বেতন ও ভাতাদি) আদেশ, ২০২৬')} (${esc(meta.sroRef || 'S.R.O. No. 347-Ain/2026')}, কার্যকর: <strong>${esc(meta.effectiveDate || '১ জুলাই ২০২৬')}</strong>)।<br/>
+        <span class="small">🌟 বিশেষ নির্ধারিত পদ: <strong>মন্ত্রিপরিষদ সচিব / মুখ্য সচিব: ৳১,৭২,০০০</strong> &nbsp;|&nbsp; <strong>সিনিয়র সচিব: ৳১,৬৪,০০০</strong> &nbsp;|&nbsp; গ্রেড-৯ প্রবেশ মূল বেতন ৳২২,০০০ থেকে বেড়ে <strong>৳৪৪,০০০</strong> হয়েছে!</span>
+      </div>
+
       <div class="card-panel bn-text" style="margin-bottom:18px;">
-        <h3 style="margin:0 0 12px;color:var(--navy);">🧮 আনুমানিক বেতন, বোনাস ও পেনশন ক্যালকুলেটর (জাতীয় বেতন স্কেল ২০১৫)</h3>
+        <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;margin-bottom:12px;">
+          <h3 style="margin:0;color:var(--navy);">🧮 বেতন, বোনাস ও পেনশন ক্যালকুলেটর (৯ম পে-স্কেল ২০২৬ ও ২০১৫ তুলনা)</h3>
+          <span class="bcs-tag">${esc(res.phaseRatioLabel)}</span>
+        </div>
+
         <div class="form-grid-4">
           <div>
             <label class="form-label">গ্রেড (Grade 1–20)</label>
             <select id="calcGrade" class="select-input">
-              ${scales.map(g => `<option value="${g.grade}" ${Number(st.calc.grade) === g.grade ? 'selected' : ''}>Grade ${g.grade} (${fmtTk(g.basicMin)})</option>`).join('')}
+              ${scales2026.map(g => {
+                const oldG = scales2015.find(o => o.grade === g.grade) || g;
+                return `<option value="${g.grade}" ${Number(st.calc.grade) === g.grade ? 'selected' : ''}>Grade ${g.grade} (${fmtTk(g.basicMin)} • ছিল ${fmtTk(oldG.basicMin)})</option>`;
+              }).join('')}
+            </select>
+          </div>
+          <div>
+            <label class="form-label">বাস্তবায়ন ধাপ (Phase)</label>
+            <select id="calcPhase" class="select-input">
+              <option value="full2026" ${st.calc.phase === 'full2026' ? 'selected' : ''}>🚀 পূর্ণাঙ্গ ২০২৬ স্কেল (১০০% + ২০২৮ ভাতা)</option>
+              <option value="phase1" ${st.calc.phase === 'phase1' ? 'selected' : ''}>📅 ধাপ ১ (জুলাই–ডিসেম্বর ২০২৬: ৪০%/৫০%)</option>
+              <option value="phase2" ${st.calc.phase === 'phase2' ? 'selected' : ''}>📅 ধাপ ২ (জানুয়ারি–জুন ২০২৭: ৭০%/৭৫%)</option>
+              <option value="phase3" ${st.calc.phase === 'phase3' ? 'selected' : ''}>📅 ধাপ ৩ (জুলাই–ডিসেম্বর ২০২৭: ১০০% বেসিক)</option>
+              <option value="scale2015" ${st.calc.phase === 'scale2015' ? 'selected' : ''}>📜 তুলনা: ৮ম বেতন স্কেল ২০১৫</option>
             </select>
           </div>
           <div>
@@ -538,44 +618,69 @@
             </select>
           </div>
           <div>
-            <label class="form-label">বার্ষিক ইনক্রিমেন্ট বছর (0–15)</label>
-            <input type="number" id="calcInc" class="text-input" min="0" max="15" value="${st.calc.increments}" />
-          </div>
-          <div>
-            <label class="form-label">চাকরির মেয়াদ (অবসর পেনশন)</label>
-            <input type="number" id="calcYears" class="text-input" min="5" max="35" value="${st.calc.serviceYears}" />
+            <label class="form-label">ইনক্রিমেন্ট (0–15) ও মেয়াদ</label>
+            <div class="row-gap" style="flex-wrap:nowrap;">
+              <input type="number" id="calcInc" class="text-input" min="0" max="15" value="${st.calc.increments}" title="বার্ষিক ইনক্রিমেন্ট বছর" />
+              <input type="number" id="calcYears" class="text-input" min="5" max="35" value="${st.calc.serviceYears}" title="চাকরির মেয়াদ (অবসর)" />
+            </div>
           </div>
         </div>
 
+        ${res.useNewAllowances ? `
+          <label class="omr-lock-toggle" style="margin-top:10px;">
+            <input type="checkbox" id="calcAge50" ${st.calc.ageOver50 ? 'checked' : ''} />
+            <span>বয়স ৫০ বছরের বেশি (চিকিৎসা ভাতা ৳৩,০০০ → ৳৪,০০০/মাস)</span>
+          </label>
+        ` : ''}
+
         <div class="kpi-6-grid" style="margin-top:16px;">
-          <div class="kpi-card"><div class="kpi-label">মূল বেতন (Basic)</div><div class="kpi-val">${fmtTk(res.basic)}</div></div>
-          <div class="kpi-card kpi-blue"><div class="kpi-label">বাড়ি ভাড়া (${res.hrPct}%)</div><div class="kpi-val">${fmtTk(res.houseRent)}</div></div>
-          <div class="kpi-card"><div class="kpi-label">চিকিৎসা (+টিফিন)</div><div class="kpi-val">${fmtTk(res.medical + res.tiffin)}</div></div>
-          <div class="kpi-card kpi-green"><div class="kpi-label">মাসিক গ্রস বেতন</div><div class="kpi-val">${fmtTk(res.grossMonthly)}</div></div>
-          <div class="kpi-card kpi-amber"><div class="kpi-label">এককালীন আনুতোষিক (${res.pensionRate}%)</div><div class="kpi-val">${fmtTk(res.lumpSumGratuity)}</div></div>
-          <div class="kpi-card kpi-green"><div class="kpi-label">আজীবন মাসিক পেনশন</div><div class="kpi-val">${fmtTk(res.monthlyPension)}</div></div>
+          <div class="kpi-card"><div class="kpi-label">মূল বেতন (Basic)</div><div class="kpi-val">${fmtTk(res.basic)}</div><div class="small muted">২০১৫: ${fmtTk(res.basic2015)}</div></div>
+          <div class="kpi-card kpi-blue"><div class="kpi-label">বাড়ি ভাড়া (${res.hrPct}%)</div><div class="kpi-val">${fmtTk(res.houseRent)}</div><div class="small muted">${res.useNewAllowances ? 'নতুন ২০২৮ হার' : 'পূর্বের হার'}</div></div>
+          <div class="kpi-card"><div class="kpi-label">চিকিৎসা (+টিফিন)</div><div class="kpi-val">${fmtTk(res.medical + res.tiffin)}</div><div class="small muted">${res.useNewAllowances ? (st.calc.ageOver50 ? '৫০+ বছর স্ল্যাব' : '≤৫০ বছর স্ল্যাব') : 'পূর্বের হার'}</div></div>
+          <div class="kpi-card kpi-green"><div class="kpi-label">মাসিক গ্রস বেতন</div><div class="kpi-val">${fmtTk(res.grossMonthly)}</div><div class="small muted">শিক্ষা/মোবাইল বাদে</div></div>
+          <div class="kpi-card kpi-amber"><div class="kpi-label">এককালীন আনুতোষিক (${res.pensionRate}%)</div><div class="kpi-val">${fmtTk(res.lumpSumGratuity)}</div><div class="small muted">× ${res.lumpSumFactor} গুণক</div></div>
+          <div class="kpi-card kpi-green"><div class="kpi-label">আজীবন মাসিক পেনশন</div><div class="kpi-val">${fmtTk(res.monthlyPension)}</div><div class="small muted">চিকিৎসা ভাতাসহ</div></div>
         </div>
-        <p class="small muted" style="margin:10px 0 0;">
-          💡 উৎসব ভাতা: বছরে ২টি × ${fmtTk(res.festivalBonus)} | বাংলা নববর্ষ ভাতা: ${fmtTk(res.noboborsho)} | উদাহরণ পদ: <strong>${esc(gradeRow.examplePosts || '')}</strong>। *(হিসাবটি আনুমানিক শিক্ষাগত ধারণা — চূড়ান্ত হিসাব আইবিএএস++ ও সর্বশেষ সরকারি প্রজ্ঞাপন অনুযায়ী নির্ধারিত।)*
+        <p class="small muted" style="margin:10px 0 0;line-height:1.6;">
+          💡 উৎসব ভাতা: বছরে ২টি × ${fmtTk(res.festivalBonus)} | বাংলা নববর্ষ ভাতা (${res.useNewAllowances ? '১৫%' : '২০%'}): ${fmtTk(res.noboborsho)} | উদাহরণ পদ: <strong>${esc(g2026.examplePosts || '')}</strong>। *(অতিরিক্ত শিক্ষা সহায়তা ভাতা সন্তানপ্রতি ৳৫০০, সর্বোচ্চ ৳১,০০০ এবং পদভিত্তিক মোবাইল/ইন্টারনেট ভাতা যুক্ত হলে ঢাকায় গ্রেড-৯ কর্মকর্তার মোট প্রাপ্য প্রায় <strong>৳৬৮,০০০–৳৭০,০০০+</strong>! চূড়ান্ত হিসাব আইবিএএস++ ও সংশ্লিষ্ট প্রজ্ঞাপন অনুযায়ী নির্ধারিত।)*
         </p>
       </div>
 
+      ${Array.isArray(meta.phasedRollout) && meta.phasedRollout.length ? `
+        <div class="card-panel bn-text" style="margin-bottom:18px;">
+          <h4 style="margin:0 0 10px;color:var(--navy);">📅 ধাপে ধাপে বাস্তবায়নের সরকারি সময়সূচি (২০২৬–২০২৮)</h4>
+          <div class="career-stages-grid">
+            ${meta.phasedRollout.map(p => `
+              <div class="career-stage-card">
+                <strong style="display:block;color:var(--primary);font-size:13.5px;margin-bottom:4px;">${esc(p.phase)}</strong>
+                <p class="small" style="margin:0;line-height:1.55;">${esc(p.detail)}</p>
+              </div>
+            `).join('')}
+          </div>
+          ${meta.exclusionsNote ? `<p class="small muted" style="margin:10px 0 0;">📌 নোট: ${esc(meta.exclusionsNote)}</p>` : ''}
+        </div>
+      ` : ''}
+
       <div class="card-panel bn-text">
-        <h3 style="margin:0 0 10px;color:var(--navy);">📊 জাতীয় বেতন স্কেল ২০১৫ — পূর্ণাঙ্গ ২০টি গ্রেডের তালিকা</h3>
+        <h3 style="margin:0 0 10px;color:var(--navy);">📊 পূর্ণাঙ্গ ২০টি গ্রেডের তুলনা — ৮ম স্কেল (২০১৫) বনাম ৯ম স্কেল (২০২৬)</h3>
         <div class="table-scroll">
           <table class="blueprint-table" style="margin:0;">
             <thead>
-              <tr><th>গ্রেড</th><th>মূল বেতন স্কেল (৳)</th><th>শ্রেণি / ধরন</th><th>উল্লেখযোগ্য পদসমূহ</th></tr>
+              <tr><th>গ্রেড</th><th>২০১৫ মূল বেতন (৮ম)</th><th>২০২৬ নতুন মূল বেতন (৯ম)</th><th>শ্রেণি / ধরন</th><th>উল্লেখযোগ্য পদসমূহ</th></tr>
             </thead>
             <tbody>
-              ${scales.map(g => `
-                <tr class="${Number(st.calc.grade) === g.grade ? 'is-calc-active' : ''}">
-                  <td><strong>Grade ${g.grade}</strong></td>
-                  <td><strong>${g.basicMin === g.basicMax ? fmtTk(g.basicMin) + ' (নির্ধারিত)' : fmtTk(g.basicMin) + ' – ' + fmtTk(g.basicMax)}</strong></td>
-                  <td><span class="bcs-tag">${esc(g.classLabel || '')}</span></td>
-                  <td class="small">${esc(g.examplePosts || '')}</td>
-                </tr>
-              `).join('')}
+              ${scales2026.map(g => {
+                const oldG = scales2015.find(o => o.grade === g.grade) || g;
+                return `
+                  <tr class="${Number(st.calc.grade) === g.grade ? 'is-calc-active' : ''}">
+                    <td><strong>Grade ${g.grade}</strong></td>
+                    <td class="small muted">${oldG.basicMin === oldG.basicMax ? fmtTk(oldG.basicMin) + ' (নির্ধারিত)' : fmtTk(oldG.basicMin) + ' – ' + fmtTk(oldG.basicMax)}</td>
+                    <td><strong style="color:var(--primary);">${g.basicMin === g.basicMax ? fmtTk(g.basicMin) + ' (নির্ধারিত)' : fmtTk(g.basicMin) + ' – ' + fmtTk(g.basicMax)}</strong></td>
+                    <td><span class="bcs-tag">${esc(g.classLabel || '')}</span></td>
+                    <td class="small">${esc(g.examplePosts || '')}</td>
+                  </tr>
+                `;
+              }).join('')}
             </tbody>
           </table>
         </div>
@@ -583,7 +688,9 @@
     `;
 
     body.querySelector('#calcGrade')?.addEventListener('change', (e) => { st.calc.grade = Number(e.target.value); renderCalculatorTab(body, data); });
+    body.querySelector('#calcPhase')?.addEventListener('change', (e) => { st.calc.phase = e.target.value; renderCalculatorTab(body, data); });
     body.querySelector('#calcLoc')?.addEventListener('change', (e) => { st.calc.location = e.target.value; renderCalculatorTab(body, data); });
+    body.querySelector('#calcAge50')?.addEventListener('change', (e) => { st.calc.ageOver50 = e.target.checked; renderCalculatorTab(body, data); });
     body.querySelector('#calcInc')?.addEventListener('input', (e) => { st.calc.increments = Math.max(0, Math.min(15, Number(e.target.value || 0))); renderCalculatorTab(body, data); });
     body.querySelector('#calcYears')?.addEventListener('input', (e) => { st.calc.serviceYears = Math.max(5, Math.min(35, Number(e.target.value || 25))); renderCalculatorTab(body, data); });
   }
