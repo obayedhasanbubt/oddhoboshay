@@ -31,7 +31,11 @@
     topicMcqMode: 'read', // 'read' (option-ei answer!) or 'practice'
     topicPracticeAnswers: {},
     activeBankId: savedNav.activeBankId || 'eee-power-tech',
+    banksIndex: null,
+    loadedBanks: {},
     bankMode: 'read', // 'read' or 'omr'
+    bankViewStyle: 'cards', // 'cards' or 'sheet' (BPSC OMR bubble sheet)
+    strictOmrLock: false,
     bankSearch: '',
     omrAnswers: {},
     omrSubmitted: false,
@@ -89,30 +93,41 @@
       sEl.textContent = hub.catalog.subjects.filter(s => s.status === 'live').length;
     }
     const bEl = document.getElementById('navBankCount');
-    if (bEl && hub.banksData) {
-      bEl.textContent = hub.banksData.banks.length;
+    if (bEl && hub.banksIndex) {
+      bEl.textContent = hub.banksIndex.banks.length;
     }
   }
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261228v44', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v45', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
   }
 
-  async function ensureBanksLoaded() {
-    if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261228v44', { cache: 'no-cache' });
-    hub.banksData = await res.json();
+  async function ensureBanksIndexLoaded() {
+    if (hub.banksIndex) return hub.banksIndex;
+    const res = await fetch('./data/study/banks-index.json?v=20261229v45', { cache: 'no-cache' });
+    hub.banksIndex = await res.json();
     updateBadges();
-    return hub.banksData;
+    return hub.banksIndex;
+  }
+
+  async function loadSingleBank(bankId) {
+    const idx = await ensureBanksIndexLoaded();
+    const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
+    if (!meta) return null;
+    if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v45`, { cache: 'no-cache' });
+    const data = await res.json();
+    hub.loadedBanks[meta.id] = data;
+    return data;
   }
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261228v44`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v45`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -286,7 +301,7 @@
           <button class="study-tab ${hub.activeTopicTab === 'written' ? 'active' : ''}" data-ttab="written">✍️ Detailed Written &amp; Numericals (${(topic.written || []).length})</button>
         </div>
         <div class="study-panel" id="topicStudyPanel">
-          ${renderTopicTabBody(topic, subjData.name)}
+          ${renderTopicTabBody(topic, subjData.name, subjMeta.id, hub.activeTopicIdx)}
           <div class="chapter-note-box">
             <div class="row-gap" style="justify-content:space-between;">
               <strong style="font-size:13.5px;color:var(--navy);">📝 এই অধ্যায়ের ব্যক্তিগত নোট (Personal Revision Note)</strong>
@@ -334,7 +349,10 @@
       hub.progress.masteredTopics = [...set];
       saveProgress();
       if (window.StudyTools?.updateSidebarProgressBadge) window.StudyTools.updateSidebarProgressBadge();
-      if (window.BCSCloud?.isLoggedIn()) window.BCSCloud.syncMasteredTopics(hub.progress.masteredTopics);
+      if (window.BCSCloud?.isLoggedIn()) {
+        window.BCSCloud.syncMasteredTopics(hub.progress.masteredTopics);
+        if (set.has(topicKey)) window.BCSCloud.awardXp?.(10, 'chapter_mastered');
+      }
       renderSubjectCare();
     });
 
@@ -358,7 +376,7 @@
     bindTopicTabEvents(el, topic, subjData.name);
   }
 
-  function renderTopicTabBody(topic) {
+  function renderTopicTabBody(topic, subjName = '', subjId = '', topicIdx = 0) {
     if (hub.activeTopicTab === 'guide') {
       const mr = window.MathRender;
       const fmtInline = (s) => (mr ? mr.formatInlineMath(s) : esc(s));
@@ -513,6 +531,12 @@
                 }).join('')}
               </div>
               ${showAns ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.exp, { compact: true }) : esc(m.exp)}</div>` : ''}
+              ${showAns && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(m, {
+                sourceLabel: `${subjName || 'Subject'} — ${topic.title}`,
+                fallbackSrc: subjId ? { sid: subjId, sname: String(subjName || subjId).split('(')[0].trim(), tidx: topicIdx, ttitle: topic.title } : null,
+                idxKey: `sc_${subjId}_${topicIdx}_${i}`,
+                alreadyOpen: true
+              }) : ''}
             </div>
           `;
         }).join('')}
@@ -590,13 +614,23 @@
         if (box) box.classList.toggle('hidden');
       });
     });
+
+    if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(el);
   }
 
   // ==================== VIEW 9: MULTI-EXAM JOB SOLUTION BANKS ====================
   async function renderJobSolution() {
     const el = document.getElementById('jobSolutionContainer');
-    const data = await ensureBanksLoaded();
-    const bank = data.banks.find(b => b.id === hub.activeBankId) || data.banks[0];
+    const idx = await ensureBanksIndexLoaded();
+    const activeMeta = idx.banks.find(b => b.id === hub.activeBankId) || idx.banks[0];
+    if (!hub.loadedBanks[activeMeta.id]) {
+      el.innerHTML = `<div class="empty-state">⚡ ${esc(activeMeta.name)} (${activeMeta.sizeKB || 600} KB) লোড হচ্ছে...</div>`;
+    }
+    const bank = await loadSingleBank(activeMeta.id);
+    if (!bank) {
+      el.innerHTML = `<div class="trap-card">প্রশ্নব্যাংক লোড করতে সমস্যা হয়েছে। অনুগ্রহ করে রিফ্রেশ করুন।</div>`;
+      return;
+    }
 
     const filteredQs = bank.questions.filter(q => {
       if (!hub.bankSearch) return true;
@@ -604,65 +638,106 @@
     });
 
     const letters = ['A', 'B', 'C', 'D'];
+    const bnLetters = ['ক', 'খ', 'গ', 'ঘ'];
+    const isBanglaBank = /[\u0980-\u09FF]/.test(bank.questions[0]?.q || '');
+    const omrLabels = isBanglaBank ? bnLetters : letters;
     let scoreHtml = '';
     if (hub.bankMode === 'omr' && hub.omrSubmitted) {
       let right = 0, wrong = 0, skipped = 0;
-      filteredQs.forEach((q, idx) => {
-        const ans = hub.omrAnswers[idx];
+      filteredQs.forEach((q, qIdx) => {
+        const ans = hub.omrAnswers[qIdx];
         if (ans === undefined) skipped++;
         else if (ans === q.ans) right++;
         else wrong++;
       });
       const negCut = wrong * (bank.negMark || 0.25);
       const netScore = Math.max(0, right - negCut).toFixed(2);
+      const acc = (right + wrong) > 0 ? ((right / (right + wrong)) * 100).toFixed(1) : '0.0';
       scoreHtml = `
         <div class="score-banner">
-          <h3 style="margin-bottom:6px;">📊 OMR Exam Result — ${esc(bank.name)}</h3>
+          <h3 style="margin-bottom:6px;color:#fff;">📊 OMR Exam Result — ${esc(bank.name)}</h3>
           <div style="font-size:15px;">
             ✅ Right: <strong>${right}</strong> &nbsp;|&nbsp;
             ❌ Wrong: <strong>${wrong}</strong> &nbsp;|&nbsp;
             ⏭ Skipped: <strong>${skipped}</strong> &nbsp;|&nbsp;
             ➖ Negative Cut (-${bank.negMark}): <strong>-${negCut.toFixed(2)}</strong> &nbsp;|&nbsp;
-            🏆 Net Score: <strong>${netScore} / ${filteredQs.length}</strong>
+            🏆 Net Score: <strong>${netScore} / ${filteredQs.length}</strong> (${acc}%)
           </div>
           <div class="small" style="opacity:0.9;margin-top:6px;">All wrong answers have been auto-saved to your ❌ Mistake Bank for rapid re-test!</div>
         </div>
+        ${window.BCSCloud?.renderPostExamCoachHtml ? window.BCSCloud.renderPostExamCoachHtml(bank.name, right, wrong, skipped) : ''}
       `;
     }
+
+    const showOmrSheet = hub.bankMode === 'omr' && !hub.omrSubmitted && hub.bankViewStyle === 'sheet';
+    const omrSheetHtml = showOmrSheet ? `
+      <aside class="omr-sheet-panel" aria-label="BPSC OMR Bubble Sheet">
+        <div class="omr-sheet-head">
+          <strong>📄 OMR উত্তরপত্র (Bubble Sheet)</strong>
+          <span class="small muted">${Object.keys(hub.omrAnswers).length}/${filteredQs.length} Filled</span>
+        </div>
+        <div class="omr-sheet-grid">
+          ${filteredQs.map((q, qIdx) => {
+            const chosen = hub.omrAnswers[qIdx];
+            const isLocked = hub.strictOmrLock && chosen !== undefined;
+            const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
+            return `
+              <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}" data-omr-row="${qIdx}">
+                <button type="button" class="omr-qnum" data-scroll-q="bank-q-${qIdx}" title="Jump to Q${qIdx + 1}">${qIdx + 1}</button>
+                <div class="omr-bubbles">
+                  ${[0, 1, 2, 3].map(oi => `
+                    <button type="button" class="omr-bubble ${chosen === oi ? 'filled' : ''}" data-bqi="${qIdx}" data-boi="${oi}" ${isLocked ? 'disabled' : ''} aria-label="Q${qIdx + 1} option ${rowLbls[oi]}">${rowLbls[oi]}</button>
+                  `).join('')}
+                </div>
+                ${isLocked ? '<span class="omr-lock-ico" title="Locked (Strict OMR)">🔒</span>' : ''}
+              </div>
+            `;
+          }).join('')}
+        </div>
+      </aside>
+    ` : '';
 
     el.innerHTML = `
       <div class="page-header-row">
         <div>
           <h2>💼 Multi-Exam Job Solution Question Banks</h2>
-          <p class="muted bn-text">EEE Power Sector, BCS + সংবিধান, Bangladesh Bank (English Medium), NSI/IBA, Bank IT ও ৯ম–২০তম গ্রেডের প্রশ্নব্যাংক — Read মোডে অপশনেই উত্তর অথবা OMR Timed Exam!</p>
+          <p class="muted bn-text">⚡ আল্ট্রা-ফাস্ট স্প্লিট ব্যাংক (${idx.totalQuestions} যাচাইকৃত প্রশ্ন • ${Math.round(((idx.totalWithSrc || 0) / Math.max(1, idx.totalQuestions)) * 100)}% সরাসরি বইয়ের উৎসে লিংকড) — Read মোড, OMR Card বা আসল OMR Bubble Sheet!</p>
         </div>
       </div>
 
       <div class="topic-pills-row" style="margin-top:4px;">
-        ${data.banks.map(b => `
+        ${idx.banks.map(b => `
           <button class="topic-pill-btn ${b.id === bank.id ? 'active' : ''}" data-bankid="${esc(b.id)}">
-            ${esc(b.name)} (${b.questions.length})
+            ${esc(b.name)} (${b.count})
           </button>
         `).join('')}
       </div>
 
-      <div class="reader-toolbar" style="justify-content:space-between;">
+      <div class="reader-toolbar" style="justify-content:space-between;flex-wrap:wrap;gap:10px;">
         <div class="row-gap">
-          <button class="btn btn-sm ${hub.bankMode === 'read' ? 'btn-primary' : 'btn-outline'}" id="btnBankReadMode">📖 Read Mode (Option-ei Answer)</button>
-          <button class="btn btn-sm ${hub.bankMode === 'omr' ? 'btn-primary' : 'btn-outline'}" id="btnBankOmrMode">⏱ Start OMR Timed Exam (-${bank.negMark} Neg)</button>
+          <button class="btn btn-sm ${hub.bankMode === 'read' ? 'btn-primary' : 'btn-outline'}" id="btnBankReadMode">📖 Read Mode</button>
+          <button class="btn btn-sm ${hub.bankMode === 'omr' ? 'btn-primary' : 'btn-outline'}" id="btnBankOmrMode">⏱ Start OMR Exam (-${bank.negMark} Neg)</button>
         </div>
         <input type="text" id="bankSearchInput" class="text-input" style="max-width:260px;" value="${esc(hub.bankSearch)}" placeholder="Search questions in this bank..." />
       </div>
 
       <div class="info-callout" style="margin-bottom:14px;">
-        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span><br/>
+        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span> <span class="bcs-tag">⚡ ${activeMeta.sizeKB || '—'} KB</span><br/>
         <span class="small bn-text">${esc(bank.desc)}</span>
       </div>
 
       ${hub.bankMode === 'omr' && !hub.omrSubmitted ? `
         <div class="omr-bar">
-          <div>⏱ <strong>OMR Live Exam Mode</strong> • Negative Marking: <strong>-${bank.negMark}</strong> • Answered: <strong>${Object.keys(hub.omrAnswers).length}/${filteredQs.length}</strong></div>
+          <div>⏱ <strong>OMR Live Exam</strong> • Neg: <strong>-${bank.negMark}</strong> • Answered: <strong>${Object.keys(hub.omrAnswers).length}/${filteredQs.length}</strong></div>
           <div class="row-gap">
+            <div class="chip-group" style="margin:0;">
+              <button type="button" class="chip ${hub.bankViewStyle === 'cards' ? 'active' : ''}" id="btnBankStyleCards">📝 Cards</button>
+              <button type="button" class="chip ${hub.bankViewStyle === 'sheet' ? 'active' : ''}" id="btnBankStyleSheet">📄 OMR Sheet</button>
+            </div>
+            <label class="omr-lock-toggle" title="একবার বৃত্ত ভরাট করলে আর পরিবর্তন করা যাবে না">
+              <input type="checkbox" id="cbBankStrictLock" ${hub.strictOmrLock ? 'checked' : ''} />
+              <span>🔒 Lock</span>
+            </label>
             <span id="omrTimerDisplay" style="font-weight:800;font-size:15px;">⏱ ${formatTime(hub.omrTimerSec)}</span>
             <button class="btn btn-sm btn-primary" id="btnSubmitOmr">✓ Submit Exam</button>
           </div>
@@ -671,38 +746,49 @@
 
       ${scoreHtml}
 
-      <div>
-        ${filteredQs.map((q, idx) => {
-          const chosen = hub.omrAnswers[idx];
-          const reveal = hub.bankMode === 'read' || hub.omrSubmitted;
-          return `
-            <div class="mcq-card">
-              <div class="card-meta-top">
-                <span class="bcs-tag">Q${idx + 1} • ${esc(q.tag)}</span>
-                <div class="row-gap">
-                  ${hub.bankMode === 'omr' && !hub.omrSubmitted && chosen !== undefined ? '<span class="small" style="color:var(--blue);font-weight:700;">Bubble Filled</span>' : ''}
-                  <button class="report-btn-inline btn-report-bank-mcq" data-bridx="${idx}" title="Report issue">🚩</button>
+      <div class="${showOmrSheet ? 'omr-exam-layout' : ''}">
+        <div class="omr-questions-col">
+          ${filteredQs.map((q, qIdx) => {
+            const chosen = hub.omrAnswers[qIdx];
+            const reveal = hub.bankMode === 'read' || hub.omrSubmitted;
+            const isLocked = hub.bankMode === 'omr' && !hub.omrSubmitted && hub.strictOmrLock && chosen !== undefined;
+            const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
+            return `
+              <div class="mcq-card" id="bank-q-${qIdx}">
+                <div class="card-meta-top">
+                  <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.tag)}</span>
+                  <div class="row-gap">
+                    ${hub.bankMode === 'omr' && !hub.omrSubmitted && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                    ${reveal ? `<button class="report-btn-inline btn-report-bank-mcq" data-bridx="${qIdx}" title="Report issue">🚩</button>` : ''}
+                  </div>
                 </div>
+                <div class="mcq-question">${esc(q.q)}</div>
+                <div class="mcq-options">
+                  ${q.options.map((opt, oi) => {
+                    let cls = 'mcq-opt';
+                    if (reveal) {
+                      if (oi === q.ans) cls += ' is-correct';
+                      else if (chosen === oi) cls += ' is-wrong';
+                    } else if (chosen === oi) {
+                      cls += ' is-selected';
+                    }
+                    return `<button class="${cls}" data-bqi="${qIdx}" data-boi="${oi}" ${reveal || isLocked ? 'disabled' : ''}>
+                      <strong>${rowLbls[oi] || omrLabels[oi]}.</strong> ${esc(opt)} ${reveal && oi === q.ans ? ' ✓' : ''}
+                    </button>`;
+                  }).join('')}
+                </div>
+                ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
+                ${reveal && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(q, {
+                  sourceLabel: bank.name,
+                  fallbackSrc: q.src || null,
+                  idxKey: `bank_${bank.id}_${qIdx}`,
+                  alreadyOpen: true
+                }) : ''}
               </div>
-              <div class="mcq-question">${esc(q.q)}</div>
-              <div class="mcq-options">
-                ${q.options.map((opt, oi) => {
-                  let cls = 'mcq-opt';
-                  if (reveal) {
-                    if (oi === q.ans) cls += ' is-correct';
-                    else if (chosen === oi) cls += ' is-wrong';
-                  } else if (chosen === oi) {
-                    cls += ' is-selected';
-                  }
-                  return `<button class="${cls}" data-bqi="${idx}" data-boi="${oi}" ${reveal ? 'disabled' : ''}>
-                    <strong>${letters[oi]}.</strong> ${esc(opt)} ${reveal && oi === q.ans ? ' ✓' : ''}
-                  </button>`;
-                }).join('')}
-              </div>
-              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
-            </div>
-          `;
-        }).join('')}
+            `;
+          }).join('')}
+        </div>
+        ${omrSheetHtml}
       </div>
     `;
 
@@ -740,6 +826,16 @@
       startFn();
     });
 
+    el.querySelector('#btnBankStyleCards')?.addEventListener('click', () => { hub.bankViewStyle = 'cards'; renderJobSolution(); });
+    el.querySelector('#btnBankStyleSheet')?.addEventListener('click', () => { hub.bankViewStyle = 'sheet'; renderJobSolution(); });
+    el.querySelector('#cbBankStrictLock')?.addEventListener('change', (e) => { hub.strictOmrLock = e.target.checked; renderJobSolution(); });
+
+    el.querySelectorAll('.omr-qnum[data-scroll-q]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById(btn.dataset.scrollQ)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
+
     el.querySelectorAll('.btn-report-bank-mcq').forEach(btn => {
       btn.addEventListener('click', () => {
         const qObj = filteredQs[Number(btn.dataset.bridx)];
@@ -752,9 +848,11 @@
       renderJobSolution();
     });
 
-    el.querySelectorAll('.mcq-opt[data-bqi]').forEach(btn => {
+    el.querySelectorAll('[data-bqi]').forEach(btn => {
       btn.addEventListener('click', () => {
-        hub.omrAnswers[Number(btn.dataset.bqi)] = Number(btn.dataset.boi);
+        const qIdx = Number(btn.dataset.bqi);
+        if (hub.strictOmrLock && hub.omrAnswers[qIdx] !== undefined) return;
+        hub.omrAnswers[qIdx] = Number(btn.dataset.boi);
         renderJobSolution();
       });
     });
@@ -763,6 +861,8 @@
     if (subBtn) {
       subBtn.addEventListener('click', () => submitOmrExam(bank, filteredQs));
     }
+
+    if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(el);
   }
 
   function formatTime(sec) {
@@ -907,5 +1007,5 @@
       renderSubjectCare();
     }
   }).catch(() => {});
-  ensureBanksLoaded().catch(() => {});
+  ensureBanksIndexLoaded().catch(() => {});
 })();

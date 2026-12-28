@@ -4,14 +4,24 @@
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
   const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v1';
-  const ASSET_VER = '20261228v44';
+  const ASSET_VER = '20261229v45';
 
-  // 1. Clean URL immediately: strip any ?v=... query param so address bar stays spotless!
+  // 1. Clean URL immediately: capture ?ref=... then strip ?v=... / ?ref=... so address bar stays spotless!
   (function cleanAddressBar() {
     try {
       const url = new URL(window.location.href);
+      let changed = false;
+      if (url.searchParams.has('ref')) {
+        const refCode = String(url.searchParams.get('ref') || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 16);
+        if (refCode.length >= 4) localStorage.setItem('oddhoboshay_pending_ref', refCode);
+        url.searchParams.delete('ref');
+        changed = true;
+      }
       if (url.searchParams.has('v')) {
         url.searchParams.delete('v');
+        changed = true;
+      }
+      if (changed) {
         const cleanSearch = url.searchParams.toString();
         const nextUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
         history.replaceState(null, '', nextUrl);
@@ -342,11 +352,18 @@
 
     sState.indexingPromise = (async () => {
       try {
-        const [catRes, bankRes] = await Promise.all([
+        const [catRes, idxRes] = await Promise.all([
           fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json()),
-          fetch(`./data/study/job-solution-banks.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json())
+          fetch(`./data/study/banks-index.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json())
         ]);
         sState.catalog = catRes;
+
+        const bankList = await Promise.all((idxRes.banks || []).map(async (meta) => {
+          try {
+            return await fetch(`./data/study/${meta.file}?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
+          } catch { return null; }
+        }));
+        const bankRes = { banks: bankList.filter(Boolean) };
         sState.banks = bankRes;
 
         const chapters = [];
@@ -414,9 +431,16 @@
             </div>
           `).join('')}
         </div>
-        ${qObj.exp ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${esc(qObj.exp)}</div>` : ''}
+        ${qObj.exp ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(qObj.exp, { compact: true }) : esc(qObj.exp)}</div>` : ''}
+        ${window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(qObj, { sourceLabel: qObj.bankName || qObj.tag || 'Search MCQ', idxKey: 'search_modal_0', alreadyOpen: true }) : (qObj.src ? `<div class="mcq-action-bar"><button type="button" class="mcq-act-pill mcq-act-src btn-jump-src-modal" data-sid="${esc(qObj.src.sid)}" data-tidx="${Number(qObj.src.tidx || 0)}">📖 বইয়ের উৎস: ${esc(qObj.src.sname)} →</button></div>` : '')}
       </div>
     `;
+    if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(body);
+    body.querySelector('.btn-jump-src-modal')?.addEventListener('click', (e) => {
+      modal.classList.add('hidden');
+      const b = e.currentTarget;
+      if (window.openStudySubjectTopic) window.openStudySubjectTopic(b.dataset.sid, Number(b.dataset.tidx || 0));
+    });
   }
 
   function closeDropdown() {

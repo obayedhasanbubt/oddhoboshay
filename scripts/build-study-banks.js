@@ -87,13 +87,27 @@ function main() {
   fs.writeFileSync(path.join(DOCS_DATA, 'dictionary.json'), JSON.stringify(BUILTIN_DICTIONARY, null, 2), 'utf8');
   console.log(`Updated docs/data/dictionary.json -> ${Object.keys(BUILTIN_DICTIONARY).length} total words!`);
 
-  // 2. Load base Job Solution Banks and expand cleanly without duplicates
+  // 2. Load base Job Solution Banks (prefer split banks-index.json + banks/*.json, fallback to legacy monolith)
   const jbPath = path.join(STUDY_DIR, 'job-solution-banks.json');
-  const jb = JSON.parse(fs.readFileSync(jbPath, 'utf8'));
+  const banksIndexPath = path.join(STUDY_DIR, 'banks-index.json');
+  const banksDir = path.join(STUDY_DIR, 'banks');
+  fs.mkdirSync(banksDir, { recursive: true });
+
+  let jb;
+  if (fs.existsSync(banksIndexPath)) {
+    const idx = JSON.parse(fs.readFileSync(banksIndexPath, 'utf8'));
+    jb = {
+      updatedAt: idx.updatedAt,
+      banks: (idx.banks || []).map(meta => JSON.parse(fs.readFileSync(path.join(STUDY_DIR, meta.file), 'utf8')))
+    };
+  } else {
+    jb = JSON.parse(fs.readFileSync(jbPath, 'utf8'));
+  }
   jb.updatedAt = new Date().toISOString().slice(0, 10);
 
-  // Cache all subject files & validate them
+  // Cache all subject files, validate them, and build source-book backlink map
   const subjectCache = {};
+  const subjectMcqSourceMap = new Map();
   const catalog = JSON.parse(fs.readFileSync(path.join(STUDY_DIR, 'catalog.json'), 'utf8'));
   let totalSubjectMcqs = 0;
   let totalWritten = 0;
@@ -103,38 +117,55 @@ function main() {
     if (s.status !== 'live' || !s.file) throw new Error(`Subject not live: ${s.id}`);
     const data = JSON.parse(fs.readFileSync(path.join(STUDY_DIR, s.file), 'utf8'));
     subjectCache[s.file] = data;
-    for (const t of data.topics) {
+    const shortName = String(s.name || data.name || s.id).split('(')[0].trim();
+    data.topics.forEach((t, tidx) => {
       totalTopics++;
       totalWritten += (t.written || []).length;
       for (const m of t.mcqs || []) {
         if (!m.q || !Array.isArray(m.options) || m.options.length !== 4 || m.ans < 0 || m.ans > 3 || !m.exp) {
           throw new Error(`Invalid Subject MCQ in ${s.file}: ${m.q}`);
         }
+        const key = m.q.trim().toLowerCase().slice(0, 75);
+        if (!subjectMcqSourceMap.has(key)) {
+          subjectMcqSourceMap.set(key, {
+            sid: s.id,
+            sname: shortName,
+            tidx,
+            ttitle: t.title
+          });
+        }
         totalSubjectMcqs++;
       }
-    }
+    });
   }
 
   let totalBankMcqs = 0;
+  let totalWithSrc = 0;
   let refreshedExps = 0;
+  const indexMeta = [];
   for (const bank of jb.banks) {
     const seenMap = new Map();
     for (const q of bank.questions) {
-      seenMap.set(q.q.trim().toLowerCase().slice(0, 75), q);
+      const k = q.q.trim().toLowerCase().slice(0, 75);
+      if (!q.src && subjectMcqSourceMap.has(k)) q.src = subjectMcqSourceMap.get(k);
+      seenMap.set(k, q);
     }
 
     // Add curated extra questions first (or refresh exp if upgraded)
     for (const q of (EXTRA_BANK_QUESTIONS[bank.id] || [])) {
       const k = q.q.trim().toLowerCase().slice(0, 75);
       if (!seenMap.has(k)) {
-        seenMap.set(k, q);
-        bank.questions.push(q);
+        const entry = { ...q };
+        if (!entry.src && subjectMcqSourceMap.has(k)) entry.src = subjectMcqSourceMap.get(k);
+        seenMap.set(k, entry);
+        bank.questions.push(entry);
       } else {
         const existing = seenMap.get(k);
         if (existing.exp !== q.exp && q.exp) {
           existing.exp = q.exp;
           refreshedExps++;
         }
+        if (!existing.src && subjectMcqSourceMap.has(k)) existing.src = subjectMcqSourceMap.get(k);
       }
     }
 
@@ -142,11 +173,14 @@ function main() {
     for (const file of (SUBJECT_TO_BANK_MAP[bank.id] || [])) {
       const mod = subjectCache[file];
       if (!mod) continue;
-      for (const t of mod.topics) {
+      const subjMeta = catalog.subjects.find(s => s.file === file);
+      const shortName = String(subjMeta?.name || mod.name || '').split('(')[0].trim();
+      mod.topics.forEach((t, tidx) => {
         for (const m of t.mcqs || []) {
           // For Bank English Medium bank, keep strictly English questions!
           if (bank.id === 'bb-combined-bank' && /[\u0980-\u09FF]/.test(m.q)) continue;
           const k = m.q.trim().toLowerCase().slice(0, 75);
+          const srcRef = subjectMcqSourceMap.get(k) || (subjMeta ? { sid: subjMeta.id, sname: shortName, tidx, ttitle: t.title } : null);
           if (!seenMap.has(k)) {
             const obj = {
               q: m.q,
@@ -155,6 +189,7 @@ function main() {
               tag: m.examTag || mod.name,
               exp: m.exp
             };
+            if (srcRef) obj.src = srcRef;
             seenMap.set(k, obj);
             bank.questions.push(obj);
           } else {
@@ -163,25 +198,58 @@ function main() {
               existing.exp = m.exp;
               refreshedExps++;
             }
+            if (!existing.src && srcRef) existing.src = srcRef;
           }
         }
-      }
+      });
     }
 
     // Validate every question in the bank
+    let withSrc = 0;
     for (const m of bank.questions) {
       if (!m.q || !Array.isArray(m.options) || m.options.length !== 4 || m.ans < 0 || m.ans > 3 || !m.exp) {
         throw new Error(`Invalid Bank MCQ in ${bank.id}: ${m.q}`);
       }
+      if (m.src) withSrc++;
     }
     totalBankMcqs += bank.questions.length;
-    console.log(`  Bank [${bank.id}]: ${bank.questions.length} verified questions`);
+    totalWithSrc += withSrc;
+
+    // Write individual compact split bank JSON (ultra-fast on mobile!)
+    const relFile = `banks/${bank.id}.json`;
+    const outPath = path.join(STUDY_DIR, relFile);
+    fs.writeFileSync(outPath, JSON.stringify(bank), 'utf8');
+    const sizeKB = Math.round(fs.statSync(outPath).size / 1024);
+    indexMeta.push({
+      id: bank.id,
+      name: bank.name,
+      language: bank.language,
+      negMark: bank.negMark,
+      desc: bank.desc,
+      count: bank.questions.length,
+      srcCount: withSrc,
+      file: relFile,
+      sizeKB
+    });
+    console.log(`  Bank [${bank.id}]: ${bank.questions.length} verified Qs (${withSrc} w/ book link) -> ${relFile} (${sizeKB} KB)`);
   }
 
-  fs.writeFileSync(jbPath, JSON.stringify(jb, null, 2), 'utf8');
+  fs.writeFileSync(banksIndexPath, JSON.stringify({
+    updatedAt: jb.updatedAt,
+    totalQuestions: totalBankMcqs,
+    totalWithSrc,
+    banks: indexMeta
+  }, null, 2), 'utf8');
+
+  // Remove legacy monolithic job-solution-banks.json once all split banks are verified written
+  if (fs.existsSync(jbPath) && indexMeta.length === 6 && totalBankMcqs >= 8701) {
+    fs.unlinkSync(jbPath);
+    console.log('  Removed legacy monolithic job-solution-banks.json (replaced by 6 fast split files!)');
+  }
+
   console.log(`\n=== ALL VERIFIED OK === (Refreshed ${refreshedExps} bank explanations)`);
   console.log(`Live Subjects: ${catalog.subjects.length} | Deep Topics: ${totalTopics} | Written Solved: ${totalWritten}`);
-  console.log(`Topic MCQs: ${totalSubjectMcqs} | Job Solution Bank MCQs: ${totalBankMcqs} | Dictionary Words: ${Object.keys(BUILTIN_DICTIONARY).length}`);
+  console.log(`Topic MCQs: ${totalSubjectMcqs} | Job Solution Bank MCQs: ${totalBankMcqs} (${Math.round((totalWithSrc / totalBankMcqs) * 100)}% linked to Source Books) | Dictionary Words: ${Object.keys(BUILTIN_DICTIONARY).length}`);
 }
 
 main();

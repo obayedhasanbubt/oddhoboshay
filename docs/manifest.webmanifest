@@ -1,0 +1,33 @@
+{
+  "name": "অধ্যবসায় — BCS, Bank, EEE & Govt Job Prep",
+  "short_name": "অধ্যবসায়",
+  "description": "১০০% ফ্রি বিসিএস, ব্যাংক, প্রকৌশল, আইটি ও সরকারি চাকরির পূর্ণাঙ্গ স্টাডি ও লাইভ এক্সাম প্ল্যাটফর্ম।",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2f8f6",
+  "theme_color": "#0b7365",
+  "lang": "bn",
+  "categories": ["education", "books", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

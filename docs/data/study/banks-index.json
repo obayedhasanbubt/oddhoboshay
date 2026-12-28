@@ -1,0 +1,73 @@
+{
+  "updatedAt": "2026-12-28",
+  "totalQuestions": 8701,
+  "totalWithSrc": 7714,
+  "banks": [
+    {
+      "id": "eee-power-tech",
+      "name": "⚡ EEE Power Sector & BCS Technical Bank",
+      "language": "English (BUET / BPSC Pattern)",
+      "negMark": 0.25,
+      "desc": "High-yield BUET, PGCB, BPDB, DESCO, DPDC, NESCO, Petrobangla & BCS Technical EEE verified questions with formulas.",
+      "count": 1380,
+      "srcCount": 1199,
+      "file": "banks/eee-power-tech.json",
+      "sizeKB": 974
+    },
+    {
+      "id": "bcs-constitution",
+      "name": "🏛 BCS & সংবিধান High-Yield Bank (Bangla)",
+      "language": "Bangla (BPSC Standard • -0.50 Neg)",
+      "negMark": 0.5,
+      "desc": "১০ম থেকে সাম্প্রতিক বিসিএস-এর অত্যন্ত গুরুত্বপূর্ণ সংবিধান, মুক্তিযুদ্ধ, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি এবং বাংলা ব্যাকরণ।",
+      "count": 2569,
+      "srcCount": 2329,
+      "file": "banks/bcs-constitution.json",
+      "sizeKB": 2484
+    },
+    {
+      "id": "bb-combined-bank",
+      "name": "🏦 Bangladesh Bank (AD/AP) & Combined Bank (English Medium)",
+      "language": "Strictly English Medium (BIBM / IBA Pattern • -0.25 Neg)",
+      "negMark": 0.25,
+      "desc": "Authentic English-medium Bank Math, Banking & Financial Knowledge, and Bank English questions matching BB AD & Combined Bank exams.",
+      "count": 870,
+      "srcCount": 772,
+      "file": "banks/bb-combined-bank.json",
+      "sizeKB": 461
+    },
+    {
+      "id": "nsi-iba-petrobangla",
+      "name": "🕵️ NSI (AD/FO) & IBA Faculty Question Bank",
+      "language": "Mixed English + Bangla (IBA / DU Pattern)",
+      "negMark": 0.25,
+      "desc": "NSI Assistant Director, Field Officer, Petrobangla & IBA-style Analytical Reasoning, Security GK, English & Quantitative questions.",
+      "count": 1551,
+      "srcCount": 1397,
+      "file": "banks/nsi-iba-petrobangla.json",
+      "sizeKB": 1320
+    },
+    {
+      "id": "it-bank-govt-bank",
+      "name": "💻 Bank IT (BB AP / Officer IT) & Govt IT Bank",
+      "language": "English (BUET CSE / BIBM Pattern • -0.25 Neg)",
+      "negMark": 0.25,
+      "desc": "Core CSE/IT MCQs for Bangladesh Bank AP, Combined Bank Officer (IT), BCC, BTCL & Power Sector IT exams.",
+      "count": 1122,
+      "srcCount": 999,
+      "file": "banks/it-bank-govt-bank.json",
+      "sizeKB": 737
+    },
+    {
+      "id": "grade-9-20-noncadre",
+      "name": "📋 ৯ম–১৩তম ও ১৪তম–২০তম গ্রেড (Non-Cadre & Ministry) Bank",
+      "language": "Bangla & English (NCTB + BPSC Standard)",
+      "negMark": 0.25,
+      "desc": "মন্ত্রণালয়, অধিদপ্তর, কম্পিউটার অপারেটর, অফিস সহকারী, অডিটর ও নন-ক্যাডার পরীক্ষার জন্য NCTB ভিত্তিক হাই-ইল্ড প্রশ্নব্যাংক।",
+      "count": 1209,
+      "srcCount": 1018,
+      "file": "banks/grade-9-20-noncadre.json",
+      "sizeKB": 1143
+    }
+  ]
+}

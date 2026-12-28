@@ -3813,3 +3813,417 @@ body.mobile-drawer-open {
   .m-eq-line.m-indent { padding-left: 14px; }
   .m-eq-line.m-eq-cont { padding-left: 24px; }
 }
+
+/* ==================== PHASE 1: OMR SHEET, ANALYTICS, COACH, XP, PWA & 3D FLASHCARDS ==================== */
+
+.pwa-install-btn {
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.pwa-install-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.sync-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* Live MCQ 4-Action Bar & Analytics Drawer */
+.mcq-action-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px dashed var(--border);
+}
+.mcq-act-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+.mcq-act-pill:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  transform: translateY(-1px);
+}
+.mcq-act-ans.is-on {
+  background: rgba(15, 118, 110, 0.12);
+  border-color: rgba(15, 118, 110, 0.35);
+  color: var(--primary);
+  cursor: default;
+}
+.mcq-act-src {
+  background: rgba(3, 105, 161, 0.08);
+  border-color: rgba(3, 105, 161, 0.28);
+  color: #0369a1;
+}
+[data-theme="dark"] .mcq-act-src {
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.14);
+}
+.mcq-analytics-drawer {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+}
+.an-bar-row {
+  display: grid;
+  grid-template-columns: 62px 1fr 78px;
+  gap: 8px;
+  align-items: center;
+  margin-top: 5px;
+  font-size: 12px;
+}
+.an-bar-row strong { text-align: right; }
+
+/* BPSC-Style OMR Bubble Sheet Mode */
+.omr-lock-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+}
+.omr-exam-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 295px;
+  gap: 16px;
+  align-items: start;
+}
+.omr-sheet-panel {
+  position: sticky;
+  top: 120px;
+  background: var(--surface);
+  border: 2px solid var(--primary);
+  border-radius: 14px;
+  padding: 12px;
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+  box-shadow: var(--shadow-sm);
+}
+.omr-sheet-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--navy);
+}
+.omr-sheet-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.omr-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+}
+.omr-row.is-filled { background: var(--primary-soft); }
+.omr-qnum {
+  min-width: 28px;
+  height: 24px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--navy);
+  font-size: 11.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.omr-bubbles {
+  display: flex;
+  gap: 7px;
+  flex: 1;
+  justify-content: space-around;
+}
+.omr-bubble {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #94a3b8;
+  background: #fff;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease;
+}
+.omr-bubble:hover:not(:disabled) {
+  border-color: var(--primary);
+  transform: scale(1.08);
+}
+.omr-bubble.filled {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #fff;
+  transform: scale(1.06);
+  box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.25);
+}
+.omr-bubble:disabled { cursor: not-allowed; opacity: 0.9; }
+.omr-lock-ico { font-size: 11px; }
+
+/* Smart Weakness Coach & Knowledge Motivation Card */
+.coach-motivation-card {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 12px;
+}
+.coach-title {
+  font-weight: 800;
+  font-size: 14.5px;
+  color: var(--navy);
+}
+.coach-routine-list {
+  margin: 6px 0 0 18px;
+  padding: 0;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.coach-mot-box {
+  background: var(--primary-soft);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.coach-mot-quote {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+.coach-mot-fact {
+  font-size: 12.5px;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+/* XP Rank & Referral Card */
+.xp-rank-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+.ref-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+/* Printable Achievement Certificate */
+.cert-wrap {
+  background: #fffdf7;
+  padding: 16px;
+  border-radius: 14px;
+}
+.cert-border {
+  border: 6px double #0b7365;
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: center;
+  color: #1e293b;
+}
+.cert-logo {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 10px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0b7365, #115e59);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 800;
+}
+.cert-org { font-size: 12.5px; font-weight: 700; color: #0f766e; letter-spacing: 0.4px; }
+.cert-title { margin: 8px 0 12px; font-size: 22px; color: #0f172a; }
+.cert-sub { margin: 0; font-size: 13px; color: #475569; }
+.cert-name { font-size: 28px; font-weight: 800; color: #0b7365; margin: 8px 0; }
+.cert-desc { font-size: 14.5px; max-width: 480px; margin: 0 auto 16px; }
+.cert-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  max-width: 520px;
+  margin: 0 auto 18px;
+}
+.cert-metrics div {
+  background: #f2f8f6;
+  border: 1px solid #cce3dc;
+  border-radius: 10px;
+  padding: 8px;
+}
+.cert-metrics span { display: block; font-size: 11px; color: #64748b; }
+.cert-metrics strong { font-size: 15px; color: #0f172a; }
+.cert-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #64748b;
+  padding-top: 12px;
+  border-top: 1px solid #cbd5e1;
+}
+
+/* 3D Flashcards & Rapid-Fire Sprint */
+.fc-deck-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.fc-deck-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.fc-deck-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+.fc-deck-card.active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  box-shadow: 0 4px 14px rgba(15, 118, 110, 0.14);
+}
+.fc-stage-wrap {
+  max-width: 680px;
+  margin: 12px auto 0;
+  perspective: 1200px;
+}
+.fc-card-3d {
+  position: relative;
+  width: 100%;
+  min-height: 290px;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+.fc-card-3d.is-flipped { transform: rotateY(180deg); }
+.fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 22px 26px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 2px solid var(--primary);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+}
+.fc-back {
+  transform: rotateY(180deg);
+  background: var(--primary-soft);
+}
+.fc-face-top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.fc-main-text {
+  font-size: 23px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.45;
+  margin: 14px 0;
+  word-break: break-word;
+}
+.fc-sub-text {
+  max-width: 92%;
+  line-height: 1.5;
+}
+.fc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn-danger-soft {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+  font-weight: 700;
+}
+.btn-danger-soft:hover { background: #fecaca; }
+.fc-sprint-prompt {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+  text-align: center;
+  margin: 10px 0 6px;
+}
+
+@media (max-width: 960px) {
+  .omr-exam-layout { grid-template-columns: 1fr; }
+  .omr-sheet-panel { position: static; max-height: 300px; order: -1; }
+  .coach-motivation-card { grid-template-columns: 1fr; }
+  .xp-rank-grid { grid-template-columns: 1fr; }
+  .fc-deck-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .fc-deck-grid { grid-template-columns: 1fr; }
+  .fc-main-text { font-size: 19px; }
+  .cert-metrics { grid-template-columns: repeat(2, 1fr); }
+  .pwa-install-btn { padding: 5px 8px; font-size: 11px; }
+}

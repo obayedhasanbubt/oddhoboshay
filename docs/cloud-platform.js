@@ -7,6 +7,68 @@
   const SUPABASE_KEY = 'sb_publishable_AFP0MRdi7nO59PPOtBa1ZQ_7x2qLBx5';
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
+  const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
+  const ASSET_VER = '20261229v45';
+
+  // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
+  const CADRE_RANKS = [
+    { min: 0, title: 'শিক্ষানবিশ (Aspirant)', icon: '🌱', color: '#64748b' },
+    { min: 150, title: 'বিসিএস যোদ্ধা (Contender)', icon: '📘', color: '#0f766e' },
+    { min: 350, title: 'সহকারী কমিশনার (AC)', icon: '⚖️', color: '#0369a1' },
+    { min: 650, title: 'এসি ল্যান্ড (AC Land)', icon: '🏛️', color: '#1d4ed8' },
+    { min: 1050, title: 'উপজেলা নির্বাহী অফিসার (UNO)', icon: '⭐', color: '#4338ca' },
+    { min: 1600, title: 'অতিরিক্ত জেলা প্রশাসক (ADC)', icon: '🎖️', color: '#7c3aed' },
+    { min: 2300, title: 'জেলা প্রশাসক (DC)', icon: '🏅', color: '#b45309' },
+    { min: 3200, title: 'যুগ্ম সচিব (Joint Secretary)', icon: '🦅', color: '#be123c' },
+    { min: 4300, title: 'অতিরিক্ত সচিব (Addl. Secretary)', icon: '💎', color: '#047857' },
+    { min: 5500, title: 'সচিব (Secretary)', icon: '👑', color: '#92400e' }
+  ];
+
+  const CADRE_MOTIVATIONS = [
+    { quote: 'একটি ভুল উত্তর মানে হেরে যাওয়া নয় — একটি ভবিষ্যৎ ভুল চিরতরে কমানো!', fact: 'সংবিধানের ২১(২) অনুচ্ছেদ: সকল সময়ে জনগণের সেবা করিবার চেষ্টা করা প্রজাতন্ত্রের কর্মে নিযুক্ত প্রত্যেক ব্যক্তির কর্তব্য।', tag: 'Constitution Art. 21' },
+    { quote: 'আজকের ৩০ মিনিটের নিরবচ্ছিন্ন পরিশ্রম পরীক্ষার হলের শেষ মুহূর্তে আপনাকে অন্যদের চেয়ে এগিয়ে রাখবে।', fact: 'সংবিধানের ৩ নং অনুচ্ছেদ অনুযায়ী প্রজাতন্ত্রের রাষ্ট্রভাষা বাংলা এবং রাজধানী ঢাকা (অনুচ্ছেদ ৫)।', tag: 'Constitution Art. 3 & 5' },
+    { quote: 'বড় স্বপ্ন দেখতে সাহস লাগে, আর তাকে সত্যি করতে লাগে প্রতিদিনের ছোট ছোট অধ্যবসায়।', fact: 'বাংলাদেশের প্রথম সংবিধান কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২ সালে — মোট ১১টি ভাগ, ১৫৩টি অনুচ্ছেদ ও ৪টি তফসিল।', tag: 'BD Constitution 1972' },
+    { quote: 'যে প্রশ্নটি আজ কঠিন মনে হচ্ছে, ব্যাখ্যাসহ দুবার পড়লে সেটাই হবে পরীক্ষার সবচেয়ে সহজ মার্ক!', fact: 'সংবিধানের ৭০ নং অনুচ্ছেদ ফ্লোর ক্রসিং নিষিদ্ধ করে, যাতে নির্বাচিত সংসদে রাজনৈতিক স্থিতিশীলতা বজায় থাকে।', tag: 'Constitution Art. 70' },
+    { quote: 'নীরবে প্রস্তুতি নিন; আপনার মেধা ও রেজাল্ট নিজেই কথা বলবে।', fact: 'বিসিএস ও সরকারি চাকরিতে সুযোগের সমতা নিশ্চিত করা হয়েছে সংবিধানের ২৯ নং অনুচ্ছেদে।', tag: 'Constitution Art. 29' },
+    { quote: 'সৎ ও দক্ষ একজন কর্মকর্তা একটি পুরো উপজেলার মানুষের জীবন বদলে দিতে পারেন।', fact: 'সংবিধানের ৪৮ নং অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি রাষ্ট্রপ্রধান ও অন্য সকল ব্যক্তির ঊর্ধ্বে স্থান লাভ করেন।', tag: 'Constitution Art. 48' },
+    { quote: 'কঠিন অধ্যায় বাদ দিয়ে নয়, ভেঙে ভেঙে ধাপে ধাপে জয় করতে হয়।', fact: 'বাংলাদেশের মুক্তিযুদ্ধে ১১টি সেক্টরের মধ্যে ১০ নং সেক্টর ছিল নৌ-সেক্টর (কোনো নির্দিষ্ট সেক্টর কমান্ডার ছিলেন না)।', tag: 'Liberation War 1971' },
+    { quote: 'ভুল করার ভয় না পেয়ে বেশি বেশি প্র্যাকটিস করুন — আসল পরীক্ষায় নির্ভুল হওয়ার এটাই একমাত্র সূত্র।', fact: 'সংবিধানের ১০২ নং অনুচ্ছেদ অনুযায়ী হাইকোর্ট বিভাগ মৌলিক অধিকার বলবৎ করতে ৫ ধরনের রিট (Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto) জারি করতে পারেন।', tag: 'Constitution Art. 102' },
+    { quote: 'ধারাবাহিকতা প্রতিভাকেও হারিয়ে দেয় — প্রতিদিন অন্তত ১০টি MCQ ও ২টি পৃষ্ঠা রিভিশন দিন।', fact: 'মুজিবনগর সরকার গঠিত হয় ১০ এপ্রিল ১৯৭১ এবং শপথ গ্রহণ করে ১৭ এপ্রিল ১৯৭১ মেহেরপুরের বৈদ্যনাথতলায়।', tag: 'Mujibnagar Govt' },
+    { quote: 'ক্লান্ত লাগলে ৫ মিনিট বিরতি নিন, কিন্তু হাল ছেড়ে দেবেন না।', fact: 'সংবিধানের ১১৮ নং অনুচ্ছেদে নির্বাচন কমিশন, ১২৭ নং-এ মহাহিসাব-নিরীক্ষক এবং ১৩৭ নং-এ বাংলাদেশ সরকারি কর্ম কমিশন (BPSC) প্রতিষ্ঠিত।', tag: 'Constitutional Bodies' },
+    { quote: 'একজন প্রকৃত ক্যাডার শুধু তথ্য মুখস্থ করেন না — সিদ্ধান্ত নেওয়ার যুক্তিও গড়ে তোলেন।', fact: 'UNDP-এর সুশাসনের মূল উপাদানসমূহের মধ্যে আইনের শাসন, স্বচ্ছতা, জবাবদিহিতা ও অংশগ্রহণ অন্যতম।', tag: 'Good Governance' },
+    { quote: 'গতকালের চেয়ে ১% ভালো প্রস্তুতি মানে এক বছরে বিশাল অগ্রগতি।', fact: 'বিশ্বের বৃহত্তম ম্যানগ্রোভ বন সুন্দরবনের প্রায় ৬০.১৭% (৬,০১৭ বর্গকিমি) বাংলাদেশে অবস্থিত।', tag: 'Bangladesh Geography' },
+    { quote: 'যেখানে ভুল বেশি হচ্ছে, ঠিক সেখানেই লুকিয়ে আছে আপনার পরবর্তী +১০ নম্বর!', fact: 'সংবিধানের ২৭ নং অনুচ্ছেদ: সকল নাগরিক আইনের দৃষ্টিতে সমান এবং আইনের সমান আশ্রয় লাভের অধিকারী।', tag: 'Constitution Art. 27' },
+    { quote: 'সময় ব্যবস্থাপনাই প্রিলি পরীক্ষার আসল খেলা — জানা প্রশ্ন আগে, সন্দেহের প্রশ্ন শেষে।', fact: 'বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় Bangladesh Bank Order, 1972 (P.O. No. 127 of 1972) দ্বারা।', tag: 'Banking Law' },
+    { quote: 'স্বপ্ন পূরণের জন্য টাকার প্রয়োজন হয় না, প্রয়োজন শুধু অদম্য ইচ্ছা আর সঠিক রিসোর্স।', fact: 'সংবিধানের ১৭ নং অনুচ্ছেদ অনুযায়ী রাষ্ট্র একই পদ্ধতির গণমুখী ও সার্বজনীন শিক্ষাব্যবস্থা প্রতিষ্ঠায় প্রতিশ্রুতিবদ্ধ।', tag: 'Constitution Art. 17' },
+    { quote: 'রিভিশন ছাড়া পড়া মানে ছিদ্র কলসিতে পানি ভরা — সপ্তাহে ১ দিন শুধু Mistake Bank পড়ুন।', fact: 'জাতিসংঘের নিরাপত্তা পরিষদের স্থায়ী সদস্য ৫টি (USA, UK, France, Russia, China) এবং অস্থায়ী সদস্য ১০টি।', tag: 'International Affairs' },
+    { quote: 'প্রতিটি সৎ ও মেধাবী তরুণ বাংলাদেশের ভবিষ্যৎ প্রশাসনের সবচেয়ে বড় সম্পদ।', fact: 'সংবিধানের ১৫০ নং অনুচ্ছেদ অনুযায়ী স্বাধীনতার ঘোষণাপত্রসহ ঐতিহাসিক ৭ মার্চের ভাষণ সংবিধানের তফসিলে অন্তর্ভুক্ত।', tag: 'Constitution Art. 150' },
+    { quote: 'নিজেকে অন্যের সাথে নয়, গতকালের নিজের স্কোরের সাথে তুলনা করুন।', fact: 'সর্বোচ্চ সংখ্যক নদ-নদীর দেশগুলোর একটি বাংলাদেশ; প্রধান ৩টি নদী পদ্মা, মেঘনা ও যমুনা বঙ্গোপসাগরে মিলিত হয়েছে।', tag: 'Rivers of BD' },
+    { quote: 'পরীক্ষার চাপ জয় করতে হলে ঘরেই আসল OMR টাইমার ধরে পরীক্ষা দিন।', fact: 'সংবিধানের ৪৯ নং অনুচ্ছেদে রাষ্ট্রপতির দণ্ড ক্ষমা ও মওকুফ করার বিশেষ ক্ষমতা বর্ণিত আছে।', tag: 'Constitution Art. 49' },
+    { quote: 'যেখানে কনফিডেন্স কম, সেখানে ফ্ল্যাশকার্ড দিয়ে ৩ মিনিটে রিভিশন দিন — মেমোরি দ্বিগুণ হবে।', fact: 'বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্যপদ লাভ করে।', tag: 'BD in UN' },
+    { quote: 'বইয়ের উৎস খুলে মূল ধারণা বুঝে নিলে একই টপিকের যেকোনো ঘুরিয়ে দেওয়া প্রশ্নও পারা যাবে।', fact: 'বাংলাদেশের জাতীয় সংসদের মোট আসন ৩৫০টি (৩০০টি সরাসরি নির্বাচিত + ৫০টি সংরক্ষিত নারী আসন)।', tag: 'Parliament (Art. 65)' },
+    { quote: 'সফলতার কোনো শর্টকাট নেই — তবে স্মার্ট স্ট্র্যাটেজি ও সঠিক দিকনির্দেশনা অবশ্যই আছে!', fact: 'মুক্তিযুদ্ধে সর্বোচ্চ রাষ্ট্রীয় খেতাব ‘বীরশ্রেষ্ঠ’ ৭ জন, ‘বীর উত্তম’ ৬৮/৬৭ (গেজেট সংশোধনীসহ) এবং ‘বীর বিক্রম’ ১৭৫ জন।', tag: 'Gallantry Awards' },
+    { quote: 'শান্ত মাথায় চিন্তা করুন — নেগেটিভ মার্কিং এড়ানোই প্রিলিতে টিকে থাকার সেরা কৌশল।', fact: 'সুশাসনের ধারণাটি সর্বপ্রথম আনুষ্ঠানিকভাবে ১৯৮৯ সালে বিশ্বব্যাংক (World Bank)-এর প্রতিবেদনে ব্যবহৃত হয়।', tag: 'Ethics & Governance' },
+    { quote: 'আপনার অধ্যবসায় একদিন অবশ্যই আপনার ঠিকানা বদলে দেবে। এগিয়ে চলুন!', fact: 'বাংলাদেশ ১৯৭১ সালের ৬ ডিসেম্বর প্রথম স্বীকৃতি পায় (ভুটান ও ভারতের কাছ থেকে — ভুটান ১ম, ভারত ২য়)।', tag: 'Recognition 1971' }
+  ];
+
+  function getRankForXp(xp) {
+    const val = Math.max(0, Number(xp || 0));
+    let cur = CADRE_RANKS[0];
+    let next = CADRE_RANKS[1] || null;
+    for (let i = 0; i < CADRE_RANKS.length; i++) {
+      if (val >= CADRE_RANKS[i].min) {
+        cur = CADRE_RANKS[i];
+        next = CADRE_RANKS[i + 1] || null;
+      }
+    }
+    const pct = next ? Math.min(100, Math.round(((val - cur.min) / (next.min - cur.min)) * 100)) : 100;
+    return { cur, next, pct, xp: val };
+  }
+
+  function pickMotivation(seedIdx = null) {
+    const i = seedIdx === null ? Math.floor(Math.random() * CADRE_MOTIVATIONS.length) : Math.abs(seedIdx) % CADRE_MOTIVATIONS.length;
+    return CADRE_MOTIVATIONS[i];
+  }
 
   const cloud = {
     session: null,
@@ -22,12 +84,16 @@
     // Custom Exam State
     allCatalog: null,
     allBanks: null,
+    statsCache: {},
+    syncTimers: {},
     customExam: {
       selectedSubjects: ['bn-grammar', 'bn-literature', 'en-grammar', 'gk-bd-constitution'],
       count: 20,
       difficulty: 'all', // 'all' | 'easy' | 'medium' | 'hard'
       negMark: 0.5,
       timeMin: 15,
+      viewStyle: 'cards', // 'cards' | 'sheet'
+      strictOmrLock: false,
       active: false,
       submitted: false,
       title: '',
@@ -368,6 +434,27 @@
           localStorage.setItem(pKey, JSON.stringify(local));
         } catch {}
       }
+
+      // Hydrate Notes & Pomodoro from cloud
+      if (window.StudyTools?.hydrateFromCloud) {
+        window.StudyTools.hydrateFromCloud({
+          quick_notes: cloud.profile?.quick_notes,
+          pomodoro_data: cloud.profile?.pomodoro_data
+        });
+      }
+      // Hydrate Flashcards progress from cloud
+      if (window.FlashcardsHub?.hydrateFromCloud && cloud.profile?.flashcard_progress) {
+        window.FlashcardsHub.hydrateFromCloud(cloud.profile.flashcard_progress);
+      }
+
+      // Auto-claim pending referral code captured from ?ref= link on new signup
+      try {
+        const pendingRef = localStorage.getItem(PENDING_REF_KEY);
+        if (pendingRef && cloud.profile && !cloud.profile.referred_by && cloud.profile.referral_code !== pendingRef) {
+          const refRes = await claimReferralCode(pendingRef, true);
+          if (refRes?.ok) localStorage.removeItem(PENDING_REF_KEY);
+        }
+      } catch {}
     } catch (err) {
       console.warn('Cloud profile sync warning:', err.message);
     }
@@ -486,6 +573,18 @@
       await upsertMistakes(wrongItems);
     }
 
+    // Record aggregated community question analytics (batch RPC)
+    const statEvents = questions.map((q, idx) => {
+      const ch = answers[idx];
+      const r = (ch === undefined || ch === null) ? 'skipped' : (ch === q.ans ? 'correct' : 'wrong');
+      return { h: hashQuestion(q.q), r };
+    });
+    recordQuestionStatsBatch(statEvents).catch(() => {});
+
+    // Award non-commercial Study XP (base + accuracy/volume bonus, max 60)
+    const xpGain = Math.min(60, Math.max(15, Math.round(15 + (accuracyPct / 10) + Math.min(20, questions.length / 2))));
+    awardXp(xpGain, 'exam_complete').catch(() => {});
+
     // Update daily study streak
     try {
       const streak = await sbFetch('/rest/v1/rpc/touch_study_streak', { method: 'POST', body: '{}' });
@@ -495,8 +594,265 @@
     } catch {}
 
     updateAuthUI();
-    toast(`✅ রেজাল্ট ক্লাউডে সেভ হয়েছে! Net Score: ${netScore}/${questions.length} (${accuracyPct}%)`);
+    toast(`✅ রেজাল্ট সেভ হয়েছে! Net: ${netScore}/${questions.length} (${accuracyPct}%) • +${xpGain} XP 🎉`);
     return saved;
+  }
+
+  // ==================== CLOUD SYNC, ANALYTICS, XP & REFERRALS ====================
+  let studySyncBuffer = {};
+  let studySyncTimer = null;
+  function syncStudyState(partial) {
+    if (!cloud.user?.id || !partial || typeof partial !== 'object') return;
+    studySyncBuffer = { ...studySyncBuffer, ...partial };
+    clearTimeout(studySyncTimer);
+    studySyncTimer = setTimeout(async () => {
+      const payload = { ...studySyncBuffer };
+      studySyncBuffer = {};
+      try {
+        await sbFetch(`/rest/v1/profiles?id=eq.${encodeURIComponent(cloud.user.id)}`, {
+          method: 'PATCH',
+          headers: { 'Prefer': 'return=minimal' },
+          body: JSON.stringify(payload)
+        });
+        if (cloud.profile) Object.assign(cloud.profile, payload);
+      } catch (err) {
+        console.warn('Study state sync skipped:', err.message);
+      }
+    }, 800);
+  }
+
+  async function awardXp(delta, reason = 'study') {
+    if (!cloud.user?.id) return 0;
+    const cleanDelta = Math.min(100, Math.max(1, Math.round(Number(delta || 0))));
+    try {
+      const newXp = await sbFetch('/rest/v1/rpc/award_study_xp', {
+        method: 'POST',
+        body: JSON.stringify({ p_delta: cleanDelta, p_reason: String(reason || 'study').slice(0, 40) })
+      });
+      if (cloud.profile && typeof newXp === 'number') {
+        cloud.profile.xp_points = newXp;
+      }
+      if (reason !== 'exam_complete') {
+        toast(`✨ +${cleanDelta} Study XP অর্জন করেছেন!`);
+      }
+      return Number(newXp || 0);
+    } catch {
+      return Number(cloud.profile?.xp_points || 0);
+    }
+  }
+
+  async function claimReferralCode(rawCode, silent = false) {
+    if (!cloud.user?.id) return { ok: false, error: 'Login required' };
+    const code = String(rawCode || '').trim().toUpperCase();
+    if (code.length < 4) return { ok: false, error: 'সঠিক রেফারেল কোড দিন।' };
+    try {
+      const res = await sbFetch('/rest/v1/rpc/claim_referral_code', {
+        method: 'POST',
+        body: JSON.stringify({ p_code: code })
+      });
+      if (res?.ok) {
+        await loadProfileAndData();
+        if (!silent) toast(`🎉 রেফারেল সফল! আপনি +50 XP এবং ${res.referrer_name || 'আপনার বন্ধু'} +100 XP পেয়েছেন!`);
+      } else if (!silent) {
+        toast(res?.error || 'রেফারেল কোডটি প্রযোজ্য নয়।');
+      }
+      return res;
+    } catch (err) {
+      if (!silent) toast('রেফারেল যাচাই করা যায়নি: ' + err.message);
+      return { ok: false, error: err.message };
+    }
+  }
+
+  async function recordQuestionStatsBatch(events) {
+    if (!cloud.user?.id || !Array.isArray(events) || !events.length) return;
+    try {
+      const chunk = events.slice(0, 200);
+      await sbFetch('/rest/v1/rpc/record_question_stats', {
+        method: 'POST',
+        body: JSON.stringify({ p_events: chunk })
+      });
+      chunk.forEach(ev => { delete cloud.statsCache[ev.h]; });
+    } catch {}
+  }
+
+  async function fetchQuestionStats(hashesArray) {
+    const unique = [...new Set((hashesArray || []).filter(Boolean))].slice(0, 100);
+    const missing = unique.filter(h => !(h in cloud.statsCache));
+    if (missing.length > 0) {
+      try {
+        const list = missing.map(h => encodeURIComponent(h)).join(',');
+        const rows = await sbFetch(`/rest/v1/question_stats?question_hash=in.(${list})&select=question_hash,total_attempts,correct_count,wrong_count,skipped_count`, {
+          skipAuth: !cloud.session
+        });
+        missing.forEach(h => { cloud.statsCache[h] = null; });
+        if (Array.isArray(rows)) {
+          rows.forEach(r => { cloud.statsCache[r.question_hash] = r; });
+        }
+      } catch {}
+    }
+    const out = {};
+    unique.forEach(h => { out[h] = cloud.statsCache[h] || null; });
+    return out;
+  }
+
+  function renderMcqActionBar(qObj, { sourceLabel = 'Exam', fallbackSrc = null, idxKey = '0', alreadyOpen = false } = {}) {
+    if (!qObj || !qObj.q) return '';
+    const qHash = hashQuestion(qObj.q);
+    const src = qObj.src || fallbackSrc || null;
+    const safeKey = String(idxKey).replace(/[^a-zA-Z0-9_-]/g, '_');
+    const qEnc = esc(qObj.q);
+    return `
+      <div class="mcq-action-bar" data-abar-key="${safeKey}">
+        <span class="mcq-act-pill mcq-act-ans ${alreadyOpen ? 'is-on' : ''}" title="যাচাইকৃত উত্তর ও ব্যাখ্যা">✅ উত্তর ও ব্যাখ্যা</span>
+        <button type="button" class="mcq-act-pill btn-mcq-analytics" data-qhash="${esc(qHash)}" data-target="an_${safeKey}" title="এই প্রশ্নে অন্যদের পারফরম্যান্স দেখুন">📊 Analytics</button>
+        ${src ? `<button type="button" class="mcq-act-pill mcq-act-src btn-mcq-jump-src" data-sid="${esc(src.sid)}" data-tidx="${Number(src.tidx || 0)}" title="${esc(src.ttitle || '')}">📖 বইয়ের উৎস: ${esc(src.sname)} →</button>` : ''}
+        <button type="button" class="mcq-act-pill btn-mcq-bar-report" data-rsrc="${esc(sourceLabel)}" data-rq="${qEnc}" title="ভুল বা টাইপো রিপোর্ট করুন">🚩 রিপোর্ট</button>
+      </div>
+      <div class="mcq-analytics-drawer hidden" id="an_${safeKey}"></div>
+    `;
+  }
+
+  function bindMcqActionBar(container) {
+    if (!container) return;
+    container.querySelectorAll('.btn-mcq-jump-src').forEach(btn => {
+      if (btn.dataset.boundSrc) return;
+      btn.dataset.boundSrc = '1';
+      btn.addEventListener('click', () => {
+        document.getElementById('examReviewModal')?.classList.add('hidden');
+        if (window.openStudySubjectTopic) {
+          window.openStudySubjectTopic(btn.dataset.sid, Number(btn.dataset.tidx || 0));
+        }
+      });
+    });
+    container.querySelectorAll('.btn-mcq-bar-report').forEach(btn => {
+      if (btn.dataset.boundRep) return;
+      btn.dataset.boundRep = '1';
+      btn.addEventListener('click', () => {
+        reportQuestion(btn.dataset.rsrc || 'MCQ', btn.dataset.rq || '');
+      });
+    });
+    container.querySelectorAll('.btn-mcq-analytics').forEach(btn => {
+      if (btn.dataset.boundAn) return;
+      btn.dataset.boundAn = '1';
+      btn.addEventListener('click', async () => {
+        const panel = container.querySelector('#' + btn.dataset.target) || document.getElementById(btn.dataset.target);
+        if (!panel) return;
+        const willShow = panel.classList.contains('hidden');
+        panel.classList.toggle('hidden', !willShow);
+        if (!willShow) return;
+
+        panel.innerHTML = `<span class="small muted">📊 কমিউনিটি অ্যানালিটিক্স লোড হচ্ছে...</span>`;
+        const h = btn.dataset.qhash;
+        const map = await fetchQuestionStats([h]);
+        const st = map[h];
+        if (!st || !st.total_attempts) {
+          panel.innerHTML = `
+            <div class="analytics-empty bn-text">
+              📊 এই প্রশ্নটি এখনো লাইভ পরীক্ষায় পর্যাপ্তবার দেওয়া হয়নি — লাইভ পরীক্ষা দিয়ে আপনিই প্রথম অ্যানালিটিক্স তৈরি করুন!
+            </div>
+          `;
+          return;
+        }
+        const tot = st.total_attempts;
+        const rPct = Math.round((st.correct_count / tot) * 100);
+        const wPct = Math.round((st.wrong_count / tot) * 100);
+        const sPct = Math.max(0, 100 - rPct - wPct);
+        const diffLbl = rPct >= 70 ? '<span class="diff-pill diff-easy">🟢 Easy</span>' : rPct >= 40 ? '<span class="diff-pill diff-medium">🟡 Moderate</span>' : '<span class="diff-pill diff-hard">🔴 Hard</span>';
+        panel.innerHTML = `
+          <div class="analytics-stats-wrap bn-text">
+            <div class="row-gap" style="justify-content:space-between;margin-bottom:6px;">
+              <strong>👥 মোট উত্তর দিয়েছেন: ${tot} বার</strong>
+              ${diffLbl}
+            </div>
+            <div class="an-bar-row"><span>✅ সঠিক</span><div class="progress-track"><div class="progress-fill strong" style="width:${rPct}%"></div></div><strong>${rPct}% (${st.correct_count})</strong></div>
+            <div class="an-bar-row"><span>❌ ভুল</span><div class="progress-track"><div class="progress-fill weak" style="width:${wPct}%"></div></div><strong>${wPct}% (${st.wrong_count})</strong></div>
+            <div class="an-bar-row"><span>⏭ স্কিপ</span><div class="progress-track"><div class="progress-fill mid" style="width:${sPct}%"></div></div><strong>${sPct}% (${st.skipped_count})</strong></div>
+          </div>
+        `;
+      });
+    });
+  }
+
+  function computeWeakSubjects() {
+    const subjMap = {};
+    (cloud.attempts || []).forEach(a => {
+      Object.entries(a.subject_breakdown || {}).forEach(([k, v]) => {
+        if (!subjMap[k]) subjMap[k] = { right: 0, wrong: 0, total: 0 };
+        subjMap[k].right += Number(v.right || 0);
+        subjMap[k].wrong += Number(v.wrong || 0);
+        subjMap[k].total += Number(v.total || 0);
+      });
+    });
+    return Object.entries(subjMap)
+      .map(([name, s]) => {
+        const att = s.right + s.wrong;
+        return { name, ...s, pct: att > 0 ? Math.round((s.right / att) * 100) : 0 };
+      })
+      .sort((a, b) => a.pct - b.pct);
+  }
+
+  function renderPostExamCoachHtml(examTitle, right, wrong, skipped) {
+    const mot = pickMotivation();
+    const total = Math.max(1, right + wrong + skipped);
+    const acc = (right + wrong) > 0 ? Math.round((right / (right + wrong)) * 100) : 0;
+    const tip = acc >= 80
+      ? 'দারুণ পারফরম্যান্স! এখন কঠিন (Hard) ও ট্র্যাপ প্রশ্নগুলোতে ফোকাস করুন এবং নেগেটিভ মার্ক কমান।'
+      : acc >= 55
+        ? 'ভালো অগ্রগতি! ভুল হওয়া প্রশ্নগুলোর "📖 বইয়ের উৎস" খুলে মূল অধ্যায়টি ১৫ মিনিট রিভিশন দিন।'
+        : 'ভয় নেই — প্রতিটি ভুল থেকে শেখার এটাই সেরা সময়। আজ শুধু এই ভুল প্রশ্নগুলো Mistake Bank ও Flashcards-এ পড়ুন।';
+    return `
+      <div class="coach-motivation-card bn-text">
+        <div class="coach-col">
+          <div class="coach-title">🧠 স্মার্ট কোচ পরামর্শ (${esc(examTitle)})</div>
+          <p class="small" style="margin:4px 0 0;">${tip}${wrong > 0 ? ` (এ পরীক্ষায় <strong>${wrong}টি</strong> ভুল ও <strong>${skipped}টি</strong> স্কিপ — নির্ভুলতা ${acc}% / ${total}Q)` : ''}</p>
+        </div>
+        <div class="coach-col coach-mot-box">
+          <div class="coach-mot-quote">“${esc(mot.quote)}”</div>
+          <div class="coach-mot-fact"><strong>💡 ক্যাডার তথ্য (${esc(mot.tag)}):</strong> ${esc(mot.fact)}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  function openCertificateModal() {
+    if (!cloud.profile) return;
+    const modal = document.getElementById('examReviewModal');
+    const body = document.getElementById('examReviewBody');
+    if (!modal || !body) return;
+    const p = cloud.profile;
+    const rk = getRankForXp(p.xp_points || 50);
+    const totalExams = (cloud.attempts || []).length;
+    const masteredCh = (p.mastered_topics || []).length;
+    const dateStr = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'long', year: 'numeric' });
+    modal.classList.remove('hidden');
+    body.innerHTML = `
+      <div class="cert-wrap" id="printableCert">
+        <div class="cert-border">
+          <div class="cert-logo">অ</div>
+          <div class="cert-org">অধ্যবসায় • ১০০% ফ্রি জব ও বিসিএস স্টাডি প্ল্যাটফর্ম</div>
+          <h2 class="cert-title">কৃতিত্ব সনদপত্র (Certificate of Dedication)</h2>
+          <p class="cert-sub">এই মর্মে প্রত্যয়ন করা যাচ্ছে যে,</p>
+          <div class="cert-name">${esc(p.full_name)}</div>
+          <p class="cert-desc bn-text">
+            নিয়মিত অধ্যবসায় ও মেধার মাধ্যমে <strong>${esc(rk.cur.icon)} ${esc(rk.cur.title)}</strong> পদমর্যাদা অর্জন করেছেন।
+          </p>
+          <div class="cert-metrics">
+            <div><span>Study XP</span><strong>${rk.xp}</strong></div>
+            <div><span>মোট পরীক্ষা</span><strong>${totalExams}</strong></div>
+            <div><span>অধ্যায় সম্পন্ন</span><strong>${masteredCh}</strong></div>
+            <div><span>স্টাডি স্ট্রিক</span><strong>🔥 ${p.study_streak || 0} দিন</strong></div>
+          </div>
+          <div class="cert-footer">
+            <span>তারিখ: ${esc(dateStr)}</span>
+            <span>oddhoboshay • Free Merit Platform</span>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:14px;">
+        <button class="btn btn-primary" id="btnPrintCert">🖨 Print / Save Certificate PDF</button>
+      </div>
+    `;
+    body.querySelector('#btnPrintCert')?.addEventListener('click', () => window.print());
   }
 
   async function upsertMistakes(wrongItems) {
@@ -858,24 +1214,11 @@
     const overallAcc = totalAttempted > 0 ? ((totalRight / totalAttempted) * 100).toFixed(1) : '0.0';
     const bestScore = attempts.reduce((m, a) => Math.max(m, Number(a.net_score || 0)), 0).toFixed(2);
 
-    // Aggregate Weak-Subject Analyzer
-    const subjMap = {};
-    attempts.forEach(a => {
-      const br = a.subject_breakdown || {};
-      Object.entries(br).forEach(([k, v]) => {
-        if (!subjMap[k]) subjMap[k] = { right: 0, wrong: 0, total: 0 };
-        subjMap[k].right += Number(v.right || 0);
-        subjMap[k].wrong += Number(v.wrong || 0);
-        subjMap[k].total += Number(v.total || 0);
-      });
-    });
-    const subjStats = Object.entries(subjMap)
-      .map(([name, s]) => {
-        const att = s.right + s.wrong;
-        const pct = att > 0 ? Math.round((s.right / att) * 100) : 0;
-        return { name, ...s, pct };
-      })
-      .sort((a, b) => a.pct - b.pct);
+    const subjStats = computeWeakSubjects();
+    const rk = getRankForXp(p.xp_points || 50);
+    const mot = pickMotivation();
+    const refLink = `https://obayedhasanbubt.github.io/oddhoboshay/?ref=${p.referral_code || ''}`;
+    const weakest = subjStats.slice(0, 3);
 
     el.innerHTML = `
       ${p.is_blocked ? `<div class="trap-card">🚫 আপনার অ্যাকাউন্টটি অ্যাডমিন কর্তৃক সাময়িকভাবে স্থগিত করা হয়েছে।</div>` : ''}
@@ -941,7 +1284,65 @@
         <button class="btn btn-primary" id="btnGoCustomExam">🎯 নতুন কাস্টম মডেল টেস্ট দিন</button>
         <button class="btn btn-accent" id="btnGoMistakes">❌ ভুল প্রশ্ন রিভিশন (${cloud.mistakes.length})</button>
         <button class="btn btn-outline" id="btnGoLeaderboard">🏆 Live Leaderboard দেখুন</button>
+        <button class="btn btn-outline" id="btnGoFlashcards">🃏 3D Flashcards</button>
         ${p.role === 'admin' ? `<button class="btn btn-outline" id="btnGoAdmin">👑 Admin Panel</button>` : ''}
+      </div>
+
+      <!-- Non-Commercial Merit Rank, Study XP & Friend Referral Card -->
+      <div class="card-panel xp-rank-panel" style="margin-bottom:18px;">
+        <div class="xp-rank-grid">
+          <div>
+            <div class="row-gap" style="justify-content:space-between;">
+              <span class="bcs-tag" style="background:${rk.cur.color}18;color:${rk.cur.color};border:1px solid ${rk.cur.color}44;">${rk.cur.icon} ${esc(rk.cur.title)}</span>
+              <strong style="color:var(--primary);font-size:15px;">✨ ${rk.xp} XP</strong>
+            </div>
+            <div class="progress-bar-track" style="margin:10px 0 6px;">
+              <div class="progress-bar-fill" style="width:${rk.pct}%"></div>
+            </div>
+            <div class="small muted bn-text">
+              ${rk.next ? `পরবর্তী পদমর্যাদা <strong>${esc(rk.next.icon)} ${esc(rk.next.title)}</strong> হতে আর <strong>${rk.next.min - rk.xp} XP</strong> দরকার।` : '👑 আপনি সর্বোচ্চ সচিব পদমর্যাদা অর্জন করেছেন!'}
+              <span style="display:block;margin-top:3px;">💯 কোনো পেওয়াল নেই — সব বই ও পরীক্ষা আজীবন ফ্রি! XP শুধু রিভিশন ব্যাজ ও সনদের জন্য।</span>
+            </div>
+            <button class="btn btn-sm btn-outline" id="btnOpenCertModal" style="margin-top:10px;">📜 কৃতিত্ব সনদপত্র দেখুন / প্রিন্ট</button>
+          </div>
+          <div class="ref-box bn-text">
+            <strong style="font-size:14px;color:var(--navy);">🤝 বন্ধুদের ইনভাইট করুন (+100 XP / বন্ধু)</strong>
+            <p class="small muted" style="margin:4px 0 8px;">আপনার লিংক থেকে বন্ধু ফ্রি অ্যাকাউন্ট খুললে আপনি পাবেন <strong>+100 XP</strong> এবং আপনার বন্ধু <strong>+50 XP</strong>। রেফারেল সম্পন্ন: <strong>${p.referral_count || 0} জন</strong>।</p>
+            <div class="row-gap" style="flex-wrap:nowrap;">
+              <input type="text" class="text-input" id="myRefLinkInput" readonly value="${esc(refLink)}" style="font-size:12px;padding:7px 9px;" />
+              <button class="btn btn-primary btn-sm" id="btnCopyRefLink" style="white-space:nowrap;">📋 Copy</button>
+            </div>
+            ${!p.referred_by ? `
+              <div class="row-gap" style="margin-top:8px;flex-wrap:nowrap;">
+                <input type="text" class="text-input" id="claimRefInput" placeholder="বন্ধুর কোড থাকলে দিন (যেমন: A1B2C3D4)" style="font-size:12px;padding:6px 9px;" />
+                <button class="btn btn-outline btn-sm" id="btnClaimRef" style="white-space:nowrap;">Claim</button>
+              </div>
+            ` : `<div class="small" style="color:var(--primary);margin-top:6px;">✓ রেফারেল বোনাস আগেই গ্রহণ করা হয়েছে।</div>`}
+          </div>
+        </div>
+      </div>
+
+      <!-- Smart Weakness Coach + Daily Routine + Knowledge-Packed Cadre Motivation -->
+      <div class="coach-motivation-card bn-text" style="margin-bottom:18px;">
+        <div class="coach-col">
+          <div class="coach-title">🧠 Smart Weakness Coach ও আজকের স্টাডি রুটিন</div>
+          ${weakest.length > 0 ? `
+            <p class="small" style="margin:4px 0 8px;">আপনার সবচেয়ে বেশি মনোযোগ দরকার: <strong>${weakest.map(w => esc(w.name) + ' (' + w.pct + '%)').join(', ')}</strong></p>
+          ` : `<p class="small muted" style="margin:4px 0 8px;">প্রথম ১–২টি পরীক্ষা দিলেই এখানে আপনার ব্যক্তিগত দুর্বল অধ্যায় ও রুটিন তৈরি হবে!</p>`}
+          <ol class="coach-routine-list small">
+            <li><strong>২০ মি.</strong> ${weakest[0] ? esc(weakest[0].name) + ' — বইয়ের উৎস ও সূত্র রিভিশন' : 'Subject Care থেকে ১টি অধ্যায় পড়া শেষ করুন'}</li>
+            <li><strong>১০ মি.</strong> Mistake Bank থেকে ভুল প্রশ্ন রি-টেস্ট (${cloud.mistakes.length}টি বাকি)</li>
+            <li><strong>১০ মি.</strong> 3D Flashcards &amp; 60s Rapid Drill খেলুন (+10 XP)</li>
+          </ol>
+        </div>
+        <div class="coach-col coach-mot-box">
+          <div class="row-gap" style="justify-content:space-between;margin-bottom:4px;">
+            <span class="bcs-tag">💡 ক্যাডার মোটিভেশন ও তথ্য</span>
+            <button type="button" class="btn btn-outline btn-sm" id="btnNextMotivation" style="padding:2px 8px;font-size:11px;">🔄 আরেকটি</button>
+          </div>
+          <div class="coach-mot-quote" id="profileMotQuote">“${esc(mot.quote)}”</div>
+          <div class="coach-mot-fact" id="profileMotFact"><strong>📚 ${esc(mot.tag)}:</strong> ${esc(mot.fact)}</div>
+        </div>
       </div>
 
       <div class="card-panel" style="margin-bottom:20px;">
@@ -1038,7 +1439,32 @@
     el.querySelector('#btnGoCustomExam')?.addEventListener('click', () => switchToView('custom-exam'));
     el.querySelector('#btnGoMistakes')?.addEventListener('click', () => switchToView('mistake-bank'));
     el.querySelector('#btnGoLeaderboard')?.addEventListener('click', () => switchToView('leaderboard'));
+    el.querySelector('#btnGoFlashcards')?.addEventListener('click', () => switchToView('flashcards'));
     el.querySelector('#btnGoAdmin')?.addEventListener('click', () => switchToView('admin'));
+    el.querySelector('#btnOpenCertModal')?.addEventListener('click', openCertificateModal);
+    el.querySelector('#btnCopyRefLink')?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(refLink);
+        toast('📋 রেফারেল লিংক কপি হয়েছে! বন্ধুদের শেয়ার করুন।');
+      } catch {
+        el.querySelector('#myRefLinkInput')?.select();
+        toast('লিংক সিলেক্ট হয়েছে — Ctrl+C দিয়ে কপি করুন।');
+      }
+    });
+    el.querySelector('#btnClaimRef')?.addEventListener('click', async () => {
+      const val = el.querySelector('#claimRefInput')?.value || '';
+      const res = await claimReferralCode(val, false);
+      if (res?.ok) renderProfileView();
+    });
+    let motCursor = 0;
+    el.querySelector('#btnNextMotivation')?.addEventListener('click', () => {
+      motCursor++;
+      const nextM = pickMotivation(motCursor + Math.floor(Math.random() * 5));
+      const qEl = el.querySelector('#profileMotQuote');
+      const fEl = el.querySelector('#profileMotFact');
+      if (qEl) qEl.textContent = `“${nextM.quote}”`;
+      if (fEl) fEl.innerHTML = `<strong>📚 ${esc(nextM.tag)}:</strong> ${esc(nextM.fact)}`;
+    });
 
     el.querySelectorAll('.btn-review-attempt').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -1126,11 +1552,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261228v44', { cache: 'no-cache' });
+      const res = await fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261228v44', { cache: 'no-cache' });
+      const res = await fetch(`./data/study/banks-index.json?v=${ASSET_VER}`, { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1154,9 +1580,10 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261228v44`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
         const data = await res.json();
-        (data.topics || []).forEach(t => {
+        const shortName = s.name.split('(')[0].trim();
+        (data.topics || []).forEach((t, tidx) => {
           const tMcqs = t.mcqs || [];
           tMcqs.forEach((m, mi) => {
             const key = hashQuestion(m.q);
@@ -1166,7 +1593,8 @@
                 ...m,
                 difficulty: classifyDifficulty(m, mi, tMcqs.length),
                 tag: m.examTag || m.tag || s.name,
-                subjectName: s.name.split('(')[0].trim()
+                subjectName: shortName,
+                src: { sid: s.id, sname: shortName, tidx, ttitle: t.title }
               });
             }
           });
@@ -1254,6 +1682,7 @@
     const letters = ['A', 'B', 'C', 'D'];
 
     if (ce.active) {
+      const bnLetters = ['ক', 'খ', 'গ', 'ঘ'];
       let resultHtml = '';
       if (ce.submitted) {
         let right = 0, wrong = 0, skipped = 0;
@@ -1285,8 +1714,37 @@
             </div>
             <p class="small" style="opacity:0.92;margin-top:8px;">✅ আপনার রেজাল্ট প্রোফাইলে এবং সব ভুল প্রশ্ন ক্লাউড <strong>Mistake Bank</strong>-এ স্বয়ংক্রিয়ভাবে সেভ হয়েছে!</p>
           </div>
+          ${renderPostExamCoachHtml(ce.title, right, wrong, skipped)}
         `;
       }
+
+      const showOmrSheet = !ce.submitted && ce.viewStyle === 'sheet';
+      const omrSheetHtml = showOmrSheet ? `
+        <aside class="omr-sheet-panel" aria-label="BPSC OMR Bubble Sheet">
+          <div class="omr-sheet-head">
+            <strong>📄 OMR উত্তরপত্র (Bubble Sheet)</strong>
+            <span class="small muted">${Object.keys(ce.answers).length}/${ce.questions.length} Filled</span>
+          </div>
+          <div class="omr-sheet-grid">
+            ${ce.questions.map((q, qIdx) => {
+              const chosen = ce.answers[qIdx];
+              const isLocked = ce.strictOmrLock && chosen !== undefined;
+              const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
+              return `
+                <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}">
+                  <button type="button" class="omr-qnum" data-scroll-q="ce-q-${qIdx}">${qIdx + 1}</button>
+                  <div class="omr-bubbles">
+                    ${[0, 1, 2, 3].map(oi => `
+                      <button type="button" class="omr-bubble ${chosen === oi ? 'filled' : ''}" data-cqi="${qIdx}" data-coi="${oi}" ${isLocked ? 'disabled' : ''}>${rowLbls[oi]}</button>
+                    `).join('')}
+                  </div>
+                  ${isLocked ? '<span class="omr-lock-ico" title="Locked">🔒</span>' : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </aside>
+      ` : '';
 
       el.innerHTML = `
         <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;">
@@ -1298,43 +1756,59 @@
           <div class="omr-bar">
             <div>📝 <strong>${esc(ce.title)}</strong> • Neg: <strong>-${ce.negMark}</strong> • Answered: <strong>${Object.keys(ce.answers).length}/${ce.questions.length}</strong></div>
             <div class="row-gap">
+              <div class="chip-group" style="margin:0;">
+                <button type="button" class="chip ${ce.viewStyle === 'cards' ? 'active' : ''}" id="btnCeStyleCards">📝 Cards</button>
+                <button type="button" class="chip ${ce.viewStyle === 'sheet' ? 'active' : ''}" id="btnCeStyleSheet">📄 OMR Sheet</button>
+              </div>
+              <label class="omr-lock-toggle" title="একবার বৃত্ত ভরাট করলে আর পরিবর্তন করা যাবে না">
+                <input type="checkbox" id="cbCeStrictLock" ${ce.strictOmrLock ? 'checked' : ''} />
+                <span>🔒 Lock</span>
+              </label>
               <span id="customExamTimer" style="font-weight:800;font-size:15px;">⏱ ${formatTimeMMSS(ce.timerSec)}</span>
               <button class="btn btn-sm btn-primary" id="btnSubmitCustomExam">✓ Submit &amp; Publish Result</button>
             </div>
           </div>
         ` : resultHtml}
 
-        ${ce.questions.map((q, idx) => {
-          const chosen = ce.answers[idx];
-          const reveal = ce.submitted;
-          return `
-            <div class="mcq-card">
-              <div class="card-meta-top">
-                <div class="row-gap">
-                  <span class="bcs-tag">Q${idx + 1} • ${esc(q.subjectName || q.tag || 'Exam')}</span>
-                  ${diffBadgeHtml(q.difficulty)}
+        <div class="${showOmrSheet ? 'omr-exam-layout' : ''}">
+          <div class="omr-questions-col">
+            ${ce.questions.map((q, idx) => {
+              const chosen = ce.answers[idx];
+              const reveal = ce.submitted;
+              const isLocked = !ce.submitted && ce.strictOmrLock && chosen !== undefined;
+              const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
+              return `
+                <div class="mcq-card" id="ce-q-${idx}">
+                  <div class="card-meta-top">
+                    <div class="row-gap">
+                      <span class="bcs-tag">Q${idx + 1} • ${esc(q.subjectName || q.tag || 'Exam')}</span>
+                      ${reveal ? diffBadgeHtml(q.difficulty) : ''}
+                    </div>
+                    ${reveal ? `<button class="report-btn-inline" data-rep-idx="${idx}" title="Report issue in this question">🚩 Report</button>` : (chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : '')}
+                  </div>
+                  <div class="mcq-question">${esc(q.q)}</div>
+                  <div class="mcq-options">
+                    ${q.options.map((opt, oi) => {
+                      let cls = 'mcq-opt';
+                      if (reveal) {
+                        if (oi === q.ans) cls += ' is-correct';
+                        else if (chosen === oi) cls += ' is-wrong';
+                      } else if (chosen === oi) {
+                        cls += ' is-selected';
+                      }
+                      return `<button class="${cls}" data-cqi="${idx}" data-coi="${oi}" ${reveal || isLocked ? 'disabled' : ''}>
+                        <strong>${rowLbls[oi]}.</strong> ${esc(opt)} ${reveal && oi === q.ans ? ' ✓' : ''}
+                      </button>`;
+                    }).join('')}
+                  </div>
+                  ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
+                  ${reveal ? renderMcqActionBar(q, { sourceLabel: ce.title, fallbackSrc: q.src || null, idxKey: `ce_${idx}`, alreadyOpen: true }) : ''}
                 </div>
-                <button class="report-btn-inline" data-rep-idx="${idx}" title="Report issue in this question">🚩 Report</button>
-              </div>
-              <div class="mcq-question">${esc(q.q)}</div>
-              <div class="mcq-options">
-                ${q.options.map((opt, oi) => {
-                  let cls = 'mcq-opt';
-                  if (reveal) {
-                    if (oi === q.ans) cls += ' is-correct';
-                    else if (chosen === oi) cls += ' is-wrong';
-                  } else if (chosen === oi) {
-                    cls += ' is-selected';
-                  }
-                  return `<button class="${cls}" data-cqi="${idx}" data-coi="${oi}" ${reveal ? 'disabled' : ''}>
-                    <strong>${letters[oi]}.</strong> ${esc(opt)} ${reveal && oi === q.ans ? ' ✓' : ''}
-                  </button>`;
-                }).join('')}
-              </div>
-              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
-            </div>
-          `;
-        }).join('')}
+              `;
+            }).join('')}
+          </div>
+          ${omrSheetHtml}
+        </div>
 
         ${!ce.submitted ? `
           <div style="text-align:center;margin:20px 0;">
@@ -1354,11 +1828,21 @@
         renderCustomExamView();
       });
       el.querySelector('#btnPrintCustomResult')?.addEventListener('click', () => window.print());
+      el.querySelector('#btnCeStyleCards')?.addEventListener('click', () => { ce.viewStyle = 'cards'; renderCustomExamView(); });
+      el.querySelector('#btnCeStyleSheet')?.addEventListener('click', () => { ce.viewStyle = 'sheet'; renderCustomExamView(); });
+      el.querySelector('#cbCeStrictLock')?.addEventListener('change', (e) => { ce.strictOmrLock = e.target.checked; renderCustomExamView(); });
+      el.querySelectorAll('.omr-qnum[data-scroll-q]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById(btn.dataset.scrollQ)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      });
       el.querySelector('#btnSubmitCustomExam')?.addEventListener('click', submitCustomExam);
       el.querySelector('#btnSubmitCustomExamBottom')?.addEventListener('click', submitCustomExam);
-      el.querySelectorAll('.mcq-opt[data-cqi]').forEach(btn => {
+      el.querySelectorAll('[data-cqi]').forEach(btn => {
         btn.addEventListener('click', () => {
-          ce.answers[Number(btn.dataset.cqi)] = Number(btn.dataset.coi);
+          const qi = Number(btn.dataset.cqi);
+          if (ce.strictOmrLock && ce.answers[qi] !== undefined) return;
+          ce.answers[qi] = Number(btn.dataset.coi);
           renderCustomExamView();
         });
       });
@@ -1368,6 +1852,7 @@
           if (q) reportQuestion(ce.title, q.q);
         });
       });
+      bindMcqActionBar(el);
       return;
     }
 
@@ -2220,11 +2705,21 @@
   window.BCSCloud = {
     isLoggedIn: () => Boolean(cloud.user),
     getProfile: () => cloud.profile,
+    getMistakes: () => cloud.mistakes || [],
+    hashQuestion,
     requireAuth,
     openAuthModal,
     saveExamAttempt,
     saveSingleMistake,
     syncMasteredTopics,
+    syncStudyState,
+    awardXp,
+    claimReferralCode,
+    fetchQuestionStats,
+    recordQuestionStatsBatch,
+    renderMcqActionBar,
+    bindMcqActionBar,
+    renderPostExamCoachHtml,
     reportQuestion,
     renderCloudMistakeBank,
     openExamReviewModal

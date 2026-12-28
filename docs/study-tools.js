@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261228v44';
+  const ASSET_VER = '20261229v45';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -200,6 +200,7 @@
         if (v === 'syllabus-tracker') renderSyllabusTracker();
         if (v === 'study-timer') renderStudyTimer();
         if (v === 'quick-notes') renderQuickNotes();
+        if (v === 'flashcards' && window.FlashcardsHub?.render) window.FlashcardsHub.render();
       });
     });
 
@@ -327,6 +328,7 @@
       'syllabus-tracker': 'syllabus-tracker',
       'study-timer': 'syllabus-tracker',
       'quick-notes': 'syllabus-tracker',
+      'flashcards': 'syllabus-tracker',
       'profile': 'account',
       'admin': 'account'
     };
@@ -611,6 +613,9 @@
 
   function savePomoData() {
     try { localStorage.setItem(POMO_KEY, JSON.stringify(pomoData)); } catch {}
+    if (window.BCSCloud?.isLoggedIn?.()) {
+      window.BCSCloud.syncStudyState?.({ pomodoro_data: pomoData });
+    }
   }
 
   function playGentleChime() {
@@ -674,7 +679,8 @@
       pomoData.history[tk].minutes += pomoData.studyMin;
       pomoData.history[tk].sessions += 1;
       savePomoData();
-      notify(`🎉 দারুণ! ${pomoData.studyMin} মিনিটের স্টাডি সেশন সম্পন্ন — এবার ${pomoData.breakMin} মিনিট বিশ্রাম নিন!`);
+      if (window.BCSCloud?.isLoggedIn?.()) window.BCSCloud.awardXp?.(15, 'pomodoro');
+      notify(`🎉 দারুণ! ${pomoData.studyMin} মিনিটের স্টাডি সেশন সম্পন্ন (+15 XP) — এবার ${pomoData.breakMin} মিনিট বিশ্রাম নিন!`);
       pomoState.phase = 'break';
       pomoState.totalSec = pomoData.breakMin * 60;
       pomoState.remainSec = pomoState.totalSec;
@@ -746,8 +752,11 @@
 
     el.innerHTML = `
       <div class="hero-banner bn-text" style="margin-bottom:18px;">
-        <h2>🍅 Pomodoro Study Timer &amp; Daily Goal</h2>
-        <p>মনোযোগ ধরে রেখে পড়ার বৈজ্ঞানিক পদ্ধতি — টাইমার চালু রেখে Subject Care বা Editorials পড়তে পারবেন, টপবারে লাইভ সময় দেখাবে!</p>
+        <div class="row-gap" style="justify-content:space-between;">
+          <h2>🍅 Pomodoro Study Timer &amp; Daily Goal</h2>
+          <span class="sync-status-pill">${window.BCSCloud?.isLoggedIn?.() ? '☁️ Cloud Synced' : '💾 Local Only'}</span>
+        </div>
+        <p>মনোযোগ ধরে রেখে পড়ার বৈজ্ঞানিক পদ্ধতি — টাইমার চালু রেখে Subject Care বা Editorials পড়তে পারবেন, টপবারে লাইভ সময় দেখাবে!${window.BCSCloud?.isLoggedIn?.() ? '' : ' (লগইন করলে পিসি ও ফোনে একসাথে সিঙ্ক থাকবে)'}</p>
       </div>
 
       <div class="pomo-grid">
@@ -883,6 +892,9 @@
   function saveNotesStore() {
     try { localStorage.setItem(NOTES_KEY, JSON.stringify(notesStore)); } catch {}
     updateNotesBadge();
+    if (window.BCSCloud?.isLoggedIn?.()) {
+      window.BCSCloud.syncStudyState?.({ quick_notes: notesStore });
+    }
   }
 
   function updateNotesBadge() {
@@ -931,8 +943,11 @@
 
     el.innerHTML = `
       <div class="hero-banner bn-text" style="margin-bottom:18px;">
-        <h2>📝 Quick Revision Notes &amp; Scratchpad</h2>
-        <p>যেকোনো সূত্র, শর্টকাট, সংবিধান অনুচ্ছেদ বা দুর্বল পয়েন্ট এখানে এবং প্রতিটি অধ্যায়ের নিচে লিখে রাখুন — পরীক্ষার আগে এক নজরে রিভিশন দিন!</p>
+        <div class="row-gap" style="justify-content:space-between;">
+          <h2>📝 Quick Revision Notes &amp; Scratchpad</h2>
+          <span class="sync-status-pill">${window.BCSCloud?.isLoggedIn?.() ? '☁️ Cloud Synced' : '💾 Local Only'}</span>
+        </div>
+        <p>যেকোনো সূত্র, শর্টকাট, সংবিধান অনুচ্ছেদ বা দুর্বল পয়েন্ট এখানে এবং প্রতিটি অধ্যায়ের নিচে লিখে রাখুন — পরীক্ষার আগে এক নজরে রিভিশন দিন!${window.BCSCloud?.isLoggedIn?.() ? '' : ' (লগইন করলে পিসি ও ফোনে একসাথে সিঙ্ক থাকবে)'}</p>
       </div>
 
       <div class="card-panel" style="margin-bottom:18px;">
@@ -1070,6 +1085,93 @@
     });
   }
 
+  function hydrateFromCloud({ quick_notes, pomodoro_data } = {}) {
+    if (quick_notes && typeof quick_notes === 'object') {
+      const localN = loadNotesStore();
+      const mergedQuickMap = new Map();
+      [...(quick_notes.quickNotes || []), ...(localN.quickNotes || [])].forEach(item => {
+        if (!item || !item.id) return;
+        const prev = mergedQuickMap.get(item.id);
+        if (!prev || String(item.updatedAt || '') >= String(prev.updatedAt || '')) {
+          mergedQuickMap.set(item.id, item);
+        }
+      });
+      const mergedCh = { ...(quick_notes.chapterNotes || {}) };
+      Object.entries(localN.chapterNotes || {}).forEach(([k, v]) => {
+        if (!mergedCh[k] || String(v?.updatedAt || '') >= String(mergedCh[k]?.updatedAt || '')) {
+          mergedCh[k] = v;
+        }
+      });
+      notesStore = { quickNotes: [...mergedQuickMap.values()], chapterNotes: mergedCh };
+      try { localStorage.setItem(NOTES_KEY, JSON.stringify(notesStore)); } catch {}
+      updateNotesBadge();
+      if (document.getElementById('view-quick-notes')?.classList.contains('active')) renderQuickNotes();
+    }
+    if (pomodoro_data && typeof pomodoro_data === 'object') {
+      const mergedHist = { ...(pomoData.history || {}) };
+      Object.entries(pomodoro_data.history || {}).forEach(([day, rec]) => {
+        if (!rec) return;
+        const cur = mergedHist[day] || { minutes: 0, sessions: 0 };
+        mergedHist[day] = {
+          minutes: Math.max(Number(cur.minutes || 0), Number(rec.minutes || 0)),
+          sessions: Math.max(Number(cur.sessions || 0), Number(rec.sessions || 0))
+        };
+      });
+      pomoData.history = mergedHist;
+      if (pomodoro_data.dailyGoalMin && !localStorage.getItem(POMO_KEY)) {
+        pomoData.dailyGoalMin = Number(pomodoro_data.dailyGoalMin) || 120;
+      }
+      try { localStorage.setItem(POMO_KEY, JSON.stringify(pomoData)); } catch {}
+      if (document.getElementById('view-study-timer')?.classList.contains('active')) renderStudyTimer();
+    }
+  }
+
+  function initPWA() {
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    const installBtn = document.getElementById('btnPwaInstall');
+    if (!installBtn) return;
+
+    const isStandalone = window.matchMedia?.('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    if (isStandalone) return;
+
+    let deferredPrompt = null;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installBtn.classList.remove('hidden');
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredPrompt = null;
+      installBtn.classList.add('hidden');
+      notify('🎉 অধ্যবসায় অ্যাপ সফলভাবে ইনস্টল হয়েছে!');
+    });
+
+    // Show iOS Safari hint button when running on iOS non-standalone browser
+    const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    if (isIos && !isStandalone) {
+      installBtn.classList.remove('hidden');
+    }
+
+    installBtn.addEventListener('click', async () => {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        const choice = await deferredPrompt.userChoice;
+        if (choice?.outcome === 'accepted') {
+          deferredPrompt = null;
+          installBtn.classList.add('hidden');
+        }
+      } else if (isIos) {
+        notify('📲 iPhone/iPad-এ অ্যাপ ইনস্টল: Safari-র Share (↑) বাটনে ট্যাপ করে "Add to Home Screen" দিন!');
+      } else {
+        notify('📲 ব্রাউজার মেনু (⋮) থেকে "Install App" বা "Add to Home Screen" নির্বাচন করুন!');
+      }
+    });
+  }
+
   // ==================== INIT & PUBLIC API ====================
   window.StudyTools = {
     applyTheme,
@@ -1081,6 +1183,7 @@
     expandGroupForView,
     getChapterNote,
     setChapterNote,
+    hydrateFromCloud,
     updateSidebarProgressBadge,
     updateNotesBadge,
     renderSyllabusTracker,
@@ -1134,6 +1237,7 @@
     updateNotesBadge();
     updateSidebarProgressBadge();
     syncTimerDisplays();
+    initPWA();
 
     const pill = document.getElementById('topbarTimerPill');
     if (pill) {

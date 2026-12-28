@@ -134,7 +134,7 @@ for (const file of UPGRADED_FILES) {
 
 // 2. Full MathRender VM Sandbox & Diagram Check across ALL 25 study JSONs
 console.log('\n=== 2. FULL MATHRENDER VM SANDBOX & ESC-ONLY AUDIT (ALL 25 SUBJECTS) ===');
-const allFiles = fs.readdirSync(STUDY_DIR).filter(x => x.endsWith('.json') && !['catalog.json', 'job-solution-banks.json'].includes(x));
+const allFiles = fs.readdirSync(STUDY_DIR).filter(x => x.endsWith('.json') && !['catalog.json', 'banks-index.json', 'job-solution-banks.json'].includes(x));
 for (const file of allFiles) {
   const data = JSON.parse(fs.readFileSync(path.join(STUDY_DIR, file), 'utf8'));
   const isUpgraded = UPGRADED_FILES.includes(file);
