@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v49';
+  const ASSET_VER = '20261229v50';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -144,7 +144,13 @@
     if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
   }
 
+  function collapseAllGroups(save = true) {
+    document.querySelectorAll('.nav-group').forEach(g => setGroupOpen(g, false));
+    if (save) saveOpenGroups();
+  }
+
   function expandGroupForView(viewName) {
+    if (!viewName || viewName === 'profile' || viewName === 'admin') return;
     const item = document.querySelector(`.nav-item[data-view="${viewName}"]`);
     if (!item) return;
     const grp = item.closest('.nav-group');
@@ -154,16 +160,32 @@
     }
   }
 
-  function initAccordionSidebar() {
-    // Restore saved open groups (default: only 'study-hub' open)
+  function isReloadLanding() {
     try {
-      const saved = JSON.parse(localStorage.getItem(SIDEBAR_GROUPS_KEY) || 'null');
-      if (Array.isArray(saved) && saved.length > 0) {
-        document.querySelectorAll('.nav-group').forEach(g => {
-          setGroupOpen(g, saved.includes(g.dataset.group));
-        });
-      }
-    } catch {}
+      if (sessionStorage.getItem('oddhoboshay_force_profile') === '1') return true;
+      const navEntry = performance.getEntriesByType?.('navigation')?.[0];
+      return navEntry?.type === 'reload' || Boolean(performance.navigation && performance.navigation.type === 1);
+    } catch { return false; }
+  }
+
+  function initAccordionSidebar() {
+    const reloadToProfile = isReloadLanding();
+    if (reloadToProfile) {
+      collapseAllGroups(true);
+    } else {
+      // Restore saved open groups (default: only 'study-hub' open when browsing Study Hub)
+      try {
+        const saved = JSON.parse(localStorage.getItem(SIDEBAR_GROUPS_KEY) || 'null');
+        if (Array.isArray(saved)) {
+          document.querySelectorAll('.nav-group').forEach(g => {
+            setGroupOpen(g, saved.includes(g.dataset.group));
+          });
+        } else {
+          const activeNav = document.querySelector('.nav-item.active');
+          if (activeNav?.dataset.view) expandGroupForView(activeNav.dataset.view);
+        }
+      } catch {}
+    }
 
     document.querySelectorAll('.nav-group-toggle').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -209,9 +231,13 @@
       });
     });
 
-    // Ensure currently active view's group is expanded
-    const activeNav = document.querySelector('.nav-item.active');
-    if (activeNav?.dataset.view) expandGroupForView(activeNav.dataset.view);
+    // Only auto-expand active view's group when NOT reloading onto Profile
+    if (!reloadToProfile) {
+      const activeNav = document.querySelector('.nav-item.active');
+      if (activeNav?.dataset.view && activeNav.dataset.view !== 'profile' && activeNav.dataset.view !== 'admin') {
+        expandGroupForView(activeNav.dataset.view);
+      }
+    }
   }
 
   // ==================== 4. ZEN MODE (DESKTOP) + OFF-CANVAS DRAWER (MOBILE) ====================
@@ -1188,6 +1214,7 @@
     closeMobileDrawer,
     syncMobileAuthUI,
     syncMobileBottomActive,
+    collapseAllGroups,
     expandGroupForView,
     getChapterNote,
     setChapterNote,

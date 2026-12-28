@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v49';
+  const ASSET_VER = '20261229v50';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -1194,22 +1194,36 @@
     if (active === 'view-admin') renderAdminView();
   }
 
-  // ==================== VIEW 11: USER PROFILE & ANALYTICS DASHBOARD ====================
+  // ==================== VIEW 11: USER PROFILE & ANALYTICS DASHBOARD (EXECUTIVE BENTO) ====================
+  function getGreetingBn() {
+    const h = new Date().getHours();
+    if (h >= 5 && h < 12) return 'শুভ সকাল';
+    if (h >= 12 && h < 16) return 'শুভ দুপুর';
+    if (h >= 16 && h < 19) return 'শুভ বিকাল';
+    return 'শুভ রাত্রি';
+  }
+
   function renderProfileView() {
     const el = document.getElementById('profileContainer');
     if (!el) return;
 
     if (!cloud.user || !cloud.profile) {
       el.innerHTML = `
-        <div class="guest-wall-card">
-          <div class="guest-wall-icon">🎓</div>
-          <h2 class="bn-text">অধ্যবসায় — আপনার ব্যক্তিগত স্টাডি ও এক্সাম ড্যাশবোর্ড</h2>
-          <p class="bn-text muted" style="max-width:580px;margin:10px auto 20px;">
-            ফ্রি অ্যাকাউন্ট খুললে পাবেন: সব ক্যাটাগরির লাইভ OMR ও কাস্টম মডেল টেস্ট, তাৎক্ষণিক রেজাল্ট, কোন সাবজেক্টে দুর্বল তার অ্যানালাইসিস, ক্লাউড Mistake Bank, Daily Streak ও লাইভ Leaderboard!
+        <div class="prof-guest-card bn-text">
+          <div class="prof-guest-emblem">অ</div>
+          <h2>অধ্যবসায় — আপনার ব্যক্তিগত স্টাডি ও এক্সাম ড্যাশবোর্ড</h2>
+          <p class="muted">
+            ফ্রি অ্যাকাউন্ট খুললেই পাবেন সব ক্যাটাগরির লাইভ OMR ও কাস্টম মডেল টেস্ট, তাৎক্ষণিক রেজাল্ট অ্যানালাইসিস, ক্লাউড Mistake Bank, স্টাডি স্ট্রিক ও লাইভ Leaderboard!
           </p>
-          <div class="row-gap" style="justify-content:center;">
-            <button class="btn btn-primary" id="btnProfileGuestSignup">✨ ফ্রি নতুন অ্যাকাউন্ট খুলুন</button>
-            <button class="btn btn-outline" id="btnProfileGuestLogin">🔑 লগইন করুন</button>
+          <div class="prof-guest-perks">
+            <span>✅ ১০০% আজীবন ফ্রি</span>
+            <span>📄 BPSC OMR Sheet</span>
+            <span>☁️ ফোন-পিসি সিঙ্ক</span>
+            <span>🧠 Smart Weakness Coach</span>
+          </div>
+          <div class="row-gap" style="justify-content:center;margin-top:20px;">
+            <button class="btn btn-primary" id="btnProfileGuestSignup" style="padding:11px 22px;">✨ ফ্রি নতুন অ্যাকাউন্ট খুলুন</button>
+            <button class="btn btn-outline" id="btnProfileGuestLogin" style="padding:11px 22px;">🔑 লগইন করুন</button>
           </div>
         </div>
       `;
@@ -1225,8 +1239,10 @@
     const totalRight = attempts.reduce((s, a) => s + (a.correct_count || 0), 0);
     const totalWrong = attempts.reduce((s, a) => s + (a.wrong_count || 0), 0);
     const totalAttempted = totalRight + totalWrong;
-    const overallAcc = totalAttempted > 0 ? ((totalRight / totalAttempted) * 100).toFixed(1) : '0.0';
+    const overallAccNum = totalAttempted > 0 ? Number(((totalRight / totalAttempted) * 100).toFixed(1)) : 0;
+    const overallAcc = overallAccNum.toFixed(1);
     const bestScore = attempts.reduce((m, a) => Math.max(m, Number(a.net_score || 0)), 0).toFixed(2);
+    const masteredCh = Array.isArray(p.mastered_topics) ? p.mastered_topics.length : 0;
 
     const subjStats = computeWeakSubjects();
     const rk = getRankForXp(p.xp_points || 50);
@@ -1234,186 +1250,262 @@
     const refLink = `https://obayedhasanbubt.github.io/oddhoboshay/?ref=${p.referral_code || ''}`;
     const weakest = subjStats.slice(0, 3);
 
+    // SVG circular accuracy ring math (radius = 52)
+    const R = 52;
+    const C = 2 * Math.PI * R;
+    const ringOffset = C * (1 - Math.min(100, Math.max(0, overallAccNum)) / 100);
+    const accColor = overallAccNum >= 75 ? '#0f766e' : overallAccNum >= 50 ? '#d97706' : '#64748b';
+    const greeting = getGreetingBn();
+
     el.innerHTML = `
-      ${p.is_blocked ? `<div class="trap-card">🚫 আপনার অ্যাকাউন্টটি অ্যাডমিন কর্তৃক সাময়িকভাবে স্থগিত করা হয়েছে।</div>` : ''}
+      ${p.is_blocked ? `<div class="trap-card" style="margin-bottom:14px;">🚫 আপনার অ্যাকাউন্টটি অ্যাডমিন কর্তৃক সাময়িকভাবে স্থগিত করা হয়েছে।</div>` : ''}
 
-      <div class="profile-hero">
-        <div class="profile-hero-left">
-          <div class="profile-avatar-lg">${esc(getInitials(p.full_name))}</div>
-          <div>
-            <div class="row-gap">
-              <h2 style="margin:0;color:#fff;">${esc(p.full_name)}</h2>
-              ${p.role === 'admin' ? `<span class="admin-crown-pill">👑 Admin</span>` : `<span class="student-role-pill">🎓 Student</span>`}
-              <span class="streak-pill">🔥 ${p.study_streak || 0} Day Streak</span>
+      <div class="prof-dashboard bn-text">
+        <!-- 1. EXECUTIVE HERO CARD -->
+        <section class="prof-hero">
+          <div class="prof-hero-top">
+            <div class="prof-identity">
+              <div class="prof-avatar-wrap">
+                <div class="prof-avatar-circle">${esc(getInitials(p.full_name))}</div>
+                <span class="prof-avatar-rank" title="${esc(rk.cur.title)}">${rk.cur.icon}</span>
+              </div>
+              <div class="prof-id-copy">
+                <div class="prof-greeting">${greeting} 👋</div>
+                <h2 class="prof-name">${esc(p.full_name)}</h2>
+                <div class="prof-badges">
+                  ${p.role === 'admin' ? `<span class="prof-pill prof-pill-gold">👑 Admin</span>` : `<span class="prof-pill">🎓 Candidate</span>`}
+                  <span class="prof-pill">🔥 ${p.study_streak || 0} দিন স্ট্রিক</span>
+                  <span class="prof-pill">✨ ${rk.xp} XP</span>
+                  <span class="prof-pill">${rk.cur.icon} ${esc(rk.cur.title.split('(')[0].trim())}</span>
+                </div>
+                <div class="prof-meta-strip">
+                  <span>📧 ${esc(p.email)}</span>
+                  ${p.phone ? `<span>📱 ${esc(p.phone)}</span>` : ''}
+                  <span>📅 যোগদান: ${esc(formatDateBn(p.created_at).split(',')[0])}</span>
+                </div>
+              </div>
             </div>
-            <div class="profile-meta-line">
-              <span>📧 ${esc(p.email)}</span>
-              ${p.phone ? `<span>📱 ${esc(p.phone)}</span>` : ''}
-              <span>🎯 ${esc(p.target_exam)}</span>
-              <span>📅 Joined ${esc(formatDateBn(p.created_at).split(',')[0])}</span>
+            <div class="prof-hero-actions">
+              <button class="prof-ghost-btn" id="btnToggleEditProfile" title="Edit Profile">✏️ প্রোফাইল</button>
+              <button class="prof-ghost-btn" id="btnOpenCertModal" title="Printable Certificate">📜 সনদ</button>
+              <button class="prof-ghost-btn prof-ghost-danger" id="btnProfileLogout" title="Logout">🚪 লগআউট</button>
             </div>
           </div>
+
+          <div class="prof-quick-ribbon">
+            <button class="prof-rib-btn prof-rib-primary" id="btnGoCustomExam">🎯 নতুন কাস্টম টেস্ট</button>
+            <button class="prof-rib-btn" id="btnGoMistakes">❌ Mistake Bank <span class="prof-rib-cnt">${cloud.mistakes.length}</span></button>
+            <button class="prof-rib-btn" id="btnGoFlashcards">🃏 3D Flashcards</button>
+            <button class="prof-rib-btn" id="btnGoLeaderboard">🏆 Leaderboard</button>
+            ${p.role === 'admin' ? `<button class="prof-rib-btn prof-rib-admin" id="btnGoAdmin">👑 Admin Panel</button>` : ''}
+          </div>
+        </section>
+
+        <!-- COLLAPSIBLE EDIT PROFILE FORM -->
+        <div id="editProfilePanel" class="prof-section-card hidden">
+          <h4 style="margin:0 0 12px;color:var(--navy);">✏️ প্রোফাইল তথ্য আপডেট করুন</h4>
+          <form id="editProfileForm" class="form-grid-3">
+            <div>
+              <label class="form-label">পূর্ণ নাম</label>
+              <input type="text" id="epName" class="text-input" value="${esc(p.full_name)}" required />
+            </div>
+            <div>
+              <label class="form-label">মোবাইল নম্বর</label>
+              <input type="tel" id="epPhone" class="text-input" value="${esc(p.phone || '')}" placeholder="017XXXXXXXX" />
+            </div>
+            <div>
+              <label class="form-label">Target Exam</label>
+              <select id="epTarget" class="select-input">
+                ${['BCS Cadre', 'EEE Power & BCS Tech', 'Bangladesh Bank & Bank', 'IT & CSE Govt/Bank', 'NSI & IBA Faculty', '9th-20th Grade Govt']
+                  .map(opt => `<option value="${esc(opt)}" ${p.target_exam === opt ? 'selected' : ''}>${esc(opt)}</option>`).join('')}
+              </select>
+            </div>
+            <div style="grid-column:1/-1;" class="row-gap">
+              <button type="submit" class="btn btn-primary btn-sm">✓ Save Changes</button>
+              <button type="button" class="btn btn-outline btn-sm" id="btnCancelEditProfile">Cancel</button>
+            </div>
+          </form>
         </div>
-        <div class="row-gap">
-          <button class="btn btn-sm btn-light-ghost" id="btnToggleEditProfile">✏️ Edit Profile</button>
-          <button class="btn btn-sm btn-danger-ghost" id="btnProfileLogout">🚪 Logout</button>
-        </div>
-      </div>
 
-      <div id="editProfilePanel" class="card-panel hidden" style="margin-bottom:18px;">
-        <h4 style="margin-bottom:10px;">✏️ প্রোফাইল আপডেট করুন</h4>
-        <form id="editProfileForm" class="form-grid-3">
-          <div>
-            <label class="form-label">পূর্ণ নাম</label>
-            <input type="text" id="epName" class="text-input" value="${esc(p.full_name)}" required />
+        <!-- 2. BENTO ANALYTICS TOP ROW: ACCURACY RING + 6 REFINED KPIs -->
+        <section class="prof-bento-top">
+          <div class="prof-ring-card">
+            <div class="prof-card-eyebrow">সার্বিক পারফরম্যান্স</div>
+            <div class="prof-ring-wrap">
+              <svg class="prof-ring-svg" viewBox="0 0 130 130" aria-label="Overall Accuracy">
+                <circle class="prof-ring-track" cx="65" cy="65" r="${R}"></circle>
+                <circle class="prof-ring-prog" cx="65" cy="65" r="${R}"
+                  stroke="${accColor}"
+                  stroke-dasharray="${C.toFixed(1)}"
+                  stroke-dashoffset="${ringOffset.toFixed(1)}"></circle>
+              </svg>
+              <div class="prof-ring-center">
+                <strong class="prof-ring-val">${overallAcc}%</strong>
+                <span class="prof-ring-lbl">Accuracy</span>
+              </div>
+            </div>
+            <div class="prof-ring-foot">
+              <div><span class="small muted">সেরা স্কোর</span><strong>${bestScore}</strong></div>
+              <div><span class="small muted">অধ্যায় সম্পন্ন</span><strong>${masteredCh}</strong></div>
+            </div>
           </div>
-          <div>
-            <label class="form-label">মোবাইল নম্বর</label>
-            <input type="tel" id="epPhone" class="text-input" value="${esc(p.phone || '')}" placeholder="017XXXXXXXX" />
-          </div>
-          <div>
-            <label class="form-label">Target Exam</label>
-            <select id="epTarget" class="select-input">
-              ${['BCS Cadre', 'EEE Power & BCS Tech', 'Bangladesh Bank & Bank', 'IT & CSE Govt/Bank', 'NSI & IBA Faculty', '9th-20th Grade Govt']
-                .map(opt => `<option value="${esc(opt)}" ${p.target_exam === opt ? 'selected' : ''}>${esc(opt)}</option>`).join('')}
-            </select>
-          </div>
-          <div style="grid-column:1/-1;" class="row-gap">
-            <button type="submit" class="btn btn-primary btn-sm">✓ Save Changes</button>
-            <button type="button" class="btn btn-outline btn-sm" id="btnCancelEditProfile">Cancel</button>
-          </div>
-        </form>
-      </div>
 
-      <div class="kpi-6-grid">
-        <div class="kpi-card"><div class="kpi-label">মোট পরীক্ষা</div><div class="kpi-val">${totalExams}</div></div>
-        <div class="kpi-card"><div class="kpi-label">মোট প্রশ্ন</div><div class="kpi-val">${totalQs}</div></div>
-        <div class="kpi-card kpi-green"><div class="kpi-label">সঠিক উত্তর ✅</div><div class="kpi-val">${totalRight}</div></div>
-        <div class="kpi-card kpi-red"><div class="kpi-label">ভুল উত্তর ❌</div><div class="kpi-val">${totalWrong}</div></div>
-        <div class="kpi-card kpi-blue"><div class="kpi-label">গড় অ্যাকুরেসি</div><div class="kpi-val">${overallAcc}%</div></div>
-        <div class="kpi-card kpi-amber"><div class="kpi-label">সর্বোচ্চ স্কোর 🏆</div><div class="kpi-val">${bestScore}</div></div>
-      </div>
+          <div class="prof-kpi-grid">
+            <div class="prof-kpi-card">
+              <span class="prof-kpi-ico">📝</span>
+              <div><div class="prof-kpi-lbl">মোট পরীক্ষা</div><div class="prof-kpi-num">${totalExams}</div></div>
+            </div>
+            <div class="prof-kpi-card">
+              <span class="prof-kpi-ico">❓</span>
+              <div><div class="prof-kpi-lbl">মোট প্রশ্ন উত্তর</div><div class="prof-kpi-num">${totalQs}</div></div>
+            </div>
+            <div class="prof-kpi-card tone-teal">
+              <span class="prof-kpi-ico">✅</span>
+              <div><div class="prof-kpi-lbl">সঠিক উত্তর</div><div class="prof-kpi-num">${totalRight}</div></div>
+            </div>
+            <div class="prof-kpi-card tone-rose">
+              <span class="prof-kpi-ico">❌</span>
+              <div><div class="prof-kpi-lbl">ভুল উত্তর</div><div class="prof-kpi-num">${totalWrong}</div></div>
+            </div>
+            <div class="prof-kpi-card tone-blue">
+              <span class="prof-kpi-ico">📚</span>
+              <div><div class="prof-kpi-lbl">অধ্যায় সম্পন্ন</div><div class="prof-kpi-num">${masteredCh}</div></div>
+            </div>
+            <div class="prof-kpi-card tone-amber">
+              <span class="prof-kpi-ico">🏆</span>
+              <div><div class="prof-kpi-lbl">সর্বোচ্চ স্কোর</div><div class="prof-kpi-num">${bestScore}</div></div>
+            </div>
+          </div>
+        </section>
 
-      <div class="row-gap" style="margin:18px 0;">
-        <button class="btn btn-primary" id="btnGoCustomExam">🎯 নতুন কাস্টম মডেল টেস্ট দিন</button>
-        <button class="btn btn-accent" id="btnGoMistakes">❌ ভুল প্রশ্ন রিভিশন (${cloud.mistakes.length})</button>
-        <button class="btn btn-outline" id="btnGoLeaderboard">🏆 Live Leaderboard দেখুন</button>
-        <button class="btn btn-outline" id="btnGoFlashcards">🃏 3D Flashcards</button>
-        ${p.role === 'admin' ? `<button class="btn btn-outline" id="btnGoAdmin">👑 Admin Panel</button>` : ''}
-      </div>
-
-      <!-- Non-Commercial Merit Rank, Study XP & Friend Referral Card -->
-      <div class="card-panel xp-rank-panel" style="margin-bottom:18px;">
-        <div class="xp-rank-grid">
-          <div>
-            <div class="row-gap" style="justify-content:space-between;">
-              <span class="bcs-tag" style="background:${rk.cur.color}18;color:${rk.cur.color};border:1px solid ${rk.cur.color}44;">${rk.cur.icon} ${esc(rk.cur.title)}</span>
-              <strong style="color:var(--primary);font-size:15px;">✨ ${rk.xp} XP</strong>
+        <!-- 3. BENTO MIDDLE ROW: MERIT RANK & REFERRAL | SMART COACH & CADRE MOTIVATION -->
+        <section class="prof-bento-mid">
+          <div class="prof-section-card prof-merit-card">
+            <div class="prof-card-head">
+              <span class="prof-card-eyebrow">🎖️ পদমর্যাদা ও অগ্রগতি</span>
+              <strong style="color:var(--primary);font-size:14px;">✨ ${rk.xp} XP</strong>
+            </div>
+            <div class="prof-rank-display">
+              <span class="prof-rank-emblem">${rk.cur.icon}</span>
+              <div>
+                <div class="prof-rank-title">${esc(rk.cur.title)}</div>
+                <div class="small muted">
+                  ${rk.next ? `পরবর্তী: <strong>${esc(rk.next.icon)} ${esc(rk.next.title.split('(')[0].trim())}</strong> (${rk.next.min - rk.xp} XP বাকি)` : 'সর্বোচ্চ পদমর্যাদা অর্জিত!'}
+                </div>
+              </div>
             </div>
             <div class="progress-bar-track" style="margin:10px 0 6px;">
               <div class="progress-bar-fill" style="width:${rk.pct}%"></div>
             </div>
-            <div class="small muted bn-text">
-              ${rk.next ? `পরবর্তী পদমর্যাদা <strong>${esc(rk.next.icon)} ${esc(rk.next.title)}</strong> হতে আর <strong>${rk.next.min - rk.xp} XP</strong> দরকার।` : '👑 আপনি সর্বোচ্চ সচিব পদমর্যাদা অর্জন করেছেন!'}
-              <span style="display:block;margin-top:3px;">💯 কোনো পেওয়াল নেই — সব বই ও পরীক্ষা আজীবন ফ্রি! XP শুধু রিভিশন ব্যাজ ও সনদের জন্য।</span>
-            </div>
-            <button class="btn btn-sm btn-outline" id="btnOpenCertModal" style="margin-top:10px;">📜 কৃতিত্ব সনদপত্র দেখুন / প্রিন্ট</button>
-          </div>
-          <div class="ref-box bn-text">
-            <strong style="font-size:14px;color:var(--navy);">🤝 বন্ধুদের ইনভাইট করুন (+100 XP / বন্ধু)</strong>
-            <p class="small muted" style="margin:4px 0 8px;">আপনার লিংক থেকে বন্ধু ফ্রি অ্যাকাউন্ট খুললে আপনি পাবেন <strong>+100 XP</strong> এবং আপনার বন্ধু <strong>+50 XP</strong>। রেফারেল সম্পন্ন: <strong>${p.referral_count || 0} জন</strong>।</p>
-            <div class="row-gap" style="flex-wrap:nowrap;">
-              <input type="text" class="text-input" id="myRefLinkInput" readonly value="${esc(refLink)}" style="font-size:12px;padding:7px 9px;" />
-              <button class="btn btn-primary btn-sm" id="btnCopyRefLink" style="white-space:nowrap;">📋 Copy</button>
-            </div>
-            ${!p.referred_by ? `
-              <div class="row-gap" style="margin-top:8px;flex-wrap:nowrap;">
-                <input type="text" class="text-input" id="claimRefInput" placeholder="বন্ধুর কোড থাকলে দিন (যেমন: A1B2C3D4)" style="font-size:12px;padding:6px 9px;" />
-                <button class="btn btn-outline btn-sm" id="btnClaimRef" style="white-space:nowrap;">Claim</button>
+            <div class="small muted" style="margin-bottom:14px;">💯 কোনো পেওয়াল নেই — সব বই ও পরীক্ষা আজীবন ফ্রি।</div>
+
+            <div class="prof-ref-strip">
+              <div class="row-gap" style="justify-content:space-between;margin-bottom:6px;">
+                <strong style="font-size:13px;color:var(--navy);">🤝 বন্ধু ইনভাইট (+100 XP)</strong>
+                <span class="small muted">সফল: <strong>${p.referral_count || 0} জন</strong></span>
               </div>
-            ` : `<div class="small" style="color:var(--primary);margin-top:6px;">✓ রেফারেল বোনাস আগেই গ্রহণ করা হয়েছে।</div>`}
-          </div>
-        </div>
-      </div>
-
-      <!-- Smart Weakness Coach + Daily Routine + Knowledge-Packed Cadre Motivation -->
-      <div class="coach-motivation-card bn-text" style="margin-bottom:18px;">
-        <div class="coach-col">
-          <div class="coach-title">🧠 Smart Weakness Coach ও আজকের স্টাডি রুটিন</div>
-          ${weakest.length > 0 ? `
-            <p class="small" style="margin:4px 0 8px;">আপনার সবচেয়ে বেশি মনোযোগ দরকার: <strong>${weakest.map(w => esc(w.name) + ' (' + w.pct + '%)').join(', ')}</strong></p>
-          ` : `<p class="small muted" style="margin:4px 0 8px;">প্রথম ১–২টি পরীক্ষা দিলেই এখানে আপনার ব্যক্তিগত দুর্বল অধ্যায় ও রুটিন তৈরি হবে!</p>`}
-          <ol class="coach-routine-list small">
-            <li><strong>২০ মি.</strong> ${weakest[0] ? esc(weakest[0].name) + ' — বইয়ের উৎস ও সূত্র রিভিশন' : 'Subject Care থেকে ১টি অধ্যায় পড়া শেষ করুন'}</li>
-            <li><strong>১০ মি.</strong> Mistake Bank থেকে ভুল প্রশ্ন রি-টেস্ট (${cloud.mistakes.length}টি বাকি)</li>
-            <li><strong>১০ মি.</strong> 3D Flashcards &amp; 60s Rapid Drill খেলুন (+10 XP)</li>
-          </ol>
-        </div>
-        <div class="coach-col coach-mot-box">
-          <div class="row-gap" style="justify-content:space-between;margin-bottom:4px;">
-            <span class="bcs-tag">💡 ক্যাডার মোটিভেশন ও তথ্য</span>
-            <button type="button" class="btn btn-outline btn-sm" id="btnNextMotivation" style="padding:2px 8px;font-size:11px;">🔄 আরেকটি</button>
-          </div>
-          <div class="coach-mot-quote" id="profileMotQuote">“${esc(mot.quote)}”</div>
-          <div class="coach-mot-fact" id="profileMotFact"><strong>📚 ${esc(mot.tag)}:</strong> ${esc(mot.fact)}</div>
-        </div>
-      </div>
-
-      <div class="card-panel" style="margin-bottom:20px;">
-        <h3 class="panel-title">📊 Weak-Subject Analyzer (কোন সাবজেক্টে রিভিশন দরকার)</h3>
-        ${subjStats.length === 0 ? `<p class="muted bn-text">পরীক্ষা দেওয়া শুরু করলেই এখানে আপনার সাবজেক্টভিত্তিক শক্তি ও দুর্বলতার গ্রাফ দেখাবে!</p>` : `
-          <div class="analyzer-grid">
-            ${subjStats.slice(0, 12).map(s => {
-              const lvl = s.pct >= 75 ? 'strong' : s.pct >= 50 ? 'mid' : 'weak';
-              const tag = s.pct >= 75 ? 'Strong ✅' : s.pct >= 50 ? 'Improving ⚡' : 'Needs Revision ⚠️';
-              return `
-                <div class="analyzer-row">
-                  <div class="analyzer-top">
-                    <strong class="bn-text">${esc(s.name)}</strong>
-                    <span class="small muted">✅ ${s.right} • ❌ ${s.wrong} • <strong>${s.pct}%</strong> (${tag})</span>
+              <div class="row-gap" style="flex-wrap:nowrap;">
+                <input type="text" class="text-input prof-ref-input" id="myRefLinkInput" readonly value="${esc(refLink)}" />
+                <button class="btn btn-primary btn-sm" id="btnCopyRefLink" style="white-space:nowrap;">📋 Copy</button>
+              </div>
+              ${!p.referred_by ? `
+                <details class="prof-claim-details">
+                  <summary class="small muted">বন্ধুর রেফারেল কোড আছে?</summary>
+                  <div class="row-gap" style="margin-top:8px;flex-wrap:nowrap;">
+                    <input type="text" class="text-input" id="claimRefInput" placeholder="কোড দিন (যেমন: A1B2C3D4)" style="font-size:12px;padding:6px 9px;" />
+                    <button class="btn btn-outline btn-sm" id="btnClaimRef" style="white-space:nowrap;">Claim</button>
                   </div>
-                  <div class="progress-track"><div class="progress-fill ${lvl}" style="width:${s.pct}%"></div></div>
-                </div>
-              `;
-            }).join('')}
+                </details>
+              ` : `<div class="small" style="color:var(--primary);margin-top:6px;">✓ রেফারেল বোনাস গ্রহণ করা হয়েছে।</div>`}
+            </div>
           </div>
-        `}
-      </div>
 
-      <div class="card-panel">
-        <div class="page-header-row" style="margin-bottom:12px;">
-          <h3 class="panel-title" style="margin:0;">📜 আমার সকল পরীক্ষার রেজাল্ট ও হিস্ট্রি (${attempts.length})</h3>
-        </div>
-        ${attempts.length === 0 ? `<div class="empty-state">এখনো কোনো পরীক্ষা দেননি! <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks (OMR)</strong> থেকে প্রথম পরীক্ষা দিন।</div>` : `
-          <div class="table-scroll">
-            <table class="blueprint-table" style="margin:0;">
-              <thead>
-                <tr>
-                  <th>তারিখ</th>
-                  <th>পরীক্ষার নাম</th>
-                  <th>মোট প্রশ্ন</th>
-                  <th>সঠিক / ভুল / স্কিপড</th>
-                  <th>Net Score</th>
-                  <th>Accuracy</th>
-                  <th>রিভিউ</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${attempts.map((a, idx) => `
-                  <tr>
-                    <td class="small">${esc(formatDateBn(a.created_at))}</td>
-                    <td><strong>${esc(a.exam_title)}</strong><br/><span class="small muted">${esc(a.exam_category)}</span></td>
-                    <td>${a.total_questions}</td>
-                    <td><span style="color:var(--primary);font-weight:700;">✅ ${a.correct_count}</span> / <span style="color:var(--red);font-weight:700;">❌ ${a.wrong_count}</span> / ⏭ ${a.skipped_count}</td>
-                    <td><strong>${a.net_score}</strong></td>
-                    <td><strong>${a.accuracy_pct}%</strong></td>
-                    <td><button class="btn btn-sm btn-outline btn-review-attempt" data-aidx="${idx}">👁 ভুল/সঠিক দেখুন</button></td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
+          <div class="prof-section-card prof-coach-card">
+            <div class="prof-card-head">
+              <span class="prof-card-eyebrow">🧠 স্মার্ট কোচ ও আজকের রুটিন</span>
+            </div>
+            ${weakest.length > 0 ? `
+              <p class="small" style="margin:0 0 8px;">ফোকাস বিষয়: <strong>${weakest.map(w => esc(w.name) + ' (' + w.pct + '%)').join(', ')}</strong></p>
+            ` : `<p class="small muted" style="margin:0 0 8px;">প্রথম ১–২টি পরীক্ষা দিলেই আপনার ব্যক্তিগত দুর্বল বিষয় অনুযায়ী রুটিন তৈরি হবে।</p>`}
+            <ol class="prof-routine-steps small">
+              <li><strong>২০ মি.</strong> ${weakest[0] ? esc(weakest[0].name) + ' — বইয়ের উৎস ও মূল সূত্র রিভিশন' : 'Subject Care থেকে ১টি অধ্যায় সম্পন্ন করুন'}</li>
+              <li><strong>১০ মি.</strong> Mistake Bank থেকে ভুল প্রশ্ন রি-টেস্ট (${cloud.mistakes.length}টি বাকি)</li>
+              <li><strong>১০ মি.</strong> 3D Flashcards &amp; 60s Rapid Drill খেলুন</li>
+            </ol>
+
+            <div class="prof-quote-box">
+              <div class="row-gap" style="justify-content:space-between;margin-bottom:5px;">
+                <span class="prof-quote-tag">💡 ক্যাডার অনুপ্রেরণা ও তথ্য</span>
+                <button type="button" class="prof-mini-refresh" id="btnNextMotivation" title="নতুন তথ্য দেখুন">🔄 আরেকটি</button>
+              </div>
+              <div class="prof-quote-text" id="profileMotQuote">“${esc(mot.quote)}”</div>
+              <div class="prof-quote-fact" id="profileMotFact"><strong>📚 ${esc(mot.tag)}:</strong> ${esc(mot.fact)}</div>
+            </div>
           </div>
-        `}
+        </section>
+
+        <!-- 4. WEAK-SUBJECT ANALYZER -->
+        <section class="prof-section-card">
+          <div class="prof-card-head" style="margin-bottom:12px;">
+            <span class="prof-card-eyebrow">📊 সাবজেক্টভিত্তিক দক্ষতা বিশ্লেষণ (Weak-Subject Analyzer)</span>
+            <span class="small muted">${subjStats.length}টি বিষয় ট্র্যাকড</span>
+          </div>
+          ${subjStats.length === 0 ? `<p class="muted small" style="margin:0;">পরীক্ষা দেওয়া শুরু করলেই এখানে প্রতিটি বিষয়ের শক্তি ও দুর্বলতার গ্রাফ দেখাবে।</p>` : `
+            <div class="analyzer-grid">
+              ${subjStats.slice(0, 12).map(s => {
+                const lvl = s.pct >= 75 ? 'strong' : s.pct >= 50 ? 'mid' : 'weak';
+                const tag = s.pct >= 75 ? 'Strong' : s.pct >= 50 ? 'Improving' : 'Needs Focus';
+                return `
+                  <div class="analyzer-row">
+                    <div class="analyzer-top">
+                      <strong>${esc(s.name)}</strong>
+                      <span class="small muted">✅ ${s.right} • ❌ ${s.wrong} &nbsp;<span class="prof-lvl-pill lvl-${lvl}">${s.pct}% • ${tag}</span></span>
+                    </div>
+                    <div class="progress-track"><div class="progress-fill ${lvl}" style="width:${s.pct}%"></div></div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `}
+        </section>
+
+        <!-- 5. EXAM HISTORY TABLE -->
+        <section class="prof-section-card">
+          <div class="prof-card-head" style="margin-bottom:12px;">
+            <span class="prof-card-eyebrow">📜 সাম্প্রতিক পরীক্ষার রেজাল্ট ও হিস্ট্রি</span>
+            <span class="bcs-tag">${attempts.length}টি পরীক্ষা</span>
+          </div>
+          ${attempts.length === 0 ? `<div class="empty-state">এখনো কোনো পরীক্ষা দেননি! উপরের <strong>🎯 নতুন কাস্টম টেস্ট</strong> বাটন থেকে প্রথম পরীক্ষা শুরু করুন।</div>` : `
+            <div class="table-scroll">
+              <table class="blueprint-table prof-history-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th>তারিখ</th>
+                    <th>পরীক্ষার নাম</th>
+                    <th>প্রশ্ন</th>
+                    <th>ফলাফল</th>
+                    <th>Net Score</th>
+                    <th>Accuracy</th>
+                    <th>রিভিউ</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${attempts.map((a, idx) => `
+                    <tr>
+                      <td class="small muted">${esc(formatDateBn(a.created_at))}</td>
+                      <td><strong>${esc(a.exam_title)}</strong><br/><span class="small muted">${esc(a.exam_category)}</span></td>
+                      <td>${a.total_questions}</td>
+                      <td><span style="color:var(--primary);font-weight:700;">✅ ${a.correct_count}</span> <span class="muted">/</span> <span style="color:var(--red);font-weight:700;">❌ ${a.wrong_count}</span> <span class="muted">/ ⏭ ${a.skipped_count}</span></td>
+                      <td><span class="prof-score-chip">${a.net_score}</span></td>
+                      <td><strong>${a.accuracy_pct}%</strong></td>
+                      <td><button class="btn btn-sm btn-outline btn-review-attempt" data-aidx="${idx}">👁 রিভিউ</button></td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          `}
+        </section>
       </div>
     `;
 
