@@ -1,0 +1,67 @@
+[
+  {
+    "id": "tbs-thoughts-5df1d3eb2f",
+    "date": "2021-04-25",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Unleashing entrepreneurship growth in Bangladesh: Why and how",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 25 Apr 2021 04:32:18 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMllZWXRzb1BQZGwwektVdExWazNwS2Ewa1R1dHJPZ2t6eExHUGVCS2JnLWJDVE91bGVoSVFENWszZWo2U0tsQlVPbjI5UExsVjhfbnF6Qk03cGRiQldxU2pEYTNsT0F3MDdzd3Y0b2tIbmlyb0s4XzB5RTYycTFwZFVtOXBXR3FLS0xHa05Sb2JLb0thTFA5d1kzbnd6Zw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Unleashing entrepreneurship growth in Bangladesh: Why and how The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Unleashing entrepreneurship growth in Bangladesh: Why and how The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Unleashing entrepreneurship growth in Bangladesh: Why and how\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Unleashing entrepreneurship growth in Bangladesh: Why and how."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Unleashing entrepreneurship growth in Bangladesh: Why and how The Business Standard"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Unleashing entrepreneurship growth in Bangladesh: Why and how\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Unleashing entrepreneurship growth in Bangladesh: Why and how\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Unleashing entrepreneurship growth in Bangladesh: Why and how The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

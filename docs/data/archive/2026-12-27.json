@@ -1,5 +1,455 @@
 [
   {
+    "id": "dawn-opinion-e8f559c95a",
+    "date": "2026-12-27",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Out of our league",
+    "author": "none@none.com (Shahzad Sharjeel)",
+    "publishedAt": "Mon, 28 Dec 2026 04:52:41 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054313/out-of-our-league",
+    "readingMinutes": 4,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "MILITARY dictator Ziaul Haq is credited with starting cricket diplomacy between Pakistan and India. The cricket ‘lunacy’, ranging from not playing on each other’s turf to not shaking hands when playing elsewhere to not receiving the trophy, has a billion-plus people hooked on this soap opera.",
+        "bn": "পাকিস্তান ও ভারতের মধ্যে ক্রিকেট কূটনীতি শুরু করার কৃতিত্ব সামরিক স্বৈরশাসক জিয়াউল হককে দেওয়া হয়। ক্রিকেট 'পাগলতা', একে অপরের মাঠে না খেলা থেকে শুরু করে অন্য কোথাও খেলার সময় হাত না মেলানো থেকে ট্রফি না পাওয়া পর্যন্ত, এই সোপ অপেরার সাথে এক বিলিয়ন-এরও বেশি মানুষ জড়িত।"
+      },
+      {
+        "original": "Feeling competition from streaming platforms, the cricket comedy had to churn out yet another sequel: million-dollar contracts for international players to participate in the Pakistan Super League have drawn the eyeballs of not just cricket lovers worldwide, but haters as well.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "While the audience was still smarting from single-digit million-dollar fees, the sums jumped into the double digits, prompting hollers from across the border: ‘Where is the money coming from?’ ‘How can these guys afford this?’ It would be interesting to dig into our shared cultural mores to see why we behave the way we do, especially with each other.",
+        "bn": "শ্রোতারা যখন সিঙ্গেল-ডিজিট মিলিয়ন-ডলার ফি থেকে স্মার্ট হয়ে উঠছিল, তখন অঙ্কগুলি ডাবল ডিজিটে উঠেছিল, সীমান্তের ওপার থেকে হোলারদের প্ররোচনা দেয়: ‘টাকা কোথা থেকে আসছে?’ ‘এই ছেলেরা কীভাবে এটি বহন করতে পারে?’ আমরা কেন একে অপরের সাথে আমাদের আচরণ করি তা দেখতে আমাদের ভাগ করা সাংস্কৃতিক বিষয়গুলি খনন করা আকর্ষণীয় হবে।"
+      },
+      {
+        "original": "Growing up in an agrarian environment without hearing the term ‘shareeka’, or its equivalent in other vernaculars, is impossible. We learn most meanings by inference.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "MILITARY dictator Ziaul Haq is credited with starting cricket diplomacy between Pakistan and India.",
+      "The cricket ‘lunacy’, ranging from not playing on each other’s turf to not shaking hands when playing elsewhere to not receiving the trophy, has a billion-plus people hooked on this soap opera.",
+      "Feeling competition from streaming platforms, the cricket comedy had to churn out yet another sequel: million-dollar contracts for international players to participate in the Pakistan Super League have drawn the eyeballs of not just cricket lovers worldwide, but haters as well."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Out of our league\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The cricket ‘lunacy’, ranging from not playing on each other’s turf to not shaking hands when playing elsewhere to not receiving the trophy, has a billion-plus people hooked on this soap opera."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "In the subcontinent, especially in Punjab, the way this term is used would lead you to believe it means feud, a blood feud at that."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "It is not that a lack of opportunities at home and the lure of the exchange rate are not the underlying incentives, but proving a point to ‘shareeka’ ranks near the top, even if it means risking life and limb for illegal immigration."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Recently, the media reported that the State Bank of Pakistan’s (SBP) forex reserves hit a historic high of $24 billion."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "MacKenzie Scott received $38.3bn in a 2019 divorce settlement with Jeff Bezos."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Out of our league\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Out of our league\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "MILITARY dictator Ziaul Haq is credited with starting cricket diplomacy between Pakistan and India. The cricket ‘lunacy’, ranging from not playing on each other’s turf to not shaking hands when playing elsewhere to not receiving the trophy, has a billion-plus people hooked on this soap opera.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "naya-diganta-bn-ed31a4c56e",
+    "date": "2026-12-27",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "আওয়ামী লীগের তাণ্ডব : যশোরে সেনা মোতায়েনের সিদ্ধান্ত",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 19:02:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MVDZ4cWY2azF0RjBnclJTak1oam9FcHBXbzhMUU5nOHVLcGRnZWFOdnNqb00tNUJnVlNNTGJ6R01wcnpwdWxqdmJ5bVpJdWItS3dnVkxvd3VsT3lHSXM4?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "আওয়ামী লীগের তাণ্ডব : যশোরে সেনা মোতায়েনের সিদ্ধান্ত Daily Naya Diganta",
+        "bn": "আওয়ামী লীগের তাণ্ডব : যশোরে সেনা মোতায়েনের সিদ্ধান্ত Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): আওয়ামী লীগের তাণ্ডব : যশোরে সেনা মোতায়েনের সিদ্ধান্ত",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "আওয়ামী লীগের তাণ্ডব : যশোরে সেনা মোতায়েনের সিদ্ধান্ত Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"আওয়ামী লীগের তাণ্ডব : যশোরে সেনা মোতায়েনের সিদ্ধান্ত\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"আওয়ামী লীগের তাণ্ডব : যশোরে সেনা মোতায়েনের সিদ্ধান্ত\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-8439febda8",
+    "date": "2026-12-27",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "২০২৬-১২-২৭ | যুগান্তর ইপেপার",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 07:23:31 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fbE5aR1F2V2N4YUtXYmQwbE9GSlotWlpOOVpLUHBkel9YdFVjZWE0amFSb09zdTJIWE5hdFlxek5OQzVaUUI0RFpXRXJ2WjlsUUJRZDIyVnR5Ul81QUZMakNjWG9OQXZ1bjhiOV9NNWhSVXhBbG9va2Zn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "২০২৬-১২-২৭ | যুগান্তর ইপেপার Jugantor",
+        "bn": "২০২৬-১২-২৭ | যুগান্তর ইপেপার Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): ২০২৬-১২-২৭ | যুগান্তর ইপেপার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "২০২৬-১২-২৭ | যুগান্তর ইপেপার Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"২০২৬-১২-২৭ | যুগান্তর ইপেপার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"২০২৬-১২-২৭ | যুগান্তর ইপেপার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "financial-express-60ec0e5cf8",
+    "date": "2026-12-27",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Enabling policy support for affordable renewable energy",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 18:05:43 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcWVsdlpmeTREcGNrWVQ5WENmblFRcVl3cnJrcGE0amJ6X2puUGVLNDdhblZFTnhaUHVodXJRZUVRSVdBU2lsVHd6WEIzN09UcXY1S3BuTWVlR1JRdlJHTDlGa1JGaTFuV1AwZW9iZjFvcFlldlU2NFlpU0tGSm5wVXkzUUlheTBTV2h3T3hPUVVoaUxaV1I3QklpUnQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Enabling policy support for affordable renewable energy The Financial Express",
+        "bn": "সাশ্রয়ী মূল্যের পুনর্নবীকরণযোগ্য শক্তির জন্য নীতি সহায়তা সক্ষম করা দ্য ফিনান্সিয়াল এক্সপ্রেস"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Enabling policy support for affordable renewable energy The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Enabling policy support for affordable renewable energy\" — এই সম্পাদকীয়টি বিসিএস-এর Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Enabling policy support for affordable renewable energy\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Enabling policy support for affordable renewable energy\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Enabling policy support for affordable renewable energy The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-f9b6f74912",
+    "date": "2026-12-27",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "মুক্তাগাছায় তাণ্ডব",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 18:11:57 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BLTh5dVJQOXo5bVhHLVQ4V21CVnhPTjQxM3BQd05jX0IxRWoxR2doTHQ0dHlwa1I3bnJlNGEwNTN5RnlTTmdHbkx1cU8?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "মুক্তাগাছায় তাণ্ডব Manab Zamin",
+        "bn": "মুক্তাগাছায় তাণ্ডব Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): মুক্তাগাছায় তাণ্ডব",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "মুক্তাগাছায় তাণ্ডব Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"মুক্তাগাছায় তাণ্ডব\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"মুক্তাগাছায় তাণ্ডব\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "kaler-kantho-bn-e322e52f85",
+    "date": "2026-12-27",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "এই ধারা অব্যাহত থাক",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YTjRSVHpXX3N4T1E2M29IQmtOZlEzQmc2X0h0S1V1bE5QajRXNElTZGx5aEk2ZkJQTHVzOHo4REJ6UXFocWtyclVWSjhhaFFsZlJ2X3lSWF9pNlk5OV91LXFITDN4WG1UVzFuall3WDkwaDZodmJnb0dR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "এই ধারা অব্যাহত থাক কালের কণ্ঠ",
+        "bn": "এই ধারা অব্যাহত থাক কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): এই ধারা অব্যাহত থাক",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "এই ধারা অব্যাহত থাক কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"এই ধারা অব্যাহত থাক\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"এই ধারা অব্যাহত থাক\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bbc-world-eb748e4925",
+    "date": "2026-12-27",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 23:05:52 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "ittefaq-bn-e425ff67ff",
     "date": "2026-12-27",
     "newspaperId": "ittefaq-bn",

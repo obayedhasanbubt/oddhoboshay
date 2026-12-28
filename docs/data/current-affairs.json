@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:29:51.201Z",
+  "updatedAt": "2026-12-28T07:54:19.312Z",
   "count": 32,
   "items": [
     {
@@ -35,7 +35,7 @@
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "title": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে",
       "summary": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে The Business Standard",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X2wzcWdIZWVOdHh4emhHbjgxVjIyNDhMOUFDbmVocFlUVUFFak5yMXpLVTN2aXNCTk5MVFRQZ2dXdUY2VXEtM1hVMFJpNkVfUDlRbll3M2Fwc0lLRlI3eHhlcUxFeU1welVrWFBB?oc=5",
@@ -104,31 +104,18 @@
       ]
     },
     {
-      "id": "ca-bd-bn-b46a9d8e31",
+      "id": "ca-bd-bn-66fb90afa8",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
       "date": "2026-12-24",
-      "title": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ",
-      "summary": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MUHp0czNYOE95SFF3Zm9YUXM2WVVDbHI4NTd5S3BoR0pHNjg5RnlzdmVlMTR1dGpfZEVtMVU0THRhak1oZXRWTHIzX3JxZXJRUmZhV1hFSXF3MzNPaVdZeFpHYUZiWUdwSmNCSG5n?oc=5",
+      "title": "নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক",
+      "summary": "নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক প্রথম আলো",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZi1pSV9fOG1oRld1UXM5SnVJY2JDdmVFbHBrTS1CbDc3eVA5WEVlMERKV0d3U2xwN01MekhOQ0MybVBXZU5DRzQ3MFhoRklUX3NZNzBoY08tWHVMdHlhU9IBbkFVX3lxTE1DSUg0NTNzelJUcGtUaEwwTGVkZ3l3M3J1U2ZfTzJ1SndUaVBuSF85NDZENUg2Y2N2VlItRnI2WWJMbUxuOW1FdWlyQ2k4bm5kdV9Gd0xTR2Q3bjZuYVpIemE3UlQ0ajcxS3hvclpn?oc=5",
       "bcsTags": [
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-76e2c27a51",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-21",
-      "title": "Bangladesh banks go offline following cyberattack warning",
-      "summary": "Bangladesh banks go offline following cyberattack warning Asia News Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNck9rbzNPWWZlMWxfZUlJa3FnS3RzZjBrdHNmbmFrNTUxVE8tcmtmelZzMktDOEhBMk45Q3JYNFoxVFoxSmFEemxxX0ZRLWt4OHFjcTJVVmdWTndDSkpFSDFvbXNZTnM0Rmw0RkxlaHpncnVYX3FTYXd4bTlpRFRfZ3RMWUpCS1BtTE1V?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
         "Economy & Banking",
-        "Science & ICT"
+        "Science & ICT",
+        "Bangladesh Affairs"
       ]
     },
     {
@@ -147,6 +134,21 @@
       ]
     },
     {
+      "id": "ca-bd-en-db3016bdcc",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-23",
+      "title": "AI-driven cyberattacks pound digital banking in Bangladesh",
+      "summary": "AI-driven cyberattacks pound digital banking in Bangladesh Asia News Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWI2UE9pNkhjLVViM211SnBqNnpCNWxlUDN0NmV2ZV9IdzV1bTJhN0VncGFma09wVVFqM2ZMYXlWVkh6YlBVWnZKYjRnSnlxdDZkUzRqa1E0WUdxWXRSek05d00wT1hwQUZBMFB1QmtBcTltR1k3ck9xT2c4d0FyOW1XcVdkNnFwV0ZrXw?oc=5",
+      "bcsTags": [
+        "Science & ICT",
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
       "id": "ca-bd-en-f3c11d2b7f",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
@@ -155,6 +157,20 @@
       "title": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda",
       "summary": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda Yahoo Finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGJDUmNXNE5RWUsyTDhzVlJJY3FBNldELWdTMl8xZTk4QTJjQ1BLeEJQQmhmRjFxeHVZMjdvS3NVMUQ1NEpEcGQ5eHB5TkJTNzhqQlNKamFvLWN2c3FlSFh2dG41bFVXekxPbU9NVGVHVnhnMGlTRGRBQWVzdXFiVnM1YWt3M1FWNGdNdVlvMHUxWFI3dl9hUWJlV05kb3hBUWZZOW1pMA?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-4b1f03ccb1",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-25",
+      "title": "Bangladesh central bank cuts policy rate to 9% to revive private credit",
+      "summary": "Bangladesh central bank cuts policy rate to 9% to revive private credit International Business Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PT2N0Y1QzaVZKSERQaHVWZEJqQ0ZmeTZDMURLUk1zV1VmZXVZbENLSy1ZR0lRc1Q2LUF3YXVIVFNab3R1RUlVdVluSlNQd3MwcmVwRUxGbTJDM3VoVHdFUVlJLTZNLUdIbGFlNnlR?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
@@ -175,6 +191,35 @@
       ]
     },
     {
+      "id": "ca-bd-en-2945795128",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-28",
+      "title": "Bangladesh orders J-10CE in export success for China",
+      "summary": "Bangladesh orders J-10CE in export success for China FlightGlobal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMV9EODlhekE0VkRMSUhRNWhlR3JuWEZJWUVtd3Y3d2F5emtLUkRqYlhUSnZ3UnJBYjNWb003aklPUzF1QXZiekxOVW9nS3l2YVRmc0ppUE9Cc05NWngzaWZNMXRtT09NOHZhZ1pFMVYwQ05MSXFZSVNyOGRRRktDcmMyZnVRSkN4Njl0Si1MQlA4MkM3bGcxLWxjMlAzdGs?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "International Affairs",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-4c2f2b0adc",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-24",
+      "title": "IMF downgrades Bangladesh’s GDP growth projection",
+      "summary": "IMF downgrades Bangladesh’s GDP growth projection New Age BD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51RkhQUURtamZTVG1qbV9SU0s3VGFCbDlqTWt5dlcyeUdIbkNwdWF1MDI3NjBuRW1VMHRRWTJySFl4R1RLY1ZzazBMS244ZVNKTEVWdFNPc2c1U3NnM0tfckE1cHRjU05PR2JILQ?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
       "id": "ca-bd-en-49d8e40e19",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
@@ -187,51 +232,6 @@
         "Bangladesh Affairs",
         "Economy & Banking",
         "Science & ICT"
-      ]
-    },
-    {
-      "id": "ca-bd-en-022e54f048",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-24",
-      "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-      "summary": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0dqbDRRaDdESkVWWlg4Vmp2S2U4dFlDOVpPb3ZJMGNLWXpXVlNmWWtmSEIxM2YwdUpDRzlseFBmS1hNaUlaNUNCTU9ESC12a3ZacHZVUnBFNFoxOVYyM2txM1c1VXdWSVNnXzZrSTM3aEQyRUpfSldfMDlQVHFCdnplSXFmRGkxVEtfVkNSYlJQUWtPVk9SLTNCSGRGekZRTmtjYnBtcE5XR1ZpN2wtQ1NIUjhjekNaN1E5ODFmNGhzV1JFYXfSAcYBQVVfeXFMTXBxdlZtLV9NRVQxaUhFWGZWX1VwcjBhbERYeWlBejhmMjkxVW9senBpbEtPMUlaN0NkUFluUDhWZWN2dE8wZGMyUUh3WkhpZ2NBX002UlJsb1FqTFBLYnYxa2NfYjZESlN3aUJ3dFlmcENmMEdKZWRjYzM1QUxWRHBZcEhIdE9ZcWptSmQ4ekp0TmpHRVhfZ2N2YTVHbFh1a3BGX2Y0OV9KZlVLU1FITHRETnJ6bGNDTlMxOWlyZTEwODZmMm1B?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "International Affairs",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-5adb35f150",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-27",
-      "title": "13 of 14 cyberattack-hit institutions had servers down: Bangladesh Bank",
-      "summary": "13 of 14 cyberattack-hit institutions had servers down: Bangladesh Bank The Daily Star",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVpUWTFSakdzV1IyUWJKS3lKYWlzYnZzSEpjYTltSm4wY2JUUlNFd1JiUUY5SnhvNndtbDZrT3ZIY05ETEFMMjZDbVJKNG1FRnIyVDdXNTBfdUlEVFFEWW1FVk1TampOWktpS1dYM3RDWldKbFJ4UlcyaXBhY1pyM0EyNk9qNXliVGZhUFpMeGRfLV9lQU80SHR6a25adk9FMDVlMGx3d3pIMXlTVXFoR0N6TkFLUTJrRGc?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "Economy & Banking",
-        "Science & ICT"
-      ]
-    },
-    {
-      "id": "ca-bd-en-9c501f5345",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "Bangladesh says money taken in cyberattacks on banks has been frozen",
-      "summary": "Bangladesh says money taken in cyberattacks on banks has been frozen PRESS Insider",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEwyaHV3YWM3Z1lVbFNYeXZ0cDFHSkVDcmQzTVJUUnFMUFhQT2dhdHlKUWtzUFpBbEtKZ1lwUWc2c1oxNWwyQnBKRW5pVXFpWXQzWFJmSUdLc1BsaHBjWnRtRzRnR3FJNW90aFhMb2l6SEpIMXJ1ZUZkdHYta1FKWXFhYmE?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Science & ICT",
-        "Bangladesh Affairs"
       ]
     },
     {
@@ -346,6 +346,19 @@
       ]
     },
     {
+      "id": "ca-sci-sports-04a1acb619",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-27",
+      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
+      "summary": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
+      "bcsTags": [
+        "Science & ICT"
+      ]
+    },
+    {
       "id": "ca-sci-sports-271a083af0",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -357,19 +370,6 @@
       "bcsTags": [
         "Bangladesh Affairs",
         "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-04a1acb619",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-27",
-      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
-      "summary": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-      "bcsTags": [
-        "Science & ICT"
       ]
     },
     {
@@ -426,30 +426,30 @@
       ]
     },
     {
-      "id": "ca-sci-sports-5d9f6fccc9",
+      "id": "ca-sci-sports-2bf5658e9c",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
       "date": "2026-12-27",
-      "title": "‘Godfather of AI' warns of a ‘bleak future' and calls for FDA-style regulation",
-      "summary": "‘Godfather of AI' warns of a ‘bleak future' and calls for FDA-style regulation AOL.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMWJwSFpfMnhUVFZqRk1uNXc2NzFCMHl1X1V3RVdNTGtUZTNGVzA5bElDd3phYXpRN1BqQ29PUFk1TldLTW03OE15ckIzWTNqTnQzX0hZRHNSRkZObGQyNzFtZjRrVlBIYkd4NjY0eU1iQ2hqSUdhaDJrYWhBUVpUcg?oc=5",
+      "title": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe",
+      "summary": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe ProtoThema English",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVBYdkdGX0V2czNCMFZLajBwVDAzTE5HLXVPd2NheGxxbThBMVVhNEZZbWFFODVIN3hUVTB1Mk9qYllqNDhiWGxFWlhtSWVGSXpBNENwZnZWYnpqZzU3QTZDS1VwaUdVS2xnZ1FIVWlIQk1YV3hHdFI3TzFIQkxtWmhseWNRYURGZnJFV09mSk1JclptYXRNcWFoUUg4ZXZwS0tRVUZwRVcwNm1aazRuMExUdnFMalE5cXR4WU9kRk9PeDAweDVzenlMTUludzQ?oc=5",
       "bcsTags": [
-        "Bangladesh Affairs",
-        "International Affairs"
+        "Science & ICT"
       ]
     },
     {
-      "id": "ca-sci-sports-cb88c8b514",
+      "id": "ca-sci-sports-7afcffa532",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
       "date": "2026-12-24",
-      "title": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención'",
-      "summary": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención' 懂球帝",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZM2JiUHhqR2hWVVlYNGlJcjNXS1Vpb2p3OEJmNkxsSzcyQ0E1cFpXQ3lBa0k5WU9lTUloQzc2NmRFNUlCcHpNWlBpWVdTYVU?oc=5",
+      "title": "Artificial Protein from University of Washington Grows Bone Minerals and Semiconductor Oxides",
+      "summary": "Artificial Protein from University of Washington Grows Bone Minerals and Semiconductor Oxides DongA Science",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01MjIyZkxjNW5fTkZYUS15bzEwcS1wQ29QUmtIT1lMS1ZIenAzWklYOWkzejdqX2xXUW9wUGFRUDR5dmY1bm5jWE9zT1RLTHRvcVdfSA?oc=5",
       "bcsTags": [
-        "International Affairs"
+        "Science & ICT",
+        "Society & Education"
       ]
     }
   ]
