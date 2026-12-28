@@ -1547,6 +1547,355 @@
         <text x="316" y="137" class="svg-lbl-accent" text-anchor="end">−V_s</text>
         <text x="424" y="158" class="svg-lbl-muted" text-anchor="middle">V_o1,rms = 0.90 V_s | THD = 48.3%</text>
       </svg>`
+    },
+
+    // ==================== COMMUNICATION, CONTROL & 8085 VECTOR SVG DIAGRAMS ====================
+    'fig-cc-am-fm': {
+      caption: 'Fig. C1.1: AM Envelope Modulation (μ = (V_max − V_min)/(V_max + V_min)) & AM vs. FM Bandwidth Spectrum',
+      svg: `<svg viewBox="0 0 560 175" class="eee-svg" role="img" aria-label="AM Envelope and AM FM Spectrum">
+        <!-- Left: AM Envelope -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">AM Envelope (μ ≤ 1)</text>
+        <line x1="28" y1="90" x2="250" y2="90" class="svg-wire"/>
+        <path d="M 32 62 Q 86 30 140 62 Q 194 82 246 62" class="svg-wire-red" stroke-width="2" fill="none"/>
+        <path d="M 32 118 Q 86 150 140 118 Q 194 98 246 118" class="svg-wire-red" stroke-width="2" fill="none"/>
+        <path d="M 32 90 l 6 -26 l 6 52 l 6 -56 l 6 60 l 6 -66 l 6 72 l 6 -78 l 6 84 l 6 -88 l 6 88 l 6 -84 l 6 78 l 6 -72 l 6 66 l 6 -60 l 6 56 l 6 -52 l 6 44 l 6 -36 l 6 28 l 6 -22 l 6 20 l 6 -22 l 6 28 l 6 -36 l 6 44 l 6 -52 l 6 56 l 6 -60 l 6 64 l 6 -62 l 6 56" class="svg-wire-accent" stroke-width="1.3" fill="none"/>
+        <text x="86" y="34" class="svg-lbl-red" text-anchor="middle">V_max</text>
+        <text x="194" y="75" class="svg-lbl-red" text-anchor="middle">V_min</text>
+        <text x="135" y="162" class="svg-lbl-muted" text-anchor="middle">P_t = P_c (1 + μ²/2) | η_max = 33.3%</text>
+
+        <line x1="278" y1="16" x2="278" y2="165" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: AM Spectrum -->
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">AM Spectrum (BW = 2f_m)</text>
+        <line x1="304" y1="132" x2="540" y2="132" class="svg-wire"/>
+        <line x1="422" y1="132" x2="422" y2="42" class="svg-wire-accent" stroke-width="3"/>
+        <circle cx="422" cy="42" r="3" class="svg-fill-accent"/>
+        <line x1="362" y1="132" x2="362" y2="86" class="svg-wire-red" stroke-width="2.6"/>
+        <circle cx="362" cy="86" r="3" class="svg-fill-red"/>
+        <line x1="482" y1="132" x2="482" y2="86" class="svg-wire-red" stroke-width="2.6"/>
+        <circle cx="482" cy="86" r="3" class="svg-fill-red"/>
+        <text x="422" y="34" class="svg-lbl-accent" text-anchor="middle">f_c (A_c)</text>
+        <text x="362" y="78" class="svg-lbl-red" text-anchor="middle">LSB (f_c−f_m)</text>
+        <text x="482" y="78" class="svg-lbl-red" text-anchor="middle">USB (f_c+f_m)</text>
+        <text x="422" y="148" class="svg-lbl-muted" text-anchor="middle">← BW_AM = 2f_m →</text>
+        <text x="422" y="164" class="svg-lbl-accent" text-anchor="middle">FM Carson: BW = 2(Δf + f_m)</text>
+      </svg>`
+    },
+
+    'fig-cc-pcm-sampling': {
+      caption: 'Fig. C2.1: PCM Communication Chain (LPF → Sampler f_s ≥ 2f_m → Quantizer L = 2ⁿ → Encoder) & Shannon Limit C = B log₂(1 + SNR)',
+      svg: `<svg viewBox="0 0 580 155" class="eee-svg" role="img" aria-label="PCM Transmitter Block Diagram">
+        <text x="22" y="69" class="svg-lbl-accent" text-anchor="middle">m(t)</text>
+        <line x1="38" y1="65" x2="62" y2="65" class="svg-wire"/>
+        <rect x="62" y="42" width="76" height="46" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="100" y="61" class="svg-lbl-accent" text-anchor="middle">LPF</text>
+        <text x="100" y="78" class="svg-lbl-muted" text-anchor="middle">Anti-Alias</text>
+
+        <line x1="138" y1="65" x2="164" y2="65" class="svg-wire"/>
+        <rect x="164" y="42" width="84" height="46" rx="7" class="svg-comp" stroke-width="1.8"/>
+        <text x="206" y="61" class="svg-lbl-red" text-anchor="middle">Sampler</text>
+        <text x="206" y="78" class="svg-lbl-muted" text-anchor="middle">f_s ≥ 2f_m</text>
+
+        <line x1="248" y1="65" x2="274" y2="65" class="svg-wire"/>
+        <rect x="274" y="42" width="90" height="46" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="319" y="61" class="svg-lbl-accent" text-anchor="middle">Quantizer</text>
+        <text x="319" y="78" class="svg-lbl-muted" text-anchor="middle">L = 2ⁿ levels</text>
+
+        <line x1="364" y1="65" x2="390" y2="65" class="svg-wire"/>
+        <rect x="390" y="42" width="84" height="46" rx="7" class="svg-comp" stroke-width="1.8"/>
+        <text x="432" y="61" class="svg-lbl-red" text-anchor="middle">Encoder</text>
+        <text x="432" y="78" class="svg-lbl-muted" text-anchor="middle">n bits/sample</text>
+
+        <line x1="474" y1="65" x2="500" y2="65" class="svg-wire"/>
+        <rect x="500" y="42" width="66" height="46" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="533" y="61" class="svg-lbl-accent" text-anchor="middle">Channel</text>
+        <text x="533" y="78" class="svg-lbl-muted" text-anchor="middle">R_b=nf_s</text>
+
+        <text x="290" y="118" class="svg-lbl-accent" text-anchor="middle">SQNR (dB) = 6.02n + 1.76 dB  |  Min BW = (n f_s) / 2</text>
+        <text x="290" y="140" class="svg-lbl-muted" text-anchor="middle">Shannon–Hartley Channel Capacity: C = B log₂(1 + S/N) bits/sec</text>
+      </svg>`
+    },
+
+    'fig-cc-digital-constellation': {
+      caption: 'Fig. C3.1: Digital Modulation Constellations — BPSK (1 bit/sym), QPSK (2 bits/sym) & 16-QAM (4 bits/sym, BW = R_b / log₂M)',
+      svg: `<svg viewBox="0 0 560 165" class="eee-svg" role="img" aria-label="BPSK QPSK and 16-QAM Constellations">
+        <!-- BPSK -->
+        <text x="90" y="18" class="svg-fig-sub" text-anchor="middle">BPSK (M = 2, 1 b/sym)</text>
+        <line x1="25" y1="86" x2="155" y2="86" class="svg-wire"/>
+        <line x1="90" y1="36" x2="90" y2="136" class="svg-wire"/>
+        <circle cx="48" cy="86" r="5" class="svg-fill-red"/><text x="48" y="72" class="svg-lbl-red" text-anchor="middle">0</text>
+        <circle cx="132" cy="86" r="5" class="svg-fill-accent"/><text x="132" y="72" class="svg-lbl-accent" text-anchor="middle">1</text>
+        <text x="90" y="154" class="svg-lbl-muted" text-anchor="middle">180° phase shift</text>
+
+        <line x1="184" y1="16" x2="184" y2="154" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- QPSK -->
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">QPSK (M = 4, 2 b/sym)</text>
+        <line x1="215" y1="86" x2="345" y2="86" class="svg-wire"/>
+        <line x1="280" y1="36" x2="280" y2="136" class="svg-wire"/>
+        <circle cx="280" cy="86" r="38" class="svg-grid-line" fill="none" stroke-dasharray="3 3"/>
+        <circle cx="307" cy="59" r="4.5" class="svg-fill-accent"/><text x="320" y="54" class="svg-lbl-accent">11</text>
+        <circle cx="253" cy="59" r="4.5" class="svg-fill-accent"/><text x="236" y="54" class="svg-lbl-accent">01</text>
+        <circle cx="253" cy="113" r="4.5" class="svg-fill-red"/><text x="236" y="122" class="svg-lbl-red">00</text>
+        <circle cx="307" cy="113" r="4.5" class="svg-fill-red"/><text x="320" y="122" class="svg-lbl-red">10</text>
+        <text x="280" y="154" class="svg-lbl-muted" text-anchor="middle">BW = ½ of BPSK</text>
+
+        <line x1="376" y1="16" x2="376" y2="154" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- 16-QAM -->
+        <text x="468" y="18" class="svg-fig-sub" text-anchor="middle">16-QAM (4 b/sym)</text>
+        <line x1="404" y1="86" x2="532" y2="86" class="svg-wire"/>
+        <line x1="468" y1="34" x2="468" y2="138" class="svg-wire"/>
+        <circle cx="426" cy="48" r="3.5" class="svg-fill-accent"/><circle cx="452" cy="48" r="3.5" class="svg-fill-accent"/><circle cx="484" cy="48" r="3.5" class="svg-fill-accent"/><circle cx="510" cy="48" r="3.5" class="svg-fill-accent"/>
+        <circle cx="426" cy="70" r="3.5" class="svg-fill-accent"/><circle cx="452" cy="70" r="3.5" class="svg-fill-accent"/><circle cx="484" cy="70" r="3.5" class="svg-fill-accent"/><circle cx="510" cy="70" r="3.5" class="svg-fill-accent"/>
+        <circle cx="426" cy="102" r="3.5" class="svg-fill-red"/><circle cx="452" cy="102" r="3.5" class="svg-fill-red"/><circle cx="484" cy="102" r="3.5" class="svg-fill-red"/><circle cx="510" cy="102" r="3.5" class="svg-fill-red"/>
+        <circle cx="426" cy="124" r="3.5" class="svg-fill-red"/><circle cx="452" cy="124" r="3.5" class="svg-fill-red"/><circle cx="484" cy="124" r="3.5" class="svg-fill-red"/><circle cx="510" cy="124" r="3.5" class="svg-fill-red"/>
+        <text x="468" y="154" class="svg-lbl-muted" text-anchor="middle">Amp + Phase Modulation</text>
+      </svg>`
+    },
+
+    'fig-cc-fiber-cellular': {
+      caption: 'Fig. C4.1: Optical Fiber Total Internal Reflection (NA = √(n₁² − n₂²)) & 7-Cell Cellular Frequency Reuse Cluster (N = i² + ij + j²)',
+      svg: `<svg viewBox="0 0 550 170" class="eee-svg" role="img" aria-label="Optical Fiber TIR and 7 Cell Cellular Cluster">
+        <!-- Left: Optical Fiber -->
+        <text x="145" y="18" class="svg-fig-sub" text-anchor="middle">Optical Fiber (n₁ &gt; n₂)</text>
+        <rect x="44" y="42" width="212" height="18" class="svg-grid-line" fill="var(--surface-alt)"/>
+        <rect x="44" y="60" width="212" height="48" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="44" y="108" width="212" height="18" class="svg-grid-line" fill="var(--surface-alt)"/>
+        <text x="150" y="54" class="svg-lbl-muted" text-anchor="middle">Cladding (n₂)</text>
+        <text x="150" y="121" class="svg-lbl-muted" text-anchor="middle">Cladding (n₂)</text>
+        <!-- Light ray TIR -->
+        <polyline points="16,96 44,84 96,60 162,108 228,60 256,74" class="svg-wire-red" stroke-width="2.2" fill="none"/>
+        <line x1="20" y1="84" x2="256" y2="84" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <text x="30" y="76" class="svg-lbl-red">θ_a</text>
+        <text x="145" y="148" class="svg-lbl-accent" text-anchor="middle">NA = sin θ_a = √(n₁² − n₂²)</text>
+        <text x="145" y="164" class="svg-lbl-muted" text-anchor="middle">V &lt; 2.405 ⇒ Single-Mode Fiber</text>
+
+        <line x1="292" y1="16" x2="292" y2="160" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: 7-Cell Cluster -->
+        <text x="424" y="18" class="svg-fig-sub" text-anchor="middle">Cellular Reuse (N = 7)</text>
+        <!-- Center hex -->
+        <polygon points="444,86 434,69 414,69 404,86 414,103 434,103" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="424" y="90" class="svg-lbl-accent" text-anchor="middle">A</text>
+        <!-- Surrounding 6 hexes -->
+        <polygon points="444,52 434,35 414,35 404,52 414,69 434,69" class="svg-comp" stroke-width="1.5"/><text x="424" y="56" class="svg-lbl" text-anchor="middle">B</text>
+        <polygon points="474,69 464,52 444,52 434,69 444,86 464,86" class="svg-comp" stroke-width="1.5"/><text x="454" y="73" class="svg-lbl" text-anchor="middle">C</text>
+        <polygon points="474,103 464,86 444,86 434,103 444,120 464,120" class="svg-comp" stroke-width="1.5"/><text x="454" y="107" class="svg-lbl" text-anchor="middle">D</text>
+        <polygon points="444,120 434,103 414,103 404,120 414,137 434,137" class="svg-comp" stroke-width="1.5"/><text x="424" y="124" class="svg-lbl" text-anchor="middle">E</text>
+        <polygon points="414,103 404,86 384,86 374,103 384,120 404,120" class="svg-comp" stroke-width="1.5"/><text x="394" y="107" class="svg-lbl" text-anchor="middle">F</text>
+        <polygon points="414,69 404,52 384,52 374,69 384,86 404,86" class="svg-comp" stroke-width="1.5"/><text x="394" y="73" class="svg-lbl" text-anchor="middle">G</text>
+        <text x="424" y="156" class="svg-lbl-accent" text-anchor="middle">Q = D / R = √(3N) = 4.58</text>
+      </svg>`
+    },
+
+    'fig-ctrl-block-sfg': {
+      caption: 'Fig. CS5.1: Closed-Loop Transfer Function T(s) = G(s)/(1 + G(s)H(s)) & Signal Flow Graph (Mason’s Gain: T = Σ P_k Δ_k / Δ)',
+      svg: `<svg viewBox="0 0 540 165" class="eee-svg" role="img" aria-label="Control Loop and Signal Flow Graph">
+        <!-- Closed Loop -->
+        <text x="148" y="18" class="svg-fig-sub" text-anchor="middle">Unity/Non-Unity Feedback</text>
+        <line x1="22" y1="62" x2="66" y2="62" class="svg-wire"/>
+        <text x="20" y="54" class="svg-lbl-accent">R(s)</text>
+        <circle cx="80" cy="62" r="14" class="svg-comp"/>
+        <text x="80" y="67" class="svg-lbl-accent" text-anchor="middle">Σ</text>
+        <text x="64" y="54" class="svg-lbl">+</text>
+        <text x="88" y="84" class="svg-lbl-red">−</text>
+        <line x1="94" y1="62" x2="132" y2="62" class="svg-wire"/>
+        <rect x="132" y="42" width="84" height="40" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="174" y="67" class="svg-lbl-accent" text-anchor="middle">G(s)</text>
+        <line x1="216" y1="62" x2="266" y2="62" class="svg-wire"/>
+        ${nodeDot(244, 62, '')}
+        <text x="268" y="54" class="svg-lbl-red" text-anchor="end">C(s)</text>
+        <polyline points="244,62 244,120 216,120" class="svg-wire-accent" fill="none"/>
+        <rect x="132" y="102" width="84" height="36" rx="7" class="svg-comp" stroke-width="1.8"/>
+        <text x="174" y="125" class="svg-lbl-red" text-anchor="middle">H(s)</text>
+        <polyline points="132,120 80,120 80,76" class="svg-wire-accent" fill="none"/>
+        <text x="148" y="156" class="svg-lbl-muted" text-anchor="middle">T(s) = G / (1 + GH)</text>
+
+        <line x1="286" y1="16" x2="286" y2="156" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- SFG -->
+        <text x="415" y="18" class="svg-fig-sub" text-anchor="middle">Signal Flow Graph (SFG)</text>
+        <line x1="316" y1="74" x2="516" y2="74" class="svg-wire-accent" stroke-width="2"/>
+        ${nodeDot(316, 74, 'R', 0, -11)}
+        ${nodeDot(382, 74, 'x₁', 0, -11)}
+        ${nodeDot(450, 74, 'x₂', 0, -11)}
+        ${nodeDot(516, 74, 'C', 0, -11)}
+        <text x="349" y="66" class="svg-lbl">1</text>
+        <text x="416" y="66" class="svg-lbl-accent" text-anchor="middle">G₁</text>
+        <text x="483" y="66" class="svg-lbl-accent" text-anchor="middle">G₂</text>
+        <path d="M 450 74 Q 416 128 382 74" class="svg-wire-red" stroke-width="2" fill="none"/>
+        <text x="416" y="116" class="svg-lbl-red" text-anchor="middle">−H₁</text>
+        <text x="415" y="142" class="svg-lbl-accent" text-anchor="middle">Δ = 1 − Σ L_i + Σ L_i L_j</text>
+        <text x="415" y="158" class="svg-lbl-muted" text-anchor="middle">Mason: T = Σ (P_k Δ_k) / Δ</text>
+      </svg>`
+    },
+
+    'fig-ctrl-step-response': {
+      caption: 'Fig. CS6.1: Underdamped 2nd-Order Unit-Step Response (t_r, Peak Time t_p = π/ω_d, Overshoot M_p & Settling Time t_s = 4/(ζω_n))',
+      svg: `<svg viewBox="0 0 500 185" class="eee-svg" role="img" aria-label="Underdamped Second Order Step Response">
+        <line x1="46" y1="146" x2="466" y2="146" class="svg-wire"/>
+        <line x1="46" y1="146" x2="46" y2="20" class="svg-wire"/>
+        <text x="472" y="150" class="svg-lbl">t</text>
+        <text x="40" y="24" class="svg-lbl" text-anchor="end">c(t)</text>
+        <!-- Reference 1.0 line + ±2% band -->
+        <line x1="46" y1="74" x2="454" y2="74" class="svg-grid-line" stroke-dasharray="5 3"/>
+        <text x="38" y="78" class="svg-lbl" text-anchor="end">1.0</text>
+        <!-- Underdamped curve -->
+        <path d="M 46 146 C 72 142, 92 98, 114 74 C 134 40, 152 26, 168 28 C 194 32, 212 96, 240 94 C 266 92, 286 64, 314 68 C 340 71, 365 76, 450 74" class="svg-wire-accent" stroke-width="2.5" fill="none"/>
+        <!-- t_p & M_p -->
+        <line x1="168" y1="28" x2="168" y2="146" class="svg-wire-red" stroke-dasharray="3 3"/>
+        <circle cx="168" cy="28" r="4" class="svg-fill-red"/>
+        <text x="168" y="162" class="svg-lbl-red" text-anchor="middle">t_p = π/ω_d</text>
+        <text x="206" y="42" class="svg-lbl-red">M_p = e^(−πζ/√(1−ζ²))</text>
+        <!-- t_r & t_s -->
+        <line x1="114" y1="74" x2="114" y2="146" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <text x="114" y="162" class="svg-lbl" text-anchor="middle">t_r</text>
+        <line x1="364" y1="74" x2="364" y2="146" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <text x="364" y="162" class="svg-lbl-accent" text-anchor="middle">t_s = 4/(ζω_n) (±2%)</text>
+      </svg>`
+    },
+
+    'fig-ctrl-routh-rootlocus': {
+      caption: 'Fig. CS7.1: s-Plane Pole Stability Regions (LHP Stable / jω Marginal / RHP Unstable) & Root Locus Asymptote Centroid σ_a',
+      svg: `<svg viewBox="0 0 530 175" class="eee-svg" role="img" aria-label="s Plane Stability and Root Locus">
+        <!-- Left: s-plane stability -->
+        <text x="130" y="18" class="svg-fig-sub" text-anchor="middle">s-Plane Stability Map</text>
+        <rect x="30" y="30" width="100" height="122" class="svg-tri-fill" opacity="0.55"/>
+        <line x1="130" y1="26" x2="130" y2="156" class="svg-wire-thick"/>
+        <line x1="28" y1="90" x2="232" y2="90" class="svg-wire"/>
+        <text x="80" y="54" class="svg-lbl-accent" text-anchor="middle">LHP: Stable</text>
+        <text x="80" y="70" class="svg-lbl-muted" text-anchor="middle">(Re &lt; 0)</text>
+        <text x="180" y="54" class="svg-lbl-red" text-anchor="middle">RHP: Unstable</text>
+        <text x="180" y="70" class="svg-lbl-muted" text-anchor="middle">(Re &gt; 0)</text>
+        <text x="130" y="168" class="svg-lbl-muted" text-anchor="middle">jω-axis = Marginal (Oscillatory)</text>
+
+        <line x1="266" y1="16" x2="266" y2="165" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: Root Locus 3-pole sketch -->
+        <text x="404" y="18" class="svg-fig-sub" text-anchor="middle">3-Pole Root Locus (±60°, 180°)</text>
+        <line x1="464" y1="28" x2="464" y2="154" class="svg-wire"/>
+        <line x1="296" y1="92" x2="508" y2="92" class="svg-wire"/>
+        <!-- Poles -->
+        <text x="448" y="96" class="svg-lbl-red" text-anchor="middle">×</text>
+        <text x="408" y="96" class="svg-lbl-red" text-anchor="middle">×</text>
+        <text x="348" y="96" class="svg-lbl-red" text-anchor="middle">×</text>
+        <!-- Centroid & Asymptotes -->
+        <circle cx="401" cy="92" r="3.5" class="svg-fill-accent"/>
+        <line x1="401" y1="92" x2="442" y2="30" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <line x1="401" y1="92" x2="442" y2="152" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <path d="M 428 92 C 428 74, 445 50, 480 30" class="svg-wire-accent" stroke-width="2.2" fill="none"/>
+        <path d="M 428 92 C 428 110, 445 134, 480 152" class="svg-wire-accent" stroke-width="2.2" fill="none"/>
+        <line x1="348" y1="92" x2="298" y2="92" class="svg-wire-accent" stroke-width="2.4"/>
+        <text x="394" y="168" class="svg-lbl-accent" text-anchor="middle">σ_a = (Σp − Σz) / (n − m)</text>
+      </svg>`
+    },
+
+    'fig-ctrl-bode-nyquist': {
+      caption: 'Fig. CS7.2: Bode Plot Stability Margins — Gain Margin GM (at ω_pc, ∠GH = −180°) & Phase Margin PM (at ω_gc, |GH| = 0 dB)',
+      svg: `<svg viewBox="0 0 510 175" class="eee-svg" role="img" aria-label="Bode Plot Gain and Phase Margin">
+        <line x1="48" y1="54" x2="478" y2="54" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <text x="40" y="58" class="svg-lbl" text-anchor="end">0 dB</text>
+        <line x1="48" y1="132" x2="478" y2="132" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <text x="40" y="136" class="svg-lbl-red" text-anchor="end">−180°</text>
+        <line x1="48" y1="20" x2="48" y2="156" class="svg-wire"/>
+
+        <!-- Magnitude curve -->
+        <path d="M 62 28 L 190 30 L 310 66 L 448 106" class="svg-wire-accent" stroke-width="2.4" fill="none"/>
+        <text x="122" y="24" class="svg-lbl-accent" text-anchor="middle">|G(jω)H(jω)| dB</text>
+
+        <!-- Phase curve -->
+        <path d="M 62 96 C 170 98, 290 122, 448 148" class="svg-wire-red" stroke-width="2.2" fill="none"/>
+        <text x="115" y="114" class="svg-lbl-red" text-anchor="middle">∠G(jω)H(jω)</text>
+
+        <!-- ω_gc & PM -->
+        <line x1="270" y1="54" x2="270" y2="132" class="svg-wire-accent" stroke-dasharray="3 2"/>
+        <circle cx="270" cy="54" r="3.5" class="svg-fill-accent"/>
+        <text x="270" y="45" class="svg-lbl-accent" text-anchor="middle">ω_gc</text>
+        <text x="282" y="124" class="svg-lbl-accent">PM &gt; 0°</text>
+
+        <!-- ω_pc & GM -->
+        <line x1="358" y1="54" x2="358" y2="132" class="svg-wire-red" stroke-dasharray="3 2"/>
+        <circle cx="358" cy="132" r="3.5" class="svg-fill-red"/>
+        <text x="358" y="148" class="svg-lbl-red" text-anchor="middle">ω_pc</text>
+        <text x="372" y="72" class="svg-lbl-red">GM &gt; 0 dB</text>
+
+        <text x="260" y="168" class="svg-lbl-muted" text-anchor="middle">Stable Closed-Loop when ω_gc &lt; ω_pc (Both GM &amp; PM Positive)</text>
+      </svg>`
+    },
+
+    'fig-ctrl-pid-statespace': {
+      caption: 'Fig. CS8.1: Parallel PID Controller (K_p + K_i/s + K_d s) & State-Space Vector Model (ẋ = Ax + Bu, y = Cx + Du)',
+      svg: `<svg viewBox="0 0 540 165" class="eee-svg" role="img" aria-label="PID Controller Block Diagram">
+        <line x1="24" y1="82" x2="86" y2="82" class="svg-wire"/>
+        <text x="26" y="72" class="svg-lbl-accent">e(t)</text>
+        ${nodeDot(86, 82, '')}
+        <!-- 3 Parallel Branches -->
+        <polyline points="86,82 86,34 152,34" class="svg-wire" fill="none"/>
+        <rect x="152" y="18" width="110" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="207" y="39" class="svg-lbl-accent" text-anchor="middle">P: K_p</text>
+        <polyline points="262,34 328,34 328,67" class="svg-wire" fill="none"/>
+
+        <line x1="86" y1="82" x2="152" y2="82" class="svg-wire"/>
+        <rect x="152" y="66" width="110" height="32" rx="6" class="svg-comp" stroke-width="1.8"/>
+        <text x="207" y="87" class="svg-lbl-red" text-anchor="middle">I: K_i / s</text>
+        <line x1="262" y1="82" x2="313" y2="82" class="svg-wire"/>
+
+        <polyline points="86,82 86,130 152,130" class="svg-wire" fill="none"/>
+        <rect x="152" y="114" width="110" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="207" y="135" class="svg-lbl-accent" text-anchor="middle">D: K_d · s</text>
+        <polyline points="262,130 328,130 328,97" class="svg-wire" fill="none"/>
+
+        <circle cx="328" cy="82" r="15" class="svg-comp"/>
+        <text x="328" y="87" class="svg-lbl-accent" text-anchor="middle">Σ</text>
+        <line x1="343" y1="82" x2="395" y2="82" class="svg-wire"/>
+        <text x="369" y="72" class="svg-lbl-red" text-anchor="middle">u(t)</text>
+
+        <!-- Plant / State Space Box -->
+        <rect x="395" y="48" width="124" height="68" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="457" y="75" class="svg-lbl-accent" text-anchor="middle">Plant (State-Space)</text>
+        <text x="457" y="94" class="svg-lbl-muted" text-anchor="middle">ẋ = Ax + Bu</text>
+        <text x="457" y="109" class="svg-lbl-muted" text-anchor="middle">y = Cx + Du</text>
+      </svg>`
+    },
+
+    'fig-mp-8085-arch': {
+      caption: 'Fig. MP9.1: Intel 8085 Microprocessor Architecture (8-bit Data, 16-bit Addr = 64 KB, 5 Flags, 5 Hardware Interrupts TRAP→INTR)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Intel 8085 Microprocessor Architecture Block Diagram">
+        <!-- Internal Data Bus -->
+        <line x1="28" y1="30" x2="532" y2="30" class="svg-wire-accent" stroke-width="3"/>
+        <text x="280" y="20" class="svg-lbl-accent" text-anchor="middle">8-Bit Internal Data Bus</text>
+
+        <!-- Accumulator & Flags & ALU -->
+        <rect x="28" y="50" width="110" height="36" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="83" y="72" class="svg-lbl-accent" text-anchor="middle">Acc (A) 8-bit</text>
+        <rect x="28" y="98" width="110" height="32" rx="6" class="svg-comp" stroke-width="1.6"/>
+        <text x="83" y="118" class="svg-lbl-red" text-anchor="middle">Flags: S Z AC P CY</text>
+        <rect x="28" y="140" width="110" height="30" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="83" y="160" class="svg-lbl-accent" text-anchor="middle">8-bit ALU</text>
+        <line x1="83" y1="30" x2="83" y2="50" class="svg-wire"/>
+
+        <!-- Registers -->
+        <rect x="164" y="50" width="150" height="80" rx="6" class="svg-comp" stroke-width="1.8"/>
+        <text x="239" y="70" class="svg-fig-sub" text-anchor="middle">Register Array</text>
+        <text x="239" y="88" class="svg-lbl" text-anchor="middle">B | C   D | E   H | L</text>
+        <text x="239" y="106" class="svg-lbl-accent" text-anchor="middle">Stack Pointer (SP) 16b</text>
+        <text x="239" y="122" class="svg-lbl-accent" text-anchor="middle">Program Counter (PC) 16b</text>
+        <line x1="239" y1="30" x2="239" y2="50" class="svg-wire"/>
+        <rect x="164" y="140" width="150" height="30" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="239" y="160" class="svg-lbl" text-anchor="middle">A₈–A₁₅ | AD₀–AD₇ (ALE)</text>
+
+        <!-- Control & Interrupts -->
+        <rect x="340" y="50" width="192" height="58" rx="6" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.7"/>
+        <text x="436" y="70" class="svg-lbl-red" text-anchor="middle">Interrupt Control (Priority)</text>
+        <text x="436" y="87" class="svg-lbl-muted" text-anchor="middle">TRAP (0024H) &gt; RST 7.5 &gt; 6.5</text>
+        <text x="436" y="101" class="svg-lbl-muted" text-anchor="middle">&gt; RST 5.5 &gt; INTR (Maskable)</text>
+
+        <rect x="340" y="120" width="192" height="50" rx="6" class="svg-comp" stroke-width="1.6"/>
+        <text x="436" y="141" class="svg-lbl-accent" text-anchor="middle">Timing &amp; Control Unit</text>
+        <text x="436" y="159" class="svg-lbl-muted" text-anchor="middle">RD, WR, IO/M, S₁, S₀, CLK</text>
+        <line x1="436" y1="30" x2="436" y2="50" class="svg-wire"/>
+      </svg>`
     }
   };
 
