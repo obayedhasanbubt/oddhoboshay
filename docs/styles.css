@@ -3868,11 +3868,42 @@ body.mobile-drawer-open {
   background: var(--primary-soft);
   transform: translateY(-1px);
 }
-.mcq-act-ans.is-on {
-  background: rgba(15, 118, 110, 0.12);
-  border-color: rgba(15, 118, 110, 0.35);
+.mcq-act-ans {
+  background: rgba(99, 102, 241, 0.08);
+  border-color: rgba(99, 102, 241, 0.34);
+  color: #4338ca;
+  cursor: pointer;
+}
+.mcq-act-ans:hover {
+  background: rgba(15, 118, 110, 0.14);
+  border-color: rgba(15, 118, 110, 0.48);
   color: var(--primary);
-  cursor: default;
+}
+.mcq-act-ans.is-on {
+  background: rgba(15, 118, 110, 0.14);
+  border-color: rgba(15, 118, 110, 0.42);
+  color: var(--primary);
+  cursor: pointer;
+}
+[data-theme="dark"] .mcq-act-ans {
+  background: rgba(129, 140, 248, 0.14);
+  border-color: rgba(129, 140, 248, 0.38);
+  color: #c7d2fe;
+}
+[data-theme="dark"] .mcq-act-ans.is-on {
+  background: rgba(20, 184, 166, 0.18);
+  border-color: rgba(20, 184, 166, 0.45);
+  color: #5eead4;
+}
+.self-check-banner {
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.09), rgba(13, 148, 136, 0.07));
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  font-size: 13px;
+  color: var(--ink);
+  line-height: 1.5;
 }
 .mcq-act-src {
   background: rgba(3, 105, 161, 0.08);

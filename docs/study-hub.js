@@ -29,12 +29,14 @@
     activeTopicIdx: Number(savedNav.activeTopicIdx || 0),
     activeTopicTab: savedNav.activeTopicTab || 'guide',
     activeRefHighlight: null, // In-memory only: clears automatically when going back
-    topicMcqMode: 'read', // 'read' (option-ei answer!) or 'practice'
+    topicMcqMode: 'read', // 'read', 'self' (answer hidden until toggle/option click), or 'practice'
     topicPracticeAnswers: {},
+    topicSelfAnswers: {},
     activeBankId: savedNav.activeBankId || 'eee-power-tech',
     banksIndex: null,
     loadedBanks: {},
-    bankMode: 'read', // 'read' or 'omr'
+    bankMode: 'read', // 'read', 'self' (answer hidden until toggle/option click), or 'omr'
+    bankSelfAnswers: {},
     bankViewStyle: 'cards', // 'cards' or 'sheet' (BPSC OMR bubble sheet)
     strictOmrLock: false,
     bankSearch: '',
@@ -101,7 +103,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v54', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v55', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -109,7 +111,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v54', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v55', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -120,7 +122,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v54`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v55`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -128,7 +130,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v54`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v55`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -553,25 +555,34 @@
 
     if (hub.activeTopicTab === 'mcq') {
       const letters = ['A', 'B', 'C', 'D'];
+      const isRead = hub.topicMcqMode === 'read';
+      const isSelf = hub.topicMcqMode === 'self';
+      const isPractice = hub.topicMcqMode === 'practice';
       return `
-        <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;">
-          <div class="chip-group">
-            <button class="chip ${hub.topicMcqMode === 'read' ? 'active' : ''}" id="btnTopicMcqRead">📖 Read Mode (Option-ei Answer)</button>
-            <button class="chip ${hub.topicMcqMode === 'practice' ? 'active' : ''}" id="btnTopicMcqPractice">⏱ Practice Mode (Test Yourself)</button>
+        <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
+          <div class="chip-group" style="margin:0;">
+            <button class="chip ${isRead ? 'active' : ''}" id="btnTopicMcqRead">📖 Read Mode (উত্তর খোলা)</button>
+            <button class="chip ${isSelf ? 'active' : ''}" id="btnTopicMcqSelf">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
+            <button class="chip ${isPractice ? 'active' : ''}" id="btnTopicMcqPractice">⏱ Practice Mode (Test Yourself)</button>
           </div>
-          ${hub.topicMcqMode === 'practice' ? `<button class="btn btn-sm btn-outline" id="btnResetTopicPractice">↺ Reset Answers</button>` : ''}
+          ${isPractice ? `<button class="btn btn-sm btn-outline" id="btnResetTopicPractice">↺ Reset Answers</button>` : ''}
+          ${isSelf ? `<button class="btn btn-sm btn-outline" id="btnResetTopicSelf">↺ সব উত্তর লুকান</button>` : ''}
         </div>
 
+        ${isSelf ? `<div class="self-check-banner bn-text">🧠 <strong>নিজে যাচাই মোড:</strong> আগে মনে মনে উত্তর ভাবুন বা অপশনে ক্লিক করুন — এরপর নিচের <strong>✅ উত্তর ও ব্যাখ্যা দেখুন</strong> বাটনে ক্লিক করে মিলিয়ে নিন!</div>` : ''}
+
         ${(topic.mcqs || []).map((m, i) => {
-          const chosen = hub.topicPracticeAnswers[i];
-          const showAns = hub.topicMcqMode === 'read' || chosen !== undefined;
+          const chosen = isSelf ? hub.topicSelfAnswers[i] : hub.topicPracticeAnswers[i];
+          const showAns = isRead || chosen !== undefined;
+          const showActionBar = isRead || isSelf || chosen !== undefined;
+          const optDisabled = isRead || (isPractice && chosen !== undefined);
           return `
-            <div class="mcq-card">
+            <div class="mcq-card" id="topic-q-${i}">
               <div class="card-meta-top">
                 <span class="bcs-tag">Q${i + 1} • ${esc(m.examTag || m.tag || 'BCS / Exam')}</span>
                 <div class="row-gap">
-                  ${showAns ? '<span class="small muted">✓ Verified Solution</span>' : '<span class="small muted">Click an option</span>'}
-                  <button class="report-btn-inline btn-report-topic-mcq" data-ridx="${i}" title="Report issue">🚩</button>
+                  ${showAns ? '<span class="small muted">✓ Verified Solution</span>' : `<span class="small muted">${isSelf ? 'মনে মনে ভাবুন বা ক্লিক করুন' : 'Click an option'}</span>`}
+                  ${showActionBar ? `<button class="report-btn-inline btn-report-topic-mcq" data-ridx="${i}" title="Report issue">🚩</button>` : ''}
                 </div>
               </div>
               <div class="mcq-question">${esc(m.q)}</div>
@@ -582,17 +593,17 @@
                     if (oi === m.ans) cls += ' is-correct';
                     else if (chosen === oi) cls += ' is-wrong';
                   }
-                  return `<button class="${cls}" data-qidx="${i}" data-oidx="${oi}" ${hub.topicMcqMode === 'read' || chosen !== undefined ? 'disabled' : ''}>
-                    <strong>${letters[oi]}.</strong> ${esc(opt)} ${showAns && oi === m.ans ? ' ✓' : ''}
+                  return `<button class="${cls}" data-qidx="${i}" data-oidx="${oi}" ${optDisabled ? 'disabled' : ''}>
+                    <strong>${letters[oi]}.</strong> ${esc(opt)}${showAns && oi === m.ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
                   </button>`;
                 }).join('')}
               </div>
-              ${showAns ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.exp, { compact: true }) : esc(m.exp)}</div>` : ''}
-              ${showAns && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(m, {
+              ${showActionBar ? `<div class="mcq-exp${showAns ? '' : ' hidden'}"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.exp, { compact: true }) : esc(m.exp)}</div>` : ''}
+              ${showActionBar && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(m, {
                 sourceLabel: `${subjName || 'Subject'} — ${topic.title}`,
                 fallbackSrc: subjId ? { sid: subjId, sname: String(subjName || subjId).split('(')[0].trim(), tidx: topicIdx, ttitle: topic.title } : null,
                 idxKey: `sc_${subjId}_${topicIdx}_${i}`,
-                alreadyOpen: true
+                alreadyOpen: showAns
               }) : ''}
             </div>
           `;
@@ -629,8 +640,10 @@
 
   function bindTopicTabEvents(el, topic, subjName) {
     const rBtn = el.querySelector('#btnTopicMcqRead');
+    const sBtn = el.querySelector('#btnTopicMcqSelf');
     const pBtn = el.querySelector('#btnTopicMcqPractice');
     if (rBtn) rBtn.addEventListener('click', () => { hub.topicMcqMode = 'read'; renderSubjectCare(); });
+    if (sBtn) sBtn.addEventListener('click', () => { hub.topicMcqMode = 'self'; hub.topicSelfAnswers = {}; renderSubjectCare(); });
     if (pBtn) pBtn.addEventListener('click', () => {
       if (window.BCSCloud && !window.BCSCloud.requireAuth(() => { hub.topicMcqMode = 'practice'; hub.topicPracticeAnswers = {}; renderSubjectCare(); }, 'টপিক প্র্যাকটিস টেস্ট ও ভুল প্রশ্ন সেভ করতে অনুগ্রহ করে ফ্রি লগইন করুন!')) {
         return;
@@ -641,13 +654,45 @@
     });
     const resetBtn = el.querySelector('#btnResetTopicPractice');
     if (resetBtn) resetBtn.addEventListener('click', () => { hub.topicPracticeAnswers = {}; renderSubjectCare(); });
+    const resetSelfBtn = el.querySelector('#btnResetTopicSelf');
+    if (resetSelfBtn) resetSelfBtn.addEventListener('click', () => { hub.topicSelfAnswers = {}; renderSubjectCare(); });
 
     el.querySelectorAll('#topicStudyPanel .mcq-opt').forEach(btn => {
       btn.addEventListener('click', () => {
         const qi = Number(btn.dataset.qidx);
         const oi = Number(btn.dataset.oidx);
-        hub.topicPracticeAnswers[qi] = oi;
         const qObj = topic.mcqs[qi];
+        if (!qObj) return;
+
+        if (hub.topicMcqMode === 'self') {
+          hub.topicSelfAnswers[qi] = oi;
+          const card = btn.closest('.mcq-card');
+          if (card) {
+            const opts = card.querySelectorAll('.mcq-options .mcq-opt');
+            opts.forEach((ob, idx) => {
+              ob.classList.remove('is-correct', 'is-wrong');
+              ob.querySelector('.mcq-tick-mark')?.remove();
+              if (idx === qObj.ans) {
+                ob.classList.add('is-correct');
+                const tk = document.createElement('span');
+                tk.className = 'mcq-tick-mark';
+                tk.textContent = ' ✓';
+                ob.appendChild(tk);
+              } else if (idx === oi) {
+                ob.classList.add('is-wrong');
+              }
+            });
+            card.querySelector('.mcq-exp')?.classList.remove('hidden');
+            const tBtn = card.querySelector('.btn-mcq-toggle-ans');
+            if (tBtn) {
+              tBtn.classList.add('is-on');
+              tBtn.textContent = '✅ উত্তর ও ব্যাখ্যা (লুকান)';
+            }
+          }
+          return;
+        }
+
+        hub.topicPracticeAnswers[qi] = oi;
         if (oi !== qObj.ans) {
           addMistake(qObj, `${subjName} — ${topic.title}`);
           if (window.BCSCloud?.isLoggedIn()) {
@@ -786,15 +831,22 @@
       </div>
 
       <div class="reader-toolbar" style="justify-content:space-between;flex-wrap:wrap;gap:10px;">
-        <div class="row-gap">
+        <div class="row-gap" style="flex-wrap:wrap;">
           <button class="btn btn-sm ${hub.bankMode === 'read' ? 'btn-primary' : 'btn-outline'}" id="btnBankReadMode">📖 Read Mode</button>
+          <button class="btn btn-sm ${hub.bankMode === 'self' ? 'btn-primary' : 'btn-outline'}" id="btnBankSelfMode">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
           <button class="btn btn-sm ${hub.bankMode === 'omr' ? 'btn-primary' : 'btn-outline'}" id="btnBankOmrMode">⏱ Start OMR Exam (-${bank.negMark} Neg)</button>
         </div>
         <input type="text" id="bankSearchInput" class="text-input" style="max-width:260px;" value="${esc(hub.bankSearch)}" placeholder="Search questions in this bank..." />
       </div>
 
+      ${hub.bankMode === 'self' ? `
+        <div class="self-check-banner bn-text" style="margin-bottom:12px;">
+          🧠 <strong>নিজে যাচাই মোড:</strong> আগে মনে মনে উত্তর ভাবুন বা অপশনে ক্লিক করুন — এরপর নিচের <strong>✅ উত্তর ও ব্যাখ্যা দেখুন</strong> বাটনে ক্লিক করে মিলিয়ে নিন! (সব প্রশ্নের সাথে <strong>📖 বইয়ের উৎস</strong> লিংক করা আছে।)
+        </div>
+      ` : ''}
+
       <div class="info-callout" style="margin-bottom:14px;">
-        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span> <span class="bcs-tag">✓ ${bank.questions.length}টি যাচাইকৃত প্রশ্ন</span><br/>
+        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span> <span class="bcs-tag">✓ ${bank.questions.length}টি যাচাইকৃত প্রশ্ন</span> <span class="bcs-tag">📖 ১০০% বইয়ের উৎস লিংকড</span><br/>
         <span class="small bn-text">${esc(bank.desc)}</span>
       </div>
 
@@ -821,17 +873,21 @@
       <div class="${showOmrSheet ? 'omr-exam-layout' : ''}">
         <div class="omr-questions-col">
           ${filteredQs.map((q, qIdx) => {
-            const chosen = hub.omrAnswers[qIdx];
-            const reveal = hub.bankMode === 'read' || hub.omrSubmitted;
-            const isLocked = hub.bankMode === 'omr' && !hub.omrSubmitted && hub.strictOmrLock && chosen !== undefined;
+            const isOmrLive = hub.bankMode === 'omr' && !hub.omrSubmitted;
+            const isSelf = hub.bankMode === 'self';
+            const chosen = isSelf ? hub.bankSelfAnswers[qIdx] : hub.omrAnswers[qIdx];
+            const reveal = hub.bankMode === 'read' || (isSelf && chosen !== undefined) || (hub.bankMode === 'omr' && hub.omrSubmitted);
+            const showActionBar = !isOmrLive;
+            const isLocked = isOmrLive && hub.strictOmrLock && chosen !== undefined;
+            const optDisabled = hub.bankMode === 'read' || (hub.bankMode === 'omr' && hub.omrSubmitted) || isLocked;
             const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
             return `
               <div class="mcq-card" id="bank-q-${qIdx}">
                 <div class="card-meta-top">
                   <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.tag)}</span>
                   <div class="row-gap">
-                    ${hub.bankMode === 'omr' && !hub.omrSubmitted && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
-                    ${reveal ? `<button class="report-btn-inline btn-report-bank-mcq" data-bridx="${qIdx}" title="Report issue">🚩</button>` : ''}
+                    ${isOmrLive && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                    ${showActionBar ? `<button class="report-btn-inline btn-report-bank-mcq" data-bridx="${qIdx}" title="Report issue">🚩</button>` : ''}
                   </div>
                 </div>
                 <div class="mcq-question">${esc(q.q)}</div>
@@ -841,20 +897,20 @@
                     if (reveal) {
                       if (oi === q.ans) cls += ' is-correct';
                       else if (chosen === oi) cls += ' is-wrong';
-                    } else if (chosen === oi) {
+                    } else if (isOmrLive && chosen === oi) {
                       cls += ' is-selected';
                     }
-                    return `<button class="${cls}" data-bqi="${qIdx}" data-boi="${oi}" ${reveal || isLocked ? 'disabled' : ''}>
-                      <strong>${rowLbls[oi] || omrLabels[oi]}.</strong> ${esc(opt)} ${reveal && oi === q.ans ? ' ✓' : ''}
+                    return `<button class="${cls}" data-bqi="${qIdx}" data-boi="${oi}" ${optDisabled ? 'disabled' : ''}>
+                      <strong>${rowLbls[oi] || omrLabels[oi]}.</strong> ${esc(opt)}${reveal && oi === q.ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
                     </button>`;
                   }).join('')}
                 </div>
-                ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
-                ${reveal && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(q, {
+                ${showActionBar ? `<div class="mcq-exp${reveal ? '' : ' hidden'}"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
+                ${showActionBar && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(q, {
                   sourceLabel: bank.name,
                   fallbackSrc: q.src || null,
                   idxKey: `bank_${bank.id}_${qIdx}`,
-                  alreadyOpen: true
+                  alreadyOpen: reveal
                 }) : ''}
               </div>
             `;
@@ -869,6 +925,7 @@
         stopOmrTimer();
         hub.activeBankId = btn.dataset.bankid;
         hub.bankMode = 'read';
+        hub.bankSelfAnswers = {};
         hub.omrAnswers = {};
         hub.omrSubmitted = false;
         saveNavState();
@@ -879,6 +936,13 @@
     el.querySelector('#btnBankReadMode').addEventListener('click', () => {
       stopOmrTimer();
       hub.bankMode = 'read';
+      renderJobSolution();
+    });
+
+    el.querySelector('#btnBankSelfMode')?.addEventListener('click', () => {
+      stopOmrTimer();
+      hub.bankMode = 'self';
+      hub.bankSelfAnswers = {};
       renderJobSolution();
     });
 
@@ -923,8 +987,38 @@
     el.querySelectorAll('[data-bqi]').forEach(btn => {
       btn.addEventListener('click', () => {
         const qIdx = Number(btn.dataset.bqi);
+        const oIdx = Number(btn.dataset.boi);
+        if (hub.bankMode === 'self') {
+          const qObj = filteredQs[qIdx];
+          if (!qObj) return;
+          hub.bankSelfAnswers[qIdx] = oIdx;
+          const card = document.getElementById(`bank-q-${qIdx}`);
+          if (card) {
+            const opts = card.querySelectorAll('.mcq-options .mcq-opt');
+            opts.forEach((ob, idx) => {
+              ob.classList.remove('is-correct', 'is-wrong');
+              ob.querySelector('.mcq-tick-mark')?.remove();
+              if (idx === qObj.ans) {
+                ob.classList.add('is-correct');
+                const tk = document.createElement('span');
+                tk.className = 'mcq-tick-mark';
+                tk.textContent = ' ✓';
+                ob.appendChild(tk);
+              } else if (idx === oIdx) {
+                ob.classList.add('is-wrong');
+              }
+            });
+            card.querySelector('.mcq-exp')?.classList.remove('hidden');
+            const tBtn = card.querySelector('.btn-mcq-toggle-ans');
+            if (tBtn) {
+              tBtn.classList.add('is-on');
+              tBtn.textContent = '✅ উত্তর ও ব্যাখ্যা (লুকান)';
+            }
+          }
+          return;
+        }
         if (hub.strictOmrLock && hub.omrAnswers[qIdx] !== undefined) return;
-        hub.omrAnswers[qIdx] = Number(btn.dataset.boi);
+        hub.omrAnswers[qIdx] = oIdx;
         renderJobSolution();
       });
     });

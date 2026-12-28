@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v54';
+  const ASSET_VER = '20261229v55';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -538,7 +538,8 @@
         ans: q.ans,
         chosen: chosen === undefined ? null : chosen,
         exp: q.exp || '',
-        tag: q.tag || q.examTag || subj
+        tag: q.tag || q.examTag || subj,
+        src: q.src || null
       });
     });
 
@@ -696,19 +697,79 @@
     return out;
   }
 
+  function resolveSubjectFallbackSrc(label, qText = '') {
+    const subjects = cloud.allCatalog?.subjects || [];
+    const blob = `${label || ''} ${qText || ''}`.toLowerCase();
+
+    const quickMap = [
+      ['gk-bd-constitution', /সংবিধান|অনুচ্ছেদ|মুক্তিযুদ্ধ|বঙ্গবন্ধু|সংসদ|হাইকোর্ট|রিট|constitution|liberation war/i],
+      ['bn-grammar', /সন্ধি|সমাস|কারক|প্রত্যয়|প্রত্যয়|ধ্বনি|বানান|বাগধারা|এক কথায়|এক কথায়|সমার্থক|বিপরীত শব্দ|বাংলা ২/i],
+      ['bn-literature', /রবীন্দ্রনাথ|নজরুল|উপন্যাস|কাব্য|চর্যাপদ|বাংলা সাহিত্য|বাংলা ১/i],
+      ['en-literature', /shakespeare|milton|wordsworth|keats|romantic|victorian|poem|novel|english 1|literature/i],
+      ['en-grammar', /synonym|antonym|preposition|passive|narration|idiom|tense|clause|spelling|grammar|english 2/i],
+      ['it-dbms', /\bsql\b|dbms|normal form|bcnf|acid|transaction|group by|join/i],
+      ['it-networks-security', /subnet|cidr|ipv4|osi|tcp|udp|dns|http|rsa|aes|cipher|firewall|network|cyber/i],
+      ['it-os-se', /deadlock|paging|semaphore|scheduling|uml|sdlc|software|operating system/i],
+      ['it-programming-dsa', /binary search|linked list|tree|graph|complexity|oop|python|java|c\+\+|dsa|programming/i],
+      ['eee-machines', /transformer|induction motor|synchronous|dc motor|armature|machine|slip/i],
+      ['eee-power-systems', /fault|relay|circuit breaker|transmission|load flow|corona|power system|substation/i],
+      ['eee-circuits', /thevenin|norton|kvl|kcl|impedance|resonance|phasor|circuit|rlc/i],
+      ['eee-electronics', /diode|bjt|mosfet|op-amp|rectifier|thyristor|inverter|electronic/i],
+      ['eee-comm-control-digital', /modulation|nyquist|bode|root locus|8085|8086|flip-flop|control|signal|digital/i],
+      ['eee-measurements-em-signals', /wattmeter|wheatstone|maxwell|fourier|laplace|z-transform|measurement|electromagnetic/i],
+      ['bcs-ict', /ms word|ms excel|powerpoint|কীবোর্ড|শর্টকাট|কম্পিউটার|তথ্যপ্রযুক্তি|ict/i],
+      ['banking-finance', /crr|slr|repo|basel|camels|bangladesh bank|monetary|finance|bank/i],
+      ['bank-math', /shopkeeper|profit|loss|discount|compound interest|mixture|ratio|upstream/i],
+      ['iba-analytical', /puzzle|syllogism|data sufficiency|seating|iba|analytical/i],
+      ['general-science', /ভিটামিন|রক্ত|কোষ|অ্যাসিড|আলোক|বিদ্যুৎ|তাপ|বিজ্ঞান|science/i],
+      ['geo-environment', /নদী|পাহাড়|জলবায়ু|ঘূর্ণিঝড়|ভূমিকম্প|পরিবেশ|ভূগোল|geography/i],
+      ['ethics-governance', /নৈতিকতা|মূল্যবোধ|সুশাসন|সু-শাসন|দুর্নীতি|ethics|governance/i],
+      ['gk-intl', /জাতিসংঘ|ন্যাটো|আসিয়ান|সার্ক|রাজধানী|মুদ্রা|আন্তর্জাতিক|intl|un\b/i],
+      ['math-general', /শতকরা|মুনাফা|অনুপাত|লসাগু|সমীকরণ|ত্রিভুজ|গণিত|math/i],
+      ['mental-ability', /দর্পণ|ঘড়ি|ঘড়ি|রক্তের সম্পর্ক|মানসিক দক্ষতা|mental/i]
+    ];
+
+    for (const [sid, re] of quickMap) {
+      if (re.test(blob)) {
+        const meta = subjects.find(s => s.id === sid);
+        return {
+          sid,
+          sname: meta ? meta.name.split('(')[0].trim() : sid,
+          tidx: 0,
+          ttitle: ''
+        };
+      }
+    }
+
+    const byName = subjects.find(s => {
+      const sn = String(s.name || '').toLowerCase().split('(')[0].trim();
+      return label && (sn === String(label).toLowerCase().trim() || sn.includes(String(label).toLowerCase().trim()));
+    });
+    if (byName) {
+      return { sid: byName.id, sname: byName.name.split('(')[0].trim(), tidx: 0, ttitle: '' };
+    }
+
+    const def = subjects.find(s => s.id === 'gk-bd-constitution') || subjects[0];
+    if (def) {
+      return { sid: def.id, sname: def.name.split('(')[0].trim(), tidx: 0, ttitle: '' };
+    }
+    return { sid: 'gk-bd-constitution', sname: 'বাংলাদেশ বিষয়াবলি ও পূর্ণাঙ্গ সংবিধান', tidx: 0, ttitle: '' };
+  }
+
   function renderMcqActionBar(qObj, { sourceLabel = 'Exam', fallbackSrc = null, idxKey = '0', alreadyOpen = false } = {}) {
     if (!qObj || !qObj.q) return '';
     const qHash = hashQuestion(qObj.q);
-    const src = qObj.src || fallbackSrc || null;
+    const src = (qObj.src && qObj.src.sid) ? qObj.src : (fallbackSrc && fallbackSrc.sid ? fallbackSrc : resolveSubjectFallbackSrc(sourceLabel, qObj.q));
     const safeKey = String(idxKey).replace(/[^a-zA-Z0-9_-]/g, '_');
     const qEnc = esc(qObj.q);
+    const ansIdx = Number(qObj.ans ?? 0);
     const ansOptText = (Array.isArray(qObj.options) && qObj.ans !== undefined) ? String(qObj.options[qObj.ans] || '') : '';
     const expSnippet = String(qObj.exp || '').slice(0, 280);
     return `
       <div class="mcq-action-bar" data-abar-key="${safeKey}">
-        <span class="mcq-act-pill mcq-act-ans ${alreadyOpen ? 'is-on' : ''}" title="যাচাইকৃত উত্তর ও ব্যাখ্যা">✅ উত্তর ও ব্যাখ্যা</span>
+        <button type="button" class="mcq-act-pill mcq-act-ans btn-mcq-toggle-ans ${alreadyOpen ? 'is-on' : ''}" data-ans-idx="${ansIdx}" title="উত্তর ও ব্যাখ্যা দেখুন বা লুকান">${alreadyOpen ? '✅ উত্তর ও ব্যাখ্যা (লুকান)' : '✅ উত্তর ও ব্যাখ্যা দেখুন'}</button>
         <button type="button" class="mcq-act-pill btn-mcq-analytics" data-qhash="${esc(qHash)}" data-target="an_${safeKey}" title="এই প্রশ্নে অন্যদের পারফরম্যান্স দেখুন">📊 Analytics</button>
-        ${src ? `<button type="button" class="mcq-act-pill mcq-act-src btn-mcq-jump-src" data-sid="${esc(src.sid)}" data-tidx="${Number(src.tidx || 0)}" data-rq="${qEnc}" data-rans="${esc(ansOptText)}" data-rexp="${esc(expSnippet)}" title="${esc(src.ttitle || '')}">📖 বইয়ের উৎস: ${esc(src.sname)} →</button>` : ''}
+        <button type="button" class="mcq-act-pill mcq-act-src btn-mcq-jump-src" data-sid="${esc(src.sid)}" data-tidx="${Number(src.tidx || 0)}" data-rq="${qEnc}" data-rans="${esc(ansOptText)}" data-rexp="${esc(expSnippet)}" title="${esc(src.ttitle || '')}">📖 বইয়ের উৎস: ${esc(src.sname)} →</button>
         <button type="button" class="mcq-act-pill btn-mcq-bar-report" data-rsrc="${esc(sourceLabel)}" data-rq="${qEnc}" title="ভুল বা টাইপো রিপোর্ট করুন">🚩 রিপোর্ট</button>
       </div>
       <div class="mcq-analytics-drawer hidden" id="an_${safeKey}"></div>
@@ -717,6 +778,38 @@
 
   function bindMcqActionBar(container) {
     if (!container) return;
+    container.querySelectorAll('.btn-mcq-toggle-ans').forEach(btn => {
+      if (btn.dataset.boundToggle) return;
+      btn.dataset.boundToggle = '1';
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.mcq-card');
+        if (!card) return;
+        const willOpen = !btn.classList.contains('is-on');
+        btn.classList.toggle('is-on', willOpen);
+        btn.textContent = willOpen ? '✅ উত্তর ও ব্যাখ্যা (লুকান)' : '✅ উত্তর ও ব্যাখ্যা দেখুন';
+
+        const expEl = card.querySelector('.mcq-exp');
+        if (expEl) expEl.classList.toggle('hidden', !willOpen);
+
+        const ansIdx = Number(btn.dataset.ansIdx);
+        const optBtns = card.querySelectorAll('.mcq-options .mcq-opt');
+        const targetOpt = optBtns[ansIdx];
+        if (targetOpt) {
+          targetOpt.classList.toggle('is-correct', willOpen);
+          let tick = targetOpt.querySelector('.mcq-tick-mark');
+          if (willOpen) {
+            if (!tick) {
+              tick = document.createElement('span');
+              tick.className = 'mcq-tick-mark';
+              tick.textContent = ' ✓';
+              targetOpt.appendChild(tick);
+            }
+          } else if (tick) {
+            tick.remove();
+          }
+        }
+      });
+    });
     container.querySelectorAll('.btn-mcq-jump-src').forEach(btn => {
       if (btn.dataset.boundSrc) return;
       btn.dataset.boundSrc = '1';
@@ -1926,10 +2019,11 @@
                 let cls = 'mcq-opt';
                 if (oi === d.ans) cls += ' is-correct';
                 else if (d.chosen === oi) cls += ' is-wrong';
-                return `<div class="${cls}" style="cursor:default;"><strong>${letters[oi]}.</strong> ${esc(opt)} ${oi === d.ans ? '✓' : d.chosen === oi ? '✗' : ''}</div>`;
+                return `<div class="${cls}" style="cursor:default;"><strong>${letters[oi]}.</strong> ${esc(opt)}${oi === d.ans ? '<span class="mcq-tick-mark"> ✓</span>' : d.chosen === oi ? ' ✗' : ''}</div>`;
               }).join('')}
             </div>
-            ${d.exp ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(d.exp, { compact: true }) : esc(d.exp)}</div>` : ''}
+            ${d.exp ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(d.exp, { compact: true }) : esc(d.exp)}</div>` : `<div class="mcq-exp hidden"><strong>ব্যাখ্যা:</strong> এই প্রশ্নের সংক্ষিপ্ত ব্যাখ্যা বইয়ের উৎস থেকে পড়ুন।</div>`}
+            ${renderMcqActionBar(d, { sourceLabel: attempt.exam_title, fallbackSrc: d.src || resolveSubjectFallbackSrc(d.tag, d.q), idxKey: `rev_${i}`, alreadyOpen: true })}
           </div>
         `).join('')}
       `;
@@ -1938,7 +2032,9 @@
         btn.addEventListener('click', () => { filterMode = btn.dataset.rf; draw(); });
       });
       body.querySelector('#btnPrintScorecard')?.addEventListener('click', () => window.print());
+      bindMcqActionBar(body);
     }
+    ensureExamSources().catch(() => {});
     draw();
   }
 
@@ -2204,7 +2300,7 @@
                         cls += ' is-selected';
                       }
                       return `<button class="${cls}" data-cqi="${idx}" data-coi="${oi}" ${reveal || isLocked ? 'disabled' : ''}>
-                        <strong>${rowLbls[oi]}.</strong> ${esc(opt)} ${reveal && oi === q.ans ? ' ✓' : ''}
+                        <strong>${rowLbls[oi]}.</strong> ${esc(opt)}${reveal && oi === q.ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
                       </button>`;
                     }).join('')}
                   </div>
@@ -2622,11 +2718,12 @@
                     else if (chosen === oi) cls += ' is-wrong';
                   } else if (chosen === oi) cls += ' is-selected';
                   return `<button class="${cls}" data-rqi="${idx}" data-roi="${oi}" ${reveal ? 'disabled' : ''}>
-                    <strong>${letters[oi]}.</strong> ${esc(opt)} ${reveal && oi === m.correct_ans ? '✓' : ''}
+                    <strong>${letters[oi]}.</strong> ${esc(opt)}${reveal && oi === m.correct_ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
                   </button>`;
                 }).join('')}
               </div>
               ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>` : ''}
+              ${reveal ? renderMcqActionBar({ q: m.question_text, options: m.options, ans: m.correct_ans, exp: m.explanation }, { sourceLabel: m.subject_name || m.source_tag || 'Mistake Bank', fallbackSrc: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text), idxKey: `mbrt_${idx}`, alreadyOpen: true }) : ''}
             </div>
           `;
         }).join('')}
@@ -2659,6 +2756,7 @@
         renderCloudMistakeBank();
         toast(`✅ ${rightIds.length}টি প্রশ্ন Mastered হিসেবে চিহ্নিত হয়েছে!`);
       });
+      bindMcqActionBar(el);
       return;
     }
 
@@ -2674,7 +2772,7 @@
         </div>
       </div>
 
-      ${list.length === 0 ? `<div class="empty-state">🎉 দারুণ! কোনো অমীমাংসিত প্রশ্ন বাকি নেই। <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks</strong> থেকে নতুন অনুশীলন শুরু করুন।</div>` : list.map((m) => `
+      ${list.length === 0 ? `<div class="empty-state">🎉 দারুণ! কোনো অমীমাংসিত প্রশ্ন বাকি নেই। <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks</strong> থেকে নতুন অনুশীলন শুরু করুন।</div>` : list.map((m, idx) => `
         <div class="mcq-card">
           <div class="card-meta-top">
             <span class="bcs-tag">${esc(m.subject_name || m.source_tag || 'Exam')}</span>
@@ -2686,13 +2784,15 @@
               let cls = 'mcq-opt';
               if (oi === m.correct_ans) cls += ' is-correct';
               else if (m.chosen_ans === oi) cls += ' is-wrong';
-              return `<div class="${cls}" style="cursor:default;"><strong>${letters[oi]}.</strong> ${esc(opt)} ${oi === m.correct_ans ? '✓' : m.chosen_ans === oi ? '✗ (আপনার উত্তর)' : ''}</div>`;
+              return `<div class="${cls}" style="cursor:default;"><strong>${letters[oi]}.</strong> ${esc(opt)}${oi === m.correct_ans ? '<span class="mcq-tick-mark"> ✓</span>' : m.chosen_ans === oi ? ' ✗ (আপনার উত্তর)' : ''}</div>`;
             }).join('')}
           </div>
           <div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>
+          ${renderMcqActionBar({ q: m.question_text, options: m.options, ans: m.correct_ans, exp: m.explanation }, { sourceLabel: m.subject_name || m.source_tag || 'Mistake Bank', fallbackSrc: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text), idxKey: `mb_${idx}`, alreadyOpen: true })}
         </div>
       `).join('')}
     `;
+    bindMcqActionBar(el);
 
     el.querySelector('#btnStartMistakeRetest')?.addEventListener('click', () => {
       rt.active = true;
