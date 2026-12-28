@@ -195,7 +195,7 @@
 
     { "id": "bank-math", "group": "Bank & IBA", "icon": "📊", "name": "Bank Math Master (English Medium — পূর্ণাঙ্গ ১০ অধ্যায় • SVG ও Theraja ম্যাথ)", "marks": "✓ Full Book (10 Ch.)", "textbook": "R.S. Aggarwal • Khairul’s Bank Math • BB AD / Combined Bank SO / IBA (100% English)", "file": "bank-math.json", "status": "live", "exams": ["BB AD/AP", "Combined Bank SO", "Private Bank"] },
     { "id": "iba-analytical", "group": "Bank & IBA", "icon": "🧩", "name": "IBA & Bank Analytical Ability (পূর্ণাঙ্গ ১০ অধ্যায় • SVG ও GMAT/GRE পাজল)", "marks": "✓ Full Book (10 Ch.)", "textbook": "GMAT Official Guide • GRE Big Book • IBA (DU) / NSI AD / BB AD / Petrobangla", "file": "iba-analytical.json", "status": "live", "exams": ["IBA Faculty", "NSI AD", "Petrobangla"] },
-    { "id": "banking-finance", "group": "Bank & IBA", "icon": "💳", "name": "Banking & Financial Knowledge", "marks": "BB / BIBM (EN)", "textbook": "Bangladesh Bank MPS • Basel-III • BIBM", "file": "banking-finance.json", "status": "live", "exams": ["BB AD", "Combined Bank", "Private Bank"] }
+    { "id": "banking-finance", "group": "Bank & IBA", "icon": "💳", "name": "Banking, Finance, Monetary Policy & Economy (পূর্ণাঙ্গ ১০ অধ্যায় • SVG ও Focus Writing)", "marks": "✓ Full Book (10 Ch.)", "textbook": "Bangladesh Bank MPS • Basel-III • BIBM • NI Act 1881 • UCP 600 • BB AD / Combined Bank (EN)", "file": "banking-finance.json", "status": "live", "exams": ["BB AD", "Combined Bank", "Private Bank"] }
   ],
   "constitutionQuickSheet": [
     { "article": "অনুচ্ছেদ ১–৪ক", "title": "প্রজাতন্ত্র, রাষ্ট্রীয় সীমানা, রাষ্ট্রভাষা (বাংলা — অনুচ্ছেদ ৩), জাতীয় সংগীত ও পতাকা (অনুচ্ছেদ ৪)", "exam": "10th–46th BCS, NSI, 9th–20th" },

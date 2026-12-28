@@ -4635,6 +4635,254 @@
         <rect x="308" y="120" width="212" height="24" rx="4" class="svg-tri-fill" stroke="var(--red)"/><text x="414" y="136" class="svg-lbl-red" text-anchor="middle">¶4: Conclusion &amp; Tone (Measured!)</text>
         <text x="414" y="159" class="svg-lbl-muted" text-anchor="middle">Eliminate extreme ("always/never") traps</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // BANK & IBA BOOK 3 (25TH & FINAL BOOK): BANKING & FINANCE (8 SVGs)
+    // =========================================================================
+    'fig-bf-financial-sys': {
+      caption: 'Fig. BF1.1: Bangladesh Financial System & 4 Core Regulators (Bangladesh Bank, BSEC, IDRA & MRA)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Bangladesh Financial System and Regulators">
+        <rect x="170" y="14" width="220" height="32" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="280" y="34" class="svg-fig-sub" text-anchor="middle">Bangladesh Financial System</text>
+
+        <line x1="280" y1="46" x2="280" y2="62" class="svg-wire"/>
+        <line x1="76" y1="62" x2="484" y2="62" class="svg-wire"/>
+        <line x1="76" y1="62" x2="76" y2="76" class="svg-wire"/>
+        <line x1="212" y1="62" x2="212" y2="76" class="svg-wire"/>
+        <line x1="348" y1="62" x2="348" y2="76" class="svg-wire"/>
+        <line x1="484" y1="62" x2="484" y2="76" class="svg-wire"/>
+
+        <rect x="14" y="76" width="124" height="72" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="76" y="96" class="svg-lbl-accent" text-anchor="middle">Bangladesh Bank</text>
+        <text x="76" y="112" class="svg-lbl-muted" text-anchor="middle">Banks, NBFIs, MFS</text>
+        <text x="76" y="126" class="svg-lbl-muted" text-anchor="middle">FX, Money Market</text>
+        <text x="76" y="140" class="svg-lbl-red" text-anchor="middle">BB Order 1972</text>
+
+        <rect x="150" y="76" width="124" height="72" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="212" y="96" class="svg-lbl-red" text-anchor="middle">BSEC</text>
+        <text x="212" y="112" class="svg-lbl-muted" text-anchor="middle">Capital Market</text>
+        <text x="212" y="126" class="svg-lbl-muted" text-anchor="middle">DSE • CSE • CDBL</text>
+        <text x="212" y="140" class="svg-lbl-muted" text-anchor="middle">Est. 1993</text>
+
+        <rect x="286" y="76" width="124" height="72" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="348" y="96" class="svg-lbl-accent" text-anchor="middle">IDRA</text>
+        <text x="348" y="112" class="svg-lbl-muted" text-anchor="middle">Life &amp; Non-Life</text>
+        <text x="348" y="126" class="svg-lbl-muted" text-anchor="middle">Insurance Cos.</text>
+        <text x="348" y="140" class="svg-lbl-muted" text-anchor="middle">Act 2010</text>
+
+        <rect x="422" y="76" width="124" height="72" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="484" y="96" class="svg-lbl-accent" text-anchor="middle">MRA</text>
+        <text x="484" y="112" class="svg-lbl-muted" text-anchor="middle">Microfinance</text>
+        <text x="484" y="126" class="svg-lbl-muted" text-anchor="middle">(NGO-MFIs)</text>
+        <text x="484" y="140" class="svg-lbl-muted" text-anchor="middle">Act 2006</text>
+
+        <text x="280" y="172" class="svg-lbl-muted" text-anchor="middle">Scheduled Banks: SOCBs • PCBs (Conv + Islamic) • FCBs • Specialized Banks (SBs)</text>
+      </svg>`
+    },
+
+    'fig-bf-monetary-irc': {
+      caption: 'Fig. BF2.1: Bangladesh Bank Interest Rate Corridor (SDF Floor → Policy Repo → SLF Ceiling) & Monetary Policy Tools',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Interest Rate Corridor and Monetary Policy Tools">
+        <text x="155" y="18" class="svg-fig-sub" text-anchor="middle">(a) Interest Rate Corridor (IRC)</text>
+        <!-- Vertical band -->
+        <line x1="60" y1="36" x2="256" y2="36" stroke="var(--red)" stroke-width="2.6"/>
+        <text x="158" y="31" class="svg-lbl-red" text-anchor="middle">SLF Ceiling (Upper Bound)</text>
+
+        <line x1="60" y1="84" x2="256" y2="84" stroke="var(--primary)" stroke-width="2.6" stroke-dasharray="6 3"/>
+        <text x="158" y="78" class="svg-lbl-accent" text-anchor="middle">Policy Rate (Repo — Target)</text>
+
+        <!-- Call money wave -->
+        <path d="M 66 94 Q 100 66 135 88 T 205 78 T 250 92" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <text x="158" y="109" class="svg-lbl-muted" text-anchor="middle">Interbank Call Money Rate</text>
+
+        <line x1="60" y1="132" x2="256" y2="132" stroke="var(--primary)" stroke-width="2.6"/>
+        <text x="158" y="148" class="svg-lbl-accent" text-anchor="middle">SDF Floor (Reverse Repo Lower)</text>
+        <text x="158" y="168" class="svg-lbl-muted" text-anchor="middle">Check latest BB MPS for live bps!</text>
+
+        <line x1="282" y1="14" x2="282" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) Quantitative vs Qualitative</text>
+        <rect x="300" y="30" width="238" height="72" rx="6" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="419" y="49" class="svg-lbl-accent" text-anchor="middle">Quantitative (General)</text>
+        <text x="419" y="67" class="svg-lbl" text-anchor="middle">• CRR (Cash at BB) &amp; SLR (Liquid)</text>
+        <text x="419" y="83" class="svg-lbl" text-anchor="middle">• Repo / SDF / SLF / Bank Rate</text>
+        <text x="419" y="97" class="svg-lbl-muted" text-anchor="middle">• Open Market Operations (OMO)</text>
+
+        <rect x="300" y="110" width="238" height="58" rx="6" class="svg-comp" stroke="var(--red)"/>
+        <text x="419" y="129" class="svg-lbl-red" text-anchor="middle">Qualitative (Selective)</text>
+        <text x="419" y="147" class="svg-lbl-muted" text-anchor="middle">Margin Req • Credit Rationing</text>
+        <text x="419" y="161" class="svg-lbl-muted" text-anchor="middle">Moral Suasion • Direct Action</text>
+      </svg>`
+    },
+
+    'fig-bf-lc-trade': {
+      caption: 'Fig. BF4.1: Documentary Letter of Credit (UCP 600) 4-Party Flow & Incoterms 2020 Risk Transfer',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Letter of Credit Four Party Flow">
+        <rect x="20" y="28" width="110" height="44" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="75" y="48" class="svg-lbl-accent" text-anchor="middle">Importer</text>
+        <text x="75" y="62" class="svg-lbl-muted" text-anchor="middle">(Applicant)</text>
+
+        <rect x="430" y="28" width="110" height="44" rx="6" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="485" y="48" class="svg-lbl-red" text-anchor="middle">Exporter</text>
+        <text x="485" y="62" class="svg-lbl-muted" text-anchor="middle">(Beneficiary)</text>
+
+        <line x1="130" y1="44" x2="430" y2="44" class="svg-wire" stroke-dasharray="5 3"/>
+        <text x="280" y="38" class="svg-lbl-muted" text-anchor="middle">1. Sales Contract &amp; Shipment (Bill of Lading)</text>
+
+        <rect x="20" y="102" width="142" height="44" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="91" y="122" class="svg-lbl-accent" text-anchor="middle">Issuing Bank</text>
+        <text x="91" y="136" class="svg-lbl-muted" text-anchor="middle">(Buyer’s Bank)</text>
+
+        <rect x="398" y="102" width="142" height="44" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="469" y="122" class="svg-lbl-red" text-anchor="middle">Advising / Confirm</text>
+        <text x="469" y="136" class="svg-lbl-muted" text-anchor="middle">(Seller’s Bank)</text>
+
+        <line x1="75" y1="72" x2="75" y2="102" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="485" y1="72" x2="485" y2="102" stroke="var(--red)" stroke-width="1.8"/>
+        <line x1="162" y1="118" x2="398" y2="118" class="svg-wire-accent" stroke-width="2"/>
+        <text x="280" y="112" class="svg-lbl-accent" text-anchor="middle">2. LC via SWIFT MT700</text>
+        <line x1="398" y1="134" x2="162" y2="134" stroke="var(--red)" stroke-width="2"/>
+        <text x="280" y="149" class="svg-lbl-red" text-anchor="middle">3. Docs (B/L, Inv, COO) ⇄ Payment</text>
+
+        <text x="280" y="174" class="svg-lbl-muted" text-anchor="middle">UCP 600: Banks deal in DOCUMENTS only, not goods!  •  Incoterms: EXW → FOB → CFR → CIF → DDP</text>
+      </svg>`
+    },
+
+    'fig-bf-basel-camels': {
+      caption: 'Fig. BF5.1: Basel III Capital Stack (CRAR 10% + CCB 2.5% = 12.5%, LCR ≥ 100%, NSFR > 100%) & CAMELS Rating',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Basel III Capital Stack and CAMELS">
+        <text x="150" y="18" class="svg-fig-sub" text-anchor="middle">(a) Basel III Capital Stack (BD / RWA)</text>
+        <rect x="44" y="30" width="212" height="28" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="150" y="48" class="svg-lbl-red" text-anchor="middle">CCB Buffer: +2.5% (Total 12.5%)</text>
+        <rect x="44" y="62" width="212" height="28" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="150" y="80" class="svg-lbl-accent" text-anchor="middle">Tier-2 Capital: up to 4.0%</text>
+        <rect x="44" y="94" width="212" height="26" rx="4" class="svg-comp" stroke="var(--primary)"/>
+        <text x="150" y="111" class="svg-lbl" text-anchor="middle">AT1 (Tier-1 Min Total = 6.0%)</text>
+        <rect x="44" y="124" width="212" height="32" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="150" y="144" class="svg-lbl-accent" text-anchor="middle">CET1 Core Equity: Min 4.5%</text>
+        <text x="150" y="174" class="svg-lbl-muted" text-anchor="middle">LCR ≥ 100% (30d)  •  NSFR &gt; 100% (1yr)</text>
+
+        <line x1="280" y1="14" x2="280" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) CAMELS Rating (1 = Best, 5 = Worst)</text>
+        <rect x="300" y="30" width="238" height="106" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="318" y="50" class="svg-lbl-accent">C — Capital Adequacy (CRAR)</text>
+        <text x="318" y="67" class="svg-lbl-red">A — Asset Quality (NPL Ratio)</text>
+        <text x="318" y="84" class="svg-lbl">M — Management Efficiency</text>
+        <text x="318" y="101" class="svg-lbl">E — Earnings (ROA, ROE, NIM)</text>
+        <text x="318" y="118" class="svg-lbl-accent">L — Liquidity (ADR, LCR, NSFR)</text>
+        <text x="318" y="132" class="svg-lbl-muted">S — Sensitivity to Market Risk</text>
+        <rect x="300" y="144" width="238" height="26" rx="5" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="419" y="161" class="svg-lbl-red" text-anchor="middle">NPL = SS + DF + BL (excludes SMA)</text>
+      </svg>`
+    },
+
+    'fig-bf-money-mult': {
+      caption: 'Fig. BF3.1: Fractional Reserve Money Multiplier (m = 1 / CRR) & Commercial Bank Balance Sheet Identity',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Money Multiplier and Commercial Bank Balance Sheet">
+        <!-- Multiplier chain -->
+        <text x="150" y="18" class="svg-fig-sub" text-anchor="middle">(a) Credit Creation (e.g. CRR = 10%)</text>
+        <rect x="24" y="34" width="76" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="62" y="54" class="svg-lbl-accent" text-anchor="middle">Dep 1000</text>
+        <line x1="100" y1="50" x2="118" y2="50" class="svg-wire-accent"/>
+        <rect x="118" y="34" width="72" height="32" rx="5" class="svg-comp" stroke="var(--red)"/><text x="154" y="54" class="svg-lbl-red" text-anchor="middle">Res 100</text>
+        <line x1="190" y1="50" x2="206" y2="50" class="svg-wire-accent"/>
+        <rect x="206" y="34" width="66" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="239" y="54" class="svg-lbl-accent" text-anchor="middle">Loan 900</text>
+
+        <rect x="24" y="82" width="248" height="84" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="148" y="106" class="svg-lbl-accent" text-anchor="middle">Simple Multiplier: m = 1 / CRR</text>
+        <text x="148" y="128" class="svg-lbl-red" text-anchor="middle">Total Deposits = 1000 × (1 / 0.10) = 10,000</text>
+        <text x="148" y="150" class="svg-lbl-muted" text-anchor="middle">With cash drain c: m = (1 + c) / (CRR + c)</text>
+
+        <line x1="286" y1="14" x2="286" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) Bank Balance Sheet</text>
+        <rect x="302" y="34" width="114" height="106" rx="5" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="359" y="52" class="svg-lbl-accent" text-anchor="middle">ASSETS</text>
+        <text x="359" y="72" class="svg-lbl-muted" text-anchor="middle">• Cash / CRR</text>
+        <text x="359" y="90" class="svg-lbl-muted" text-anchor="middle">• T-Bills (SLR)</text>
+        <text x="359" y="108" class="svg-lbl-red" text-anchor="middle">• Loans &amp; Adv.</text>
+        <text x="359" y="126" class="svg-lbl-muted" text-anchor="middle">• Fixed Assets</text>
+
+        <rect x="422" y="34" width="118" height="106" rx="5" class="svg-comp" stroke="var(--red)"/>
+        <text x="481" y="52" class="svg-lbl-red" text-anchor="middle">LIAB. + EQUITY</text>
+        <text x="481" y="72" class="svg-lbl-muted" text-anchor="middle">• Deposits (CASA)</text>
+        <text x="481" y="90" class="svg-lbl-muted" text-anchor="middle">• Term / FDR</text>
+        <text x="481" y="108" class="svg-lbl-muted" text-anchor="middle">• Borrowings</text>
+        <text x="481" y="126" class="svg-lbl-accent" text-anchor="middle">• Equity / Capital</text>
+
+        <text x="422" y="162" class="svg-lbl-accent" text-anchor="middle">Deposits = Bank’s LIABILITY | Loans = ASSET</text>
+      </svg>`
+    },
+
+    'fig-bf-capital-bond': {
+      caption: 'Fig. BF6.1: Inverse Bond Price–Yield Curve (Discount vs Par vs Premium) & Money Market vs Capital Market',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Bond Price Yield Inverse Curve">
+        <text x="148" y="18" class="svg-fig-sub" text-anchor="middle">(a) Bond Price vs Yield (Inverse!)</text>
+        <line x1="48" y1="146" x2="256" y2="146" class="svg-wire" stroke-width="1.8"/>
+        <line x1="48" y1="30" x2="48" y2="146" class="svg-wire" stroke-width="1.8"/>
+        <text x="260" y="150" class="svg-lbl-muted">YTM</text>
+        <text x="42" y="34" class="svg-lbl-muted" text-anchor="end">Price</text>
+        <!-- Convex curve -->
+        <path d="M 60 40 Q 112 96 248 134" fill="none" stroke="var(--red)" stroke-width="2.6"/>
+        <circle cx="122" cy="88" r="4.5" fill="var(--primary)"/>
+        <text x="132" y="84" class="svg-lbl-accent">Par (YTM=C%)</text>
+        <text x="64" y="36" class="svg-lbl-red">Premium</text>
+        <text x="184" y="126" class="svg-lbl-muted">Discount</text>
+        <text x="150" y="172" class="svg-lbl-muted" text-anchor="middle">Rate ↑ ⇒ Bond Price ↓ (Convexity)</text>
+
+        <line x1="282" y1="14" x2="282" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) Key Valuation Formulas</text>
+        <rect x="298" y="30" width="242" height="138" rx="7" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="312" y="54" class="svg-lbl-accent">• Money Mkt (&lt;1 yr): T-Bill, Call, Repo</text>
+        <text x="312" y="75" class="svg-lbl-red">• Capital Mkt (&gt;1 yr): Stock, Bond, IPO</text>
+        <text x="312" y="97" class="svg-lbl">• CAPM: E(R) = R_f + β(R_m − R_f)</text>
+        <text x="312" y="119" class="svg-lbl">• Current Yield = Coupon / Price</text>
+        <text x="312" y="141" class="svg-lbl-accent">• P/E Ratio = Price / EPS</text>
+        <text x="312" y="160" class="svg-lbl-muted">NPV &gt; 0 ⇒ Accept Project</text>
+      </svg>`
+    },
+
+    'fig-bf-macro-bop': {
+      caption: 'Fig. BF7.1: Macro GDP Expenditure Identity (Y = C + I + G + (X − M)), Fisher Equation & Balance of Payments Structure',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="GDP Identity and Balance of Payments">
+        <rect x="20" y="24" width="248" height="142" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="144" y="46" class="svg-fig-sub" text-anchor="middle">(a) GDP &amp; Inflation Equations</text>
+        <text x="144" y="72" class="svg-lbl-accent" text-anchor="middle">GDP = C + I + G + (X − M)</text>
+        <text x="144" y="96" class="svg-lbl" text-anchor="middle">GNP = GDP + NFIA (Remittances)</text>
+        <text x="144" y="120" class="svg-lbl-red" text-anchor="middle">Deflator = (Nom / Real GDP) × 100</text>
+        <text x="144" y="144" class="svg-lbl-muted" text-anchor="middle">Fisher: Real r ≈ Nominal i − Inflation π</text>
+
+        <rect x="292" y="24" width="248" height="142" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="416" y="46" class="svg-fig-sub" text-anchor="middle">(b) Balance of Payments (BoP)</text>
+        <text x="310" y="72" class="svg-lbl-accent">1. Current Account: Trade + Remit.</text>
+        <text x="310" y="96" class="svg-lbl">2. Capital Account: Grants / Transfers</text>
+        <text x="310" y="120" class="svg-lbl-red">3. Financial Account: FDI, Loans, Port.</text>
+        <text x="310" y="144" class="svg-lbl-muted">CA + KA + FA + ΔReserves = 0</text>
+        <text x="310" y="159" class="svg-lbl-muted">BD LDC Graduation: Nov 2026</text>
+      </svg>`
+    },
+
+    'fig-bf-islamic-fintech': {
+      caption: 'Fig. BF8.1: Islamic Finance Modes (Riba-Free Asset-Backed) & Bangladesh National Payment Rails (BACH / RTGS / NPSB / MFS)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Islamic Banking Modes and Payment Rails">
+        <rect x="20" y="24" width="248" height="142" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="144" y="45" class="svg-fig-sub" text-anchor="middle">(a) Islamic Banking Core Modes</text>
+        <text x="38" y="68" class="svg-lbl-accent">• Mudaraba: Capital + Skill (PLS)</text>
+        <text x="38" y="88" class="svg-lbl-accent">• Musharaka: Joint Equity &amp; Risk</text>
+        <text x="38" y="108" class="svg-lbl">• Murabaha: Cost + Disclosed Markup</text>
+        <text x="38" y="128" class="svg-lbl">• Ijara: Lease  •  Sukuk: Asset Bond</text>
+        <text x="38" y="148" class="svg-lbl-red">Zero Riba • No Gharar • No Maysir</text>
+
+        <rect x="292" y="24" width="248" height="142" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="416" y="45" class="svg-fig-sub" text-anchor="middle">(b) Payment Rails &amp; AML / BFIU</text>
+        <text x="310" y="68" class="svg-lbl-accent">• BACH: BACPS (Cheque) + BEFTN</text>
+        <text x="310" y="88" class="svg-lbl-red">• BD-RTGS: Large Real-Time (≥1L)</text>
+        <text x="310" y="108" class="svg-lbl">• NPSB: Interbank ATM/POS/Card</text>
+        <text x="310" y="128" class="svg-lbl">• BanglaQR • MFS • SWIFT (Cross)</text>
+        <text x="310" y="148" class="svg-lbl-muted">AML: Placement→Layering→Integration</text>
+      </svg>`
     }
   };
 
