@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v53', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v53', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v53', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v53', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v53', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v54', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v54', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v54', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v54', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v54', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -597,6 +597,16 @@ function renderReader() {
   `;
 
   bindReaderEvents(article);
+  const artBody = $('#articleBody');
+  if (artBody && window.StudyHighlighter?.mountChapterHighlighter) {
+    window.StudyHighlighter.mountChapterHighlighter(artBody, {
+      contextKey: `editorial:${article.id}`,
+      subjectId: '',
+      subjectName: article.newspaper || 'Daily Editorial',
+      topicIdx: 0,
+      topicTitle: article.title || 'Editorial'
+    });
+  }
 }
 
 function renderVocabCardHtml(v, idxAttr = '', isSaved = false, removable = false) {

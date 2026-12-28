@@ -101,7 +101,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v53', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v54', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -109,7 +109,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v53', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v54', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -120,7 +120,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v53`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v54`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -128,7 +128,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v53`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v54`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -322,6 +322,7 @@
           <button class="study-tab ${hub.activeTopicTab === 'written' ? 'active' : ''}" data-ttab="written">✍️ Detailed Written &amp; Numericals (${(topic.written || []).length})</button>
         </div>
         <div class="study-panel" id="topicStudyPanel">
+          ${(hub.activeTopicTab === 'guide' || hub.activeTopicTab === 'written') ? '<div id="chapterHlBarSlot"></div>' : ''}
           ${renderTopicTabBody(topic, subjData.name, subjMeta.id, hub.activeTopicIdx)}
           <div class="chapter-note-box">
             <div class="row-gap" style="justify-content:space-between;">
@@ -416,9 +417,19 @@
 
     bindTopicTabEvents(el, topic, subjData.name);
 
-    if (activeHl) {
-      const panelEl = el.querySelector('#topicStudyPanel');
-      if (panelEl) applySmartRefHighlight(panelEl, activeHl);
+    const panelEl = el.querySelector('#topicStudyPanel');
+    if (panelEl && (hub.activeTopicTab === 'guide' || hub.activeTopicTab === 'written') && window.StudyHighlighter?.mountChapterHighlighter) {
+      window.StudyHighlighter.mountChapterHighlighter(panelEl, {
+        contextKey: `subject:${subjMeta.id}:${hub.activeTopicIdx}:${hub.activeTopicTab}`,
+        subjectId: subjMeta.id,
+        subjectName: subjData.name,
+        topicIdx: hub.activeTopicIdx,
+        topicTitle: topic.title
+      });
+    }
+
+    if (activeHl && panelEl) {
+      applySmartRefHighlight(panelEl, activeHl);
     }
   }
 
@@ -698,18 +709,33 @@
       });
       const negCut = wrong * (bank.negMark || 0.25);
       const netScore = Math.max(0, right - negCut).toFixed(2);
-      const acc = (right + wrong) > 0 ? ((right / (right + wrong)) * 100).toFixed(1) : '0.0';
+      const accNum = (right + wrong) > 0 ? Number(((right / (right + wrong)) * 100).toFixed(1)) : 0;
+      const acc = accNum.toFixed(1);
+      const tier = accNum >= 80
+        ? { icon: '🏆', label: 'মাস্টারি জোন', msg: 'অসাধারণ পারফরম্যান্স! এই ধারাবাহিকতা ধরে রাখলে সাফল্য নিশ্চিত।' }
+        : accNum >= 60
+          ? { icon: '🚀', label: 'দারুণ অগ্রগতি', msg: 'চমৎকার গতি! যে কয়েকটি প্রশ্ন বাদ পড়েছে সেগুলো দেখলেই স্কোর আরও বাড়বে।' }
+          : accNum >= 35
+            ? { icon: '📈', label: 'গড়ে উঠছে', msg: 'ভালো চেষ্টা! ব্যাখ্যাগুলো একবার মনোযোগ দিয়ে পড়লেই পরের বারে দারুণ করবেন।' }
+            : { icon: '🌱', label: 'ফাউন্ডেশন ধাপ', msg: 'সাহসী শুরু! প্রতিটি অনুশীলনই আপনাকে ১ ধাপ এগিয়ে নিচ্ছে — আজকের শেখাই আগামীর শক্তি!' };
       scoreHtml = `
-        <div class="score-banner">
-          <h3 style="margin-bottom:6px;color:#fff;">📊 OMR Exam Result — ${esc(bank.name)}</h3>
-          <div style="font-size:15px;">
-            ✅ Right: <strong>${right}</strong> &nbsp;|&nbsp;
-            ❌ Wrong: <strong>${wrong}</strong> &nbsp;|&nbsp;
-            ⏭ Skipped: <strong>${skipped}</strong> &nbsp;|&nbsp;
-            ➖ Negative Cut (-${bank.negMark}): <strong>-${negCut.toFixed(2)}</strong> &nbsp;|&nbsp;
-            🏆 Net Score: <strong>${netScore} / ${filteredQs.length}</strong> (${acc}%)
+        <div class="score-banner bn-text">
+          <div class="row-gap" style="justify-content:space-between;margin-bottom:8px;flex-wrap:wrap;">
+            <div>
+              <span class="growth-banner-pill">${tier.icon} ${tier.label}</span>
+              <h3 style="margin:6px 0 2px;color:#fff;">✨ OMR রেজাল্ট প্রকাশিত — ${esc(bank.name)}</h3>
+              <p class="small" style="margin:0;opacity:0.95;">${tier.msg}</p>
+            </div>
           </div>
-          <div class="small" style="opacity:0.9;margin-top:6px;">All wrong answers have been auto-saved to your ❌ Mistake Bank for rapid re-test!</div>
+          <div class="scorecard-stats">
+            <div><span>Net Score</span><strong>${netScore} / ${filteredQs.length}</strong></div>
+            <div><span>সঠিক ✅</span><strong>${right}</strong></div>
+            <div><span>রিভিশনযোগ্য 📖</span><strong>${wrong}</strong></div>
+            <div><span>স্কিপ ⏭</span><strong>${skipped}</strong></div>
+            <div><span>নেগেটিভ (-${bank.negMark})</span><strong>-${negCut.toFixed(2)}</strong></div>
+            <div><span>Accuracy</span><strong>${acc}%</strong></div>
+          </div>
+          <div class="small" style="opacity:0.92;margin-top:8px;">💡 শেখার বাকি প্রশ্নগুলো স্বয়ংক্রিয়ভাবে আপনার <strong>Mistake-to-Mastery Bank</strong>-এ সংরক্ষিত হয়েছে!</div>
         </div>
         ${window.BCSCloud?.renderPostExamCoachHtml ? window.BCSCloud.renderPostExamCoachHtml(bank.name, right, wrong, skipped) : ''}
       `;

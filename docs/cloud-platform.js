@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v53';
+  const ASSET_VER = '20261229v54';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -805,20 +805,119 @@
       .sort((a, b) => a.pct - b.pct);
   }
 
+  function getGrowthTier(pct) {
+    const n = Number(pct || 0);
+    if (n >= 80) {
+      return { key: 'mastery', icon: '🏆', label: 'মাস্টারি জোন', color: '#0d9488', msg: 'অসাধারণ দক্ষতা! ক্যাডার মানের প্রস্তুতি ধরে রাখুন।' };
+    }
+    if (n >= 60) {
+      return { key: 'advancing', icon: '🚀', label: 'দারুণ অগ্রগতি', color: '#0284c7', msg: 'চমৎকার গতি! আরেকটু ঝালাই করলেই শীর্ষ স্তরে পৌঁছাবেন।' };
+    }
+    if (n >= 35) {
+      return { key: 'rising', icon: '📈', label: 'গড়ে উঠছে', color: '#d97706', msg: 'ভালো অগ্রগতি! ব্যাখ্যাগুলো একবার দেখলেই স্কোর দ্রুত বাড়বে।' };
+    }
+    return { key: 'foundation', icon: '🌱', label: 'ফাউন্ডেশন ধাপ', color: '#6366f1', msg: 'দারুণ সাহসী শুরু! প্রতিটি চেষ্টাই আপনাকে ১ ধাপ এগিয়ে নিচ্ছে — আজকের শেখাই আগামীর শক্তি!' };
+  }
+
+  function renderMiniRingSvg(pct, color, size = 48, stroke = 4.5, labelText = null) {
+    const num = Math.min(100, Math.max(0, Number(pct || 0)));
+    const r = (size - stroke * 2) / 2;
+    const c = 2 * Math.PI * r;
+    const visualPct = num === 0 ? 0 : Math.max(num, 6);
+    const offset = c * (1 - visualPct / 100);
+    const display = labelText !== null ? labelText : `${Math.round(num)}%`;
+    return `
+      <div class="mini-ring-wrap" style="width:${size}px;height:${size}px;">
+        <svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" aria-hidden="true">
+          <circle class="mini-ring-track" cx="${size / 2}" cy="${size / 2}" r="${r}" stroke-width="${stroke}"${num === 0 ? ' stroke-dasharray="3 3"' : ''}></circle>
+          ${num > 0 ? `<circle class="mini-ring-prog" cx="${size / 2}" cy="${size / 2}" r="${r}" stroke="${color}" stroke-width="${stroke}" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}"></circle>` : ''}
+        </svg>
+        <span class="mini-ring-val" style="color:${color};font-size:${size >= 54 ? '12.5px' : '11px'};">${display}</span>
+      </div>
+    `;
+  }
+
+  function renderJourneySparkline(attempts) {
+    const recent = [...attempts].slice(0, 10).reverse();
+    if (recent.length < 2) return '';
+    const W = 440, H = 96, padX = 18, padTop = 14, padBot = 20;
+    const plotW = W - padX * 2;
+    const plotH = H - padTop - padBot;
+    const step = plotW / Math.max(1, recent.length - 1);
+    const pts = recent.map((a, i) => {
+      const pct = Math.min(100, Math.max(0, Number(a.accuracy_pct || 0)));
+      const x = padX + i * step;
+      const y = padTop + plotH * (1 - pct / 100);
+      return { x, y, pct, title: a.exam_title, tier: getGrowthTier(pct) };
+    });
+    const lineD = pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+    const areaD = `${lineD} L${pts[pts.length - 1].x.toFixed(1)},${padTop + plotH} L${pts[0].x.toFixed(1)},${padTop + plotH} Z`;
+    const targetY = padTop + plotH * 0.4; // 60% line
+    return `
+      <div class="exam-sparkline-box">
+        <div class="row-gap" style="justify-content:space-between;margin-bottom:4px;">
+          <span class="small" style="font-weight:700;color:var(--navy);">📈 সাম্প্রতিক ${recent.length}টি পরীক্ষার অগ্রগতির গ্রাফ</span>
+          <span class="small muted">লক্ষ্যমাত্রা: ৬০%+ (ডটেড লাইন)</span>
+        </div>
+        <svg class="exam-sparkline-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-label="Exam Accuracy Journey Chart">
+          <defs>
+            <linearGradient id="ejAreaGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0d9488" stop-opacity="0.28"></stop>
+              <stop offset="100%" stop-color="#6366f1" stop-opacity="0.03"></stop>
+            </linearGradient>
+          </defs>
+          <line x1="${padX}" y1="${targetY}" x2="${W - padX}" y2="${targetY}" stroke="#0284c7" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.2"></line>
+          <path d="${areaD}" fill="url(#ejAreaGrad)"></path>
+          <path d="${lineD}" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          ${pts.map((p, idx) => `
+            <g>
+              <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.2" fill="${p.tier.color}" stroke="#fff" stroke-width="1.6">
+                <title>${esc(p.title)}: ${p.pct}% (${p.tier.label})</title>
+              </circle>
+              <text x="${p.x.toFixed(1)}" y="${H - 5}" text-anchor="middle" font-size="9.5" fill="#64748b">#${attempts.length - recent.length + idx + 1}</text>
+            </g>
+          `).join('')}
+        </svg>
+      </div>
+    `;
+  }
+
+  let profileHistoryFilter = 'all';
+  let profileHistoryShowAll = false;
+
+  function resolveSubjectIdByName(rawName) {
+    const clean = String(rawName || '').toLowerCase().trim();
+    const subjects = cloud.allCatalog?.subjects || [];
+    if (!subjects.length || !clean) return null;
+    const exact = subjects.find(s => {
+      const sn = String(s.name || '').toLowerCase();
+      return sn === clean || sn.split('(')[0].trim() === clean || s.id === clean;
+    });
+    if (exact) return exact.id;
+    const partial = subjects.find(s => {
+      const sn = String(s.name || '').toLowerCase();
+      return sn.includes(clean) || clean.includes(sn.split('(')[0].trim());
+    });
+    return partial?.id || null;
+  }
+
   function renderPostExamCoachHtml(examTitle, right, wrong, skipped) {
     const mot = pickMotivation();
     const total = Math.max(1, right + wrong + skipped);
     const acc = (right + wrong) > 0 ? Math.round((right / (right + wrong)) * 100) : 0;
+    const tier = getGrowthTier(acc);
     const tip = acc >= 80
-      ? 'দারুণ পারফরম্যান্স! এখন কঠিন (Hard) ও ট্র্যাপ প্রশ্নগুলোতে ফোকাস করুন এবং নেগেটিভ মার্ক কমান।'
-      : acc >= 55
-        ? 'ভালো অগ্রগতি! ভুল হওয়া প্রশ্নগুলোর "📖 বইয়ের উৎস" খুলে মূল অধ্যায়টি ১৫ মিনিট রিভিশন দিন।'
-        : 'ভয় নেই — প্রতিটি ভুল থেকে শেখার এটাই সেরা সময়। আজ শুধু এই ভুল প্রশ্নগুলো Mistake Bank ও Flashcards-এ পড়ুন।';
+      ? 'দারুণ পারফরম্যান্স! এখন কঠিন (Hard) ও ট্র্যাপ প্রশ্নগুলোতে ফোকাস করুন এবং নেগেটিভ মার্ক কমিয়ে শীর্ষে পৌঁছান।'
+      : acc >= 60
+        ? 'ভালো অগ্রগতি! যে কয়েকটি প্রশ্নে দ্বিধা ছিল সেগুলোর "📖 বইয়ের উৎস" খুলে মূল অংশটি দাগিয়ে ১০ মিনিট রিভিশন দিন।'
+        : acc >= 35
+          ? 'সুন্দর এগিয়ে যাচ্ছেন! আজকের এই ব্যাখ্যাগুলো একবার পড়ে নিলেই পরের পরীক্ষায় স্কোর চোখে পড়ার মতো বাড়বে।'
+          : 'দারুণ সাহসী শুরু — প্রতিটি চেষ্টাই শেখার সেরা ধাপ! আজ চাপ না নিয়ে শুধু ব্যাখ্যাগুলো পড়ে ও দাগিয়ে রাখুন, পরের বারে নিজেই পার্থক্য দেখবেন।';
     return `
       <div class="coach-motivation-card bn-text">
         <div class="coach-col">
-          <div class="coach-title">🧠 স্মার্ট কোচ পরামর্শ (${esc(examTitle)})</div>
-          <p class="small" style="margin:4px 0 0;">${tip}${wrong > 0 ? ` (এ পরীক্ষায় <strong>${wrong}টি</strong> ভুল ও <strong>${skipped}টি</strong> স্কিপ — নির্ভুলতা ${acc}% / ${total}Q)` : ''}</p>
+          <div class="coach-title">${tier.icon} স্মার্ট গ্রোথ কোচ (${esc(examTitle)})</div>
+          <p class="small" style="margin:4px 0 0;">${tip}${wrong > 0 ? ` <span class="muted">(${wrong}টি রিভিশনযোগ্য • ${skipped}টি স্কিপ • নির্ভুলতা ${acc}% / ${total}Q)</span>` : ''}</p>
         </div>
         <div class="coach-col coach-mot-box">
           <div class="coach-mot-quote">“${esc(mot.quote)}”</div>
@@ -1253,9 +1352,24 @@
     // SVG circular accuracy ring math (radius = 52)
     const R = 52;
     const C = 2 * Math.PI * R;
-    const ringOffset = C * (1 - Math.min(100, Math.max(0, overallAccNum)) / 100);
-    const accColor = overallAccNum >= 75 ? '#0f766e' : overallAccNum >= 50 ? '#d97706' : '#64748b';
+    const overallTier = getGrowthTier(overallAccNum);
+    const ringVisualPct = overallAccNum === 0 ? 0 : Math.max(overallAccNum, 5);
+    const ringOffset = C * (1 - Math.min(100, ringVisualPct) / 100);
+    const accColor = overallTier.color;
     const greeting = getGreetingBn();
+
+    const masteryCnt = subjStats.filter(s => s.pct >= 80).length;
+    const growingCnt = subjStats.filter(s => s.pct >= 35 && s.pct < 80).length;
+    const focusCnt = subjStats.filter(s => s.pct < 35).length;
+
+    const filteredAttempts = attempts.filter(a => {
+      const pVal = Number(a.accuracy_pct || 0);
+      if (profileHistoryFilter === 'strong') return pVal >= 60;
+      if (profileHistoryFilter === 'review') return pVal < 60 || (a.wrong_count || 0) > 0;
+      return true;
+    });
+    const visibleAttempts = profileHistoryShowAll ? filteredAttempts : filteredAttempts.slice(0, 8);
+    const sparkHtml = renderJourneySparkline(attempts);
 
     el.innerHTML = `
       ${p.is_blocked ? `<div class="trap-card" style="margin-bottom:14px;">🚫 আপনার অ্যাকাউন্টটি অ্যাডমিন কর্তৃক সাময়িকভাবে স্থগিত করা হয়েছে।</div>` : ''}
@@ -1333,15 +1447,15 @@
             <div class="prof-card-eyebrow">সার্বিক পারফরম্যান্স</div>
             <div class="prof-ring-wrap">
               <svg class="prof-ring-svg" viewBox="0 0 130 130" aria-label="Overall Accuracy">
-                <circle class="prof-ring-track" cx="65" cy="65" r="${R}"></circle>
-                <circle class="prof-ring-prog" cx="65" cy="65" r="${R}"
+                <circle class="prof-ring-track" cx="65" cy="65" r="${R}"${overallAccNum === 0 ? ' stroke-dasharray="5 5"' : ''}></circle>
+                ${overallAccNum > 0 ? `<circle class="prof-ring-prog" cx="65" cy="65" r="${R}"
                   stroke="${accColor}"
                   stroke-dasharray="${C.toFixed(1)}"
-                  stroke-dashoffset="${ringOffset.toFixed(1)}"></circle>
+                  stroke-dashoffset="${ringOffset.toFixed(1)}"></circle>` : ''}
               </svg>
               <div class="prof-ring-center">
-                <strong class="prof-ring-val">${overallAcc}%</strong>
-                <span class="prof-ring-lbl">Accuracy</span>
+                <strong class="prof-ring-val" style="color:${accColor};">${overallAcc}%</strong>
+                <span class="prof-ring-lbl">${overallTier.icon} ${overallTier.label}</span>
               </div>
             </div>
             <div class="prof-ring-foot">
@@ -1363,9 +1477,9 @@
               <span class="prof-kpi-ico">✅</span>
               <div><div class="prof-kpi-lbl">সঠিক উত্তর</div><div class="prof-kpi-num">${totalRight}</div></div>
             </div>
-            <div class="prof-kpi-card tone-rose">
-              <span class="prof-kpi-ico">❌</span>
-              <div><div class="prof-kpi-lbl">ভুল উত্তর</div><div class="prof-kpi-num">${totalWrong}</div></div>
+            <div class="prof-kpi-card tone-indigo">
+              <span class="prof-kpi-ico">📖</span>
+              <div><div class="prof-kpi-lbl">শেখার সুযোগ</div><div class="prof-kpi-num">${totalWrong}</div></div>
             </div>
             <div class="prof-kpi-card tone-blue">
               <span class="prof-kpi-ico">📚</span>
@@ -1444,67 +1558,190 @@
           </div>
         </section>
 
-        <!-- 4. WEAK-SUBJECT ANALYZER -->
-        <section class="prof-section-card">
+        <!-- 4. SKILL & GROWTH ANALYZER (UPLIFTING EXECUTIVE BENTO) -->
+        <section class="prof-section-card growth-analyzer-card">
           <div class="prof-card-head" style="margin-bottom:12px;">
-            <span class="prof-card-eyebrow">📊 সাবজেক্টভিত্তিক দক্ষতা বিশ্লেষণ (Weak-Subject Analyzer)</span>
-            <span class="small muted">${subjStats.length}টি বিষয় ট্র্যাকড</span>
+            <div>
+              <span class="prof-card-eyebrow">🌱 সাবজেক্টভিত্তিক দক্ষতা ও অগ্রগতির মানচিত্র (Skill &amp; Growth Analyzer)</span>
+              <div class="small muted" style="margin-top:2px;">কোন বিষয়ে কতটা এগিয়েছেন এবং কোথায় ১০ মিনিট ঝালাই দিলেই স্কোর বাড়বে — এক নজরে দেখুন!</div>
+            </div>
+            <span class="bcs-tag">${subjStats.length}টি বিষয় ট্র্যাকড</span>
           </div>
-          ${subjStats.length === 0 ? `<p class="muted small" style="margin:0;">পরীক্ষা দেওয়া শুরু করলেই এখানে প্রতিটি বিষয়ের শক্তি ও দুর্বলতার গ্রাফ দেখাবে।</p>` : `
-            <div class="analyzer-grid">
+
+          ${subjStats.length === 0 ? `
+            <div class="growth-empty-box">
+              <div class="growth-empty-ico">🚀</div>
+              <div>
+                <strong>আপনার দক্ষতার মানচিত্র প্রস্তুত হচ্ছে!</strong>
+                <p class="small muted" style="margin:4px 0 10px;">চাপমুক্তভাবে প্রথম একটি ছোট ১০ প্রশ্নের অনুশীলন দিন — আমরা সুন্দরভাবে আপনার অগ্রগতি সাজিয়ে দেব।</p>
+                <button type="button" class="btn btn-primary btn-sm" id="btnGrowthQuickStart">⚡ প্রথম অনুশীলন শুরু করুন →</button>
+              </div>
+            </div>
+          ` : `
+            <div class="growth-coach-banner">
+              <div class="growth-summary-pills">
+                <span class="growth-tier-pill tier-mastery">🏆 মাস্টারি: ${masteryCnt}</span>
+                <span class="growth-tier-pill tier-advancing">🚀/📈 অগ্রগতির পথে: ${growingCnt}</span>
+                <span class="growth-tier-pill tier-foundation">🌱 ফোকাস জোন: ${focusCnt}</span>
+              </div>
+              <div class="growth-coach-copy">
+                ${focusCnt > 0
+                  ? `💡 <strong>ইতিবাচক পরামর্শ:</strong> নিচের <strong>ফাউন্ডেশন ধাপের</strong> যেকোনো ১টি বিষয়ে "📖 পড়ুন" ক্লিক করে ১৫ মিনিট দাগিয়ে পড়লেই পরের পরীক্ষায় দারুণ উন্নতি দেখবেন!`
+                  : masteryCnt === subjStats.length
+                    ? `🎉 <strong>অসাধারণ!</strong> আপনার সবগুলো ট্র্যাকড বিষয়ই এখন মাস্টারি জোনে — নিয়মিত রিভিশন ধরে রাখুন!`
+                    : `✨ <strong>চমৎকার গতি!</strong> আপনি দারুণভাবে এগিয়ে যাচ্ছেন — নিয়মিত অনুশীলন করলেই প্রতিটি বিষয় মাস্টারি জোনে পৌঁছে যাবে!`}
+              </div>
+            </div>
+
+            <div class="growth-subj-grid">
               ${subjStats.slice(0, 12).map(s => {
-                const lvl = s.pct >= 75 ? 'strong' : s.pct >= 50 ? 'mid' : 'weak';
-                const tag = s.pct >= 75 ? 'Strong' : s.pct >= 50 ? 'Improving' : 'Needs Focus';
+                const tier = getGrowthTier(s.pct);
+                const sid = resolveSubjectIdByName(s.name);
+                const barW = s.pct === 0 ? 4 : Math.max(s.pct, 6);
                 return `
-                  <div class="analyzer-row">
-                    <div class="analyzer-top">
-                      <strong>${esc(s.name)}</strong>
-                      <span class="small muted">✅ ${s.right} • ❌ ${s.wrong} &nbsp;<span class="prof-lvl-pill lvl-${lvl}">${s.pct}% • ${tag}</span></span>
+                  <article class="growth-subj-card tier-${tier.key}">
+                    <div class="growth-card-main">
+                      ${renderMiniRingSvg(s.pct, tier.color, 52, 5)}
+                      <div class="growth-card-info">
+                        <div class="growth-card-top">
+                          <h4 class="growth-subj-name">${esc(s.name)}</h4>
+                          <span class="growth-tier-pill tier-${tier.key}">${tier.icon} ${tier.label}</span>
+                        </div>
+                        <div class="growth-bar-track">
+                          <div class="growth-bar-fill tier-${tier.key}" style="width:${barW}%"></div>
+                        </div>
+                        <div class="growth-card-foot">
+                          <div class="growth-stat-chips">
+                            <span class="g-chip g-chip-ok">✨ ${s.right} সঠিক</span>
+                            <span class="g-chip g-chip-learn">📖 ${s.wrong} শেখার বাকি</span>
+                          </div>
+                          ${sid ? `<button type="button" class="growth-study-btn btn-growth-open-subj" data-sid="${esc(sid)}">📖 পড়ুন →</button>` : `<button type="button" class="growth-study-btn btn-growth-practice">অনুশীলন →</button>`}
+                        </div>
+                      </div>
                     </div>
-                    <div class="progress-track"><div class="progress-fill ${lvl}" style="width:${s.pct}%"></div></div>
-                  </div>
+                  </article>
                 `;
               }).join('')}
             </div>
           `}
         </section>
 
-        <!-- 5. EXAM HISTORY TABLE -->
+        <!-- 5. EXAM JOURNEY & HISTORY (EXECUTIVE FEED + SPARKLINE) -->
+        <section class="prof-section-card exam-journey-section">
+          <div class="prof-card-head" style="margin-bottom:12px;flex-wrap:wrap;gap:10px;">
+            <div>
+              <span class="prof-card-eyebrow">📜 সাম্প্রতিক পরীক্ষার রেজাল্ট ও অগ্রগতির যাত্রা</span>
+              <div class="small muted" style="margin-top:2px;">প্রতিটি পরীক্ষাই আপনার প্রস্তুতির একেকটি মাইলফলক — যেকোনো পরীক্ষার ব্যাখ্যা এক ক্লিকে দেখুন।</div>
+            </div>
+            <div class="chip-group" style="margin:0;">
+              <button type="button" class="chip ${profileHistoryFilter === 'all' ? 'active' : ''}" data-phf="all">সব (${attempts.length})</button>
+              <button type="button" class="chip ${profileHistoryFilter === 'strong' ? 'active' : ''}" data-phf="strong">🏆 ৬০%+</button>
+              <button type="button" class="chip ${profileHistoryFilter === 'review' ? 'active' : ''}" data-phf="review">🌱 রিভিশনযোগ্য</button>
+            </div>
+          </div>
+
+          ${attempts.length === 0 ? `
+            <div class="growth-empty-box">
+              <div class="growth-empty-ico">🎯</div>
+              <div>
+                <strong>এখনো কোনো পরীক্ষা দেননি!</strong>
+                <p class="small muted" style="margin:4px 0 10px;">নিজের পছন্দের বিষয় ও সময় বেছে নিয়ে আজই প্রথম মডেল টেস্টটি দিন।</p>
+                <button type="button" class="btn btn-primary btn-sm" id="btnHistoryQuickStart">🎯 নতুন কাস্টম টেস্ট দিন →</button>
+              </div>
+            </div>
+          ` : `
+            ${sparkHtml}
+
+            ${visibleAttempts.length === 0 ? `
+              <div class="empty-state">এই ফিল্টারে কোনো পরীক্ষা পাওয়া যায়নি।</div>
+            ` : `
+              <div class="exam-journey-list">
+                ${visibleAttempts.map((a) => {
+                  const origIdx = attempts.indexOf(a);
+                  const tier = getGrowthTier(a.accuracy_pct);
+                  const tot = Math.max(1, Number(a.total_questions || 1));
+                  const okW = Math.round(((a.correct_count || 0) / tot) * 100);
+                  const learnW = Math.round(((a.wrong_count || 0) / tot) * 100);
+                  const skipW = Math.max(0, 100 - okW - learnW);
+                  const durMin = Math.max(1, Math.round(Number(a.duration_seconds || 60) / 60));
+                  return `
+                    <article class="exam-journey-card tier-${tier.key}">
+                      <div class="ej-left">
+                        ${renderMiniRingSvg(a.accuracy_pct, tier.color, 58, 5.2, `${Math.round(Number(a.accuracy_pct || 0))}%`)}
+                        <span class="ej-net-badge">Net ${a.net_score}/${a.total_questions}</span>
+                      </div>
+
+                      <div class="ej-center">
+                        <div class="ej-title-row">
+                          <h4 class="ej-title">${esc(a.exam_title)}</h4>
+                          <span class="growth-tier-pill tier-${tier.key}">${tier.icon} ${tier.label}</span>
+                        </div>
+                        <div class="ej-meta">
+                          <span class="bcs-tag">${esc(a.exam_category)}</span>
+                          <span>📅 ${esc(formatDateBn(a.created_at))}</span>
+                          <span>⏱ ${durMin} মি.</span>
+                        </div>
+                        <div class="ej-encourage">${tier.msg}</div>
+                        <div class="ej-ratio-bar" title="সঠিক: ${a.correct_count} | রিভিশনযোগ্য: ${a.wrong_count} | স্কিপ: ${a.skipped_count}">
+                          <span class="ej-seg ej-seg-ok" style="width:${okW}%"></span>
+                          <span class="ej-seg ej-seg-learn" style="width:${learnW}%"></span>
+                          <span class="ej-seg ej-seg-skip" style="width:${skipW}%"></span>
+                        </div>
+                        <div class="ej-stats-row">
+                          <span class="g-chip g-chip-ok">✅ ${a.correct_count} সঠিক</span>
+                          <span class="g-chip g-chip-learn">📖 ${a.wrong_count} রিভিশন</span>
+                          <span class="g-chip g-chip-skip">⏭ ${a.skipped_count} স্কিপ</span>
+                        </div>
+                      </div>
+
+                      <div class="ej-actions">
+                        <button type="button" class="btn btn-primary btn-sm btn-review-attempt" data-aidx="${origIdx}">👁 ব্যাখ্যা দেখুন</button>
+                        ${(a.wrong_count || 0) > 0 ? `<button type="button" class="btn btn-outline btn-sm btn-review-wrong" data-aidx="${origIdx}">🌱 ভুলগুলো রিভিউ</button>` : ''}
+                      </div>
+                    </article>
+                  `;
+                }).join('')}
+              </div>
+
+              ${filteredAttempts.length > 8 ? `
+                <div style="text-align:center;margin-top:12px;">
+                  <button type="button" class="btn btn-outline btn-sm" id="btnToggleAllHistory">
+                    ${profileHistoryShowAll ? 'সংক্ষিপ্ত করুন ↑' : `আরও ${filteredAttempts.length - 8}টি পরীক্ষা দেখুন ↓`}
+                  </button>
+                </div>
+              ` : ''}
+            `}
+          `}
+        </section>
+
+        <!-- 6. PLATFORM DISCOVERY STRIP -->
         <section class="prof-section-card">
           <div class="prof-card-head" style="margin-bottom:12px;">
-            <span class="prof-card-eyebrow">📜 সাম্প্রতিক পরীক্ষার রেজাল্ট ও হিস্ট্রি</span>
-            <span class="bcs-tag">${attempts.length}টি পরীক্ষা</span>
+            <span class="prof-card-eyebrow">✨ আজ আরও যা ঘুরে দেখতে পারেন</span>
+            <span class="small muted">১০০% ফ্রি • ১ ক্লিকে চালু</span>
           </div>
-          ${attempts.length === 0 ? `<div class="empty-state">এখনো কোনো পরীক্ষা দেননি! উপরের <strong>🎯 নতুন কাস্টম টেস্ট</strong> বাটন থেকে প্রথম পরীক্ষা শুরু করুন।</div>` : `
-            <div class="table-scroll">
-              <table class="blueprint-table prof-history-table" style="margin:0;">
-                <thead>
-                  <tr>
-                    <th>তারিখ</th>
-                    <th>পরীক্ষার নাম</th>
-                    <th>প্রশ্ন</th>
-                    <th>ফলাফল</th>
-                    <th>Net Score</th>
-                    <th>Accuracy</th>
-                    <th>রিভিউ</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  ${attempts.map((a, idx) => `
-                    <tr>
-                      <td class="small muted">${esc(formatDateBn(a.created_at))}</td>
-                      <td><strong>${esc(a.exam_title)}</strong><br/><span class="small muted">${esc(a.exam_category)}</span></td>
-                      <td>${a.total_questions}</td>
-                      <td><span style="color:var(--primary);font-weight:700;">✅ ${a.correct_count}</span> <span class="muted">/</span> <span style="color:var(--red);font-weight:700;">❌ ${a.wrong_count}</span> <span class="muted">/ ⏭ ${a.skipped_count}</span></td>
-                      <td><span class="prof-score-chip">${a.net_score}</span></td>
-                      <td><strong>${a.accuracy_pct}%</strong></td>
-                      <td><button class="btn btn-sm btn-outline btn-review-attempt" data-aidx="${idx}">👁 রিভিউ</button></td>
-                    </tr>
-                  `).join('')}
-                </tbody>
-              </table>
-            </div>
-          `}
+          <div class="prof-discover-grid">
+            <button type="button" class="prof-discover-card" data-jump-view="subject-care">
+              <span class="pd-ico">🖍️</span>
+              <strong>বই দাগিয়ে পড়ুন (২৫টি বই)</strong>
+              <span class="small muted">৪ রঙের হাইলাইটার ও পেন্সিল দিয়ে গুরুত্বপূর্ণ লাইন সেভ করুন</span>
+            </button>
+            <button type="button" class="prof-discover-card" data-jump-view="career-guide">
+              <span class="pd-ico">🏛️</span>
+              <strong>Govt &amp; BCS Career Guide</strong>
+              <span class="small muted">২৬ ক্যাডার, ৩৬ সংস্থা ও ৯ম পে-স্কেল ২০২৬ ক্যালকুলেটর</span>
+            </button>
+            <button type="button" class="prof-discover-card" data-jump-view="viva-hub">
+              <span class="pd-ico">🎙️</span>
+              <strong>Viva Experience &amp; মক ড্রিল</strong>
+              <span class="small muted">৬ বোর্ড, ২১৮ প্রশ্নোত্তর ও ৪৫ সেকেন্ড প্র্যাকটিস</span>
+            </button>
+            <button type="button" class="prof-discover-card" data-jump-view="flashcards">
+              <span class="pd-ico">🃏</span>
+              <strong>3D Flashcards ও ৬০ সে. স্প্রিন্ট</strong>
+              <span class="small muted">আনন্দের সাথে সূত্র, অনুচ্ছেদ ও ভোকাবুলারি মুখস্থ</span>
+            </button>
+          </div>
         </section>
       </div>
     `;
@@ -1575,13 +1812,61 @@
     el.querySelectorAll('.btn-review-attempt').forEach(btn => {
       btn.addEventListener('click', () => {
         const att = attempts[Number(btn.dataset.aidx)];
-        if (att) openExamReviewModal(att, p.full_name);
+        if (att) openExamReviewModal(att, p.full_name, 'all');
       });
     });
+
+    el.querySelectorAll('.btn-review-wrong').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const att = attempts[Number(btn.dataset.aidx)];
+        if (att) openExamReviewModal(att, p.full_name, 'wrong');
+      });
+    });
+
+    el.querySelectorAll('[data-phf]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        profileHistoryFilter = btn.dataset.phf;
+        profileHistoryShowAll = false;
+        renderProfileView();
+      });
+    });
+
+    el.querySelector('#btnToggleAllHistory')?.addEventListener('click', () => {
+      profileHistoryShowAll = !profileHistoryShowAll;
+      renderProfileView();
+    });
+
+    el.querySelector('#btnGrowthQuickStart')?.addEventListener('click', () => switchToView('custom-exam'));
+    el.querySelector('#btnHistoryQuickStart')?.addEventListener('click', () => switchToView('custom-exam'));
+    el.querySelectorAll('.btn-growth-practice').forEach(btn => {
+      btn.addEventListener('click', () => switchToView('custom-exam'));
+    });
+    el.querySelectorAll('.btn-growth-open-subj').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const sid = btn.dataset.sid;
+        if (sid && window.openStudySubjectTopic) {
+          window.openStudySubjectTopic(sid, 0);
+        } else {
+          switchToView('subject-care');
+        }
+      });
+    });
+    el.querySelectorAll('[data-jump-view]').forEach(btn => {
+      btn.addEventListener('click', () => switchToView(btn.dataset.jumpView));
+    });
+
+    // Ensure catalog is fetched silently once so "📖 পড়ুন →" buttons map accurately
+    if (!cloud.allCatalog && subjStats.length > 0) {
+      ensureExamSources().then(() => {
+        if (document.getElementById('view-profile')?.classList.contains('active')) {
+          renderProfileView();
+        }
+      }).catch(() => {});
+    }
   }
 
   // ==================== EXAM REVIEW & PRINTABLE SCORECARD MODAL ====================
-  function openExamReviewModal(attempt, candidateName) {
+  function openExamReviewModal(attempt, candidateName, initialFilter = 'all') {
     const modal = document.getElementById('examReviewModal');
     const body = document.getElementById('examReviewBody');
     if (!modal || !body) return;
@@ -1589,7 +1874,8 @@
 
     const details = Array.isArray(attempt.answers_detail) ? attempt.answers_detail : [];
     const letters = ['A', 'B', 'C', 'D'];
-    let filterMode = 'all';
+    let filterMode = initialFilter || 'all';
+    const revTier = getGrowthTier(attempt.accuracy_pct);
 
     function draw() {
       const visible = details.filter(d => {
@@ -1601,28 +1887,29 @@
 
       body.innerHTML = `
         <div class="scorecard-box" id="printableScorecard">
-          <div class="row-gap" style="justify-content:space-between;margin-bottom:10px;">
+          <div class="row-gap" style="justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;">
             <div>
-              <div class="small" style="opacity:0.85;">অধ্যবসায় — Official Exam Scorecard</div>
-              <h3 style="margin:2px 0;color:#fff;">${esc(attempt.exam_title)}</h3>
-              <div class="small" style="opacity:0.9;">👤 ${esc(candidateName || 'Candidate')} • 📅 ${esc(formatDateBn(attempt.created_at))}</div>
+              <span class="growth-banner-pill">${revTier.icon} ${revTier.label}</span>
+              <h3 style="margin:5px 0 2px;color:#fff;">${esc(attempt.exam_title)}</h3>
+              <div class="small" style="opacity:0.92;">👤 ${esc(candidateName || 'Candidate')} • 📅 ${esc(formatDateBn(attempt.created_at))}</div>
+              <div class="small" style="opacity:0.94;margin-top:4px;">${revTier.msg}</div>
             </div>
             <button class="btn btn-sm btn-light-ghost" id="btnPrintScorecard">🖨 Print / Save PDF</button>
           </div>
           <div class="scorecard-stats">
             <div><span>Net Score</span><strong>${attempt.net_score} / ${attempt.total_questions}</strong></div>
-            <div><span>Right ✅</span><strong>${attempt.correct_count}</strong></div>
-            <div><span>Wrong ❌</span><strong>${attempt.wrong_count}</strong></div>
-            <div><span>Skipped ⏭</span><strong>${attempt.skipped_count}</strong></div>
+            <div><span>সঠিক ✅</span><strong>${attempt.correct_count}</strong></div>
+            <div><span>রিভিশনযোগ্য 📖</span><strong>${attempt.wrong_count}</strong></div>
+            <div><span>স্কিপ ⏭</span><strong>${attempt.skipped_count}</strong></div>
             <div><span>Accuracy</span><strong>${attempt.accuracy_pct}%</strong></div>
           </div>
         </div>
 
         <div class="chip-group" style="margin:14px 0;">
-          <button class="chip ${filterMode === 'all' ? 'active' : ''}" data-rf="all">All (${details.length})</button>
-          <button class="chip ${filterMode === 'wrong' ? 'active' : ''}" data-rf="wrong">❌ Wrong Only (${attempt.wrong_count})</button>
-          <button class="chip ${filterMode === 'right' ? 'active' : ''}" data-rf="right">✅ Right (${attempt.correct_count})</button>
-          <button class="chip ${filterMode === 'skipped' ? 'active' : ''}" data-rf="skipped">⏭ Skipped (${attempt.skipped_count})</button>
+          <button class="chip ${filterMode === 'all' ? 'active' : ''}" data-rf="all">সবগুলো (${details.length})</button>
+          <button class="chip ${filterMode === 'wrong' ? 'active' : ''}" data-rf="wrong">📖 রিভিশনযোগ্য (${attempt.wrong_count})</button>
+          <button class="chip ${filterMode === 'right' ? 'active' : ''}" data-rf="right">✅ সঠিক (${attempt.correct_count})</button>
+          <button class="chip ${filterMode === 'skipped' ? 'active' : ''}" data-rf="skipped">⏭ স্কিপ (${attempt.skipped_count})</button>
         </div>
 
         ${visible.length === 0 ? `<div class="empty-state">এই ফিল্টারে কোনো প্রশ্ন নেই।</div>` : visible.map((d, i) => `
@@ -1807,25 +2094,32 @@
         });
         const negCut = wrong * ce.negMark;
         const net = Math.max(0, right - negCut).toFixed(2);
-        const acc = (right + wrong) > 0 ? ((right / (right + wrong)) * 100).toFixed(1) : '0.0';
+        const accNum = (right + wrong) > 0 ? Number(((right / (right + wrong)) * 100).toFixed(1)) : 0;
+        const acc = accNum.toFixed(1);
+        const ceTier = getGrowthTier(accNum);
         resultHtml = `
-          <div class="score-banner">
-            <div class="row-gap" style="justify-content:space-between;margin-bottom:8px;">
-              <h3 style="margin:0;color:#fff;">🏆 Exam Result Published — ${esc(ce.title)}</h3>
+          <div class="score-banner bn-text">
+            <div class="row-gap" style="justify-content:space-between;margin-bottom:8px;flex-wrap:wrap;gap:10px;">
+              <div>
+                <span class="growth-banner-pill">${ceTier.icon} ${ceTier.label}</span>
+                <h3 style="margin:5px 0 2px;color:#fff;">✨ ফলাফল প্রকাশিত — ${esc(ce.title)}</h3>
+                <p class="small" style="margin:0;opacity:0.95;">${ceTier.msg}</p>
+              </div>
               <div class="row-gap">
+                ${wrong > 0 ? `<button class="btn btn-sm btn-light-ghost" id="btnScrollFirstWrong">📖 ভুলগুলো রিভিউ</button>` : ''}
                 <button class="btn btn-sm btn-light-ghost" id="btnPrintCustomResult">🖨 Print Scorecard</button>
                 <button class="btn btn-sm btn-light-ghost" id="btnNewCustomExam">↺ New Exam</button>
               </div>
             </div>
             <div class="scorecard-stats">
               <div><span>Net Score</span><strong>${net} / ${ce.questions.length}</strong></div>
-              <div><span>Right ✅</span><strong>${right}</strong></div>
-              <div><span>Wrong ❌</span><strong>${wrong}</strong></div>
-              <div><span>Skipped ⏭</span><strong>${skipped}</strong></div>
-              <div><span>Neg Cut (-${ce.negMark})</span><strong>-${negCut.toFixed(2)}</strong></div>
+              <div><span>সঠিক ✅</span><strong>${right}</strong></div>
+              <div><span>রিভিশনযোগ্য 📖</span><strong>${wrong}</strong></div>
+              <div><span>স্কিপ ⏭</span><strong>${skipped}</strong></div>
+              <div><span>নেগেটিভ (-${ce.negMark})</span><strong>-${negCut.toFixed(2)}</strong></div>
               <div><span>Accuracy</span><strong>${acc}%</strong></div>
             </div>
-            <p class="small" style="opacity:0.92;margin-top:8px;">✅ আপনার রেজাল্ট প্রোফাইলে এবং সব ভুল প্রশ্ন ক্লাউড <strong>Mistake Bank</strong>-এ স্বয়ংক্রিয়ভাবে সেভ হয়েছে!</p>
+            <p class="small" style="opacity:0.92;margin-top:8px;">💡 আপনার রেজাল্ট প্রোফাইলে এবং শেখার বাকি প্রশ্নগুলো ক্লাউড <strong>Mistake-to-Mastery Bank</strong>-এ স্বয়ংক্রিয়ভাবে সেভ হয়েছে!</p>
           </div>
           ${renderPostExamCoachHtml(ce.title, right, wrong, skipped)}
         `;
@@ -1941,6 +2235,10 @@
         renderCustomExamView();
       });
       el.querySelector('#btnPrintCustomResult')?.addEventListener('click', () => window.print());
+      el.querySelector('#btnScrollFirstWrong')?.addEventListener('click', () => {
+        const wIdx = ce.questions.findIndex((q, idx) => ce.answers[idx] !== undefined && ce.answers[idx] !== q.ans);
+        if (wIdx >= 0) document.getElementById(`ce-q-${wIdx}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
       el.querySelector('#btnCeStyleCards')?.addEventListener('click', () => { ce.viewStyle = 'cards'; renderCustomExamView(); });
       el.querySelector('#btnCeStyleSheet')?.addEventListener('click', () => { ce.viewStyle = 'sheet'; renderCustomExamView(); });
       el.querySelector('#cbCeStrictLock')?.addEventListener('change', (e) => { ce.strictOmrLock = e.target.checked; renderCustomExamView(); });
@@ -2365,15 +2663,18 @@
     }
 
     el.innerHTML = `
-      <div class="page-header-row">
-        <div>
-          <h2>❌ Cloud Mistake Bank (${list.length} ভুল প্রশ্ন)</h2>
-          <p class="muted bn-text">আপনার সব পরীক্ষার ভুল প্রশ্ন এখানে ক্লাউডে সংরক্ষিত আছে। প্রতিটি ব্যাখ্যা পড়ে নিন অথবা ভুল প্রশ্নগুলো নিয়ে রি-টেস্ট দিন!</p>
+      <div class="hero-banner bn-text" style="margin-bottom:18px;">
+        <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;gap:12px;">
+          <div>
+            <span class="growth-banner-pill">💡 ভুল থেকেই সেরা প্রস্তুতি</span>
+            <h2 style="margin:6px 0 4px;">Mistake-to-Mastery Bank (${list.length}টি রিভিশনযোগ্য প্রশ্ন)</h2>
+            <p style="margin:0;">যেকোনো ভুল প্রশ্ন মানেই শেখার নতুন সুযোগ! ব্যাখ্যা পড়ে "✓ Mastered" দিন অথবা ছোট রি-টেস্ট দিয়ে আত্মবিশ্বাস বাড়ান।</p>
+          </div>
+          ${list.length > 0 ? `<button class="btn btn-light-ghost" id="btnStartMistakeRetest" style="font-weight:700;">🔁 রিভিশন রি-টেস্ট দিন (${Math.min(20, list.length)})</button>` : ''}
         </div>
-        ${list.length > 0 ? `<button class="btn btn-primary" id="btnStartMistakeRetest">🔁 Re-Test Only My Mistakes (${Math.min(20, list.length)})</button>` : ''}
       </div>
 
-      ${list.length === 0 ? `<div class="empty-state">🎉 কোনো অমীমাংসিত ভুল প্রশ্ন নেই! <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks</strong>-এ পরীক্ষা দিন।</div>` : list.map((m) => `
+      ${list.length === 0 ? `<div class="empty-state">🎉 দারুণ! কোনো অমীমাংসিত প্রশ্ন বাকি নেই। <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks</strong> থেকে নতুন অনুশীলন শুরু করুন।</div>` : list.map((m) => `
         <div class="mcq-card">
           <div class="card-meta-top">
             <span class="bcs-tag">${esc(m.subject_name || m.source_tag || 'Exam')}</span>

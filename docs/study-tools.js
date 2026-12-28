@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v53';
+  const ASSET_VER = '20261229v54';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -913,15 +913,34 @@
       const parsed = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}');
       return {
         quickNotes: Array.isArray(parsed.quickNotes) ? parsed.quickNotes : [],
-        chapterNotes: parsed.chapterNotes && typeof parsed.chapterNotes === 'object' ? parsed.chapterNotes : {}
+        chapterNotes: parsed.chapterNotes && typeof parsed.chapterNotes === 'object' ? parsed.chapterNotes : {},
+        highlights: parsed.highlights && typeof parsed.highlights === 'object' ? parsed.highlights : {}
       };
     } catch {
-      return { quickNotes: [], chapterNotes: {} };
+      return { quickNotes: [], chapterNotes: {}, highlights: {} };
     }
   }
 
   let notesStore = loadNotesStore();
   let notesSearchQuery = '';
+  let hlFilterStyle = 'all';
+
+  function getHighlightsStore() {
+    if (!notesStore.highlights || typeof notesStore.highlights !== 'object') {
+      notesStore.highlights = {};
+    }
+    return notesStore.highlights;
+  }
+
+  function setHighlightsStore(hlMap) {
+    notesStore.highlights = (hlMap && typeof hlMap === 'object') ? hlMap : {};
+    saveNotesStore();
+  }
+
+  function countAllHighlights(map) {
+    const src = map || notesStore.highlights || {};
+    return Object.values(src).reduce((sum, arr) => sum + (Array.isArray(arr) ? arr.length : 0), 0);
+  }
 
   function saveNotesStore() {
     try { localStorage.setItem(NOTES_KEY, JSON.stringify(notesStore)); } catch {}
@@ -935,7 +954,7 @@
     const b = document.getElementById('navNotesCount');
     if (!b) return;
     const chCount = Object.values(notesStore.chapterNotes || {}).filter(n => n && n.text && n.text.trim()).length;
-    b.textContent = (notesStore.quickNotes || []).length + chCount;
+    b.textContent = (notesStore.quickNotes || []).length + chCount + countAllHighlights();
   }
 
   function getChapterNote(key) {
@@ -975,6 +994,27 @@
       .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''))
       .filter(n => !q || `${n.subjectName} ${n.topicTitle} ${n.text}`.toLowerCase().includes(q));
 
+    const hlMetaMap = {
+      yellow: { icon: '🟡', label: 'হলুদ' },
+      green:  { icon: '🟢', label: 'সবুজ' },
+      pink:   { icon: '🩷', label: 'গোলাপি' },
+      blue:   { icon: '🔵', label: 'নীল' },
+      pencil: { icon: '✏️', label: 'পেন্সিল' }
+    };
+    const allHighlights = [];
+    Object.entries(getHighlightsStore()).forEach(([ctxKey, arr]) => {
+      if (!Array.isArray(arr)) return;
+      arr.forEach(h => {
+        if (h && h.text) allHighlights.push({ ...h, contextKey: h.contextKey || ctxKey });
+      });
+    });
+    allHighlights.sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
+    const filteredHighlights = allHighlights.filter(h => {
+      if (hlFilterStyle !== 'all' && h.style !== hlFilterStyle) return false;
+      if (q && !`${h.subjectName} ${h.topicTitle} ${h.text} ${h.note || ''}`.toLowerCase().includes(q)) return false;
+      return true;
+    });
+
     el.innerHTML = `
       <div class="hero-banner bn-text" style="margin-bottom:18px;">
         <div class="row-gap" style="justify-content:space-between;">
@@ -1002,6 +1042,44 @@
           </div>
         </div>
       </div>
+
+      ${allHighlights.length > 0 ? `
+        <div class="row-gap" style="justify-content:space-between;margin:0 0 10px;flex-wrap:wrap;">
+          <h3 style="margin:0;">🖍️ বইয়ে দাগানো গুরুত্বপূর্ণ লাইনসমূহ (${filteredHighlights.length})</h3>
+          <div class="chip-group" style="margin:0;">
+            ${[
+              ['all', 'সব'],
+              ['yellow', '🟡 হলুদ'],
+              ['green', '🟢 সবুজ'],
+              ['pink', '🩷 গোলাপি'],
+              ['blue', '🔵 নীল'],
+              ['pencil', '✏️ পেন্সিল']
+            ].map(([id, lbl]) => `<button type="button" class="chip ${hlFilterStyle === id ? 'active' : ''}" data-hl-filter="${id}">${lbl}</button>`).join('')}
+          </div>
+        </div>
+        ${filteredHighlights.length === 0 ? `<div class="empty-state" style="margin-bottom:20px;">এই রঙে কোনো দাগানো লাইন নেই।</div>` : `
+          <div class="notes-grid" style="margin-bottom:22px;">
+            ${filteredHighlights.slice(0, 60).map(h => {
+              const st = hlMetaMap[h.style] || hlMetaMap.yellow;
+              return `
+                <div class="note-card-item hl-rev-card hl-rev-${esc(h.style || 'yellow')}">
+                  <div class="row-gap" style="justify-content:space-between;">
+                    <span class="bcs-tag">${st.icon} ${esc(h.subjectName ? h.subjectName.split('(')[0].trim() : 'Editorial')}</span>
+                    ${h.subjectId ? `<button type="button" class="btn btn-outline btn-sm btn-open-hl-ch" data-sid="${esc(h.subjectId)}" data-tidx="${Number(h.topicIdx || 0)}" data-hlid="${esc(h.id)}">অধ্যায়ে খুলুন →</button>` : ''}
+                  </div>
+                  ${h.topicTitle ? `<strong style="font-size:13.5px;color:var(--navy);">${esc(h.topicTitle)}</strong>` : ''}
+                  <div class="hl-rev-quote bn-text">“${esc(h.text)}”</div>
+                  ${h.note ? `<div class="hl-rev-note bn-text">📝 ${esc(h.note)}</div>` : ''}
+                  <div class="row-gap" style="justify-content:space-between;margin-top:auto;padding-top:6px;border-top:1px solid var(--border);">
+                    <span class="small muted">${esc((h.createdAt || '').slice(0, 10))}</span>
+                    <button type="button" class="btn btn-outline btn-sm btn-del-hl-item" data-hctx="${esc(h.contextKey)}" data-hlid="${esc(h.id)}">🗑 মুছুন</button>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `}
+      ` : ''}
 
       ${chapterList.length > 0 ? `
         <h3 style="margin:0 0 10px;">📖 অধ্যায়ভিত্তিক সংরক্ষিত নোট (${chapterList.length})</h3>
@@ -1076,6 +1154,9 @@
           lines.push(`[অধ্যায় নোট] ${n.subjectName} — ${n.topicTitle}`, n.text, '----------------------------------------', '');
         }
       });
+      allHighlights.forEach(h => {
+        lines.push(`[দাগানো হাইলাইট - ${h.style}] ${h.subjectName || 'Editorial'} — ${h.topicTitle || ''}`, `“${h.text}”`, ...(h.note ? [`মার্জিন নোট: ${h.note}`] : []), '----------------------------------------', '');
+      });
       (notesStore.quickNotes || []).forEach(n => {
         lines.push(`[${n.tag}] ${n.title}`, n.text, '----------------------------------------', '');
       });
@@ -1117,6 +1198,36 @@
         if (window.openStudySubjectTopic) window.openStudySubjectTopic(btn.dataset.sid, Number(btn.dataset.tidx));
       });
     });
+
+    el.querySelectorAll('[data-hl-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        hlFilterStyle = btn.dataset.hlFilter;
+        renderQuickNotes();
+      });
+    });
+
+    el.querySelectorAll('.btn-open-hl-ch').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (window.StudyHighlighter?.scrollToHighlight) window.StudyHighlighter.scrollToHighlight(btn.dataset.hlid);
+        if (window.openStudySubjectTopic) window.openStudySubjectTopic(btn.dataset.sid, Number(btn.dataset.tidx));
+      });
+    });
+
+    el.querySelectorAll('.btn-del-hl-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const ctxKey = btn.dataset.hctx;
+        const hlId = btn.dataset.hlid;
+        const map = getHighlightsStore();
+        if (Array.isArray(map[ctxKey])) {
+          map[ctxKey] = map[ctxKey].filter(x => x.id !== hlId);
+          if (!map[ctxKey].length) delete map[ctxKey];
+          setHighlightsStore(map);
+          window.StudyHighlighter?.refreshActiveContainer?.();
+          notify('হাইলাইট মুছে ফেলা হয়েছে।');
+          renderQuickNotes();
+        }
+      });
+    });
   }
 
   function hydrateFromCloud({ quick_notes, pomodoro_data } = {}) {
@@ -1136,9 +1247,28 @@
           mergedCh[k] = v;
         }
       });
-      notesStore = { quickNotes: [...mergedQuickMap.values()], chapterNotes: mergedCh };
+      const mergedHl = {};
+      const allCtxKeys = new Set([
+        ...Object.keys(quick_notes.highlights || {}),
+        ...Object.keys(localN.highlights || {})
+      ]);
+      allCtxKeys.forEach(ctxKey => {
+        const byId = new Map();
+        const remoteArr = Array.isArray(quick_notes.highlights?.[ctxKey]) ? quick_notes.highlights[ctxKey] : [];
+        const localArr = Array.isArray(localN.highlights?.[ctxKey]) ? localN.highlights[ctxKey] : [];
+        [...remoteArr, ...localArr].forEach(h => {
+          if (!h || !h.id) return;
+          const prev = byId.get(h.id);
+          if (!prev || String(h.createdAt || '') >= String(prev.createdAt || '')) {
+            byId.set(h.id, h);
+          }
+        });
+        if (byId.size) mergedHl[ctxKey] = [...byId.values()].slice(0, 80);
+      });
+      notesStore = { quickNotes: [...mergedQuickMap.values()], chapterNotes: mergedCh, highlights: mergedHl };
       try { localStorage.setItem(NOTES_KEY, JSON.stringify(notesStore)); } catch {}
       updateNotesBadge();
+      window.StudyHighlighter?.refreshActiveContainer?.();
       if (document.getElementById('view-quick-notes')?.classList.contains('active')) renderQuickNotes();
     }
     if (pomodoro_data && typeof pomodoro_data === 'object') {
@@ -1218,6 +1348,8 @@
     expandGroupForView,
     getChapterNote,
     setChapterNote,
+    getHighlightsStore,
+    setHighlightsStore,
     hydrateFromCloud,
     updateSidebarProgressBadge,
     updateNotesBadge,
