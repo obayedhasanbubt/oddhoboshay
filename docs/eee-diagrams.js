@@ -2719,6 +2719,492 @@
         <text x="420" y="142" class="svg-lbl" text-anchor="middle">Boat B = (D + U) / 2   |   Stream S = (D − U) / 2</text>
         <text x="420" y="158" class="svg-lbl-muted" text-anchor="middle">Avg Speed (equal dist) = 2xy / (x + y)</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // IT & CSE BOOK 1: PROGRAMMING (C/C++/JAVA/PYTHON), OOP & DSA (10 SVGs)
+    // =========================================================================
+    'fig-it-memory-layout': {
+      caption: 'Fig. IT1.1: Process Memory Layout (Text/Code, Data/BSS, Heap ↑, Stack ↓ Activation Frames) & Pointer Arithmetic *(p + i)',
+      svg: `<svg viewBox="0 0 560 195" class="eee-svg" role="img" aria-label="Process Memory Layout and Pointer Arithmetic">
+        <!-- Left: Vertical Memory Stack -->
+        <text x="145" y="17" class="svg-fig-sub" text-anchor="middle">(a) Process Memory Segments</text>
+        <text x="58" y="34" class="svg-lbl-muted" text-anchor="end">High Addr</text>
+        <text x="58" y="174" class="svg-lbl-muted" text-anchor="end">Low Addr</text>
+
+        <rect x="68" y="25" width="166" height="28" rx="4" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="151" y="43" class="svg-lbl-red" text-anchor="middle">Stack ↓ (Local, Frames, Ret)</text>
+
+        <rect x="68" y="56" width="166" height="28" rx="4" fill="none" stroke="var(--primary)" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <text x="151" y="74" class="svg-lbl-muted" text-anchor="middle">Free Space (Grows ↓ / ↑)</text>
+
+        <rect x="68" y="87" width="166" height="28" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="151" y="105" class="svg-lbl-accent" text-anchor="middle">Heap ↑ (malloc / new)</text>
+
+        <rect x="68" y="118" width="166" height="22" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="151" y="133" class="svg-lbl" text-anchor="middle">BSS (Uninit global/static = 0)</text>
+
+        <rect x="68" y="143" width="166" height="20" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="151" y="157" class="svg-lbl" text-anchor="middle">Data (Init global/static)</text>
+
+        <rect x="68" y="166" width="166" height="20" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="151" y="180" class="svg-lbl-red" text-anchor="middle">Text / Code (Read-Only)</text>
+
+        <line x1="258" y1="14" x2="258" y2="188" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Pointer Arithmetic -->
+        <text x="410" y="17" class="svg-fig-sub" text-anchor="middle">(b) Pointer Arithmetic: int a[4]</text>
+        <rect x="282" y="48" width="62" height="36" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="344" y="48" width="62" height="36" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="406" y="48" width="62" height="36" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <rect x="468" y="48" width="62" height="36" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="313" y="70" class="svg-lbl-accent" text-anchor="middle">10</text>
+        <text x="375" y="70" class="svg-lbl" text-anchor="middle">20</text>
+        <text x="437" y="70" class="svg-lbl-red" text-anchor="middle">30</text>
+        <text x="499" y="70" class="svg-lbl" text-anchor="middle">40</text>
+        <text x="313" y="98" class="svg-lbl-muted" text-anchor="middle">1000</text>
+        <text x="375" y="98" class="svg-lbl-muted" text-anchor="middle">1004</text>
+        <text x="437" y="98" class="svg-lbl-red" text-anchor="middle">1008</text>
+        <text x="499" y="98" class="svg-lbl-muted" text-anchor="middle">1012</text>
+        <text x="313" y="40" class="svg-lbl-accent" text-anchor="middle">p</text>
+        <text x="437" y="40" class="svg-lbl-red" text-anchor="middle">p + 2</text>
+
+        <rect x="282" y="114" width="248" height="64" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.3"/>
+        <text x="406" y="133" class="svg-lbl" text-anchor="middle">Addr(p + i) = p + i × sizeof(type)</text>
+        <text x="406" y="150" class="svg-lbl-red" text-anchor="middle">*(p + 2) == p[2] == 30 (at 1008)</text>
+        <text x="406" y="167" class="svg-lbl-muted" text-anchor="middle">free(p) without p=NULL ⇒ Dangling Ptr</text>
+      </svg>`
+    },
+
+    'fig-it-oop-pillars': {
+      caption: 'Fig. IT2.1: 4 Pillars of OOP (Encapsulation, Inheritance, Polymorphism, Abstraction) & C++ Virtual Diamond Resolution',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Four Pillars of OOP and Diamond Problem">
+        <text x="165" y="18" class="svg-fig-sub" text-anchor="middle">(a) 4 Core Pillars of OOP</text>
+        <rect x="20" y="32" width="136" height="58" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.7"/>
+        <text x="88" y="54" class="svg-lbl-accent" text-anchor="middle">1. Encapsulation</text>
+        <text x="88" y="70" class="svg-lbl-muted" text-anchor="middle">Data Hiding + Get/Set</text>
+        <text x="88" y="83" class="svg-lbl-muted" text-anchor="middle">(private / protected)</text>
+
+        <rect x="168" y="32" width="136" height="58" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.7"/>
+        <text x="236" y="54" class="svg-lbl-red" text-anchor="middle">2. Inheritance</text>
+        <text x="236" y="70" class="svg-lbl-muted" text-anchor="middle">IS-A Reuse (extends)</text>
+        <text x="236" y="83" class="svg-lbl-muted" text-anchor="middle">Super → Subclass</text>
+
+        <rect x="20" y="102" width="136" height="62" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.7"/>
+        <text x="88" y="123" class="svg-lbl-red" text-anchor="middle">3. Polymorphism</text>
+        <text x="88" y="139" class="svg-lbl-muted" text-anchor="middle">Compile: Overloading</text>
+        <text x="88" y="153" class="svg-lbl-muted" text-anchor="middle">Run: Overriding (vptr)</text>
+
+        <rect x="168" y="102" width="136" height="62" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.7"/>
+        <text x="236" y="123" class="svg-lbl-accent" text-anchor="middle">4. Abstraction</text>
+        <text x="236" y="139" class="svg-lbl-muted" text-anchor="middle">Hide Impl Details</text>
+        <text x="236" y="153" class="svg-lbl-muted" text-anchor="middle">Abstract / Interface</text>
+
+        <line x1="322" y1="14" x2="322" y2="180" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Diamond Problem -->
+        <text x="440" y="18" class="svg-fig-sub" text-anchor="middle">(b) C++ Diamond Problem</text>
+        <rect x="404" y="30" width="72" height="26" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="440" y="47" class="svg-lbl-accent" text-anchor="middle">Base A</text>
+
+        <line x1="422" y1="56" x2="380" y2="82" class="svg-wire-accent"/>
+        <line x1="458" y1="56" x2="500" y2="82" class="svg-wire-accent"/>
+
+        <rect x="344" y="82" width="72" height="26" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="380" y="99" class="svg-lbl" text-anchor="middle">B : virtual A</text>
+        <rect x="464" y="82" width="72" height="26" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="500" y="99" class="svg-lbl" text-anchor="middle">C : virtual A</text>
+
+        <line x1="380" y1="108" x2="422" y2="132" class="svg-wire-accent"/>
+        <line x1="500" y1="108" x2="458" y2="132" class="svg-wire-accent"/>
+
+        <rect x="400" y="132" width="80" height="26" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="440" y="149" class="svg-lbl-red" text-anchor="middle">D (B, C)</text>
+
+        <text x="440" y="176" class="svg-lbl-muted" text-anchor="middle">virtual ⇒ 1 copy of A | Java: Interface</text>
+      </svg>`
+    },
+
+    'fig-it-big-o-curves': {
+      caption: 'Fig. IT3.1: Asymptotic Time Complexity Growth Curves (O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ)) & Master Theorem',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Big O Asymptotic Growth Curves and Master Theorem">
+        <!-- Axes -->
+        <line x1="48" y1="150" x2="294" y2="150" class="svg-wire" stroke-width="1.8"/>
+        <line x1="48" y1="20" x2="48" y2="150" class="svg-wire" stroke-width="1.8"/>
+        <text x="298" y="154" class="svg-lbl-muted">n</text>
+        <text x="42" y="24" class="svg-lbl-muted" text-anchor="end">T(n)</text>
+
+        <!-- O(1) -->
+        <line x1="48" y1="142" x2="288" y2="142" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="272" y="138" class="svg-lbl-accent">O(1)</text>
+        <!-- O(log n) -->
+        <path d="M 52 146 Q 110 124 288 118" fill="none" stroke="var(--primary)" stroke-width="2" stroke-dasharray="4 2"/>
+        <text x="242" y="114" class="svg-lbl-accent">O(log n)</text>
+        <!-- O(n) -->
+        <line x1="48" y1="150" x2="288" y2="86" stroke="var(--primary)" stroke-width="2"/>
+        <text x="258" y="84" class="svg-lbl">O(n)</text>
+        <!-- O(n log n) -->
+        <path d="M 48 150 Q 150 112 248 48" fill="none" stroke="var(--red)" stroke-width="2.1"/>
+        <text x="220" y="45" class="svg-lbl-red">O(n log n)</text>
+        <!-- O(n^2) -->
+        <path d="M 48 150 Q 118 118 166 26" fill="none" stroke="var(--red)" stroke-width="2.4" stroke-dasharray="5 3"/>
+        <text x="148" y="24" class="svg-lbl-red">O(n²)</text>
+        <!-- O(2^n) -->
+        <path d="M 48 150 Q 82 138 104 26" fill="none" stroke="var(--red)" stroke-width="2.6"/>
+        <text x="86" y="24" class="svg-lbl-red">O(2ⁿ)</text>
+        <text x="172" y="172" class="svg-lbl-muted" text-anchor="middle">O(1) &lt; O(log n) &lt; O(n) &lt; O(n log n) &lt; O(n²) &lt; O(2ⁿ)</text>
+
+        <!-- Master Theorem Summary Box -->
+        <rect x="314" y="22" width="228" height="148" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="428" y="42" class="svg-fig-sub" text-anchor="middle">Master Theorem</text>
+        <text x="428" y="59" class="svg-lbl-accent" text-anchor="middle">T(n) = aT(n/b) + f(n), c = log_b(a)</text>
+        <line x1="328" y1="68" x2="528" y2="68" class="svg-wire" opacity="0.4"/>
+        <text x="326" y="88" class="svg-lbl">• Case 1: f(n) = O(n^(c−ε))</text>
+        <text x="342" y="103" class="svg-lbl-accent">⇒ T(n) = Θ(n^c)</text>
+        <text x="326" y="122" class="svg-lbl">• Case 2: f(n) = Θ(n^c log^k n)</text>
+        <text x="342" y="137" class="svg-lbl-red">⇒ T(n) = Θ(n^c log^(k+1) n)</text>
+        <text x="326" y="156" class="svg-lbl">• Case 3: f(n) = Ω(n^(c+ε)) ⇒ Θ(f(n))</text>
+      </svg>`
+    },
+
+    'fig-it-linked-list': {
+      caption: 'Fig. IT4.1: Singly & Doubly Linked List Node Structure (prev | data | next → NULL) & 3-Pointer In-Place Reversal',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Singly and Doubly Linked List Diagram">
+        <!-- Singly LL -->
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(a) Singly Linked List (Head → Node → NULL)</text>
+        <text x="42" y="54" class="svg-lbl-red" text-anchor="middle">HEAD</text>
+        <line x1="62" y1="50" x2="86" y2="50" class="svg-wire-accent" stroke-width="2"/>
+        <polygon points="86,46 94,50 86,54" fill="var(--primary)"/>
+
+        <!-- Node 1 -->
+        <rect x="94" y="34" width="60" height="32" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="154" y="34" width="32" height="32" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="124" y="54" class="svg-lbl-accent" text-anchor="middle">10</text>
+        <text x="170" y="54" class="svg-lbl-muted" text-anchor="middle">•→</text>
+        <line x1="186" y1="50" x2="218" y2="50" class="svg-wire-accent" stroke-width="2"/>
+        <polygon points="218,46 226,50 218,54" fill="var(--primary)"/>
+
+        <!-- Node 2 -->
+        <rect x="226" y="34" width="60" height="32" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="286" y="34" width="32" height="32" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="256" y="54" class="svg-lbl-accent" text-anchor="middle">20</text>
+        <text x="302" y="54" class="svg-lbl-muted" text-anchor="middle">•→</text>
+        <line x1="318" y1="50" x2="350" y2="50" class="svg-wire-accent" stroke-width="2"/>
+        <polygon points="350,46 358,50 350,54" fill="var(--primary)"/>
+
+        <!-- Node 3 -->
+        <rect x="358" y="34" width="60" height="32" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="418" y="34" width="32" height="32" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="388" y="54" class="svg-lbl-accent" text-anchor="middle">30</text>
+        <text x="434" y="54" class="svg-lbl-red" text-anchor="middle">/</text>
+        <line x1="450" y1="50" x2="480" y2="50" class="svg-wire"/>
+        <text x="506" y="54" class="svg-lbl-red" text-anchor="middle">NULL</text>
+
+        <!-- Doubly LL -->
+        <text x="280" y="96" class="svg-fig-sub" text-anchor="middle">(b) Doubly Linked List (prev | data | next)</text>
+        <text x="58" y="128" class="svg-lbl-red" text-anchor="middle">NULL</text>
+        <line x1="78" y1="124" x2="106" y2="124" stroke="var(--red)" stroke-width="1.6"/>
+        <rect x="106" y="108" width="34" height="32" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <rect x="140" y="108" width="54" height="32" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="194" y="108" width="34" height="32" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="123" y="128" class="svg-lbl-muted" text-anchor="middle">←</text>
+        <text x="167" y="128" class="svg-lbl-accent" text-anchor="middle">A</text>
+        <text x="211" y="128" class="svg-lbl-muted" text-anchor="middle">→</text>
+
+        <line x1="228" y1="118" x2="274" y2="118" class="svg-wire-accent" stroke-width="1.6"/>
+        <line x1="228" y1="130" x2="274" y2="130" stroke="var(--red)" stroke-width="1.6"/>
+
+        <rect x="274" y="108" width="34" height="32" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <rect x="308" y="108" width="54" height="32" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <rect x="362" y="108" width="34" height="32" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="291" y="128" class="svg-lbl-muted" text-anchor="middle">←</text>
+        <text x="335" y="128" class="svg-lbl-accent" text-anchor="middle">B</text>
+        <text x="379" y="128" class="svg-lbl-muted" text-anchor="middle">→</text>
+        <line x1="396" y1="124" x2="430" y2="124" class="svg-wire"/>
+        <text x="454" y="128" class="svg-lbl-red" text-anchor="middle">NULL</text>
+
+        <rect x="44" y="150" width="472" height="26" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="280" y="167" class="svg-lbl" text-anchor="middle">Insert@Head: O(1) | Search: O(n) | Cycle: Floyd slow/fast (O(n), O(1)) | Reverse: 3 ptrs</text>
+      </svg>`
+    },
+
+    'fig-it-stack-queue': {
+      caption: 'Fig. IT5.1: Stack LIFO (Push/Pop at Top) & Circular Queue FIFO (rear = (rear + 1) % N, front = (front + 1) % N)',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Stack LIFO and Circular Queue FIFO">
+        <!-- Left: Stack -->
+        <text x="130" y="18" class="svg-fig-sub" text-anchor="middle">(a) Stack (LIFO — O(1))</text>
+        <line x1="78" y1="42" x2="78" y2="152" class="svg-wire" stroke="var(--primary)" stroke-width="2.2"/>
+        <line x1="182" y1="42" x2="182" y2="152" class="svg-wire" stroke="var(--primary)" stroke-width="2.2"/>
+        <line x1="78" y1="152" x2="182" y2="152" class="svg-wire" stroke="var(--primary)" stroke-width="2.2"/>
+
+        <rect x="84" y="120" width="92" height="26" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="130" y="137" class="svg-lbl" text-anchor="middle">10</text>
+        <rect x="84" y="88" width="92" height="26" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="130" y="105" class="svg-lbl" text-anchor="middle">20</text>
+        <rect x="84" y="56" width="92" height="26" rx="3" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="130" y="73" class="svg-lbl-red" text-anchor="middle">30 (TOP)</text>
+        <text x="218" y="73" class="svg-lbl-red" text-anchor="middle">← push/pop</text>
+        <text x="130" y="172" class="svg-lbl-muted" text-anchor="middle">DFS • Recursion • Postfix Eval</text>
+
+        <line x1="274" y1="14" x2="274" y2="182" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Circular Queue Ring -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Circular Queue (FIFO — Mod N)</text>
+        <circle cx="418" cy="94" r="56" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="418" cy="94" r="30" fill="none" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="418" y="98" class="svg-lbl-accent" text-anchor="middle">% N</text>
+
+        <!-- Slot labels around ring -->
+        <text x="418" y="54" class="svg-lbl-red" text-anchor="middle">0 [F]</text>
+        <text x="461" y="98" class="svg-lbl" text-anchor="middle">1</text>
+        <text x="418" y="140" class="svg-lbl-accent" text-anchor="middle">2 [R]</text>
+        <text x="375" y="98" class="svg-lbl-muted" text-anchor="middle">3</text>
+
+        <text x="418" y="168" class="svg-lbl-accent" text-anchor="middle">Full: (rear + 1) % N == front</text>
+        <text x="418" y="182" class="svg-lbl-muted" text-anchor="middle">BFS • CPU Scheduling • Print Spool</text>
+      </svg>`
+    },
+
+    'fig-it-bst-avl': {
+      caption: 'Fig. IT6.1: Binary Search Tree (Left < Root < Right, Inorder Sorted) & AVL Balance Factor BF = h_L − h_R ∈ {−1, 0, +1}',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Binary Search Tree and AVL Rotations">
+        <!-- Left: BST -->
+        <text x="145" y="18" class="svg-fig-sub" text-anchor="middle">(a) BST (Inorder = 20, 30, 40, 50, 70)</text>
+        <line x1="145" y1="48" x2="88" y2="90" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="145" y1="48" x2="202" y2="90" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="88" y1="90" x2="54" y2="134" class="svg-wire"/>
+        <line x1="88" y1="90" x2="122" y2="134" class="svg-wire"/>
+
+        <circle cx="145" cy="48" r="17" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="145" y="53" class="svg-lbl-accent" text-anchor="middle">50</text>
+        <circle cx="88" cy="90" r="16" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="88" y="95" class="svg-lbl" text-anchor="middle">30</text>
+        <circle cx="202" cy="90" r="16" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="202" y="95" class="svg-lbl" text-anchor="middle">70</text>
+        <circle cx="54" cy="134" r="15" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="54" y="139" class="svg-lbl-red" text-anchor="middle">20</text>
+        <circle cx="122" cy="134" r="15" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="122" y="139" class="svg-lbl-red" text-anchor="middle">40</text>
+        <text x="145" y="170" class="svg-lbl" text-anchor="middle">Avg: O(log n) | Skewed Worst: O(n)</text>
+        <text x="145" y="183" class="svg-lbl-muted" text-anchor="middle">Delete 2-child ⇒ Inorder Successor</text>
+
+        <line x1="274" y1="14" x2="274" y2="182" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: AVL Rotation Map -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) AVL Self-Balancing Rotations</text>
+        <rect x="292" y="34" width="250" height="30" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="417" y="53" class="svg-lbl-accent" text-anchor="middle">BF = height(L) − height(R) ∈ {−1, 0, +1}</text>
+
+        <rect x="292" y="72" width="120" height="36" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="352" y="88" class="svg-lbl-accent" text-anchor="middle">LL Imbalance</text>
+        <text x="352" y="101" class="svg-lbl-muted" text-anchor="middle">→ 1 Right Rotate</text>
+        <rect x="422" y="72" width="120" height="36" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="482" y="88" class="svg-lbl-accent" text-anchor="middle">RR Imbalance</text>
+        <text x="482" y="101" class="svg-lbl-muted" text-anchor="middle">→ 1 Left Rotate</text>
+
+        <rect x="292" y="114" width="120" height="36" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="352" y="130" class="svg-lbl-red" text-anchor="middle">LR Imbalance</text>
+        <text x="352" y="143" class="svg-lbl-muted" text-anchor="middle">→ Left then Right</text>
+        <rect x="422" y="114" width="120" height="36" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="482" y="130" class="svg-lbl-red" text-anchor="middle">RL Imbalance</text>
+        <text x="482" y="143" class="svg-lbl-muted" text-anchor="middle">→ Right then Left</text>
+
+        <text x="417" y="172" class="svg-lbl-accent" text-anchor="middle">Strict Height: h ≤ 1.44 log₂(n + 2)</text>
+        <text x="417" y="184" class="svg-lbl-muted" text-anchor="middle">Guaranteed O(log n) Search / Insert / Delete</text>
+      </svg>`
+    },
+
+    'fig-it-heap-hash': {
+      caption: 'Fig. IT7.1: Max-Heap Array Mapping (parent = ⌊(i−1)/2⌋, left = 2i+1, right = 2i+2) & Hash Table Chaining vs Open Addressing',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Max Heap Array Mapping and Hash Table Chaining">
+        <!-- Left: Max-Heap -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) Max-Heap (0-Indexed Array)</text>
+        <line x1="140" y1="46" x2="86" y2="82" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="140" y1="46" x2="194" y2="82" class="svg-wire-accent" stroke-width="1.8"/>
+        <circle cx="140" cy="46" r="16" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/>
+        <text x="140" y="51" class="svg-lbl-red" text-anchor="middle">90</text>
+        <circle cx="86" cy="82" r="15" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="86" y="87" class="svg-lbl-accent" text-anchor="middle">70</text>
+        <circle cx="194" cy="82" r="15" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="194" y="87" class="svg-lbl-accent" text-anchor="middle">50</text>
+        <!-- Array boxes -->
+        <rect x="44" y="112" width="38" height="26" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.5"/>
+        <rect x="82" y="112" width="38" height="26" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <rect x="120" y="112" width="38" height="26" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <rect x="158" y="112" width="38" height="26" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <rect x="196" y="112" width="38" height="26" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="63" y="129" class="svg-lbl-red" text-anchor="middle">90</text>
+        <text x="101" y="129" class="svg-lbl" text-anchor="middle">70</text>
+        <text x="139" y="129" class="svg-lbl" text-anchor="middle">50</text>
+        <text x="177" y="129" class="svg-lbl-muted" text-anchor="middle">30</text>
+        <text x="215" y="129" class="svg-lbl-muted" text-anchor="middle">20</text>
+        <text x="63" y="150" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <text x="101" y="150" class="svg-lbl-muted" text-anchor="middle">1</text>
+        <text x="139" y="150" class="svg-lbl-muted" text-anchor="middle">2</text>
+        <text x="177" y="150" class="svg-lbl-muted" text-anchor="middle">3</text>
+        <text x="215" y="150" class="svg-lbl-muted" text-anchor="middle">4</text>
+        <text x="140" y="168" class="svg-lbl-accent" text-anchor="middle">L=2i+1, R=2i+2, P=⌊(i−1)/2⌋</text>
+        <text x="140" y="182" class="svg-lbl-muted" text-anchor="middle">Build-Heap: O(n) | ExtractMax: O(log n)</text>
+
+        <line x1="274" y1="14" x2="274" y2="182" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Hash Table Chaining -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Hash Table (α = n / m)</text>
+        <rect x="296" y="34" width="44" height="24" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="318" y="50" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="296" y="60" width="44" height="24" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="318" y="76" class="svg-lbl-red" text-anchor="middle">1</text>
+        <rect x="296" y="86" width="44" height="24" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="318" y="102" class="svg-lbl-muted" text-anchor="middle">2</text>
+        <rect x="296" y="112" width="44" height="24" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="318" y="128" class="svg-lbl-accent" text-anchor="middle">3</text>
+        <!-- Chains -->
+        <line x1="340" y1="72" x2="366" y2="72" stroke="var(--red)" stroke-width="1.6"/>
+        <rect x="366" y="61" width="54" height="22" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="393" y="76" class="svg-lbl-red" text-anchor="middle">k=11</text>
+        <line x1="420" y1="72" x2="444" y2="72" stroke="var(--red)" stroke-width="1.6"/>
+        <rect x="444" y="61" width="54" height="22" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="471" y="76" class="svg-lbl-red" text-anchor="middle">k=21</text>
+        <line x1="340" y1="124" x2="366" y2="124" class="svg-wire-accent"/>
+        <rect x="366" y="113" width="54" height="22" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="393" y="128" class="svg-lbl-accent" text-anchor="middle">k=13</text>
+
+        <text x="418" y="154" class="svg-lbl" text-anchor="middle">h(k) = k mod m | Avg Lookup: O(1)</text>
+        <text x="418" y="169" class="svg-lbl-red" text-anchor="middle">Open Addr: Linear, Quad, Double Hash</text>
+        <text x="418" y="182" class="svg-lbl-muted" text-anchor="middle">Chaining Unsuccess ≈ 1 + α</text>
+      </svg>`
+    },
+
+    'fig-it-sorting-tree': {
+      caption: 'Fig. IT8.1: Merge Sort Divide-and-Conquer Recursion Tree (T(n) = 2T(n/2) + cn ⇒ Θ(n log n), log₂n Levels, Stable)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Merge Sort Recursion Tree">
+        <!-- Level 0 -->
+        <rect x="196" y="18" width="108" height="26" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="250" y="35" class="svg-lbl-accent" text-anchor="middle">n   [cost: cn]</text>
+        <text x="498" y="35" class="svg-lbl-red" text-anchor="end">Level 0: cn</text>
+        <!-- Level 1 -->
+        <line x1="226" y1="44" x2="148" y2="68" class="svg-wire-accent"/>
+        <line x1="274" y1="44" x2="352" y2="68" class="svg-wire-accent"/>
+        <rect x="108" y="68" width="80" height="24" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="148" y="84" class="svg-lbl" text-anchor="middle">n / 2</text>
+        <rect x="312" y="68" width="80" height="24" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="352" y="84" class="svg-lbl" text-anchor="middle">n / 2</text>
+        <text x="498" y="84" class="svg-lbl-red" text-anchor="end">Level 1: 2(cn/2) = cn</text>
+        <!-- Level 2 -->
+        <line x1="128" y1="92" x2="86" y2="114" class="svg-wire"/>
+        <line x1="168" y1="92" x2="210" y2="114" class="svg-wire"/>
+        <line x1="332" y1="92" x2="290" y2="114" class="svg-wire"/>
+        <line x1="372" y1="92" x2="414" y2="114" class="svg-wire"/>
+        <rect x="58" y="114" width="56" height="22" rx="4" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="86" y="129" class="svg-lbl-red" text-anchor="middle">n / 4</text>
+        <rect x="182" y="114" width="56" height="22" rx="4" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="210" y="129" class="svg-lbl-red" text-anchor="middle">n / 4</text>
+        <rect x="262" y="114" width="56" height="22" rx="4" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="290" y="129" class="svg-lbl-red" text-anchor="middle">n / 4</text>
+        <rect x="386" y="114" width="56" height="22" rx="4" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="414" y="129" class="svg-lbl-red" text-anchor="middle">n / 4</text>
+        <text x="530" y="129" class="svg-lbl-red" text-anchor="end">4(cn/4) = cn</text>
+        <!-- Summary -->
+        <rect x="34" y="148" width="492" height="28" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="280" y="166" class="svg-lbl-accent" text-anchor="middle">Total = cn × (log₂n + 1) = Θ(n log n) | Stable, Aux Space O(n) | QuickSort Worst O(n²)</text>
+      </svg>`
+    },
+
+    'fig-it-graph-bfs-dfs': {
+      caption: 'Fig. IT9.1: Graph Traversal BFS (Queue — Unweighted Shortest Path) vs DFS (Stack — Cycles/SCC/Topo) & MST / Dijkstra',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Graph BFS DFS MST and Dijkstra">
+        <!-- Small graph on left -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">(a) Weighted Graph (V=5, E=6)</text>
+        <line x1="66" y1="62" x2="146" y2="46" class="svg-wire-accent" stroke-width="2"/>
+        <line x1="66" y1="62" x2="112" y2="128" class="svg-wire-accent" stroke-width="2"/>
+        <line x1="146" y1="46" x2="210" y2="86" stroke="var(--red)" stroke-width="2"/>
+        <line x1="112" y1="128" x2="210" y2="86" class="svg-wire-accent" stroke-width="2"/>
+        <line x1="146" y1="46" x2="112" y2="128" class="svg-wire" stroke-dasharray="3 2"/>
+        <line x1="210" y1="86" x2="234" y2="138" class="svg-wire-accent" stroke-width="2"/>
+
+        <text x="104" y="47" class="svg-lbl-accent">2</text>
+        <text x="74" y="102" class="svg-lbl-accent">4</text>
+        <text x="186" y="59" class="svg-lbl-red">3</text>
+        <text x="166" y="118" class="svg-lbl-accent">1</text>
+        <text x="135" y="92" class="svg-lbl-muted">5</text>
+        <text x="231" y="112" class="svg-lbl-accent">2</text>
+
+        <circle cx="66" cy="62" r="14" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/>
+        <text x="66" y="66" class="svg-lbl-red" text-anchor="middle">A</text>
+        <circle cx="146" cy="46" r="14" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="146" y="50" class="svg-lbl-accent" text-anchor="middle">B</text>
+        <circle cx="112" cy="128" r="14" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="112" y="132" class="svg-lbl-accent" text-anchor="middle">C</text>
+        <circle cx="210" cy="86" r="14" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="210" y="90" class="svg-lbl-accent" text-anchor="middle">D</text>
+        <circle cx="234" cy="138" r="14" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="234" y="142" class="svg-lbl-accent" text-anchor="middle">E</text>
+        <text x="145" y="170" class="svg-lbl-muted" text-anchor="middle">Handshaking: Σ deg(v) = 2∣E∣</text>
+
+        <line x1="274" y1="14" x2="274" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right summary table-cards -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Core Graph Algorithm Map</text>
+        <rect x="292" y="32" width="248" height="30" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="416" y="51" class="svg-lbl-accent" text-anchor="middle">BFS (Queue): O(V + E) • Unwt. Shortest</text>
+        <rect x="292" y="68" width="248" height="30" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="416" y="87" class="svg-lbl" text-anchor="middle">DFS (Stack): O(V + E) • Cycle/SCC/Topo</text>
+        <rect x="292" y="104" width="248" height="30" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="416" y="123" class="svg-lbl-red" text-anchor="middle">Dijkstra: O((V+E) log V) [w ≥ 0 only!]</text>
+        <rect x="292" y="140" width="248" height="30" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="416" y="159" class="svg-lbl-muted" text-anchor="middle">Bellman-Ford: O(VE) • Kruskal: O(E log E)</text>
+      </svg>`
+    },
+
+    'fig-it-dp-table': {
+      caption: 'Fig. IT10.1: Dynamic Programming 0/1 Knapsack Table (Optimal Substructure + Overlapping Subproblems, O(nW)) & P vs NP Hierarchy',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Dynamic Programming Table and P vs NP">
+        <!-- Left: 0/1 Knapsack DP grid -->
+        <text x="148" y="18" class="svg-fig-sub" text-anchor="middle">(a) 0/1 Knapsack DP Table</text>
+        <text x="42" y="56" class="svg-lbl-muted" text-anchor="end">i=0</text>
+        <text x="42" y="86" class="svg-lbl-muted" text-anchor="end">i=1</text>
+        <text x="42" y="116" class="svg-lbl-muted" text-anchor="end">i=2</text>
+        <text x="74" y="36" class="svg-lbl-muted" text-anchor="middle">w=0</text>
+        <text x="116" y="36" class="svg-lbl-muted" text-anchor="middle">1</text>
+        <text x="158" y="36" class="svg-lbl-muted" text-anchor="middle">2</text>
+        <text x="200" y="36" class="svg-lbl-muted" text-anchor="middle">3</text>
+        <text x="242" y="36" class="svg-lbl-muted" text-anchor="middle">4</text>
+
+        <!-- Row 0 -->
+        <rect x="53" y="42" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="74" y="60" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="95" y="42" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="116" y="60" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="137" y="42" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="158" y="60" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="179" y="42" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="200" y="60" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="221" y="42" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="242" y="60" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <!-- Row 1 (wt=2, val=3) -->
+        <rect x="53" y="70" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="74" y="88" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="95" y="70" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="116" y="88" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="137" y="70" width="42" height="28" class="svg-tri-fill" stroke="var(--primary)"/><text x="158" y="88" class="svg-lbl-accent" text-anchor="middle">3</text>
+        <rect x="179" y="70" width="42" height="28" class="svg-tri-fill" stroke="var(--primary)"/><text x="200" y="88" class="svg-lbl-accent" text-anchor="middle">3</text>
+        <rect x="221" y="70" width="42" height="28" class="svg-tri-fill" stroke="var(--primary)"/><text x="242" y="88" class="svg-lbl-accent" text-anchor="middle">3</text>
+        <!-- Row 2 (wt=3, val=4) -->
+        <rect x="53" y="98" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="74" y="116" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="95" y="98" width="42" height="28" class="svg-comp" stroke="var(--primary)"/><text x="116" y="116" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <rect x="137" y="98" width="42" height="28" class="svg-tri-fill" stroke="var(--primary)"/><text x="158" y="116" class="svg-lbl-accent" text-anchor="middle">3</text>
+        <rect x="179" y="98" width="42" height="28" class="svg-tri-fill" stroke="var(--primary)"/><text x="200" y="116" class="svg-lbl-accent" text-anchor="middle">4</text>
+        <rect x="221" y="98" width="42" height="28" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/><text x="242" y="116" class="svg-lbl-red" text-anchor="middle">4</text>
+
+        <text x="152" y="150" class="svg-lbl" text-anchor="middle">dp[i][w] = max(skip, val + dp[i−1][w−wt])</text>
+        <text x="152" y="168" class="svg-lbl-muted" text-anchor="middle">Time: O(nW) • Pseudo-Polynomial!</text>
+
+        <line x1="286" y1="14" x2="286" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: P vs NP Venn -->
+        <text x="424" y="18" class="svg-fig-sub" text-anchor="middle">(b) Complexity Classes (P ⊆ NP)</text>
+        <ellipse cx="424" cy="98" rx="112" ry="62" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <text x="424" y="54" class="svg-lbl-accent" text-anchor="middle">NP (Poly-time Verifiable)</text>
+        <ellipse cx="378" cy="112" rx="48" ry="30" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="378" y="116" class="svg-lbl-accent" text-anchor="middle">P (Fast)</text>
+        <ellipse cx="472" cy="112" rx="52" ry="30" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="472" y="109" class="svg-lbl-red" text-anchor="middle">NP-Complete</text>
+        <text x="472" y="123" class="svg-lbl-muted" text-anchor="middle">SAT, 3-SAT</text>
+        <text x="424" y="176" class="svg-lbl-muted" text-anchor="middle">NP-Hard ⊇ NP-Complete (e.g. Halting)</text>
+      </svg>`
     }
   };
 
