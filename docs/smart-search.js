@@ -1,10 +1,11 @@
-// BCS Editorial & Exam Hub — Smart Universal Search, Unlimited Live Dictionary (EN <-> BN),
-// Voice Search, Spelling Auto-Suggest, Ctrl+K Command Palette & Clean URL Manager
+// অধ্যবসায় — Smart Universal Search, Instant Unlimited Live Dictionary (EN <-> BN),
+// Latin/Greek Origin (Etymology), Bangla Meanings for Every Synonym & Antonym,
+// Voice Search, Spelling Auto-Suggest, Ctrl+K & 40x Lighter Pre-Built Search Index
 
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
-  const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v1';
-  const ASSET_VER = '20261229v51';
+  const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v2';
+  const ASSET_VER = '20261229v52';
 
   // 1. Clean URL immediately: capture ?ref=... then strip ?v=... / ?ref=... so address bar stays spotless!
   (function cleanAddressBar() {
@@ -29,16 +30,119 @@
     } catch {}
   })();
 
+  // Built-in 85+ high-yield Latin & Greek Etymology/Root detector (used when API omits origin)
+  const ETYMOLOGY_ROOTS = [
+    { re: /cracy$|crat$/i, origin: 'Greek', root: 'kratos / -cracy', meaning: 'শাসনব্যবস্থা / ক্ষমতা (rule, power)' },
+    { re: /archy$|arch/i, origin: 'Greek', root: 'arkhē / -archy', meaning: 'নেতৃত্ব বা শাসন (rule, chief)' },
+    { re: /phobia$|phob/i, origin: 'Greek', root: 'phobos', meaning: 'অহেতুক ভয় (fear)' },
+    { re: /phile$|phil/i, origin: 'Greek', root: 'philos', meaning: 'ভালোবাসা বা অনুরাগ (love)' },
+    { re: /logy$|logis/i, origin: 'Greek', root: 'logos', meaning: 'বিদ্যা, বিজ্ঞান বা অধ্যয়ন (study, word)' },
+    { re: /pathy$|path/i, origin: 'Greek', root: 'pathos', meaning: 'অনুভূতি, কষ্ট বা রোগ (feeling, suffering)' },
+    { re: /morph/i, origin: 'Greek', root: 'morphē', meaning: 'আকৃতি বা রূপ (form, shape)' },
+    { re: /chron/i, origin: 'Greek', root: 'khronos', meaning: 'সময় (time)' },
+    { re: /psych/i, origin: 'Greek', root: 'psykhē', meaning: 'মন বা আত্মা (mind, soul)' },
+    { re: /bio/i, origin: 'Greek', root: 'bios', meaning: 'জীবন (life)' },
+    { re: /^geo/i, origin: 'Greek', root: 'gē / geo-', meaning: 'পৃথিবী বা ভূমি (earth)' },
+    { re: /graph|gram/i, origin: 'Greek', root: 'graphē / gramma', meaning: 'লেখা বা চিত্রাঙ্কন (write, record)' },
+    { re: /scope/i, origin: 'Greek', root: 'skopein', meaning: 'দেখা বা পর্যবেক্ষণ (look, examine)' },
+    { re: /meter$|metr/i, origin: 'Greek', root: 'metron', meaning: 'পরিমাপ (measure)' },
+    { re: /phon/i, origin: 'Greek', root: 'phōnē', meaning: 'ধ্বনি বা শব্দ (sound, voice)' },
+    { re: /poly/i, origin: 'Greek', root: 'polys', meaning: 'বহু বা অনেক (many)' },
+    { re: /^mono/i, origin: 'Greek', root: 'monos', meaning: 'এক বা একক (single, one)' },
+    { re: /^hyper/i, origin: 'Greek', root: 'hyper', meaning: 'অতিরিক্ত (over, excessive)' },
+    { re: /^hypo/i, origin: 'Greek', root: 'hypo', meaning: 'নিচে বা কম (under, below)' },
+    { re: /^anti/i, origin: 'Greek', root: 'anti-', meaning: 'বিরোধী বা বিপরীত (against)' },
+    { re: /^auto/i, origin: 'Greek', root: 'autos', meaning: 'স্বয়ংক্রিয় বা নিজ (self)' },
+    { re: /^tele/i, origin: 'Greek', root: 'tēle', meaning: 'দূরবর্তী (far, distant)' },
+    { re: /^micro/i, origin: 'Greek', root: 'mikros', meaning: 'অতি ক্ষুদ্র (small)' },
+    { re: /^macro/i, origin: 'Greek', root: 'makros', meaning: 'বৃহৎ (large)' },
+    { re: /dem(o|ic)/i, origin: 'Greek', root: 'dēmos', meaning: 'জনগণ (people)' },
+    { re: /theo|theis/i, origin: 'Greek', root: 'theos', meaning: 'ঈশ্বর (god)' },
+    { re: /anthrop/i, origin: 'Greek', root: 'anthrōpos', meaning: 'মানুষ (human)' },
+    { re: /pragma|pragm/i, origin: 'Greek', root: 'pragma', meaning: 'কাজ বা বাস্তব প্রয়োগ (deed, practical affair)' },
+    { re: /syn|sym/i, origin: 'Greek', root: 'syn-', meaning: 'একত্রে বা সমন্বয়ে (together)' },
+    { re: /pan/i, origin: 'Greek', root: 'pan-', meaning: 'সর্বব্যাপী বা সকল (all)' },
+    { re: /eu/i, origin: 'Greek', root: 'eu-', meaning: 'ভালো বা মঙ্গলজনক (good, well)' },
+    { re: /^dys/i, origin: 'Greek', root: 'dys-', meaning: 'কষ্টকর বা খারাপ (bad, difficult)' },
+    { re: /neo/i, origin: 'Greek', root: 'neos', meaning: 'নতুন বা আধুনিক (new)' },
+    { re: /ortho/i, origin: 'Greek', root: 'orthos', meaning: 'সঠিক বা সোজা (straight, correct)' },
+    { re: /pseudo/i, origin: 'Greek', root: 'pseudēs', meaning: 'ছদ্ম বা ভুয়া (false)' },
+    { re: /meta/i, origin: 'Greek', root: 'meta-', meaning: 'পরিবর্তন বা ঊর্ধ্বে (beyond, change)' },
+    { re: /gen(e|ic|sis)/i, origin: 'Greek/Latin', root: 'genesis / genus', meaning: 'উৎপত্তি বা জন্ম (birth, origin)' },
+    { re: /therm/i, origin: 'Greek', root: 'thermē', meaning: 'তাপ (heat)' },
+    { re: /hydro/i, origin: 'Greek', root: 'hydōr', meaning: 'পানি (water)' },
+    { re: /dyn/i, origin: 'Greek', root: 'dynamis', meaning: 'শক্তি বা বল (power, force)' },
+    { re: /bene/i, origin: 'Latin', root: 'bene', meaning: 'ভালো বা কল্যাণকর (good, well)' },
+    { re: /mal(e|i|a)/i, origin: 'Latin', root: 'malus', meaning: 'মন্দ বা ক্ষতিকর (bad, evil)' },
+    { re: /omni/i, origin: 'Latin', root: 'omnis', meaning: 'সর্ব বা সবকিছু (all, every)' },
+    { re: /cred/i, origin: 'Latin', root: 'credere', meaning: 'বিশ্বাস করা (believe, trust)' },
+    { re: /dict/i, origin: 'Latin', root: 'dicere', meaning: 'বলা বা ঘোষণা (say, speak)' },
+    { re: /scrib|script/i, origin: 'Latin', root: 'scribere', meaning: 'লেখা (write)' },
+    { re: /spect/i, origin: 'Latin', root: 'specere', meaning: 'দেখা বা লক্ষ্য করা (look, see)' },
+    { re: /port/i, origin: 'Latin', root: 'portare', meaning: 'বহন করা (carry)' },
+    { re: /duct|duc/i, origin: 'Latin', root: 'ducere', meaning: 'পরিচালনা করা বা নেওয়া (lead)' },
+    { re: /mit|miss/i, origin: 'Latin', root: 'mittere', meaning: 'পাঠানো (send)' },
+    { re: /fer/i, origin: 'Latin', root: 'ferre', meaning: 'ধারণ বা বহন করা (bear, carry)' },
+    { re: /ject/i, origin: 'Latin', root: 'jacere', meaning: 'নিক্ষেপ করা (throw)' },
+    { re: /rupt/i, origin: 'Latin', root: 'rumpere', meaning: 'ভাঙা বা বিচ্ছিন্ন (break, burst)' },
+    { re: /struct/i, origin: 'Latin', root: 'struere', meaning: 'নির্মাণ করা (build)' },
+    { re: /tract/i, origin: 'Latin', root: 'trahere', meaning: 'টানা বা আকর্ষণ (pull, draw)' },
+    { re: /vert|vers/i, origin: 'Latin', root: 'vertere', meaning: 'ঘোরানো বা পরিবর্তন (turn)' },
+    { re: /vid|vis/i, origin: 'Latin', root: 'videre', meaning: 'দেখা বা দৃষ্টি (see)' },
+    { re: /aud(i|it)/i, origin: 'Latin', root: 'audire', meaning: 'শোনা (hear)' },
+    { re: /loc|loqu/i, origin: 'Latin', root: 'loqui', meaning: 'কথা বলা (speak)' },
+    { re: /viv|vit/i, origin: 'Latin', root: 'vivere / vita', meaning: 'জীবন বা প্রাণবন্ত (live, life)' },
+    { re: /mort/i, origin: 'Latin', root: 'mors', meaning: 'মৃত্যু (death)' },
+    { re: /luc|lum/i, origin: 'Latin', root: 'lux / lumen', meaning: 'আলো বা স্বচ্ছতা (light)' },
+    { re: /magn/i, origin: 'Latin', root: 'magnus', meaning: 'মহান বা বিশাল (great, large)' },
+    { re: /min(i|u)/i, origin: 'Latin', root: 'minus', meaning: 'ক্ষুদ্র বা কম (small, less)' },
+    { re: /multi/i, origin: 'Latin', root: 'multus', meaning: 'অনেক বা বহু (many)' },
+    { re: /equi|equa/i, origin: 'Latin', root: 'aequus', meaning: 'সমান বা নিরপেক্ষ (equal, fair)' },
+    { re: /jur|jud|just/i, origin: 'Latin', root: 'jus / judex', meaning: 'আইন বা ন্যায়বিচার (law, justice)' },
+    { re: /leg(al|is|it)/i, origin: 'Latin', root: 'lex / legis', meaning: 'আইন (law)' },
+    { re: /pac|pea/i, origin: 'Latin', root: 'pax', meaning: 'শান্তি (peace)' },
+    { re: /bell(i|o)/i, origin: 'Latin', root: 'bellum', meaning: 'যুদ্ধ (war)' },
+    { re: /amor|amic/i, origin: 'Latin', root: 'amor / amicus', meaning: 'প্রেম বা বন্ধুত্ব (love, friend)' },
+    { re: /vor(e|ous)/i, origin: 'Latin', root: 'vorare', meaning: 'ভক্ষণ করা (eat, devour)' },
+    { re: /cide$/i, origin: 'Latin', root: '-cida / caedere', meaning: 'হত্যা বা ধ্বংস (kill, cut)' },
+    { re: /amelior|melior/i, origin: 'Latin', root: 'melior', meaning: 'উন্নততর (better)' },
+    { re: /acer|acri|acut/i, origin: 'Latin', root: 'acer / acutus', meaning: 'তীক্ষ্ণ বা কটু (sharp, bitter)' },
+    { re: /ambul/i, origin: 'Latin', root: 'ambulare', meaning: 'হাঁটা (walk)' },
+    { re: /anim/i, origin: 'Latin', root: 'anima / animus', meaning: 'প্রাণ, মন বা চেতনা (spirit, mind)' },
+    { re: /corp/i, origin: 'Latin', root: 'corpus', meaning: 'দেহ বা সংস্থা (body)' },
+    { re: /temp/i, origin: 'Latin', root: 'tempus', meaning: 'সময় বা কাল (time)' },
+    { re: /ter(r)/i, origin: 'Latin', root: 'terra', meaning: 'ভূমি বা পৃথিবী (earth, land)' },
+    { re: /vac/i, origin: 'Latin', root: 'vacuus', meaning: 'শূন্য বা খালি (empty)' },
+    { re: /ver(i|a)/i, origin: 'Latin', root: 'verus', meaning: 'সত্য (true)' },
+    { re: /trans/i, origin: 'Latin', root: 'trans-', meaning: 'অপর পাশে বা স্থানান্তর (across, beyond)' },
+    { re: /sub/i, origin: 'Latin', root: 'sub-', meaning: 'নিচে বা অধীনে (under)' },
+    { re: /pre/i, origin: 'Latin', root: 'prae-', meaning: 'পূর্বে বা আগে (before)' },
+    { re: /post/i, origin: 'Latin', root: 'post-', meaning: 'পরে (after)' },
+    { re: /inter/i, origin: 'Latin', root: 'inter-', meaning: 'মধ্যে বা পরস্পর (between)' },
+    { re: /contra|counter/i, origin: 'Latin', root: 'contra-', meaning: 'বিপরীত বা বিরুদ্ধে (against)' },
+    { re: /bureau/i, origin: 'French/Greek', root: 'bureau + kratos', meaning: 'দপ্তর/আমলা ও শাসন (desk/office + rule)' },
+    { re: /exacerb/i, origin: 'Latin', root: 'ex- + acerbus', meaning: 'আরও তীব্র বা কটু করা (sharply worsen)' }
+  ];
+
+  const PAGE_SHORTCUTS = [
+    { view: 'career-guide', label: '🏛️ Govt Job & BCS Career Guide', desc: '২৬টি BCS ক্যাডার, ৩৬টি প্রতিষ্ঠান ও ৯ম পে-স্কেল ২০২৬ ক্যালকুলেটর', kw: 'bcs career guide salary pay scale 2026 cadre pgcb breb desco nesco petrobangla bank bima judge acc nsi dgfi dncrp বেতন পেনশন ক্যাডার' },
+    { view: 'viva-hub', label: '🎤 Viva Experience Hub', desc: '৬টি বোর্ডের ২০টি সম্ভাব্য ভাইভা সেশন ও Mock Drill', kw: 'viva interview bcs nsi bjs judge bpsc iba bank power ভাইভা' },
+    { view: 'written-archive', label: '✍️ Written Exam Archive', desc: 'BCS ৩৪তম–৪৬তম ও স্পেশাল ট্র্যাকের ১০৬টি লিখিত সমাধান', kw: 'written archive 34th 35th 36th 37th 38th 40th 41st 43rd 44th 45th 46th লিখিত' },
+    { view: 'flashcards', label: '🃏 3D Flashcards & 60s Drill', desc: 'সংবিধান, সূত্র, ভোকাবুলারি ও ভুল প্রশ্নের ফ্ল্যাশকার্ড', kw: 'flashcard drill game rapid fire sprint কার্ড' },
+    { view: 'custom-exam', label: '🎯 Custom Model Test', desc: 'নিজের মতো সাবজেক্ট ও OMR Sheet নির্বাচন করে পরীক্ষা দিন', kw: 'exam test model omr custom পরীক্ষা' },
+    { view: 'job-solution', label: '💼 Job Solution Banks', desc: '৮,৭০১টি যাচাইকৃত প্রশ্ন — ৬টি আলাদা দ্রুত ব্যাংক', kw: 'job solution bank mcq question ব্যাংক প্রশ্ন' },
+    { view: 'profile', label: '👤 My Profile & Stats', desc: 'পারফরম্যান্স অ্যানালাইসিস, XP র‍্যাংক, স্ট্রিক ও সনদ', kw: 'profile stats xp rank certificate referral প্রোফাইল' }
+  ];
+
   const sState = {
-    catalog: null,
-    banks: null,
-    subjectTopicsIndex: null,
+    searchIndex: null,
     indexingPromise: null,
+    mcqBundleCache: {},
     liveCache: loadLiveCache(),
     recent: loadRecent(),
     debounceTimer: null,
     dropdownOpen: false,
-    activeLiveWord: null,
+    searchSeq: 0,
     voiceActive: false
   };
 
@@ -57,8 +161,8 @@
   function saveLiveCache() {
     try {
       const entries = Object.entries(sState.liveCache);
-      if (entries.length > 120) {
-        sState.liveCache = Object.fromEntries(entries.slice(-100));
+      if (entries.length > 100) {
+        sState.liveCache = Object.fromEntries(entries.slice(-80));
       }
       localStorage.setItem(LIVE_CACHE_KEY, JSON.stringify(sState.liveCache));
     } catch {}
@@ -91,8 +195,22 @@
     window.speechSynthesis.speak(u);
   }
 
-  // ==================== FREE TRANSLATE & LIVE UNLIMITED DICTIONARY ====================
+  function detectWordOrigin(word, apiOrigin = '') {
+    const cleanApi = String(apiOrigin || '').trim();
+    if (cleanApi) return cleanApi;
+    const w = String(word || '').trim().toLowerCase();
+    if (!w || w.length < 4 || isBanglaText(w)) return '';
+    for (const r of ETYMOLOGY_ROOTS) {
+      if (r.re.test(w)) {
+        return `${r.origin} উৎস ("${r.root}") — ${r.meaning}`;
+      }
+    }
+    return '';
+  }
+
+  // ==================== FREE TRANSLATE & BATCH BANGLA ENRICHMENT ====================
   async function googleTranslate(text, sl, tl) {
+    if (!text) return '';
     try {
       const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${sl}&tl=${tl}&dt=t&q=${encodeURIComponent(text)}`;
       const res = await fetch(url);
@@ -100,6 +218,24 @@
       const data = await res.json();
       return (data?.[0] || []).map(x => x[0]).join('').trim();
     } catch { return ''; }
+  }
+
+  // Translate an array of English words into Bangla in ONE single fast HTTP call!
+  async function batchTranslateToBangla(words) {
+    const clean = [...new Set((words || []).map(w => String(w || '').trim()).filter(Boolean))];
+    if (!clean.length) return {};
+    const joined = clean.join('\n');
+    const translated = await googleTranslate(joined, 'en', 'bn');
+    const map = {};
+    if (!translated) return map;
+    const lines = translated.split(/\r?\n/).map(x => x.trim());
+    clean.forEach((w, i) => {
+      const bn = lines[i] || '';
+      if (bn && bn.toLowerCase() !== w.toLowerCase()) {
+        map[w.toLowerCase()] = bn;
+      }
+    });
+    return map;
   }
 
   async function fetchDatamuse(param, word, max = 8) {
@@ -114,7 +250,6 @@
   async function fetchSpellingSuggestions(word) {
     const out = [];
     const lower = String(word || '').toLowerCase().trim();
-    // 1. Check local 60 BCS Spelling Master wrong variants first!
     const spBank = window.BCSApp?.getState?.()?.spellingBank || [];
     for (const item of spBank) {
       const wrongs = (item.wrong || []).map(w => w.toLowerCase());
@@ -122,7 +257,6 @@
         out.push({ word: item.correct, note: `${item.bn} • ${item.trick}`, fromBcs: true });
       }
     }
-    // 2. Datamuse fuzzy spell suggestion
     try {
       const res = await fetch(`https://api.datamuse.com/sug?s=${encodeURIComponent(lower)}&max=5`);
       if (res.ok) {
@@ -146,35 +280,25 @@
     const appState = window.BCSApp?.getState?.();
     const localDict = appState?.dictionary || {};
 
-    // Case A: Bangla query -> translate to English first, then enrich!
     let targetEn = clean.toLowerCase();
     let originalBn = '';
     if (isBanglaText(clean)) {
       originalBn = clean;
       const enTr = await googleTranslate(clean, 'bn', 'en');
       if (!enTr) {
-        return { word: clean, bn: clean, en: 'Could not translate right now. Check internet connection.', pos: 'word', synonyms: [], antonyms: [], suggestions: [], source: 'Live' };
+        return {
+          word: clean, bn: clean, en: 'ইন্টারনেট সংযোগ যাচাই করে আবার চেষ্টা করুন।',
+          pos: 'word', origin: '', synonyms: [], antonyms: [], synBnMap: {}, antBnMap: {}, suggestions: [], bcsRef: 'Live'
+        };
       }
       targetEn = enTr.replace(/^(to |a |an |the )/i, '').trim().toLowerCase();
     }
 
-    // Check curated local BCS/Oxford/IELTS dictionary first
-    if (localDict[targetEn]) {
-      const local = localDict[targetEn];
-      const enriched = {
-        ...local,
-        bn: originalBn ? `${originalBn} / ${local.bn}` : local.bn,
-        source: local.bcsRef || 'Curated BCS & Oxford Vault',
-        suggestions: []
-      };
-      sState.liveCache[cacheKey] = enriched;
-      saveLiveCache();
-      return enriched;
-    }
-
-    // Live parallel fetch: DictionaryAPI + Datamuse Synonyms + Datamuse Antonyms + Bangla Translation
     const singleToken = targetEn.split(/\s+/)[0].replace(/[^a-zA-Z'-]/g, '');
     const lookupKey = singleToken || targetEn;
+
+    // Start from local curated dictionary if available, then enrich with Origin & Bangla Syn/Ant meanings!
+    const localHit = localDict[targetEn] || localDict[lookupKey] || null;
 
     const [dictRes, synList, antList, bnMeaning] = await Promise.all([
       fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(lookupKey)}`)
@@ -182,27 +306,30 @@
         .catch(() => null),
       fetchDatamuse('rel_syn', lookupKey, 8),
       fetchDatamuse('rel_ant', lookupKey, 6),
-      originalBn ? Promise.resolve(originalBn) : googleTranslate(clean, 'en', 'bn')
+      localHit ? Promise.resolve(originalBn ? `${originalBn} / ${localHit.bn}` : localHit.bn)
+        : (originalBn ? Promise.resolve(originalBn) : googleTranslate(clean, 'en', 'bn'))
     ]);
 
-    let pos = 'word';
-    let phonetic = '';
-    let definition = '';
-    let example = '';
-    let dictSyns = [];
-    let dictAnts = [];
-    let foundInDict = false;
+    let pos = localHit?.pos || 'word';
+    let phonetic = localHit?.uccharon || '';
+    let definition = localHit?.en || '';
+    let example = localHit?.example || '';
+    let apiOrigin = '';
+    let dictSyns = [...(localHit?.synonyms || [])];
+    let dictAnts = [...(localHit?.antonyms || [])];
+    let foundInDict = Boolean(localHit);
 
     if (Array.isArray(dictRes) && dictRes[0]) {
       foundInDict = true;
       const entry = dictRes[0];
-      phonetic = entry.phonetic || (entry.phonetics || []).find(p => p.text)?.text || '';
+      if (!phonetic) phonetic = entry.phonetic || (entry.phonetics || []).find(p => p.text)?.text || '';
+      if (entry.origin) apiOrigin = String(entry.origin).trim();
       const meaning = entry.meanings?.[0];
       if (meaning) {
-        pos = meaning.partOfSpeech || 'word';
+        if (!localHit) pos = meaning.partOfSpeech || 'word';
         const defObj = meaning.definitions?.[0];
-        definition = defObj?.definition || '';
-        example = defObj?.example || (meaning.definitions || []).find(d => d.example)?.example || '';
+        if (!definition) definition = defObj?.definition || '';
+        if (!example) example = defObj?.example || (meaning.definitions || []).find(d => d.example)?.example || '';
         (entry.meanings || []).forEach(m => {
           (m.synonyms || []).forEach(s => dictSyns.push(s));
           (m.antonyms || []).forEach(a => dictAnts.push(a));
@@ -217,28 +344,38 @@
     const mergedSyns = [...new Set([...dictSyns, ...synList])].slice(0, 8);
     const mergedAnts = [...new Set([...dictAnts, ...antList])].slice(0, 6);
 
-    // If not found in dictionary, get spelling suggestions ("Did you mean...?")
+    // Parallel batch Bangla translation for ALL synonyms + antonyms + API origin!
+    const [synAntBnMap, originBn] = await Promise.all([
+      batchTranslateToBangla([...mergedSyns, ...mergedAnts]),
+      apiOrigin ? googleTranslate(apiOrigin, 'en', 'bn') : Promise.resolve('')
+    ]);
+
+    const finalOrigin = apiOrigin
+      ? (originBn ? `${apiOrigin} — (${originBn})` : apiOrigin)
+      : detectWordOrigin(lookupKey);
+
     let suggestions = [];
     if (!foundInDict && !isBanglaText(clean)) {
       suggestions = await fetchSpellingSuggestions(lookupKey);
     }
 
-    // If Bangla meaning is identical to English input (word misspelled), try translating first suggestion or show helpful hint
     let finalBn = bnMeaning || '';
     if (!foundInDict && !finalBn && suggestions.length > 0) {
       finalBn = 'বানানটি সম্ভবত ভুল — নিচের সঠিক বানানগুলোতে ক্লিক করুন!';
     }
 
     const result = {
-      word: foundInDict ? (dictRes[0].word || targetEn) : targetEn,
-      uccharon: phonetic ? `${phonetic}` : '',
+      word: localHit ? localHit.word : (foundInDict ? (dictRes?.[0]?.word || targetEn) : targetEn),
+      uccharon: phonetic,
       pos,
       bn: finalBn || 'বাংলা অর্থ পাওয়া যায়নি',
       en: definition || (originalBn ? `English equivalent of "${originalBn}"` : 'Live translation & thesaurus match.'),
+      origin: finalOrigin,
       synonyms: mergedSyns,
       antonyms: mergedAnts,
-      example: example || '',
-      bcsRef: foundInDict ? 'Live English Dictionary + Datamuse' : 'Live Translate & Spell Check',
+      synBnMap: synAntBnMap,
+      example,
+      bcsRef: localHit?.bcsRef || (foundInDict ? 'Live Dictionary + Datamuse' : 'Live Translate & Spell Check'),
       suggestions,
       foundInDict
     };
@@ -250,10 +387,16 @@
     return result;
   }
 
+  function renderPillWithBn(word, bnMap, cls) {
+    const bn = bnMap?.[String(word || '').toLowerCase()] || '';
+    return `<button type="button" class="${cls} btn-ld-jump" data-jump="${esc(word)}" style="border:none;cursor:pointer;">${esc(word)}${bn ? ` <small class="dict-pill-bn">(${esc(bn)})</small>` : ''}</button>`;
+  }
+
   function renderLiveDictCardHtml(entry, containerPrefix = 'ss') {
     if (!entry) return '';
     const savedList = window.BCSApp?.getState?.()?.userState?.vocabBank || [];
     const isSaved = savedList.some(v => v.word.toLowerCase() === entry.word.toLowerCase());
+    const bnMap = entry.synBnMap || {};
 
     return `
       <div class="live-dict-card">
@@ -267,24 +410,30 @@
         </div>
 
         ${entry.uccharon ? `<div class="uccharon-line">উচ্চারণ / Phonetic: <strong>${esc(entry.uccharon)}</strong></div>` : ''}
-        <div class="vocab-bn" style="font-size:17px;margin:4px 0;">বাংলা অর্থ: ${esc(entry.bn)}</div>
+        <div class="vocab-bn" style="font-size:17px;margin:5px 0;">বাংলা অর্থ: ${esc(entry.bn)}</div>
         <div class="vocab-en">${esc(entry.en)}</div>
 
+        ${entry.origin ? `
+          <div class="dict-origin-box bn-text">
+            <strong>🏛️ উৎস / Etymology:</strong> ${esc(entry.origin)}
+          </div>
+        ` : ''}
+
         ${entry.synonyms?.length ? `
-          <div style="margin-top:6px;">
-            <strong class="small">Synonyms:</strong>
-            ${entry.synonyms.map(s => `<button type="button" class="syn-pill btn-ld-jump" data-jump="${esc(s)}" style="border:none;cursor:pointer;">${esc(s)}</button>`).join('')}
+          <div class="dict-synant-row">
+            <strong class="small">Synonyms (সমার্থক):</strong>
+            <div class="dict-pill-list">${entry.synonyms.map(s => renderPillWithBn(s, bnMap, 'syn-pill')).join('')}</div>
           </div>
         ` : ''}
 
         ${entry.antonyms?.length ? `
-          <div style="margin-top:4px;">
-            <strong class="small">Antonyms:</strong>
-            ${entry.antonyms.map(a => `<button type="button" class="ant-pill btn-ld-jump" data-jump="${esc(a)}" style="border:none;cursor:pointer;">${esc(a)}</button>`).join('')}
+          <div class="dict-synant-row">
+            <strong class="small">Antonyms (বিপরীতার্থক):</strong>
+            <div class="dict-pill-list">${entry.antonyms.map(a => renderPillWithBn(a, bnMap, 'ant-pill')).join('')}</div>
           </div>
         ` : ''}
 
-        ${entry.example ? `<div class="vocab-example" style="margin-top:6px;">“${esc(entry.example)}”</div>` : ''}
+        ${entry.example ? `<div class="vocab-example" style="margin-top:7px;">“${esc(entry.example)}”</div>` : ''}
 
         ${entry.suggestions?.length ? `
           <div class="spell-suggest-box">
@@ -303,7 +452,7 @@
           <button type="button" class="btn btn-sm ${isSaved ? 'btn-outline' : 'btn-primary'} btn-ld-save" data-prefix="${containerPrefix}">
             ${isSaved ? '✓ Saved in Word Bank' : '⭐ + Save to My Word Bank'}
           </button>
-          <span class="small muted">যেকোনো Synonym/Antonym-এ ক্লিক করেও অর্থ দেখতে পারবেন!</span>
+          <span class="small muted">যেকোনো Synonym/Antonym-এ ক্লিক করলেই তার অর্থ দেখাবে!</span>
         </div>
       </div>
     `;
@@ -345,69 +494,69 @@
     });
   }
 
-  // ==================== BUILD FULL-SITE SEARCH INDEX (SUBJECTS + CHAPTERS + MCQS) ====================
+  // ==================== ULTRA-LIGHT PRE-BUILT SEARCH INDEX (40x smaller!) ====================
   async function ensureSiteIndex() {
-    if (sState.subjectTopicsIndex) return sState.subjectTopicsIndex;
+    if (sState.searchIndex) return sState.searchIndex;
     if (sState.indexingPromise) return sState.indexingPromise;
 
     sState.indexingPromise = (async () => {
       try {
-        const [catRes, idxRes] = await Promise.all([
-          fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json()),
-          fetch(`./data/study/banks-index.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json())
-        ]);
-        sState.catalog = catRes;
-
-        const bankList = await Promise.all((idxRes.banks || []).map(async (meta) => {
-          try {
-            return await fetch(`./data/study/${meta.file}?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
-          } catch { return null; }
-        }));
-        const bankRes = { banks: bankList.filter(Boolean) };
-        sState.banks = bankRes;
-
-        const chapters = [];
-        await Promise.all((catRes.subjects || []).map(async (s) => {
-          try {
-            const d = await fetch(`./data/study/${s.file}?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
-            (d.topics || []).forEach((t, ti) => {
-              const secHeadings = (t.sections || []).map(sec => sec.heading || '').join(' ');
-              chapters.push({
-                subjectId: s.id,
-                subjectName: s.name,
-                subjectIcon: s.icon,
-                topicIdx: ti,
-                topicTitle: t.title,
-                searchBlob: `${s.name} ${t.title} ${t.basicsBn || ''} ${secHeadings}`.toLowerCase()
-              });
-            });
-          } catch {}
-        }));
-
-        // Unique MCQ index from Job Solution Banks
-        const mcqs = [];
-        const seenQ = new Set();
-        (bankRes.banks || []).forEach(b => {
-          (b.questions || []).forEach(q => {
-            const key = String(q.q || '').slice(0, 80).toLowerCase();
-            if (!seenQ.has(key)) {
-              seenQ.add(key);
-              mcqs.push({
-                ...q,
-                bankName: b.name,
-                searchBlob: `${q.q} ${(q.options || []).join(' ')} ${q.tag || ''} ${q.exp || ''}`.toLowerCase()
-              });
-            }
-          });
-        });
-
-        sState.subjectTopicsIndex = { chapters, mcqs };
-        return sState.subjectTopicsIndex;
+        const res = await fetch(`./data/study/search-index.json?v=${ASSET_VER}`);
+        const data = await res.json();
+        sState.searchIndex = {
+          chapters: (data.chapters || []).map(c => ({
+            ...c,
+            blob: `${c.sname} ${c.title} ${c.kw || ''}`.toLowerCase()
+          })),
+          mcqs: (data.mcqs || []).map(m => ({
+            ...m,
+            blob: `${m.q} ${m.ao || ''} ${m.tag || ''} ${m.sname || ''}`.toLowerCase()
+          }))
+        };
+        return sState.searchIndex;
       } catch {
         return { chapters: [], mcqs: [] };
       }
     })();
     return sState.indexingPromise;
+  }
+
+  // Lazily fetch ONLY the single subject's compact MCQ file when user clicks a matched MCQ
+  async function openMcqQuickModalFromIndex(liteMcq) {
+    const modal = document.getElementById('examReviewModal');
+    const body = document.getElementById('examReviewBody');
+    if (!modal || !body || !liteMcq) return;
+    modal.classList.remove('hidden');
+    body.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>সম্পূর্ণ ব্যাখ্যা প্রস্তুত হচ্ছে...</span></div>`;
+
+    try {
+      let bundle = sState.mcqBundleCache[liteMcq.sid];
+      if (!bundle) {
+        const res = await fetch(`./data/study/mcqs/${liteMcq.sid}.json?v=${ASSET_VER}`);
+        bundle = await res.json();
+        sState.mcqBundleCache[liteMcq.sid] = bundle;
+      }
+      const topic = (bundle.topics || []).find(t => Number(t.tidx) === Number(liteMcq.tidx)) || bundle.topics?.[0];
+      const fullQ = (topic?.mcqs || []).find(m => m.q === liteMcq.q) || null;
+      if (fullQ) {
+        openMcqQuickModal({
+          ...fullQ,
+          bankName: liteMcq.sname,
+          src: { sid: liteMcq.sid, sname: liteMcq.sname, tidx: liteMcq.tidx, ttitle: topic?.title || '' }
+        });
+        return;
+      }
+    } catch {}
+
+    // Safe fallback if bundle fetch fails offline
+    openMcqQuickModal({
+      q: liteMcq.q,
+      options: [liteMcq.ao || '—'],
+      ans: 0,
+      exp: '',
+      bankName: liteMcq.sname,
+      src: { sid: liteMcq.sid, sname: liteMcq.sname, tidx: liteMcq.tidx, ttitle: '' }
+    });
   }
 
   // ==================== UNIVERSAL SEARCH DROPDOWN UI ====================
@@ -459,21 +608,31 @@
     document.getElementById('universalSearchDropdown')?.classList.add('hidden');
   }
 
-  async function renderUniversalDropdown(rawQuery, autoTriggerLive = false) {
+  function jumpToSearchWord(w) {
+    const inp = document.getElementById('globalSearch');
+    if (inp) {
+      inp.removeAttribute('readonly');
+      inp.value = w;
+    }
+    renderUniversalDropdown(w, true);
+  }
+
+  function renderUniversalDropdown(rawQuery) {
     const drop = document.getElementById('universalSearchDropdown');
     if (!drop) return;
+    const seq = ++sState.searchSeq;
     const q = String(rawQuery || '').trim();
     drop.classList.remove('hidden');
     sState.dropdownOpen = true;
 
     // Empty input -> Recent Searches + Quick Suggestions
     if (!q) {
-      const quickExamples = ['pragmatic', 'সংবিধান', 'Shakespeare', 'bureaucracy', 'অনুচ্ছেদ ১০২', 'অদ্ভুত'];
+      const quickExamples = ['pragmatic', 'bureaucracy', 'ameliorate', 'সংবিধান', 'PGCB', 'অনুচ্ছেদ ১০২'];
       drop.innerHTML = `
         <div class="usd-section">
           <div class="usd-heading">⚡ স্মার্ট ইউনিভার্সাল সার্চ (পুরো সাইট + আনলিমিটেড ডিকশনারি)</div>
           <p class="small muted bn-text" style="margin-bottom:10px;">
-            যেকোনো <strong>ইংরেজি বা বাংলা শব্দ</strong>, <strong>অধ্যায়</strong>, <strong>সংবিধানের অনুচ্ছেদ</strong>, <strong>MCQ</strong> বা <strong>পত্রিকা</strong> খুঁজুন — শব্দটি ওয়েবসাইটে না থাকলেও সাথে সাথে লাইভ অর্থ, Synonym, Antonym ও উচ্চারণ দেখাবে!
+            যেকোনো <strong>ইংরেজি বা বাংলা শব্দ</strong> খুঁজুন — বাংলা ও ইংরেজি অর্থ, <strong>Latin/Greek উৎস</strong>, <strong>প্রতিটি Synonym/Antonym-এর বাংলা অর্থ</strong> ও ওয়েবসাইটের সাজেশন সাথে সাথেই দেখাবে!
           </p>
           ${sState.recent.length ? `
             <div class="usd-sublabel">🕒 সাম্প্রতিক সার্চ (Recent)</div>
@@ -488,14 +647,7 @@
         </div>
       `;
       drop.querySelectorAll('.btn-usd-fill').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const inp = document.getElementById('globalSearch');
-          if (inp) {
-            inp.removeAttribute('readonly');
-            inp.value = btn.dataset.fill;
-            renderUniversalDropdown(btn.dataset.fill, true);
-          }
-        });
+        btn.addEventListener('click', () => jumpToSearchWord(btn.dataset.fill));
       });
       return;
     }
@@ -507,44 +659,51 @@
     const articles = appState.articles || [];
     const caItems = appState.currentAffairs?.items || [];
 
-    // 1. Local Dictionary matches
     const localVocabMatches = Object.values(dict).filter(v =>
       v.word.toLowerCase() === ql ||
       v.word.toLowerCase().startsWith(ql) ||
       (v.bn || '').toLowerCase().includes(ql)
     ).slice(0, 3);
 
-    // 2. Spelling Master matches (including common misspellings!)
     const spellMatches = spellingBank.filter(s =>
       s.correct.toLowerCase().includes(ql) ||
       (s.wrong || []).some(w => w.toLowerCase().includes(ql)) ||
       (s.bn || '').toLowerCase().includes(ql)
     ).slice(0, 3);
 
-    // 3. Chapters & MCQs index
-    const idxData = await ensureSiteIndex();
-    const chapterMatches = (idxData.chapters || []).filter(c => c.searchBlob.includes(ql)).slice(0, 5);
-    const mcqMatches = (idxData.mcqs || []).filter(m => m.searchBlob.includes(ql)).slice(0, 4);
+    const pageMatches = PAGE_SHORTCUTS.filter(p =>
+      `${p.label} ${p.desc} ${p.kw}`.toLowerCase().includes(ql)
+    ).slice(0, 3);
 
-    // 4. Editorials & Current Affairs
     const editorialMatches = articles.filter(a => `${a.title} ${a.newspaper} ${(a.bcsTags || []).join(' ')}`.toLowerCase().includes(ql)).slice(0, 3);
     const caMatches = caItems.filter(c => `${c.title} ${c.source} ${c.scope}`.toLowerCase().includes(ql)).slice(0, 3);
 
-    const exactLocal = dict[ql];
-    const looksLikeSingleWordOrPhrase = q.split(/\s+/).length <= 3 && q.length >= 2;
+    const looksLikeWord = q.split(/\s+/).length <= 3 && q.length >= 2;
 
+    // 1. RENDER INSTANTLY (0ms non-blocking shell!)
     drop.innerHTML = `
       <div class="usd-section" id="usdLiveDictSlot">
-        ${exactLocal ? renderLiveDictCardHtml({ ...exactLocal, source: exactLocal.bcsRef || 'Curated BCS Vault' }, 'usd') : `
-          <div class="usd-live-trigger">
-            <div>
-              <strong>🌐 "${esc(q)}" — Live Unlimited Dictionary</strong>
-              <div class="small muted bn-text">বাংলা অর্থ, উচ্চারণ (🔊), Synonyms, Antonyms ও Example দেখতে ক্লিক করুন (বা Enter চাপুন)</div>
-            </div>
-            <button type="button" class="btn btn-sm btn-primary" id="btnUsdFetchLive">🔍 অর্থ ও Synonym দেখুন</button>
+        ${looksLikeWord ? `
+          <div class="pro-loader-box" style="padding:14px;margin:0;border:none;box-shadow:none;background:transparent;">
+            <span class="pro-spinner"></span>
+            <span class="small bn-text"><strong>"${esc(q)}"</strong> — বাংলা/ইংরেজি অর্থ, উৎস (Latin/Greek), Synonym ও Antonym আনা হচ্ছে...</span>
           </div>
-        `}
+        ` : ''}
       </div>
+
+      ${pageMatches.length ? `
+        <div class="usd-section">
+          <div class="usd-heading">🧭 পেজ শর্টকাট (${pageMatches.length})</div>
+          ${pageMatches.map(pg => `
+            <div class="usd-item btn-usd-page" data-view="${esc(pg.view)}">
+              <div><strong>${esc(pg.label)}</strong><div class="small muted">${esc(pg.desc)}</div></div>
+              <span class="bcs-tag">Open →</span>
+            </div>
+          `).join('')}
+        </div>
+      ` : ''}
+
+      <div id="usdAsyncIndexSlot"></div>
 
       ${spellMatches.length ? `
         <div class="usd-section">
@@ -562,37 +721,7 @@
         </div>
       ` : ''}
 
-      ${chapterMatches.length ? `
-        <div class="usd-section">
-          <div class="usd-heading">📖 Subject Care অধ্যায় (${chapterMatches.length})</div>
-          ${chapterMatches.map(c => `
-            <div class="usd-item btn-usd-chapter" data-subjid="${esc(c.subjectId)}" data-tidx="${c.topicIdx}">
-              <div>
-                <strong>${esc(c.subjectIcon)} ${esc(c.topicTitle)}</strong>
-                <div class="small muted">${esc(c.subjectName)}</div>
-              </div>
-              <span class="bcs-tag">Open Chapter →</span>
-            </div>
-          `).join('')}
-        </div>
-      ` : ''}
-
-      ${mcqMatches.length ? `
-        <div class="usd-section">
-          <div class="usd-heading">✅ Verified MCQ ম্যাচ (${mcqMatches.length})</div>
-          ${mcqMatches.map((m, mi) => `
-            <div class="usd-item btn-usd-mcq" data-midx="${mi}">
-              <div>
-                <strong>${esc(m.q)}</strong>
-                <div class="small muted">${esc(m.bankName)} • উত্তর: <strong style="color:var(--primary);">${esc((m.options || [])[m.ans] || '')}</strong></div>
-              </div>
-              <span class="bcs-tag">ব্যাখ্যা →</span>
-            </div>
-          `).join('')}
-        </div>
-      ` : ''}
-
-      ${localVocabMatches.length && !exactLocal ? `
+      ${localVocabMatches.length ? `
         <div class="usd-section">
           <div class="usd-heading">📚 Curated Word Master (${localVocabMatches.length})</div>
           ${localVocabMatches.map(v => `
@@ -626,64 +755,19 @@
       ` : ''}
     `;
 
-    const liveSlot = drop.querySelector('#usdLiveDictSlot');
-    if (exactLocal && liveSlot) {
-      wireLiveDictCardEvents(liveSlot, exactLocal, (w) => {
-        const inp = document.getElementById('globalSearch');
-        if (inp) inp.value = w;
-        renderUniversalDropdown(w, true);
-      });
-    }
-
-    const triggerLiveLookup = async () => {
-      if (!liveSlot) return;
-      pushRecent(q);
-      liveSlot.innerHTML = `<div class="small muted" style="padding:10px;">⏳ লাইভ ডিকশনারি ও Synonym/Antonym খোঁজা হচ্ছে...</div>`;
-      const entry = await lookupUnlimitedWord(q);
-      if (!entry) return;
-      liveSlot.innerHTML = renderLiveDictCardHtml(entry, 'usd');
-      wireLiveDictCardEvents(liveSlot, entry, (w) => {
-        const inp = document.getElementById('globalSearch');
-        if (inp) inp.value = w;
-        renderUniversalDropdown(w, true);
-      });
-    };
-
-    drop.querySelector('#btnUsdFetchLive')?.addEventListener('click', triggerLiveLookup);
-    if (!exactLocal && autoTriggerLive && looksLikeSingleWordOrPhrase) {
-      triggerLiveLookup();
-    } else if (!exactLocal && looksLikeSingleWordOrPhrase && chapterMatches.length === 0 && mcqMatches.length === 0 && localVocabMatches.length === 0 && editorialMatches.length === 0) {
-      // Zero local matches anywhere on site -> automatically trigger Live Unlimited Dictionary!
-      triggerLiveLookup();
-    }
-
-    drop.querySelectorAll('.btn-usd-chapter').forEach(row => {
+    // Wire synchronous events immediately
+    drop.querySelectorAll('.btn-usd-page').forEach(row => {
       row.addEventListener('click', () => {
         pushRecent(q);
         closeDropdown();
-        if (window.openStudySubjectTopic) {
-          window.openStudySubjectTopic(row.dataset.subjid, Number(row.dataset.tidx));
-        }
+        const navBtn = document.querySelector(`.nav-item[data-view="${row.dataset.view}"]`);
+        if (navBtn) navBtn.click();
+        else window.BCSApp?.switchView?.(row.dataset.view);
       });
     });
-
-    drop.querySelectorAll('.btn-usd-mcq').forEach(row => {
-      row.addEventListener('click', () => {
-        pushRecent(q);
-        closeDropdown();
-        openMcqQuickModal(mcqMatches[Number(row.dataset.midx)]);
-      });
-    });
-
     drop.querySelectorAll('.btn-usd-vocab, .btn-usd-spell').forEach(row => {
-      row.addEventListener('click', () => {
-        const w = row.dataset.word;
-        const inp = document.getElementById('globalSearch');
-        if (inp) inp.value = w;
-        renderUniversalDropdown(w, true);
-      });
+      row.addEventListener('click', () => jumpToSearchWord(row.dataset.word));
     });
-
     drop.querySelectorAll('.btn-usd-ed').forEach(row => {
       row.addEventListener('click', () => {
         pushRecent(q);
@@ -691,7 +775,6 @@
         window.BCSApp?.openArticleById?.(row.dataset.aid);
       });
     });
-
     drop.querySelectorAll('.btn-usd-ca').forEach(row => {
       row.addEventListener('click', () => {
         pushRecent(q);
@@ -699,6 +782,78 @@
         window.BCSApp?.switchView?.('current-affairs');
       });
     });
+
+    // 2. AUTO-TRIGGER LIVE ENRICHED DICTIONARY (non-blocking, EVERY 1-3 word query!)
+    const liveSlot = drop.querySelector('#usdLiveDictSlot');
+    if (looksLikeWord && liveSlot) {
+      lookupUnlimitedWord(q).then(entry => {
+        if (seq !== sState.searchSeq || !entry) return;
+        liveSlot.innerHTML = renderLiveDictCardHtml(entry, 'usd');
+        wireLiveDictCardEvents(liveSlot, entry, (w) => jumpToSearchWord(w));
+      }).catch(() => {
+        if (seq !== sState.searchSeq) return;
+        liveSlot.innerHTML = '';
+      });
+    }
+
+    // 3. NON-BLOCKING COMPACT SITE INDEX (Chapters + MCQs)
+    const asyncSlot = drop.querySelector('#usdAsyncIndexSlot');
+    ensureSiteIndex().then(idxData => {
+      if (seq !== sState.searchSeq || !asyncSlot) return;
+      const chapterMatches = (idxData.chapters || []).filter(c => c.blob.includes(ql)).slice(0, 5);
+      const mcqMatches = (idxData.mcqs || []).filter(m => m.blob.includes(ql)).slice(0, 4);
+
+      if (!chapterMatches.length && !mcqMatches.length) {
+        asyncSlot.innerHTML = '';
+        return;
+      }
+
+      asyncSlot.innerHTML = `
+        ${chapterMatches.length ? `
+          <div class="usd-section">
+            <div class="usd-heading">📖 Subject Care অধ্যায় (${chapterMatches.length})</div>
+            ${chapterMatches.map(c => `
+              <div class="usd-item btn-usd-chapter" data-subjid="${esc(c.sid)}" data-tidx="${c.tidx}">
+                <div>
+                  <strong>${esc(c.icon)} ${esc(c.title)}</strong>
+                  <div class="small muted">${esc(c.sname)}</div>
+                </div>
+                <span class="bcs-tag">Open →</span>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+        ${mcqMatches.length ? `
+          <div class="usd-section">
+            <div class="usd-heading">✅ Verified MCQ সাজেশন (${mcqMatches.length})</div>
+            ${mcqMatches.map((m, mi) => `
+              <div class="usd-item btn-usd-mcq" data-midx="${mi}">
+                <div>
+                  <strong>${esc(m.q)}</strong>
+                  <div class="small muted">${esc(m.sname)} • উত্তর: <strong style="color:var(--primary);">${esc(m.ao || '')}</strong></div>
+                </div>
+                <span class="bcs-tag">ব্যাখ্যা →</span>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+      `;
+
+      asyncSlot.querySelectorAll('.btn-usd-chapter').forEach(row => {
+        row.addEventListener('click', () => {
+          pushRecent(q);
+          closeDropdown();
+          if (window.openStudySubjectTopic) window.openStudySubjectTopic(row.dataset.subjid, Number(row.dataset.tidx));
+        });
+      });
+      asyncSlot.querySelectorAll('.btn-usd-mcq').forEach(row => {
+        row.addEventListener('click', () => {
+          pushRecent(q);
+          closeDropdown();
+          openMcqQuickModalFromIndex(mcqMatches[Number(row.dataset.midx)]);
+        });
+      });
+    }).catch(() => {});
   }
 
   // ==================== VOICE SEARCH (WEB SPEECH API — 100% FREE) ====================
@@ -724,7 +879,7 @@
       if (spoken && inp) {
         inp.removeAttribute('readonly');
         inp.value = spoken.trim();
-        renderUniversalDropdown(spoken.trim(), true);
+        renderUniversalDropdown(spoken.trim());
       }
     };
     rec.onerror = () => {
@@ -741,7 +896,7 @@
   async function renderLiveVocabInGrid(query, gridEl) {
     const clean = String(query || '').trim();
     if (!clean || !gridEl) return;
-    gridEl.innerHTML = `<div class="live-dict-card" style="grid-column:1/-1;">⏳ <strong>"${esc(clean)}"</strong> — লাইভ ডিকশনারি থেকে বাংলা অর্থ, উচ্চারণ, Synonym ও Antonym খোঁজা হচ্ছে...</div>`;
+    gridEl.innerHTML = `<div class="pro-loader-box bn-text" style="grid-column:1/-1;"><span class="pro-spinner"></span><span><strong>"${esc(clean)}"</strong> — বাংলা অর্থ, উৎস (Latin/Greek), Synonym ও Antonym আনা হচ্ছে...</span></div>`;
     const entry = await lookupUnlimitedWord(clean);
     if (!entry) return;
     gridEl.innerHTML = `<div style="grid-column:1/-1;">${renderLiveDictCardHtml(entry, 'vm')}</div>`;
@@ -759,9 +914,8 @@
     const inp = document.getElementById('globalSearch');
     if (!searchWrap || !inp) return;
 
-    // Enhance search bar with Voice button, Ctrl+K hint, and Dropdown container
     searchWrap.classList.add('smart-search-wrap');
-    inp.placeholder = 'Search any English/বাংলা word, chapter, MCQ, or editorial... (Ctrl+K)';
+    inp.placeholder = 'Search any English/বাংলা word, chapter, MCQ, or page... (Ctrl+K)';
 
     const tools = document.createElement('div');
     tools.className = 'search-inline-tools';
@@ -778,22 +932,23 @@
 
     inp.addEventListener('focus', () => {
       inp.removeAttribute('readonly');
-      renderUniversalDropdown(inp.value, false);
+      renderUniversalDropdown(inp.value);
     });
 
     inp.addEventListener('input', () => {
       clearTimeout(sState.debounceTimer);
       sState.debounceTimer = setTimeout(() => {
-        renderUniversalDropdown(inp.value, false);
-      }, 220);
+        renderUniversalDropdown(inp.value);
+      }, 280);
     });
 
     inp.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') {
         e.preventDefault();
+        clearTimeout(sState.debounceTimer);
         if (inp.value.trim()) {
           pushRecent(inp.value.trim());
-          renderUniversalDropdown(inp.value.trim(), true);
+          renderUniversalDropdown(inp.value.trim());
         }
       } else if (e.key === 'Escape') {
         closeDropdown();
@@ -806,7 +961,6 @@
       startVoiceSearch();
     });
 
-    // Global keyboard shortcut: Ctrl+K or '/' focuses universal search
     document.addEventListener('keydown', (e) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
@@ -822,15 +976,12 @@
       }
     });
 
-    // Click outside closes dropdown
     document.addEventListener('click', (e) => {
       if (sState.dropdownOpen && !searchWrap.contains(e.target)) {
         closeDropdown();
       }
     });
-
-    // Background-preload search index cleanly after 1.5s so first search is instant
-    setTimeout(() => { ensureSiteIndex().catch(() => {}); }, 1500);
+    // Zero heavy boot preloading! Lightweight search-index.json loads on-demand on first search.
   }
 
   window.BCSLiveDict = {

@@ -112,6 +112,9 @@ function main() {
   const mcqsDir = path.join(STUDY_DIR, 'mcqs');
   fs.mkdirSync(mcqsDir, { recursive: true });
   const catalog = JSON.parse(fs.readFileSync(path.join(STUDY_DIR, 'catalog.json'), 'utf8'));
+  const searchChapters = [];
+  const searchMcqs = [];
+  const searchSeenQ = new Set();
   let totalSubjectMcqs = 0;
   let totalMcqBundleBytes = 0;
   let totalWritten = 0;
@@ -126,6 +129,15 @@ function main() {
     data.topics.forEach((t, tidx) => {
       totalTopics++;
       totalWritten += (t.written || []).length;
+      const secHeadings = (t.sections || []).map(sec => sec.heading || '').join(' ');
+      searchChapters.push({
+        sid: s.id,
+        sname: shortName,
+        icon: s.icon || '📖',
+        tidx,
+        title: t.title,
+        kw: `${secHeadings} ${String(t.basicsBn || '').slice(0, 120)}`.trim().slice(0, 220)
+      });
       const compactMcqs = [];
       for (const m of t.mcqs || []) {
         if (!m.q || !Array.isArray(m.options) || m.options.length !== 4 || m.ans < 0 || m.ans > 3 || !m.exp) {
@@ -138,6 +150,17 @@ function main() {
             sname: shortName,
             tidx,
             ttitle: t.title
+          });
+        }
+        if (!searchSeenQ.has(key)) {
+          searchSeenQ.add(key);
+          searchMcqs.push({
+            q: m.q,
+            ao: String(m.options[m.ans] || ''),
+            tag: m.examTag || m.tag || shortName,
+            sid: s.id,
+            sname: shortName,
+            tidx
           });
         }
         compactMcqs.push({
@@ -156,7 +179,10 @@ function main() {
     fs.writeFileSync(mcqOutPath, JSON.stringify({ id: s.id, name: shortName, topics: compactTopics }), 'utf8');
     totalMcqBundleBytes += fs.statSync(mcqOutPath).size;
   }
+  const searchIndexPath = path.join(STUDY_DIR, 'search-index.json');
+  fs.writeFileSync(searchIndexPath, JSON.stringify({ chapters: searchChapters, mcqs: searchMcqs }), 'utf8');
   console.log(`Generated ${catalog.subjects.length} fast MCQ-only bundles -> docs/data/study/mcqs/*.json (${Math.round(totalMcqBundleBytes / 1024)} KB total!)`);
+  console.log(`Generated ultra-light search index -> docs/data/study/search-index.json (${Math.round(fs.statSync(searchIndexPath).size / 1024)} KB | ${searchChapters.length} chapters, ${searchMcqs.length} MCQs)`);
 
   let totalBankMcqs = 0;
   let totalWithSrc = 0;

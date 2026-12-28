@@ -5383,3 +5383,39 @@ mark.src-ref-hl {
 .page-header-row h2 {
   letter-spacing: -0.2px;
 }
+
+/* ==================== ENRICHED LIVE DICTIONARY (ETYMOLOGY + BANGLA SYN/ANT PILLS) ==================== */
+.dict-origin-box {
+  margin: 8px 0 6px;
+  padding: 7px 11px;
+  border-radius: 9px;
+  background: rgba(99, 102, 241, 0.08);
+  border-left: 3px solid #6366f1;
+  font-size: 12.5px;
+  color: var(--ink);
+  line-height: 1.5;
+}
+[data-theme="dark"] .dict-origin-box {
+  background: rgba(129, 140, 248, 0.14);
+  border-left-color: #818cf8;
+}
+.dict-synant-row {
+  margin-top: 7px;
+}
+.dict-pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+}
+.dict-pill-bn {
+  font-weight: 500;
+  opacity: 0.85;
+  font-size: 11px;
+}
+.live-dict-card .syn-pill,
+.live-dict-card .ant-pill {
+  margin: 0;
+  padding: 3px 9px;
+  font-size: 12px;
+}
