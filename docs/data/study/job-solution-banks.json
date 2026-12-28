@@ -72234,7 +72234,7 @@
           ],
           "ans": 1,
           "tag": "BB AP",
-          "exp": "1 full revolution = `[[60|7200]] s = 8.33 ms`। গড় rotational latency = **½ revolution** = `[[8.33|2]]` = ==4.17 ms==।"
+          "exp": "গড় Rotational Latency = [[30,000|RPM]] = [[30,000|7200]] = ==4.17 ms== (`1 full revolution = 8.33 ms`)।"
         },
         {
           "q": "A file has 50,000 records of 150 bytes each stored unspanned in 4096-byte blocks. What is the blocking factor (bfr) and number of blocks?",
@@ -75583,6 +75583,2394 @@
           "ans": 1,
           "tag": "BB AP",
           "exp": "==Immutable (WORM) ও offline/air-gapped== ব্যাকআপ পরিবর্তন বা মুছে ফেলা যায় না — তাই র‍্যানসমওয়্যার আক্রমণেও দ্রুত পুনরুদ্ধার নিশ্চিত থাকে!"
+        },
+        {
+          "q": "Which type of Operating System focuses primarily on maximizing CPU utilization by keeping multiple jobs in memory and switching whenever a job waits for I/O?",
+          "options": [
+            "Batch OS",
+            "Multiprogramming OS",
+            "Real-Time OS",
+            "Single-User DOS"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Multiprogramming OS== একাধিক প্রসেস RAM-এ রেখে একটির I/O অপেক্ষার সময় CPU অন্যটিকে দেয়, ফলে CPU Utilization সর্বোচ্চ হয়।"
+        },
+        {
+          "q": "In a Hard Real-Time Operating System (Hard RTOS), missing a single task deadline results in:",
+          "options": [
+            "Slight video frame drop",
+            "Lower batch throughput",
+            "Total system failure / catastrophic hazard",
+            "Automatic retry with lower priority"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "==Hard RTOS== (যেমন এয়ারক্রাফট/পেসমেকার)-এ সময়সীমা অতিক্রম করলে সিস্টেম ব্যর্থ বা প্রাণঘাতী ঝুঁকি তৈরি হয়।"
+        },
+        {
+          "q": "Compared to a Monolithic kernel, the main architectural advantage of a Microkernel (e.g., QNX, Minix) is:",
+          "options": [
+            "Zero IPC overhead",
+            "Higher reliability, security, and fault isolation",
+            "All device drivers run in ring 0",
+            "Eliminates context switching entirely"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Microkernel== সার্ভিসগুলোকে User Space-এ রাখায় একটি সার্ভিস বা ড্রাইভার ক্র্যাশ করলেও পুরো কার্নেল ক্র্যাশ করে না।"
+        },
+        {
+          "q": "In Dual-Mode CPU operation, what value does the hardware Mode Bit hold when executing in Kernel (Supervisor) Mode?",
+          "options": [
+            "0",
+            "1",
+            "−1",
+            "2"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "স্ট্যান্ডার্ড OS কনভেনশন অনুযায়ী Mode Bit ==0 = Kernel Mode== এবং `1 = User Mode`।"
+        },
+        {
+          "q": "Which of the following is a valid transition in the standard 5-State Process State Machine?",
+          "options": [
+            "Waiting → Running",
+            "New → Running",
+            "Running → Waiting",
+            "Terminated → Ready"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "I/O বা ইভেন্টের জন্য প্রসেস ==Running → Waiting== হয়। Waiting বা New থেকে সরাসরি Running কখনোই সম্ভব নয়।"
+        },
+        {
+          "q": "Which scheduler controls the \"Degree of Multiprogramming\" (number of processes admitted from disk job pool into RAM)?",
+          "options": [
+            "Short-Term Scheduler",
+            "Long-Term Scheduler",
+            "Medium-Term Scheduler",
+            "I/O Interrupt Handler"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Long-Term (Job) Scheduler== ডিস্ক থেকে কোন প্রসেস RAM-এ প্রবেশ করবে (New → Ready) তা ঠিক করে Degree of Multiprogramming নিয়ন্ত্রণ করে।"
+        },
+        {
+          "q": "A C program executes 4 consecutive unconditional `fork()` calls. How many NEW child processes are created (excluding the original parent)?",
+          "options": [
+            "4",
+            "8",
+            "15",
+            "16"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "মোট প্রসেস = `2⁴ = 16`। কিন্তু মূল প্যারেন্ট বাদে নতুন চাইল্ড প্রসেস = `2⁴ − 1` = ==15==!"
+        },
+        {
+          "q": "What value does the `fork()` system call return inside the newly created CHILD process upon success?",
+          "options": [
+            "Parent PID",
+            "Child PID (> 0)",
+            "0",
+            "−1"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "`fork()` প্যারেন্টে **চাইল্ডের PID (> 0)**, চাইল্ডে ==0==, এবং ব্যর্থ হলে **`−1`** রিটার্ন করে।"
+        },
+        {
+          "q": "When a child process finishes executing and terminates, but its parent has NOT yet called `wait()` to read its exit status, the child becomes a:",
+          "options": [
+            "Orphan process",
+            "Zombie process",
+            "Daemon process",
+            "Suspended process"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "মৃত চাইল্ড যার PCB এন্ট্রি প্যারেন্টের `wait()` কলের অপেক্ষায় রয়ে গেছে, তাকে ==Zombie (defunct) প্রসেস== বলে।"
+        },
+        {
+          "q": "In Linux/Unix, if a parent process terminates while its child is still running, which process adopts the Orphan child?",
+          "options": [
+            "The shell script compiler",
+            "init / systemd (PID 1)",
+            "The idle swapper only",
+            "The orphan dies immediately"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "প্যারেন্ট বিহীন Orphan প্রসেসকে ==`init` / `systemd` (PID 1)== দত্তক নেয় এবং শেষে `wait()` করে পরিষ্কার করে।"
+        },
+        {
+          "q": "What happens to a process’s PID when it successfully invokes an `exec()` system call (e.g., `execvp`)?",
+          "options": [
+            "A brand new PID is assigned",
+            "PID stays the exact same",
+            "PID becomes 0",
+            "PID increments by 1"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`exec()` বর্তমান প্রসেসের কোড ও ডেটা প্রতিস্থাপন করে, কিন্তু নতুন প্রসেস তৈরি করে না — তাই ==PID অপরিবর্তিত== থাকে।"
+        },
+        {
+          "q": "Which of the following is NOT stored in a Process Control Block (PCB)?",
+          "options": [
+            "Program Counter (PC)",
+            "CPU registers & scheduling info",
+            "Open file descriptors",
+            "The user source code (.c file)"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "PCB-তে রানটাইম মেটাডেটা থাকে (PC, state, registers, memory pointers, open files); ইউজারের ==`.c` সোর্স কোড== ডিস্কে থাকে।"
+        },
+        {
+          "q": "Which item is PRIVATE to each individual thread rather than shared across threads of the same process?",
+          "options": [
+            "Code (Text) segment",
+            "Heap memory",
+            "Stack & CPU Registers",
+            "Global/static variables (Data)"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "প্রতিটি থ্রেডের নিজস্ব ==Stack, Registers ও Program Counter== থাকে; Code, Data, Heap ও Open Files শেয়ার করা হয়।"
+        },
+        {
+          "q": "In the Many-to-One (`M:1`) multithreading model, what happens if a single user thread issues a blocking I/O system call?",
+          "options": [
+            "Other user threads keep running on other cores",
+            "The entire process (all user threads) blocks",
+            "Kernel automatically creates a new thread",
+            "Only that one thread pauses"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "`M:1` মডেলে কার্নেল কেবল একটি KLT দেখে — তাই একটি থ্রেড ব্লক করলে ==পুরো প্রসেসই ব্লক== হয়ে যায়।"
+        },
+        {
+          "q": "Which multithreading mapping model is predominantly used by modern Linux (NPTL) and Windows kernels?",
+          "options": [
+            "Many-to-One (M:1)",
+            "One-to-One (1:1)",
+            "Zero-to-One (0:1)",
+            "Batch-to-Kernel"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Linux ও Windows উভয়ই ==One-to-One (`1:1`)== মডেল ব্যবহার করে যাতে প্রকৃত মাল্টিকোর parallelism ও non-blocking সুবিধা মেলে।"
+        },
+        {
+          "q": "If a process spends 50% of its time waiting for I/O (`p = 0.5`), what is the CPU utilization when 3 independent processes are in memory?",
+          "options": [
+            "50%",
+            "75%",
+            "87.5%",
+            "93.75%"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`CPU Util = 1 − p^n = 1 − (0.5)³ = 1 − 0.125 = 0.875` = ==87.5%==।"
+        },
+        {
+          "q": "A Round Robin scheduler uses quantum `q = 9 ms` and context switch time `s = 1 ms`. What percentage of CPU time is lost to context switching overhead?",
+          "options": [
+            "9%",
+            "10%",
+            "11.11%",
+            "20%"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`Overhead = s / (q + s) = 1 / (9 + 1) = 1/10` = ==10%== (11.11% একটি ক্লাসিক ভুল ফাঁদ!)।"
+        },
+        {
+          "q": "Why is Shared Memory IPC generally faster than Message Passing IPC for transferring large volumes of data on the same machine?",
+          "options": [
+            "Shared Memory uses network sockets",
+            "After setup, reads/writes require no kernel system calls",
+            "Message Passing needs hardware GPUs",
+            "Shared Memory runs only on Hard RTOS"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Shared Memory== সেটআপের পর সরাসরি RAM access করে (কোনো kernel copy বা syscall নেই), তাই বড় ডেটায় অত্যন্ত দ্রুত।"
+        },
+        {
+          "q": "Which memory segment of a running process grows downward (from higher address toward lower address) on typical architectures?",
+          "options": [
+            "Text (Code) segment",
+            "BSS segment",
+            "Heap segment",
+            "Stack segment"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE Govt IT",
+          "exp": "**Heap** নিচ থেকে উপরের দিকে বাড়ে, আর ==Stack== উচ্চতর অ্যাড্রেস থেকে নিচের দিকে বাড়ে।"
+        },
+        {
+          "q": "How many total processes exist after executing `fork() && fork() || fork();` once from a single parent process?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "8"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`P₀`→`P₁`; `P₀` চালায় ২য় fork → `P₂` (`P₀` থামে); `P₁` ও `P₂` চালায় ৩য় fork → `P₃`, `P₄`। মোট = ==5 টি প্রসেস==।"
+        },
+        {
+          "q": "Which CPU scheduling algorithm is provably optimal in minimizing Average Waiting Time for a given set of processes arriving simultaneously?",
+          "options": [
+            "FCFS",
+            "SJF (Shortest Job First)",
+            "Round Robin",
+            "Priority Scheduling"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==SJF== (এবং ভিন্ন Arrival Time হলে **SRTF**) গাণিতিকভাবে সর্বনিম্ন গড় Waiting Time দেয়।"
+        },
+        {
+          "q": "The \"Convoy Effect\" — where many short processes get stuck waiting behind one very long CPU-bound process — is a classic drawback of:",
+          "options": [
+            "SJF",
+            "SRTF",
+            "FCFS",
+            "Round Robin"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==FCFS== Non-Preemptive হওয়ায় দীর্ঘ প্রসেস আগে ঢুকলে পেছনের সব ছোট প্রসেস আটকে যায় (**Convoy Effect**)।"
+        },
+        {
+          "q": "Which technique is standardly used to prevent Starvation (indefinite blocking) in Priority Scheduling?",
+          "options": [
+            "Convoy packing",
+            "Aging",
+            "Thrashing",
+            "Belady filtering"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Aging== অপেক্ষমাণ প্রসেসের প্রাধান্য সময়ের সাথে ধীরে ধীরে বাড়ায়, ফলে সেটি একসময় নিশ্চিতভাবে CPU পায়।"
+        },
+        {
+          "q": "If the time quantum `q` in Round Robin scheduling is made extremely large (`q → ∞`), Round Robin behaves identically to:",
+          "options": [
+            "SJF",
+            "SRTF",
+            "FCFS",
+            "EDF"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "কোয়ান্টাম অনেক বড় হলে কোনো প্রসেসই preempt হয় না — তাই RR সরাসরি ==FCFS==-এ পরিণত হয়।"
+        },
+        {
+          "q": "What is the maximum time a process in a Ready Queue of `n` processes waits before getting its next CPU turn under Round Robin with quantum `q`?",
+          "options": [
+            "n × q",
+            "(n − 1) × q",
+            "q / n",
+            "(n + 1) × q"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "বাকি `(n − 1)` টি প্রসেস সর্বোচ্চ `q` সময় করে চলবে — তাই সর্বোচ্চ অপেক্ষা ==`(n − 1) × q`== (Starvation অসম্ভব)।"
+        },
+        {
+          "q": "Three processes at `AT = 0` have burst times `P₁ = 24, P₂ = 3, P₃ = 3`. What is the Average Waiting Time under FCFS (`P₁, P₂, P₃`)?",
+          "options": [
+            "3 ms",
+            "10 ms",
+            "17 ms",
+            "27 ms"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "WT: `P₁ = 0, P₂ = 24, P₃ = 27` ⇒ গড় = `(0 + 24 + 27)/3 = 51/3` = ==17 ms==।"
+        },
+        {
+          "q": "Using the same processes (`P₁=24, P₂=3, P₃=3`, all `AT=0`), what is the Average Waiting Time under SJF?",
+          "options": [
+            "0 ms",
+            "3 ms",
+            "5.67 ms",
+            "10 ms"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "ক্রম `P₂ → P₃ → P₁`: WT = `0, 3, 6` ⇒ গড় = `(0 + 3 + 6)/3` = ==3 ms==।"
+        },
+        {
+          "q": "For `P₁(AT=0, BT=8), P₂(AT=1, BT=4), P₃(AT=2, BT=9), P₄(AT=3, BT=5)`, what is the Average Waiting Time under Preemptive SRTF?",
+          "options": [
+            "4.25 ms",
+            "6.5 ms",
+            "7.75 ms",
+            "13.0 ms"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "SRTF CT: `P₁=17, P₂=5, P₃=26, P₄=10` ⇒ WT = `9, 0, 15, 2` ⇒ গড় = `26/4` = ==6.5 ms==।"
+        },
+        {
+          "q": "Which formula always relates Turnaround Time (TAT), Completion Time (CT), Arrival Time (AT), Waiting Time (WT), and Burst Time (BT)?",
+          "options": [
+            "WT = CT − BT",
+            "TAT = CT + AT",
+            "WT = CT − AT − BT",
+            "RT = CT − AT"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`TAT = CT − AT` এবং `WT = TAT − BT`, সুতরাং ==`WT = CT − AT − BT`==।"
+        },
+        {
+          "q": "In Exponential Averaging for SJF burst prediction `τ_(n+1) = α·t_n + (1−α)·τ_n`, if `α = 0`, what happens?",
+          "options": [
+            "Only the most recent actual burst is used",
+            "Recent actual history is completely ignored",
+            "Prediction equals actual burst",
+            "Average is computed evenly"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`α = 0` হলে `τ_(n+1) = τ_n` — অর্থাৎ ==সাম্প্রতিক প্রকৃত বার্স্ট সম্পূর্ণ উপেক্ষা== করা হয়।"
+        },
+        {
+          "q": "Which scheduling algorithm solves the rigidity of Multilevel Queue (MLQ) by allowing processes to migrate between priority queues based on CPU burst behavior?",
+          "options": [
+            "FCFS",
+            "Multilevel Feedback Queue (MLFQ)",
+            "EDF",
+            "Static Priority"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==MLFQ== I/O-bound প্রসেসকে ওপরে রাখে এবং CPU-bound প্রসেসকে নিচের কিউতে পাঠায় (dynamic queue migration)।"
+        },
+        {
+          "q": "What is the asymptotic Liu–Layland CPU utilization bound for Rate Monotonic Scheduling (RMS) as the number of periodic tasks `n → ∞`?",
+          "options": [
+            "50.0%",
+            "69.3% (ln 2)",
+            "82.8%",
+            "100.0%"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`n → ∞` হলে `n(2^(1/n) − 1) → ln(2)` ≈ ==69.3%==।"
+        },
+        {
+          "q": "For `n = 2` periodic real-time tasks, what is the maximum guaranteed utilization under RMS (Liu–Layland bound)?",
+          "options": [
+            "0.693",
+            "0.780",
+            "0.828",
+            "1.000"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`n = 2`: `2(√2 − 1) = 2(0.4142)` = ==0.8284 (82.8%)==।"
+        },
+        {
+          "q": "Which Real-Time scheduling algorithm achieves up to 100% CPU utilization on a single processor when task deadlines equal their periods (`D_i = T_i`)?",
+          "options": [
+            "Rate Monotonic (RMS)",
+            "Earliest Deadline First (EDF)",
+            "Round Robin",
+            "FCFS"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==EDF== (Dynamic Priority) শর্ত `Σ(C_i/T_i) ≤ 1.0` মেনে ১০০% পর্যন্ত CPU ব্যবহার করে schedulable রাখতে পারে।"
+        },
+        {
+          "q": "Three periodic tasks have `(C, T)` = `(1, 4), (2, 6), (3, 10)`. What is their total CPU utilization `U`?",
+          "options": [
+            "0.650",
+            "0.780",
+            "0.883",
+            "1.050"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`U = 1/4 + 2/6 + 3/10 = 0.25 + 0.3333 + 0.30` = ==0.8833 (88.3%)==।"
+        },
+        {
+          "q": "In which type of scheduling is Response Time (RT) guaranteed to equal Waiting Time (WT) for every process?",
+          "options": [
+            "Round Robin",
+            "SRTF",
+            "All Non-Preemptive algorithms",
+            "EDF"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==Non-Preemptive== অ্যালগরিদমে প্রসেস একবার শুরু হলে শেষ না হওয়া পর্যন্ত থামে না, তাই `First Start − AT = WT`।"
+        },
+        {
+          "q": "Which problem occurs when a high-priority task is blocked by a low-priority task holding a lock, while a medium-priority task continuously preempts the low-priority task?",
+          "options": [
+            "Convoy Effect",
+            "Priority Inversion",
+            "Belady’s Anomaly",
+            "Thrashing"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "এটি বিখ্যাত ==Priority Inversion== (Mars Pathfinder ঘটনা!) — সমাধান হলো **Priority Inheritance Protocol**।"
+        },
+        {
+          "q": "If `t_n = 10 ms`, `τ_n = 6 ms`, and smoothing factor `α = 0.5`, what is the next predicted CPU burst `τ_(n+1)`?",
+          "options": [
+            "6 ms",
+            "7 ms",
+            "8 ms",
+            "10 ms"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`τ_(n+1) = 0.5(10) + 0.5(6) = 5 + 3` = ==8 ms==।"
+        },
+        {
+          "q": "Which scheduling algorithm is a special case of Priority Scheduling where priority is inversely proportional to the predicted next CPU burst?",
+          "options": [
+            "FCFS",
+            "Round Robin",
+            "SJF",
+            "MLQ"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==SJF== হলো Priority Scheduling-এর বিশেষ রূপ যেখানে **সবচেয়ে ছোট predicted BT = সর্বোচ্চ প্রাধান্য**।"
+        },
+        {
+          "q": "What does a Dispatcher do immediately after the CPU Scheduler selects the next process?",
+          "options": [
+            "Performs page replacement on disk",
+            "Saves/restores context, switches to user mode, and jumps to PC",
+            "Computes Banker’s safe sequence",
+            "Compiles the C program"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Dispatcher== Context Switch সম্পন্ন করে, Mode Bit `1` (User) করে এবং নির্বাচিত প্রসেসের PC-তে জাম্প করে।"
+        },
+        {
+          "q": "Which of the following is NOT one of the three mandatory requirements for a valid solution to the Critical Section problem?",
+          "options": [
+            "Mutual Exclusion",
+            "Progress",
+            "Bounded Waiting",
+            "Zero Context Switching"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "Critical Section-এর ৩টি আবশ্যিক শর্ত: **Mutual Exclusion, Progress, Bounded Waiting**। ==Zero Context Switching== কোনো শর্ত নয়।"
+        },
+        {
+          "q": "Which of the following is NOT one of the four Coffman conditions necessary for a Deadlock to occur?",
+          "options": [
+            "Mutual Exclusion",
+            "Hold and Wait",
+            "Preemption Allowed",
+            "Circular Wait"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "সঠিক শর্তটি হলো **No Preemption** (জোর করে কেড়ে নেওয়া যাবে না) — ==Preemption Allowed== ডেডলক প্রতিরোধ করে!"
+        },
+        {
+          "q": "In a Resource Allocation Graph (RAG), if EVERY resource type has multiple instances and a cycle exists, then:",
+          "options": [
+            "Deadlock is 100% guaranteed",
+            "Deadlock is impossible",
+            "A cycle is necessary, NOT sufficient for deadlock",
+            "The system is always in a Safe State"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "মাল্টি-ইনস্ট্যান্স RAG-এ Cycle থাকা ==Necessary, কিন্তু Sufficient নয়== — বাইরের প্রসেস রিসোর্স মুক্ত করে চক্র ভাঙতে পারে।"
+        },
+        {
+          "q": "If a counting semaphore starts at `S = 10`, and `18` `P()` (wait) and `5` `V()` (signal) operations occur, how many processes are blocked?",
+          "options": [
+            "0",
+            "3",
+            "5",
+            "13"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`S = 10 − 18 + 5 = −3` ⇒ ঠিক ==3টি প্রসেস== wait queue-তে ব্লক হয়ে আছে।"
+        },
+        {
+          "q": "What is the fundamental ownership difference between a Mutex Lock and a Binary Semaphore?",
+          "options": [
+            "Mutex allows 2 threads inside CS simultaneously",
+            "Only the thread that locked a Mutex can unlock it",
+            "Semaphores cannot be used on multicore CPUs",
+            "Mutex never blocks threads"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Mutex-এ strict ownership থাকে== — যে থ্রেড `lock()` করেছে কেবল সেই থ্রেডই `unlock()` করতে পারে; Binary Semaphore-এ যেকোনো থ্রেড `signal()` করতে পারে।"
+        },
+        {
+          "q": "In the Producer–Consumer problem using semaphores (`mutex=1, empty=N, full=0`), what happens if the Producer executes `wait(mutex)` BEFORE `wait(empty)`?",
+          "options": [
+            "Throughput doubles",
+            "Deadlock occurs when the buffer becomes full",
+            "Consumer runs faster",
+            "No effect at all"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "বাফার পূর্ণ হলে Producer `mutex` ধরে ঘুমিয়ে পড়বে, ফলে Consumer-ও ঢুকতে পারবে না ⇒ ==Deadlock==!"
+        },
+        {
+          "q": "In Banker’s Algorithm, which formula computes the remaining resources a process `i` may still request?",
+          "options": [
+            "Need = Allocation − Max",
+            "Need = Max − Allocation",
+            "Need = Available + Allocation",
+            "Need = Total − Available"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "ব্যাংকার্স অ্যালগরিদমের মূল সূত্র: ==`Need = Max − Allocation`==।"
+        },
+        {
+          "q": "Which statement accurately describes an \"Unsafe State\" in Banker’s Deadlock Avoidance?",
+          "options": [
+            "The system is currently deadlocked",
+            "Deadlock is impossible",
+            "Deadlock may occur, though it is not guaranteed",
+            "CPU utilization drops to 0%"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "**Safe** = ডেডলক অসম্ভব; **Unsafe** = ডেডলকের ==সম্ভাবনা আছে, তবে নিশ্চিত নয়==!"
+        },
+        {
+          "q": "A system has 4 processes, each requiring at most 3 identical instances of a resource. What is the MINIMUM number of instances needed to guarantee NO deadlock?",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "12"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`R_min = n(k − 1) + 1 = 4(3 − 1) + 1 = 8 + 1` = ==9 instances==।"
+        },
+        {
+          "q": "A system has 12 identical tape drives and each process needs at most 3 drives. What is the MAXIMUM number of processes that guarantees deadlock freedom?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "11"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`n_max = ⌊(12 − 1) / (3 − 1)⌋ = ⌊11 / 2⌋` = ==5 processes==।"
+        },
+        {
+          "q": "What is the time complexity of Banker’s Safety Algorithm for `n` processes and `m` resource types?",
+          "options": [
+            "O(n)",
+            "O(m · n)",
+            "O(m · n²)",
+            "O(n³ · m²)"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "প্রতিটি রাউন্ডে সর্বোচ্চ `n` প্রসেস ও `m` রিসোর্স ভেক্টর চেক করতে হয় ⇒ ==`O(m · n²)`==।"
+        },
+        {
+          "q": "Which Coffman condition is most practically broken in real-world software systems by imposing a global numeric ordering on locks?",
+          "options": [
+            "Mutual Exclusion",
+            "Circular Wait",
+            "Starvation",
+            "Memory Isolation"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "সব লক সর্বদা ছোট ID থেকে বড় ID ক্রমে নিলে ==Circular Wait== গাণিতিকভাবে অসম্ভব হয়ে যায়।"
+        },
+        {
+          "q": "Which Dining Philosophers modification guarantees deadlock freedom with `N = 5` philosophers and `5` chopsticks?",
+          "options": [
+            "All philosophers pick left chopstick first",
+            "Allow at most 4 philosophers to sit at the table simultaneously",
+            "Double the thinking time",
+            "Remove one chopstick"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "একসাথে সর্বোচ্চ ==`N − 1 = 4` জন== বসলে অন্তত ১ জন উভয় chopstick পেয়ে খেতে পারবে (Pigeonhole Principle)।"
+        },
+        {
+          "q": "Which hardware instruction atomically checks if a memory word equals an expected value and, only if so, writes a new value?",
+          "options": [
+            "NOP",
+            "Compare-and-Swap (CAS)",
+            "JMP",
+            "PUSH"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Compare-and-Swap (CAS)== আধুনিক lock-free ও spinlock বাস্তবায়নের মূল হার্ডওয়্যার অ্যাটমিক নির্দেশ।"
+        },
+        {
+          "q": "In a Monitor, what happens if a thread calls `cond.signal()` when NO other thread is currently waiting on `cond`?",
+          "options": [
+            "A counter increments and persists",
+            "The signal has NO effect (it is lost)",
+            "Deadlock occurs immediately",
+            "The monitor terminates"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Semaphore-এর বিপরীতে Monitor-এর `signal()` কোনো মান জমা রাখে না — কেউ অপেক্ষা না করলে ==কোনো প্রভাব থাকে না==।"
+        },
+        {
+          "q": "Which problem occurs when processes continually change their states in response to each other without making any actual forward progress?",
+          "options": [
+            "Deadlock",
+            "Livelock",
+            "Internal Fragmentation",
+            "Convoy Effect"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Livelock==-এ প্রসেসগুলো ব্লক হয় না (CPU ব্যস্ত থাকে), কিন্তু একে অপরের সাথে ধাক্কা খেয়ে কোনো অগ্রগতি হয় না।"
+        },
+        {
+          "q": "Peterson’s classical two-process synchronization solution satisfies:",
+          "options": [
+            "Only Mutual Exclusion",
+            "Mutual Exclusion and Progress only",
+            "Mutual Exclusion, Progress, and Bounded Waiting (assuming sequential memory)",
+            "None of the three"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Peterson’s অ্যালগরিদম (sequential consistency-তে) ==তিনটি শর্তই== পূরণ করে।"
+        },
+        {
+          "q": "Which deadlock handling approach is actually used by most general-purpose desktop/server OSes (Linux, Windows, macOS)?",
+          "options": [
+            "Banker’s Avoidance on every syscall",
+            "Ostrich Algorithm (ignore rare deadlocks)",
+            "Kill all processes every minute",
+            "Break Mutual Exclusion for RAM"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "ডেডলক বিরল এবং Banker’s-এর ওভারহেড বিশাল — তাই Linux/Windows ==Ostrich Algorithm== ব্যবহার করে।"
+        },
+        {
+          "q": "In a Wait-for Graph (used for single-instance deadlock detection), what do the vertices and directed edges represent?",
+          "options": [
+            "Resources and assignments",
+            "Processes only; P_i → P_j means P_i waits for P_j",
+            "Threads and pages",
+            "Files and locks"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Wait-for Graph-এ রিসোর্স নোড সরিয়ে ফেলা হয় — কেবল **Process নোড** থাকে ও `P_i → P_j` মানে `P_i`, `P_j`-এর রিসোর্সের জন্য অপেক্ষা করছে।"
+        },
+        {
+          "q": "In Banker’s Algorithm with `Total = (10,5,7)` and `Σ Allocation = (7,2,5)`, what is `Available`?",
+          "options": [
+            "(3, 3, 2)",
+            "(17, 7, 12)",
+            "(3, 2, 2)",
+            "(2, 3, 2)"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "`Available = Total − Σ Allocation = (10−7, 5−2, 7−5)` = ==(3, 3, 2)==।"
+        },
+        {
+          "q": "Which type of fragmentation is completely ELIMINATED by pure Paging?",
+          "options": [
+            "Internal Fragmentation",
+            "External Fragmentation",
+            "Both Internal and External",
+            "TLB Fragmentation"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Paging== ফিজিক্যাল মেমোরিকে সমান ফ্রেমে ভাগ করায় **External Fragmentation শূন্য (0)** হয়; কেবল শেষ পেজে Internal Fragmentation থাকে।"
+        },
+        {
+          "q": "For a paged system with page size `4 KB`, what is the approximate average Internal Fragmentation per process?",
+          "options": [
+            "0 Bytes",
+            "1 KB",
+            "2 KB",
+            "4 KB"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "গড় Internal Fragmentation = `Page Size / 2 = 4 KB / 2` = ==2 KB== প্রতি প্রসেসে।"
+        },
+        {
+          "q": "Which contiguous memory allocation algorithm scans all free holes and chooses the smallest hole large enough for the process (often leaving tiny unusable leftover fragments)?",
+          "options": [
+            "First Fit",
+            "Best Fit",
+            "Worst Fit",
+            "Next Fit"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Best Fit== সবচেয়ে ছোট পর্যাপ্ত হোল বেছে নেয় — ফলে অবশিষ্ট গর্তগুলো অত্যন্ত ক্ষুদ্র ও অব্যবহার্য হয়ে পড়ে।"
+        },
+        {
+          "q": "A 32-bit virtual address system uses `4 KB` pages and `4-Byte` PTEs. What is the size of a single-level page table for ONE process?",
+          "options": [
+            "4 KB",
+            "256 KB",
+            "4 MB",
+            "16 MB"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Pages = `2³² / 2¹² = 2²⁰` ⇒ PT Size = `2²⁰ × 4 B` = ==4 MB== প্রতি প্রসেসে।"
+        },
+        {
+          "q": "How many Inverted Page Tables exist in an entire OS running 200 concurrent processes?",
+          "options": [
+            "1 global table",
+            "200 tables",
+            "400 tables",
+            "1 per thread"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "==Inverted Page Table== পুরো সিস্টেমে **মাত্র ১টি** থাকে — প্রতিটি ফিজিক্যাল ফ্রেমের জন্য ১টি এন্ট্রি।"
+        },
+        {
+          "q": "A system has 64-bit virtual addresses, `16 GB` physical RAM, `4 KB` pages, and `8-Byte` entries. What is the total size of its Inverted Page Table?",
+          "options": [
+            "16 MB",
+            "32 MB",
+            "64 MB",
+            "16 GB"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Frames = `16 GB / 4 KB = 2³⁴ / 2¹² = 2²²` ⇒ IPT Size = `2²² × 8 B = 2²⁵ B` = ==32 MB==।"
+        },
+        {
+          "q": "During Paging address translation from Logical `(p, d)` to Physical `(f, d)`, what happens to the offset `d`?",
+          "options": [
+            "It is hashed through the TLB",
+            "It is doubled",
+            "It remains completely unchanged",
+            "It is subtracted from p"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "কেবল Page Number `p` রূপান্তরিত হয়ে Frame Number `f` হয়; ==Offset `d` অপরিবর্তিত থাকে==।"
+        },
+        {
+          "q": "If TLB access time is `20 ns`, RAM access time is `100 ns`, and TLB hit ratio is `80%`, what is the Effective Access Time (EAT)?",
+          "options": [
+            "120 ns",
+            "136 ns",
+            "140 ns",
+            "220 ns"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`EAT = 0.8(120) + 0.2(220) = 96 + 44` = ==140 ns== (শর্টকাট: `20 + (2 − 0.8)×100 = 140`)।"
+        },
+        {
+          "q": "Which of the following is the exact formula for Effective Access Time (EAT) in Demand Paging with page fault rate `p`, RAM time `t_m`, and fault service time `t_pf`?",
+          "options": [
+            "(1 − p)t_m + p·t_pf",
+            "p·t_m + (1 − p)t_pf",
+            "t_m / (1 − p)",
+            "t_m + t_pf"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "সঠিক সূত্র: ==`EAT = (1 − p)·t_m + p·t_pf`==।"
+        },
+        {
+          "q": "Given RAM access `200 ns` and page fault service `8 ms`, what is the approximate EAT when page fault rate `p = 0.001`?",
+          "options": [
+            "208 ns",
+            "1,000 ns",
+            "8,199.8 ns (≈ 8.2 µs)",
+            "80,000 ns"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`EAT = 0.999(200) + 0.001(8,000,000) = 199.8 + 8,000` = ==8,199.8 ns==।"
+        },
+        {
+          "q": "Which page replacement algorithm suffers from Belady’s Anomaly (increasing frames can unexpectedly increase page faults)?",
+          "options": [
+            "OPT (Optimal)",
+            "LRU",
+            "FIFO",
+            "MRU"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "==FIFO== স্ট্যাক অ্যালগরিদম নয়, তাই এতে **Belady’s Anomaly** ঘটে! OPT ও LRU-তে কখনো ঘটে না।"
+        },
+        {
+          "q": "For the classic 20-reference string `7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1` with 3 frames, how many page faults occur under LRU vs OPT?",
+          "options": [
+            "FIFO=12, LRU=9",
+            "LRU=12, OPT=9",
+            "LRU=15, OPT=12",
+            "LRU=9, OPT=12"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "এই ক্লাসিক স্ট্রিংয়ে **FIFO = 15**, ==LRU = 12, OPT = 9== টি page fault হয়!"
+        },
+        {
+          "q": "On the Belady’s Anomaly string `1,2,3,4,1,2,5,1,2,3,4,5`, how many FIFO page faults occur with 3 frames vs 4 frames?",
+          "options": [
+            "3 frames: 10, 4 frames: 9",
+            "3 frames: 9, 4 frames: 10",
+            "3 frames: 8, 4 frames: 8",
+            "3 frames: 12, 4 frames: 6"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "ফ্রেম ৩ থেকে বাড়িয়ে ৪ করলে FIFO-তে ফল্ট ==9 → 10== হয়ে বেড়ে যায় — এটাই Belady’s Anomaly-র প্রমাণ!"
+        },
+        {
+          "q": "What is the purpose of the Dirty (Modified) Bit inside a Page Table Entry (PTE)?",
+          "options": [
+            "Tracks CPU priority",
+            "Avoids unnecessary disk write-back when evicting an unmodified page",
+            "Prevents Belady’s anomaly",
+            "Increases TLB size"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Dirty Bit = 0== হলে পেজটি ডিস্কের কপির সাথে হুবহু মিল আছে — তাই প্রতিস্থাপনে ডিস্কে লেখার (write-back) সময় বেঁচে যায়!"
+        },
+        {
+          "q": "When a system spends substantially more time swapping pages between RAM and disk than executing useful instructions, causing CPU utilization to plummet, the phenomenon is called:",
+          "options": [
+            "Aging",
+            "Thrashing",
+            "Belady’s Anomaly",
+            "Convoy Effect"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "অতিরিক্ত ডিগ্রি অব মাল্টিপ্রোগ্রামিং ও অপর্যাপ্ত ফ্রেমের কারণে ক্রমাগত পেজ-ফল্ট ঘটে CPU অলস হয়ে পড়াই ==Thrashing==।"
+        },
+        {
+          "q": "Which algorithm is widely implemented in practical OSes (like Linux) to approximate LRU with minimal hardware overhead using a circular pointer and a reference bit?",
+          "options": [
+            "OPT",
+            "Clock (Second-Chance)",
+            "Worst Fit",
+            "LIFO"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Clock (Second-Chance)== একটি Reference Bit (`R`) ব্যবহার করে কম খরচে LRU-র কাছাকাছি পারফরম্যান্স দেয়।"
+        },
+        {
+          "q": "Which condition causes a hardware trap (Segmentation Fault) during Segmentation address translation for `(s, d)`?",
+          "options": [
+            "d < Limit[s]",
+            "d ≥ Limit[s]",
+            "d = 0",
+            "Base[s] > 0"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "বৈধ অফসেটের শর্ত `0 ≤ d < Limit[s]`; যদি ==`d ≥ Limit[s]`== হয় তবে হার্ডওয়্যার Segmentation Fault ঘটায়।"
+        },
+        {
+          "q": "Which technique lets `fork()` avoid immediately duplicating all physical memory pages of the parent until either process attempts to write to a page?",
+          "options": [
+            "Thrashing",
+            "Copy-on-Write (COW)",
+            "Best Fit",
+            "Swapping"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Copy-on-Write (COW)== পেজগুলো read-only শেয়ার করে; কেবল প্রথম write হলেই কপি তৈরি করে।"
+        },
+        {
+          "q": "If a TLB has 64 entries and the system uses `4 KB` pages, what is the TLB Reach?",
+          "options": [
+            "64 KB",
+            "128 KB",
+            "256 KB",
+            "4 MB"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`TLB Reach = 64 × 4 KB` = ==256 KB==।"
+        },
+        {
+          "q": "According to Denning’s Working-Set Model, Thrashing begins when:",
+          "options": [
+            "Σ WSS_i < total frames m",
+            "Σ WSS_i > total frames m",
+            "TLB hit ratio > 99%",
+            "Dirty bit = 0 for all pages"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "সব সক্রিয় প্রসেসের মোট Working-Set চাহিদা `D = Σ WSS_i` যদি ফিজিক্যাল ফ্রেম `m` ছাড়িয়ে যায় (==`D > m`==) তখনই Thrashing শুরু হয়!"
+        },
+        {
+          "q": "Which file allocation method suffers from external fragmentation?",
+          "options": [
+            "Contiguous allocation",
+            "Linked allocation",
+            "Indexed allocation",
+            "Unix Inode allocation"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "**==Contiguous allocation==**-এ ফাইলকে পরপর ফাঁকা ব্লক দিতে হয়, ফলে বারবার ফাইল তৈরি/মুছলে **External Fragmentation** হয়। Linked/Indexed-এ কোনো external fragmentation নেই।"
+        },
+        {
+          "q": "What is the maximum file size possible on a standard FAT32 volume?",
+          "options": [
+            "2 GB",
+            "4 GB − 1 byte",
+            "16 GB",
+            "4 TB"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "FAT32-এর ডিরেক্টরি এন্ট্রিতে ফাইলের আকারের ফিল্ড `32-bit unsigned integer`, তাই একক ফাইলের সর্বোচ্চ সাইজ `2^32 − 1` = ==4 GB − 1 byte==!"
+        },
+        {
+          "q": "In a classic Unix filesystem, where is the filename stored?",
+          "options": [
+            "Inside the inode header",
+            "Inside the superblock",
+            "Inside the directory entry mapped to an inode number",
+            "Inside the first data block of the file"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Unix ইনোডে ফাইলের নাম থাকে না! নাম ও inode নম্বরের ম্যাপিং থাকে **==directory entry==**-তে (ফলেই একাধিক hard link একই ইনোড শেয়ার করতে পারে)।"
+        },
+        {
+          "q": "A Unix inode has 12 direct, 1 single indirect, 1 double indirect, and 1 triple indirect pointer. With 4 KB blocks and 4 B pointers, the approximate maximum file size is:",
+          "options": [
+            "4 GB",
+            "64 GB",
+            "512 GB",
+            "4 TB"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE",
+          "exp": "`k = 4096 / 4 = 1024 = 2^10`। Triple Indirect = `(2^10)^3 × 2^12 = 2^42 B` = ==4 TB== (`4 TiB + 4 GiB + 4 MiB + 48 KiB`)।"
+        },
+        {
+          "q": "Which happens when the target file of a Hard Link is deleted (unlinked) while another hard link still exists?",
+          "options": [
+            "Both links break immediately",
+            "The data stays intact because the inode link count is still ≥ 1",
+            "The second link converts to a symlink",
+            "The filesystem corrupts"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Hard Link একই ইনোড শেয়ার করে এবং `link count` বাড়ায়। একটি নাম মুছলে count `1` কমে; ==count ≥ 1 থাকা পর্যন্ত ডেটা সম্পূর্ণ অক্ষত থাকে== (count `0` হলেই ব্লক ফ্রি হয়)।"
+        },
+        {
+          "q": "Which disk scheduling algorithm can cause starvation of requests located on distant cylinders?",
+          "options": [
+            "FCFS",
+            "SSTF",
+            "SCAN",
+            "C-SCAN"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "**==SSTF (Shortest Seek Time First)==** সবসময় কাছের রিকোয়েস্ট বেছে নেয়; তাই কাছাকাছি নতুন রিকোয়েস্ট আসতে থাকলে দূরের রিকোয়েস্ট অনির্দিষ্টকাল আটকে থাকে!"
+        },
+        {
+          "q": "A disk has cylinders 0–199, head at 50 moving toward 199. Queue: 95, 180, 34, 119, 11, 123, 62, 64. What is the total head movement under SSTF?",
+          "options": [
+            "236 cylinders",
+            "299 cylinders",
+            "337 cylinders",
+            "644 cylinders"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "SSTF ক্রম: `50→62(12)→64(2)→34(30)→11(23)→95(84)→119(24)→123(4)→180(57)`। মোট = `12+2+30+23+84+24+4+57` = ==236 cylinders==!"
+        },
+        {
+          "q": "What is the main advantage of C-SCAN over SCAN disk scheduling?",
+          "options": [
+            "Always has lower total seek distance",
+            "Provides more uniform wait time across cylinders",
+            "Does not require knowing cylinder bounds",
+            "Eliminates rotational latency"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "C-SCAN কেবল একদিকেই সার্ভিস দিয়ে অন্য প্রান্তে ফিরে আসে, ফলে প্রান্তের ও মাঝের সিলিন্ডারগুলোর অপেক্ষার সময় প্রায় সমান থাকে (**==more uniform wait time==**)।"
+        },
+        {
+          "q": "How does LOOK differ from SCAN disk scheduling?",
+          "options": [
+            "LOOK serves requests in FIFO order",
+            "LOOK reverses at the last request in its direction instead of going all the way to the disk end",
+            "LOOK only works on SSDs",
+            "LOOK serves only in one direction"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "SCAN খালি থাকলেও `0` বা `max−1` পর্যন্ত যায়, কিন্তু **==LOOK==** ওই দিকের **সর্বশেষ প্রকৃত রিকোয়েস্ট** থেকেই দিক উল্টে অপ্রয়োজনীয় হেড মুভমেন্ট বাঁচায়!"
+        },
+        {
+          "q": "Which RAID level provides the highest capacity with ZERO fault tolerance?",
+          "options": [
+            "RAID 0",
+            "RAID 1",
+            "RAID 5",
+            "RAID 6"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "**==RAID 0==** কেবল Striping করে (`100%` ক্ষমতা, সর্বোচ্চ গতি), কোনো রিডানডেন্সি না থাকায় ১টি ডিস্ক নষ্ট হলেই সব ডেটা হারায়!"
+        },
+        {
+          "q": "You have 5 disks of 2 TB each configured in RAID 5. What is the usable storage capacity?",
+          "options": [
+            "4 TB",
+            "6 TB",
+            "8 TB",
+            "10 TB"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "RAID 5 ব্যবহারযোগ্য ক্ষমতা = `(N − 1) × S = (5 − 1) × 2` = ==8 TB== (১টি ডিস্ক সমপরিমাণ distributed parity)।"
+        },
+        {
+          "q": "How many disks must fail simultaneously to cause data loss in RAID 6?",
+          "options": [
+            "1 disk",
+            "2 disks",
+            "3 disks",
+            "4 disks"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "RAID 6 ডুয়াল প্যারিটি (`P+Q`) রাখায় **যেকোনো ২টি ডিস্ক** ফেলিউর সহ্য করে; তাই ডেটা নষ্ট হতে কমপক্ষে **==3 disks==** নষ্ট হতে হবে!"
+        },
+        {
+          "q": "What is the random small-write penalty (number of disk I/Os per write) in RAID 5 and RAID 6 respectively?",
+          "options": [
+            "2 and 4",
+            "4 and 6",
+            "3 and 5",
+            "1 and 2"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "RAID 5 (Read Old Data + Old P + Write New Data + New P) = **`4`** I/O; RAID 6 (Data + P + Q read/write) = **`6`** I/O ⇒ ==4 and 6==!"
+        },
+        {
+          "q": "Which RAID level is typically preferred for write-intensive banking OLTP databases with at least 4 disks?",
+          "options": [
+            "RAID 0",
+            "RAID 5",
+            "RAID 6",
+            "RAID 10"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "**==RAID 10 (1+0)==**-এর Write Penalty মাত্র `2` (RAID 5-এর `4` বা RAID 6-এর `6` নয়!) এবং উচ্চ রিড/রাইট IOPS ও নির্ভরযোগ্যতা দেয় — OLTP DB-এর জন্য সেরা!"
+        },
+        {
+          "q": "Which I/O mechanism transfers an entire block directly between a peripheral device and RAM while sending only one interrupt per block to the CPU?",
+          "options": [
+            "Polling (Programmed I/O)",
+            "Interrupt-Driven I/O",
+            "DMA (Direct Memory Access)",
+            "Spooling"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "**==DMA (Direct Memory Access)==** কন্ট্রোলার CPU ছাড়াই সরাসরি RAM-এ ব্লক ট্রান্সফার করে এবং শেষে মাত্র **১টি ইন্টারাপ্ট** পাঠায়!"
+        },
+        {
+          "q": "Which DMA transfer mode shares the system bus with the CPU one bus cycle at a time?",
+          "options": [
+            "Burst mode",
+            "Cycle stealing mode",
+            "Polling mode",
+            "Vectored mode"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "**==Cycle stealing mode==**-এ DMA প্রতিবার CPU থেকে ১টি বাস সাইকেল ধার নিয়ে ১ ওয়ার্ড ট্রান্সফার করে — ফলে CPU ও DMA সমান্তরালে কাজ করতে পারে।"
+        },
+        {
+          "q": "What does the Linux command chmod 754 file.sh set?",
+          "options": [
+            "rwxr-xr--",
+            "rw-r-xr--",
+            "rwxrw-r--",
+            "r-xr-xr--"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "`7 = rwx (4+2+1)`, `5 = r-x (4+1)`, `4 = r-- (4)` ⇒ ==`rwxr-xr--`==!"
+        },
+        {
+          "q": "A Linux user has umask 037. What octal permissions will a newly created regular file receive?",
+          "options": [
+            "629",
+            "630",
+            "640",
+            "740"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "নিয়ম `666 & (~037)`: `110 110 110 & 111 100 000 = 110 100 000` = ==`640`== (`-rw-r-----`)। কখনো `666 − 037 = 629` করা যাবে না!"
+        },
+        {
+          "q": "Which permission bit on /tmp (chmod 1777 /tmp) ensures that only a file’s owner (or root) can delete or rename it?",
+          "options": [
+            "setuid (4000)",
+            "setgid (2000)",
+            "Sticky bit (1000)",
+            "Immutable bit"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "**==Sticky bit (1000)==** (`t` in `drwxrwxrwt`) শেয়ার্ড ডিরেক্টরিতে অন্যের ফাইল মুছে ফেলা বা রিনেম করা প্রতিরোধ করে!"
+        },
+        {
+          "q": "Which CPU architecture uses separate memories and buses for instructions and data?",
+          "options": [
+            "Von Neumann architecture",
+            "Harvard architecture",
+            "CISC architecture",
+            "SISD architecture"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "**==Harvard architecture==**-এ instruction ও data-এর জন্য আলাদা মেমোরি ও আলাদা বাস থাকায় এক ক্লকেই উভয়টি আনা যায় (Von Neumann bottleneck দূর হয়)!"
+        },
+        {
+          "q": "Which addressing mode has the effective address computed as EA = PC + offset and is used for branches and position-independent code?",
+          "options": [
+            "Immediate mode",
+            "Direct mode",
+            "PC-Relative mode",
+            "Indirect mode"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "**==PC-Relative mode==**-এ `EA = PC + offset`, তাই প্রোগ্রাম মেমোরির যেকোনো ঠিকানায় লোড করলেও ব্রাঞ্চ সঠিক থাকে (PIC)!"
+        },
+        {
+          "q": "In x86 (Little-Endian), how is the 32-bit hex value 0x12345678 stored starting at lowest memory address 0x100?",
+          "options": [
+            "12 34 56 78",
+            "78 56 34 12",
+            "56 78 12 34",
+            "87 65 43 21"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "**Little-Endian**-এ সর্বনিম্ন গুরুত্বপূর্ণ বাইট (LSB = `0x78`) সবচেয়ে কম ঠিকানায় (`0x100`) থাকে ⇒ ==`78 56 34 12`==!"
+        },
+        {
+          "q": "A GPU executing the same arithmetic instruction simultaneously across thousands of pixel elements exemplifies which Flynn’s Taxonomy class?",
+          "options": [
+            "SISD",
+            "SIMD",
+            "MISD",
+            "MIMD"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "একটি নির্দেশ stream একাধিক data stream-এর ওপর সমান্তরালে চালালে তা **==SIMD (Single Instruction, Multiple Data)==**!"
+        },
+        {
+          "q": "Which of the following is a hallmark characteristic of RISC architectures (e.g., ARM, RISC-V)?",
+          "options": [
+            "Variable-length 1–15 B instructions",
+            "Load/Store architecture with fixed-length instructions",
+            "Memory-to-memory arithmetic instructions",
+            "Microprogrammed control unit only"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "RISC-এর মূল বৈশিষ্ট্য: **==Load/Store architecture with fixed-length instructions==**, বেশি রেজিস্টার এবং হার্ডওয়্যার্ড কন্ট্রোল ইউনিট।"
+        },
+        {
+          "q": "According to the Iron Law, CPU Execution Time equals:",
+          "options": [
+            "IC × CPI × f_clk",
+            "(IC × CPI) / f_clk",
+            "f_clk / (IC × CPI)",
+            "(IC × f_clk) / CPI"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`T_cpu = IC × CPI × T_clk` এবং `T_clk = 1 / f_clk` ⇒ ==`(IC × CPI) / f_clk`==!"
+        },
+        {
+          "q": "A 5-stage pipeline has stage delays 120, 150, 200, 160, 110 ps and latch delay 10 ps. What is its clock cycle time?",
+          "options": [
+            "150 ps",
+            "200 ps",
+            "210 ps",
+            "750 ps"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`T_pipe = max(120, 150, 200, 160, 110) + 10 = 200 + 10` = ==210 ps==!"
+        },
+        {
+          "q": "How many clock cycles are required for 100 instructions to finish in a stall-free 5-stage pipeline?",
+          "options": [
+            "100 cycles",
+            "104 cycles",
+            "105 cycles",
+            "500 cycles"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "মোট সাইকেল = `k + n − 1 = 5 + 100 − 1` = ==104 cycles==!"
+        },
+        {
+          "q": "What is the main effect of CPU pipelining on single-instruction latency and instruction throughput?",
+          "options": [
+            "Reduces latency and throughput",
+            "Increases latency slightly (latch overhead) but multiplies throughput",
+            "Eliminates latency completely",
+            "Keeps both identical"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "পাইপলাইনিং **একক নির্দেশের ল্যাটেন্সি কমায় না** (বরং ল্যাচ বিলম্বে সামান্য বাড়ে), কিন্তু প্রতি ক্লকে ১টি নির্দেশ শেষ হওয়ায় **==throughput বাড়ায়==**!"
+        },
+        {
+          "q": "Which data hazard is known as a “true dependency”?",
+          "options": [
+            "RAW (Read After Write)",
+            "WAR (Write After Read)",
+            "WAW (Write After Write)",
+            "RAR (Read After Read)"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "**==RAW (Read After Write)==** হলো সত্যিকারের ডেটা নির্ভরতা (পরের নির্দেশ আগের নির্দেশের উৎপন্ন ফলাফল পড়ে)।"
+        },
+        {
+          "q": "Even WITH full data forwarding enabled, how many stall cycles occur on a classic 5-stage pipeline when a Load (LW) is immediately followed by a dependent ALU instruction?",
+          "options": [
+            "0 stalls",
+            "1 stall",
+            "2 stalls",
+            "3 stalls"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "`LW`-এর ডেটা `MEM` স্টেইজের শেষে আসে, কিন্তু পরের নির্দেশের `EX` স্টেইজের শুরুতেই তা দরকার — তাই forwarding থাকলেও **==1 stall==** (load-use bubble) লাগে!"
+        },
+        {
+          "q": "Which hardware technique removes WAR and WAW false dependencies in out-of-order superscalar processors?",
+          "options": [
+            "Write-Through buffering",
+            "Register renaming",
+            "Direct mapping",
+            "Cycle stealing"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "**==Register renaming==** (Tomasulo-style physical registers) মিথ্যা নির্ভরতা (WAR ও WAW) সম্পূর্ণ দূর করে।"
+        },
+        {
+          "q": "Accessing consecutive elements of an array A[0], A[1], A[2] primarily demonstrates which locality principle?",
+          "options": [
+            "Temporal locality",
+            "Spatial locality",
+            "Branch locality",
+            "Write locality"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "পাশাপাশি মেমোরি ঠিকানা ক্রমান্বয়ে অ্যাক্সেস করাকে **==Spatial locality==** বলে (লুপে একই ভ্যারিয়েবল বারবার পড়া = Temporal locality)।"
+        },
+        {
+          "q": "A 32-bit byte-addressable system has a 64 KB 8-way set-associative cache with 64 B blocks. What are the (Tag, Index, Offset) bit widths?",
+          "options": [
+            "(16, 10, 6)",
+            "(18, 8, 6)",
+            "(19, 7, 6)",
+            "(26, 0, 6)"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`Offset = log2(64) = 6`, লাইন `L = 64K/64 = 1024`, সেট `S = 1024/8 = 128` ⇒ `Index = log2(128) = 7`, `Tag = 32 − 7 − 6 = 19` ⇒ ==`(19, 7, 6)`==!"
+        },
+        {
+          "q": "Which cache mapping scheme completely eliminates conflict misses?",
+          "options": [
+            "Direct-mapped",
+            "2-way set-associative",
+            "4-way set-associative",
+            "Fully associative"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "**==Fully associative==** ক্যাশে যেকোনো মেমোরি ব্লক যেকোনো ফাঁকা লাইনে বসতে পারে, তাই **Conflict Miss = `0`**!"
+        },
+        {
+          "q": "Which cache write policy requires a Dirty bit per cache line?",
+          "options": [
+            "Write-Through",
+            "Write-Back",
+            "Read-Only I-Cache",
+            "No-Write-Allocate"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "**==Write-Back==** কেবল ক্যাশে ডেটা পরিবর্তন করে ও **Dirty bit = 1** সেট করে; পরে ব্লকটি replace হলে তবেই RAM-এ লেখে!"
+        },
+        {
+          "q": "Which of Hill’s 3Cs cache misses CANNOT be reduced simply by increasing total cache size?",
+          "options": [
+            "Capacity misses",
+            "Conflict misses",
+            "Compulsory (cold) misses",
+            "Write misses"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "**==Compulsory (cold) misses==** প্রথমবার ব্লক অ্যাক্সেসে ঘটে, তাই অসীম বড় ক্যাশ হলেও ঘটবেই! (prefetching বা বড় block size এগুলো কমায়)।"
+        },
+        {
+          "q": "A single-level cache has hit time 2 ns, miss rate 4%, and miss penalty 50 ns. What is the AMAT?",
+          "options": [
+            "2.0 ns",
+            "3.0 ns",
+            "4.0 ns",
+            "5.0 ns"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`AMAT = t_hit + m × t_miss = 2 + 0.04 × 50 = 2 + 2` = ==4.0 ns==!"
+        },
+        {
+          "q": "A program has 20% strictly serial code and 80% parallelizable code. According to Amdahl’s Law, what is the maximum theoretical speedup even with infinite cores?",
+          "options": [
+            "2×",
+            "4×",
+            "5×",
+            "10×"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "`S_max = 1 / (1 − p) = 1 / 0.20` = ==5×== (৮০% প্যারালাল ⇒ ২০% সিরিয়াল অংশেই স্পিডআপ `5×`-এ আটকে থাকে!)।"
+        },
+        {
+          "q": "Dynamic power consumption in CMOS processors scales quadratically with which parameter?",
+          "options": [
+            "Clock frequency (f)",
+            "Supply voltage (V)",
+            "Die area (A)",
+            "Instruction count (IC)"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "`P_dyn = α · C · V^2 · f` — পাওয়ার **==Supply voltage (V)==**-এর বর্গের (`V^2`) সাথে সমানুপাতিক!"
+        },
+        {
+          "q": "Which SDLC model explicitly centers every iteration around Risk Analysis (Barry Boehm, 1986)?",
+          "options": [
+            "Waterfall Model",
+            "V-Model",
+            "Spiral Model",
+            "RAD Model"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "**==Spiral Model==** (Barry Boehm)-এর ৪টি কোয়াড্র্যান্টের মধ্যে ২য় ও প্রধান স্তম্ভই হলো **Risk Analysis** — উচ্চ ঝুঁকিপূর্ণ বড় প্রকল্পের জন্য সেরা!"
+        },
+        {
+          "q": "In the V-Model, which testing phase corresponds directly to the Requirements Analysis phase?",
+          "options": [
+            "Unit Testing",
+            "Integration Testing",
+            "System Testing",
+            "Acceptance Testing"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "V-Model-এ `Requirements ↔ Acceptance Testing`, `System Design ↔ System Test`, `Arch Design ↔ Integration Test`, `Module Design ↔ Unit Test` ⇒ ==Acceptance Testing==!"
+        },
+        {
+          "q": "Which is a core value of the Agile Manifesto?",
+          "options": [
+            "Comprehensive documentation over working software",
+            "Contract negotiation over customer collaboration",
+            "Working software over comprehensive documentation",
+            "Following a plan over responding to change"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "Agile Manifesto-এর মূল ৪টি মানের একটি হলো: **==Working software over comprehensive documentation==**!"
+        },
+        {
+          "q": "In traditional Waterfall vs Agile, which constraint is typically FIXED in Agile sprints?",
+          "options": [
+            "Scope only",
+            "Time and Cost (Time-box)",
+            "Nothing is fixed",
+            "Customer requirements"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "Agile-এ **==Time and Cost==** (Sprint time-box ও টিম) স্থির রেখে **Scope** অগ্রাধিকার অনুযায়ী অ্যাডজাস্ট করা হয় (Waterfall-এ উল্টো: Scope fixed!)।"
+        },
+        {
+          "q": "In the 2020 Scrum Guide, who is accountable for maximizing the value of the product and ordering the Product Backlog?",
+          "options": [
+            "Scrum Master",
+            "Product Owner",
+            "Tech Lead",
+            "Project Sponsor"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "**==Product Owner==** (একজন ব্যক্তি, কমিটি নয়!) প্রোডাক্টের ভ্যালু ও Product Backlog-এর ক্রম নির্ধারণের জন্য দায়বদ্ধ।"
+        },
+        {
+          "q": "What is the maximum fixed duration (time-box) of a Daily Scrum event?",
+          "options": [
+            "5 minutes",
+            "15 minutes",
+            "30 minutes",
+            "60 minutes"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Daily Scrum সর্বদা ঠিক **==15 minutes==**-এর time-boxed ইভেন্ট — স্প্রিন্টের দৈর্ঘ্য ১ সপ্তাহ হোক বা ৪ সপ্তাহ!"
+        },
+        {
+          "q": "Which Scrum event focuses specifically on inspecting how the team works (people, processes, tools) to plan improvements?",
+          "options": [
+            "Sprint Planning",
+            "Daily Scrum",
+            "Sprint Review",
+            "Sprint Retrospective"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "Sprint Review দেখে **প্রোডাক্ট**, আর **==Sprint Retrospective==** দেখে **প্রসেস, যোগাযোগ ও টিমওয়ার্ক** উন্নত করার উপায়!"
+        },
+        {
+          "q": "According to the 2020 Scrum Guide, what is the formal “Commitment” associated with the Increment artifact?",
+          "options": [
+            "Product Goal",
+            "Sprint Goal",
+            "Definition of Done (DoD)",
+            "Velocity Chart"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "৩টি Artifact ও Commitment: `Product Backlog → Product Goal`, `Sprint Backlog → Sprint Goal`, **`Increment → ==Definition of Done (DoD)==`**!"
+        },
+        {
+          "q": "A Scrum team’s average velocity is 25 SP per 2-week sprint. How many sprints are needed to finish 110 SP of remaining backlog?",
+          "options": [
+            "4 sprints",
+            "4.4 sprints",
+            "5 sprints",
+            "6 sprints"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "`⌈110 / 25⌉ = ⌈4.4⌉` = ==5 sprints== (বাকি `10 SP`-এর জন্য ৫ম স্প্রিন্ট বাধ্যতামূলক!)।"
+        },
+        {
+          "q": "Which chart clearly visualizes both completed work AND changes in total project scope over time?",
+          "options": [
+            "Burndown chart",
+            "Burnup chart",
+            "Gantt chart",
+            "Histogram"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "**==Burnup chart==**-এ সম্পন্ন কাজের লাইন এবং মোট স্কোপের লাইন আলাদা থাকে — ফলে মিড-প্রজেক্ট স্কোপ বৃদ্ধি সাথে সাথে ধরা পড়ে!"
+        },
+        {
+          "q": "In Kanban, a team maintains WIP = 10 items with a throughput of 2 items/day. By Little’s Law, what is the average Lead Time?",
+          "options": [
+            "0.2 days",
+            "5 days",
+            "8 days",
+            "20 days"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Little’s Law: `Lead Time = WIP / Throughput = 10 / 2` = ==5 days==!"
+        },
+        {
+          "q": "What is the signature core practice of Kanban used to prevent multitasking and expose bottlenecks?",
+          "options": [
+            "Fixed 2-week sprints",
+            "Explicit WIP (Work In Progress) Limits",
+            "Story Point Planning Poker",
+            "Strict V-Model testing"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Kanban-এর প্রাণ হলো **==Explicit WIP Limits==** — একই সাথে অতিরিক্ত কাজ শুরু করা ঠেকিয়ে ফ্লো দ্রুত করে।"
+        },
+        {
+          "q": "In Extreme Programming (XP), what is the exact repeating cycle of Test-Driven Development (TDD)?",
+          "options": [
+            "Code → Test → Deploy",
+            "Red (failing test) → Green (pass) → Refactor",
+            "Design → Review → Release",
+            "Build → Ship → Patch"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "TDD-তে আগে ফেলিং টেস্ট লেখা হয়: **==Red → Green → Refactor==**!"
+        },
+        {
+          "q": "In XP Pair Programming, what are the two roles?",
+          "options": [
+            "Manager and Coder",
+            "Driver and Navigator",
+            "Tester and Architect",
+            "Owner and Master"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Pair Programming-এ **==Driver==** কোড টাইপ করে এবং **==Navigator==** রিয়েল-টাইমে লজিক রিভিউ ও পরবর্তী ধাপ চিন্তা করে!"
+        },
+        {
+          "q": "Which of the following is a Non-Functional Requirement (NFR)?",
+          "options": [
+            "User can download monthly statement PDF",
+            "Admin can freeze a stolen ATM card",
+            "System shall respond within 200 ms for 95% of requests",
+            "Customer receives OTP via email"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "কোয়ালিটি/পারফরম্যান্স শর্ত যেমন **==response time ≤ 200 ms (p95)==** হলো NFR; বাকি ৩টি সিস্টেমের কাজ (Functional Requirement)!"
+        },
+        {
+          "q": "Which letter stands for “L” in the TELOS Feasibility Study framework?",
+          "options": [
+            "Logical",
+            "Legal",
+            "Local",
+            "Licensing"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "TELOS = **T**echnical, **E**conomic, **==L==egal**, **O**perational, **S**chedule!"
+        },
+        {
+          "q": "According to Barry Boehm, the famous question for VALIDATION (as opposed to Verification) is:",
+          "options": [
+            "Are we building the product right?",
+            "Are we building the right product?",
+            "Is the code formatted properly?",
+            "Does the project finish on budget?"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`Verification` = \"product right?\" (স্পেক অনুযায়ী); **`Validation`** = ==Are we building the right product?== (গ্রাহকের আসল চাহিদা মেটাচ্ছে কিনা!)।"
+        },
+        {
+          "q": "Using Brooks’ Law, how many distinct pairwise communication channels exist in a team of 8 developers?",
+          "options": [
+            "16",
+            "24",
+            "28",
+            "56"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "`C = n(n − 1) / 2 = (8 × 7) / 2` = ==28 channels==!"
+        },
+        {
+          "q": "What does “99.99% availability” (four nines) allow in maximum unplanned downtime per year?",
+          "options": [
+            "~8.76 hours",
+            "~52.6 minutes",
+            "~5.26 minutes",
+            "~31.5 seconds"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "`0.0001 × 525,600 min/year` = ==52.56 minutes (~52.6 minutes)==!"
+        },
+        {
+          "q": "What does “Scope Creep” refer to in software project management?",
+          "options": [
+            "Carefully deleting old features",
+            "Uncontrolled expansion of project requirements without adjusting time, cost, or resources",
+            "Automated scaling of cloud servers",
+            "Shortening the sprint duration"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "**==Scope Creep==** হলো CCB/Product Owner-এর আনুষ্ঠানিক অনুমোদন ছাড়াই নতুন ফিচার যোগ হতে থাকা — যা সময় ও বাজেট ধ্বংস করে!"
+        },
+        {
+          "q": "Which level of cohesion is considered the BEST and most desirable in modular software design?",
+          "options": [
+            "Coincidental Cohesion",
+            "Logical Cohesion",
+            "Temporal Cohesion",
+            "Functional Cohesion"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "৭টি Cohesion স্তরের মধ্যে ==Functional Cohesion== সর্বোত্তম — এখানে মডিউলের প্রতিটি লাইন একটি মাত্র সুনির্দিষ্ট কাজ সম্পন্ন করে।"
+        },
+        {
+          "q": "Which type of coupling occurs when one module directly modifies the internal data or code of another module?",
+          "options": [
+            "Data Coupling",
+            "Stamp Coupling",
+            "Content Coupling",
+            "Control Coupling"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==Content (Pathological) Coupling== হলো সবচেয়ে খারাপ Coupling — এতে এক মডিউল অন্য মডিউলের ভেতরের ডেটা/কোডে সরাসরি হস্তক্ষেপ করে।"
+        },
+        {
+          "q": "Passing an entire Customer record to a function that only needs the customer’s phone number is an example of:",
+          "options": [
+            "Data Coupling",
+            "Stamp Coupling",
+            "Common Coupling",
+            "External Coupling"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "পুরো ডেটা স্ট্রাকচার/অবজেক্ট পাঠানো অথচ তার সামান্য অংশই ব্যবহার করাকে ==Stamp (Data-Structured) Coupling== বলে।"
+        },
+        {
+          "q": "What does the \"L\" in SOLID principles stand for?",
+          "options": [
+            "Loose Coupling Principle",
+            "Liskov Substitution Principle",
+            "Layered Isolation Principle",
+            "Lazy Initialization Principle"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "SOLID = SRP, OCP, ==LSP (Liskov Substitution Principle)==, ISP, DIP — সাবক্লাস যেন সুপারক্লাসের স্থলে নির্বিঘ্নে ব্যবহৃত হতে পারে।"
+        },
+        {
+          "q": "Which SOLID principle states that classes should be open for extension but closed for modification?",
+          "options": [
+            "SRP",
+            "OCP",
+            "ISP",
+            "DIP"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Open/Closed Principle (OCP)== অনুযায়ী নতুন ফিচার যোগ করতে পুরনো পরীক্ষিত কোড না বদলে ইন্টারফেস/সাবক্লাস দিয়ে এক্সটেন্ড করতে হয়।"
+        },
+        {
+          "q": "High-level banking services depending on an IAccountRepository interface rather than a concrete OracleRepository class directly applies which principle?",
+          "options": [
+            "Dependency Inversion Principle (DIP)",
+            "Coincidental Cohesion",
+            "Temporal Coupling",
+            "Control Coupling"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "==DIP== বলে উচ্চ-স্তরের ও নিম্ন-স্তরের উভয় মডিউলই Abstraction/Interface-এর ওপর নির্ভর করবে (Dependency Injection-এর মাধ্যমে)।"
+        },
+        {
+          "q": "Why is \"Square extends Rectangle\" commonly cited as a classic OOP design violation?",
+          "options": [
+            "It breaks Encapsulation",
+            "It violates Liskov Substitution Principle (LSP)",
+            "It uses multiple inheritance",
+            "It forces Static Binding"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "`Square`-এ প্রস্থ বদলালে উচ্চতাও বদলে যায়, যা `Rectangle`-এর behavioral contract ভাঙে — তাই এটি ==LSP== লঙ্ঘনের ক্লাসিক উদাহরণ।"
+        },
+        {
+          "q": "In UML 2.5 Class Diagrams, what does a FILLED diamond (◆───) represent?",
+          "options": [
+            "Weak Aggregation",
+            "Strong Composition (lifecycle ownership)",
+            "Interface Realization",
+            "Simple Dependency"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "ভরাট ডায়মন্ড (`◆───`) মানে ==Composition== (Strong HAS-A) — Whole ধ্বংস হলে Part-ও ধ্বংস হয়ে যায়; ফাঁপা ডায়মন্ড (`◇───`) হলো Aggregation।"
+        },
+        {
+          "q": "Which UML arrow notation indicates that a class implements an interface (Realization)?",
+          "options": [
+            "Solid line with hollow triangle",
+            "Dashed line with hollow triangle",
+            "Solid line with filled diamond",
+            "Solid line with open arrow"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Realization== দেখানো হয় ড্যাশড লাইন ও ফাঁপা ত্রিভুজ (`- - -▷`) দিয়ে; সলিড লাইন ও ফাঁপা ত্রিভুজ হলো Inheritance।"
+        },
+        {
+          "q": "In a UML Use Case diagram, which relationship represents a MANDATORY shared behavior invoked every time the base use case runs?",
+          "options": [
+            "<<extend>>",
+            "<<include>>",
+            "Generalization",
+            "Composition"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "==`<<include>>`== বাধ্যতামূলক (Base → Included), আর `<<extend>>` হলো ঐচ্ছিক শর্তাধীন আচরণ (Extending → Base)।"
+        },
+        {
+          "q": "Which UML behavioral diagram BEST illustrates time-ordered message exchanges between a Browser, API Gateway, and Database?",
+          "options": [
+            "Class Diagram",
+            "Deployment Diagram",
+            "Sequence Diagram",
+            "Package Diagram"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "সময়ের ক্রমে (উপর থেকে নিচে) অবজেক্ট/লাইফলাইনের মধ্যে মেসেজ আদান-প্রদান দেখাতে ==Sequence Diagram== সবচেয়ে উপযুক্ত।"
+        },
+        {
+          "q": "Which GoF design pattern guarantees that a class has only ONE instance and provides a global point of access to it?",
+          "options": [
+            "Prototype",
+            "Singleton",
+            "Adapter",
+            "Command"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Singleton== (Creational) নিশ্চিত করে পুরো অ্যাপে ক্লাসের কেবল একটিই ইনস্ট্যান্স থাকবে (যেমন Logger বা DB Connection Pool)।"
+        },
+        {
+          "q": "Which GoF pattern allows incompatible legacy XML APIs to work seamlessly with a modern JSON client interface?",
+          "options": [
+            "Observer",
+            "Adapter",
+            "Builder",
+            "Strategy"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Adapter== (Structural) দুটি অসামঞ্জস্যপূর্ণ ইন্টারফেসকে রূপান্তর করে একত্রে কাজ করার উপযোগী করে।"
+        },
+        {
+          "q": "Which Structural GoF pattern provides a single simplified interface over a complex multi-service banking transfer subsystem?",
+          "options": [
+            "Decorator",
+            "Proxy",
+            "Facade",
+            "Bridge"
+          ],
+          "ans": 2,
+          "tag": "BTCL",
+          "exp": "==Facade== জটিল সাবসিস্টেমের (KYC, Balance, Ledger, SMS) সামনে একটি সরল একক ইন্টারফেস দেয়।"
+        },
+        {
+          "q": "A stock-ticker system notifies SMS, Mobile App, and Email alerts automatically whenever a price changes. Which pattern is this?",
+          "options": [
+            "Factory Method",
+            "Observer",
+            "Singleton",
+            "Builder"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "একটি Subject-এর অবস্থা বদলালে নিবন্ধিত সব Subscriber স্বয়ংক্রিয়ভাবে নোটিফাইড হওয়াকে ==Observer Pattern== (Behavioral) বলে।"
+        },
+        {
+          "q": "Which GoF pattern is ideal for switching between bKash, Card, and RTGS fee-calculation algorithms at runtime without giant if-else blocks?",
+          "options": [
+            "Strategy",
+            "Memento",
+            "Flyweight",
+            "Singleton"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "==Strategy Pattern== বিভিন্ন অ্যালগরিদম আলাদা ক্লাসে এনক্যাপসুলেট করে রানটাইমে বদলানো সহজ করে এবং OCP মেনে চলে।"
+        },
+        {
+          "q": "Which GoF pattern wraps requests as objects to support Undo/Redo stacks, queuing, and transaction logging?",
+          "options": [
+            "Facade",
+            "Adapter",
+            "Command",
+            "Abstract Factory"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "==Command Pattern== প্রতিটি অপারেশনকে অবজেক্ট বানায়, ফলে Undo/Redo, job queue ও audit logging সহজ হয়।"
+        },
+        {
+          "q": "In Robert C. Martin’s package metrics, a package with C_a = 10 incoming and C_e = 0 outgoing dependencies has Instability I equal to:",
+          "options": [
+            "0 (maximally stable)",
+            "0.5",
+            "1 (maximally unstable)",
+            "10"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "সূত্র: `I = C_e / (C_a + C_e) = 0 / (10 + 0) =` ==0== — কেউ এর ওপর নির্ভরশীল বলে এটি পরিবর্তন করা কঠিন, তাই এটি maximally stable!"
+        },
+        {
+          "q": "How many total GoF design patterns exist across Creational, Structural, and Behavioral families?",
+          "options": [
+            "15 (5+5+5)",
+            "20 (4+7+9)",
+            "23 (5+7+11)",
+            "24 (6+8+10)"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "Gang of Four বইয়ে মোট ==23টি== প্যাটার্ন আছে: Creational **5**, Structural **7**, এবং Behavioral **11**!"
+        },
+        {
+          "q": "What is a major operational challenge of migrating from a Monolith to Microservices?",
+          "options": [
+            "Elimination of all network latency",
+            "Single shared table simplifies joins",
+            "Distributed transactions, network latency, and tracing complexity",
+            "No need for CI/CD automation"
+          ],
+          "ans": 2,
+          "tag": "BCC",
+          "exp": "মাইক্রোসার্ভিসে স্বাধীন স্কেলিং মিললেও ==distributed transactions (Saga), নেটওয়ার্ক লেটেন্সি, eventual consistency ও tracing== বড় চ্যালেঞ্জ!"
+        },
+        {
+          "q": "Which statement BEST captures the difference between Verification and Validation?",
+          "options": [
+            "Verification is dynamic; Validation is static",
+            "Verification checks \"Are we building the product right?\"; Validation checks \"Are we building the right product?\"",
+            "Both are performed only by customers",
+            "Verification runs only after deployment"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Verification== = static স্পেসিফিকেশন মিল (\"building the product right?\"); ==Validation== = dynamic সফটওয়্যার চালিয়ে গ্রাহক-প্রয়োজন যাচাই (\"building the right product?\")!"
+        },
+        {
+          "q": "Top-Down integration testing replaces missing lower-level modules using:",
+          "options": [
+            "Drivers",
+            "Stubs",
+            "Compilers",
+            "Profilers"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Top-Down টেস্টিংয়ে নিচের মডিউল না থাকলে ==Stub== (ডামি কলকৃত ফাংশন) ব্যবহৃত হয়; Bottom-Up-এ ব্যবহৃত হয় **Driver**!"
+        },
+        {
+          "q": "Which testing is performed by real end-users in their OWN environment before final general release?",
+          "options": [
+            "Unit Testing",
+            "Alpha Testing",
+            "Beta Testing",
+            "Mutation Testing"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "==Beta Testing== বাস্তব গ্রাহকের পরিবেশে করা হয়; Alpha Testing হয় ডেভেলপারের নিজের সাইটে অভ্যন্তরীণ টেস্টারদের দ্বারা।"
+        },
+        {
+          "q": "Re-running existing tests after a code change to ensure previously working features were NOT broken is called:",
+          "options": [
+            "Smoke Testing",
+            "Regression Testing",
+            "Stress Testing",
+            "Alpha Testing"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "কোড বদলের পর পুরনো ফিচার অক্ষুণ্ণ আছে কিনা যাচাই করাকে ==Regression Testing== বলে।"
+        },
+        {
+          "q": "For n = 4 independent input variables, how many test cases does Standard Boundary Value Analysis (BVA) require?",
+          "options": [
+            "9",
+            "17",
+            "25",
+            "625"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Standard BVA সূত্র = `4n + 1 = 4(4) + 1 =` ==17==। (Robust = `6(4)+1 = 25`, Worst-case = `5^4 = 625`।)"
+        },
+        {
+          "q": "A control flow graph (CFG) has N = 8 nodes and E = 11 edges. What is McCabe’s Cyclomatic Complexity V(G)?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`V(G) = E − N + 2 = 11 − 8 + 2 =` ==5== স্বাধীন পাথ!"
+        },
+        {
+          "q": "A function has 3 simple if statements, 1 while loop, and no logical &&/|| operators. What is its minimum number of basis-path test cases?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Predicate node `P = 3 + 1 = 4` ⇒ `V(G) = P + 1 = 4 + 1 =` ==5==।"
+        },
+        {
+          "q": "Which White-Box coverage criterion is strictly stronger than Statement Coverage?",
+          "options": [
+            "Equivalence Partitioning",
+            "Branch (Decision) Coverage",
+            "Error Guessing",
+            "Smoke Coverage"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Branch (Decision) Coverage== প্রতিটি `if`/loop-এর True এবং False উভয় শাখা পরীক্ষা করে — ১০০% Branch Coverage ⇒ ১০০% Statement Coverage!"
+        },
+        {
+          "q": "Which type of software maintenance accounts for the LARGEST share (~50%) of maintenance effort?",
+          "options": [
+            "Corrective",
+            "Adaptive",
+            "Perfective",
+            "Preventive"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "==Perfective Maintenance (~50%)== (নতুন ফিচার যোগ, পারফরম্যান্স/UI উন্নয়ন) সবচেয়ে বড় অংশ; এরপর Adaptive (~25%), Corrective (~20%) ও Preventive (~5%)।"
+        },
+        {
+          "q": "Modifying a payroll system solely to comply with a newly passed government tax law is an example of:",
+          "options": [
+            "Corrective Maintenance",
+            "Adaptive Maintenance",
+            "Preventive Maintenance",
+            "Reverse Engineering"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "বাহ্যিক পরিবেশ (নতুন OS, হার্ডওয়্যার বা সরকারি আইন) পরিবর্তনের সাথে মানিয়ে নেওয়া হলো ==Adaptive Maintenance==!"
+        },
+        {
+          "q": "At which CMMI maturity level are processes measured and controlled using statistical and quantitative techniques?",
+          "options": [
+            "Level 2 (Managed)",
+            "Level 3 (Defined)",
+            "Level 4 (Quantitatively Managed)",
+            "Level 5 (Optimizing)"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "CMMI **Level 4** (==Quantitatively Managed==)-এ পরিসংখ্যানগত মেট্রিক্সে প্রসেস নিয়ন্ত্রণ হয়; Level 5 হলো continuous Optimizing।"
+        },
+        {
+          "q": "Which ISO standard defines the modern 8-characteristic software product quality model (replacing ISO 9126)?",
+          "options": [
+            "ISO/IEC 25010",
+            "ISO 9001 only",
+            "ISO/IEC 27001",
+            "IEEE 802.11"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "==ISO/IEC 25010== হলো আধুনিক সফটওয়্যার প্রোডাক্ট কোয়ালিটি মানক (Functional Suitability, Performance, Compatibility, Usability, Reliability, Security, Maintainability, Portability)।"
+        },
+        {
+          "q": "In Basic COCOMO I, what is the value of coefficient \"c\" in the development-time formula D = c · E^d across ALL three modes?",
+          "options": [
+            "1.05",
+            "2.4",
+            "2.5",
+            "3.6"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "Organic, Semi-Detached ও Embedded — তিনটি মোডেই সময়-সূত্রের ধ্রুবক **`c =` ==2.5==**!"
+        },
+        {
+          "q": "Using Basic COCOMO I Organic mode (a = 2.4, b = 1.05), what is the approximate effort for a 32 KLOC project?",
+          "options": [
+            "32.0 PM",
+            "76.8 PM",
+            "91.3 PM",
+            "180.5 PM"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`E = 2.4 × 32^1.05 = 2.4 × 38.055 ≈` ==91.33 Person-Months==!"
+        },
+        {
+          "q": "What is the valid range of the Value Adjustment Factor (VAF) in Albrecht’s Function Point Analysis?",
+          "options": [
+            "0.00 to 1.00",
+            "0.50 to 1.50",
+            "0.65 to 1.35",
+            "0.80 to 1.20"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`VAF = 0.65 + 0.01 × ΣF_i`, যেখানে `0 ≤ ΣF_i ≤ 70` ⇒ **`VAF ∈` ==[0.65, 1.35]==**!"
+        },
+        {
+          "q": "In Function Point Analysis, if UFP = 77 and all 14 GSC factors sum to 35, what is the adjusted FP?",
+          "options": [
+            "50.05",
+            "77.00",
+            "103.95",
+            "112.00"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`VAF = 0.65 + 0.01 × 35 = 1.00` ⇒ `FP = 77 × 1.00 =` ==77.00==!"
+        },
+        {
+          "q": "A team finds 180 bugs before release and customers find 20 bugs after release. What is the Defect Removal Efficiency (DRE)?",
+          "options": [
+            "80%",
+            "88.9%",
+            "90%",
+            "95%"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`DRE = E / (E + D) = 180 / (180 + 20) = 180 / 200 =` ==90%==!"
+        },
+        {
+          "q": "Which Git command is strictly equivalent to running \"git fetch\" followed by \"git merge\"?",
+          "options": [
+            "git push",
+            "git pull",
+            "git rebase",
+            "git checkout"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==`git pull`== = `git fetch` (ডাউনলোড) + `git merge` (বর্তমান ব্রাঞ্চে যুক্ত করা)!"
+        },
+        {
+          "q": "Which Git command safely undoes a commit that has ALREADY been pushed to a shared main branch without rewriting history?",
+          "options": [
+            "git reset --hard",
+            "git revert <sha>",
+            "git rebase -i",
+            "git clean -fd"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==`git revert <sha>`== পুরনো কমিট মুছে না ফেলে উল্টো নতুন কমিট তৈরি করে — তাই শেয়ার্ড/পাবলিক ব্রাঞ্চে ১০০% নিরাপদ!"
+        },
+        {
+          "q": "Why should you NEVER run \"git rebase\" on a public branch shared by multiple developers?",
+          "options": [
+            "It deletes the .git directory",
+            "It rewrites commit hashes/history, causing diverging branches for collaborators",
+            "It disables GitHub Actions",
+            "It converts Git to SVN"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "==`git rebase`== কমিটগুলোকে পুনরায় প্লে করে **নতুন SHA তৈরি করে** (ইতিহাস বদলে দেয়), ফলে সহকর্মীদের লোকাল ব্রাঞ্চে জটিল conflict সৃষ্টি হয়!"
+        },
+        {
+          "q": "Which HTML5 element should wrap the unique dominant primary content of a web page for proper semantics and accessibility?",
+          "options": [
+            "<div>",
+            "<main>",
+            "<aside>",
+            "<span>"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "প্রতিটি পেজের প্রধান অনন্য কনটেন্টের জন্য **`<main>`** ল্যান্ডমার্ক ব্যবহৃত হয় (স্ক্রিন রিডার ও SEO-র জন্য অত্যন্ত গুরুত্বপূর্ণ)।"
+        },
+        {
+          "q": "With default CSS box-sizing (content-box), what is the visible rendered width of a div with width: 200px, padding: 15px, border: 5px, and margin: 10px?",
+          "options": [
+            "200px",
+            "220px",
+            "240px",
+            "260px"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`content-box`-এ: `200 + 2(15) + 2(5) = 200 + 30 + 10 =` ==240px==! (মার্জিন `20px` বক্সের বাইরে থাকে।)"
+        },
+        {
+          "q": "Which CSS selector has the HIGHEST specificity?",
+          "options": [
+            "div ul li a.nav.active",
+            "#header .nav",
+            "header nav a:hover",
+            "body main section p::first-line"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`#header .nav` এর Specificity **`(1, 1, 0)`**, যা যেকোনো ID-বিহীন সিলেক্টরকে (যেমন `(0, 2, 4)`) অনায়াসে হারায়!"
+        },
+        {
+          "q": "Which layout module is specifically designed for TWO-dimensional (simultaneous rows AND columns) CSS layouts?",
+          "options": [
+            "Flexbox",
+            "CSS Grid",
+            "float",
+            "inline-block"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==CSS Grid== হলো 2D লেআউট সিস্টেম (rows + columns একসাথে); Flexbox হলো 1D (row *অথবা* column)।"
+        },
+        {
+          "q": "What happens if you access a `let` or `const` variable before its declaration line in the same block?",
+          "options": [
+            "It returns undefined",
+            "It returns null",
+            "It throws a ReferenceError (Temporal Dead Zone)",
+            "It returns 0"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`let` ও `const` hoisted হলেও ডিক্লেয়ারেশনের আগে **Temporal Dead Zone (TDZ)**-এ থাকে — এক্সেস করলে ==`ReferenceError`== দেয়!"
+        },
+        {
+          "q": "What is logged by: for (var i = 0; i < 3; i++) { setTimeout(() => console.log(i), 0); } ?",
+          "options": [
+            "0, 1, 2",
+            "1, 2, 3",
+            "3, 3, 3",
+            "undefined, undefined, undefined"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`var` হলো function-scoped — লুপ শেষে `i = 3` হয়ে যায়, তাই তিনটি কলব্যাকই ==`3, 3, 3`== প্রিন্ট করে! (`let` হলে `0, 1, 2`!)"
+        },
+        {
+          "q": "Which of these JavaScript expressions evaluates to `true`?",
+          "options": [
+            "0 === \"0\"",
+            "null === undefined",
+            "NaN === NaN",
+            "null == undefined"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "ECMAScript স্পেক অনুযায়ী **`null == undefined`** ==`true`==; বাকি তিনটি (`0 === \"0\"`, `null === undefined`, `NaN === NaN`) সবই `false`!"
+        },
+        {
+          "q": "What does `typeof null` return in JavaScript?",
+          "options": [
+            "\"null\"",
+            "\"undefined\"",
+            "\"object\"",
+            "\"boolean\""
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "JS-এর প্রথম সংস্করণের ঐতিহাসিক বাগের কারণে `typeof null` রিটার্ন করে ==`\"object\"`==!"
+        },
+        {
+          "q": "What are the exact outputs of `\"5\" - 3` and `\"5\" + 3` in JavaScript respectively?",
+          "options": [
+            "2 and 8",
+            "\"53\" and 2",
+            "2 and \"53\"",
+            "NaN and \"53\""
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`-` অপারেটর স্ট্রিংকে সংখ্যায় রূপান্তর করে (`\"5\" - 3 =` ==2==), আর `+` স্ট্রিং পেলে concat করে (`\"5\" + 3 =` ==\"53\"==)!"
+        },
+        {
+          "q": "What is the output of: console.log(\"1\"); setTimeout(() => console.log(\"2\"), 0); Promise.resolve().then(() => console.log(\"3\")); console.log(\"4\"); ?",
+          "options": [
+            "1, 2, 3, 4",
+            "1, 4, 2, 3",
+            "1, 4, 3, 2",
+            "3, 1, 4, 2"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Event Loop ক্রম: Sync (**1, 4**) → Microtask (**3** — Promise) → Macrotask (**2** — `setTimeout`) ⇒ ==`1, 4, 3, 2`==!"
+        },
+        {
+          "q": "Inside an `async` function, where is the code immediately AFTER an `await` expression scheduled?",
+          "options": [
+            "Macrotask queue",
+            "Microtask queue",
+            "New OS kernel thread",
+            "Local storage"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "`await`-এর আগের অংশ চলে synchronously, আর পরের অংশটুকু ==Microtask Queue==-তে শিডিউল হয়!"
+        },
+        {
+          "q": "Which browser storage mechanism is AUTOMATICALLY sent to the server with every matching HTTP request?",
+          "options": [
+            "localStorage",
+            "sessionStorage",
+            "Cookies",
+            "IndexedDB"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "কেবল ==Cookies== (`Cookie:` হেডারে) প্রতিটি ম্যাচিং HTTP রিকোয়েস্টে স্বয়ংক্রিয়ভাবে সার্ভারে যায়; `localStorage`/`sessionStorage` যায় না!"
+        },
+        {
+          "q": "Which cookie flag prevents client-side JavaScript (document.cookie) from reading a session cookie, mitigating XSS token theft?",
+          "options": [
+            "SameSite",
+            "HttpOnly",
+            "Max-Age",
+            "Domain"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==`HttpOnly`== ফ্ল্যাগ JS থেকে কুকি পড়া বন্ধ করে XSS চুরি ঠেকায়; `SameSite` ঠেকায় CSRF, আর `Secure` বাধ্যতামূলক করে HTTPS!"
+        },
+        {
+          "q": "Which HTTP status code specifically indicates \"Authenticated, but NOT authorized to access this resource\"?",
+          "options": [
+            "400 Bad Request",
+            "401 Unauthorized",
+            "403 Forbidden",
+            "404 Not Found"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "**401** = পরিচয় যাচাই হয়নি (Unauthenticated); **403** = ==Forbidden== (পরিচয় আছে কিন্তু অনুমোদন/পারমিশন নেই)!"
+        },
+        {
+          "q": "Which HTTP verb is NOT idempotent according to RFC 9110?",
+          "options": [
+            "GET",
+            "PUT",
+            "POST",
+            "DELETE"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==`POST`== **non-idempotent** — একই `POST /transfer` দুইবার পাঠালে দুটি লেনদেন তৈরি হতে পারে! (`GET`, `PUT`, `DELETE` হলো idempotent।)"
+        },
+        {
+          "q": "What primary REST limitation does GraphQL solve by letting clients request the exact fields they need from a single endpoint?",
+          "options": [
+            "Lack of TLS encryption",
+            "Over-fetching and under-fetching",
+            "Browser cookie size limit",
+            "CSS box-model overflow"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "==GraphQL== একক endpoint থেকে কেবল প্রয়োজনীয় ফিল্ড এনে REST-এর **over-fetching ও under-fetching** সমস্যার সমাধান করে!"
+        },
+        {
+          "q": "Which real-time web protocol provides FULL-DUPLEX (bidirectional) persistent communication over a single TCP connection?",
+          "options": [
+            "REST polling",
+            "WebSockets (wss://)",
+            "Server-Sent Events (SSE)",
+            "Static HTML"
+          ],
+          "ans": 1,
+          "tag": "BTCL",
+          "exp": "==WebSockets== পূর্ণ দ্বিমুখী (Client ↔ Server); SSE কেবল একমুখী (Server → Client HTTP stream)।"
+        },
+        {
+          "q": "Which script attribute downloads JavaScript in parallel with HTML parsing and executes scripts IN ORDER only after HTML parsing finishes?",
+          "options": [
+            "async",
+            "defer",
+            "nomodule",
+            "crossorigin"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==`defer`== HTML পার্সিং শেষে সঠিক ক্রমে রান করে (অ্যাপ স্ক্রিপ্টে সেরা); `async` ডাউনলোড শেষেই ক্রম না মেনে রান করে!"
+        },
+        {
+          "q": "Which rendering strategy typically gives the BEST initial SEO and fastest Time-to-First-HTML for dynamic per-user pages?",
+          "options": [
+            "Pure Client-Side Rendering (CSR / SPA)",
+            "Server-Side Rendering (SSR)",
+            "Empty HTML + 5 MB JS bundle",
+            "Disable JavaScript entirely"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==SSR== সার্ভারেই পূর্ণ HTML তৈরি করে পাঠায় — ফলে সার্চ ইঞ্জিন ও ব্যবহারকারী প্রথম পিক্সেল দ্রুত দেখতে পায়!"
+        },
+        {
+          "q": "From the 4-Book Master Vault: A system spends 80% of runtime in parallelizable code (f = 0.8) on N = 4 cores. By Amdahl’s Law, what is the maximum speedup?",
+          "options": [
+            "2.0×",
+            "2.5×",
+            "3.2×",
+            "4.0×"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Amdahl’s Law: `S = 1 / ((1 − 0.8) + 0.8/4) = 1 / (0.2 + 0.2) = 1 / 0.4 =` ==2.5×==!"
         }
       ]
     },

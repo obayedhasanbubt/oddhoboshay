@@ -3896,6 +3896,291 @@
         <text x="456" y="158" class="svg-lbl-muted" text-anchor="middle">99.99% = 52.6 min/yr downtime</text>
         <text x="456" y="172" class="svg-lbl-accent" text-anchor="middle">RPO (data loss) | RTO (recovery time)</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // IT & CSE BOOK 4: OS, ARCHITECTURE, SOFTWARE ENGG & WEB TECH (10 SVGs)
+    // =========================================================================
+    'fig-os-process-states': {
+      caption: 'Fig. OS1.1: 5-State Process State Machine (New → Ready ⇄ Running → Terminated, Waiting) & PCB / Thread Sharing',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Five State Process State Machine">
+        <rect x="20" y="54" width="76" height="34" rx="16" class="svg-comp" stroke="var(--primary)" stroke-width="1.7"/><text x="58" y="75" class="svg-lbl" text-anchor="middle">New</text>
+        <line x1="96" y1="71" x2="132" y2="71" class="svg-wire-accent" stroke-width="2"/>
+        <text x="114" y="63" class="svg-lbl-muted" text-anchor="middle">admit</text>
+
+        <rect x="132" y="54" width="88" height="34" rx="16" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/><text x="176" y="75" class="svg-lbl-accent" text-anchor="middle">Ready</text>
+        <line x1="220" y1="64" x2="278" y2="64" class="svg-wire-accent" stroke-width="2"/>
+        <text x="249" y="56" class="svg-lbl-accent" text-anchor="middle">dispatch</text>
+        <line x1="278" y1="78" x2="220" y2="78" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="249" y="92" class="svg-lbl-red" text-anchor="middle">preempt</text>
+
+        <rect x="278" y="54" width="96" height="34" rx="16" class="svg-comp" stroke="var(--red)" stroke-width="2.2"/><text x="326" y="75" class="svg-lbl-red" text-anchor="middle">Running</text>
+        <line x1="374" y1="71" x2="418" y2="71" class="svg-wire-accent" stroke-width="2"/>
+        <text x="396" y="63" class="svg-lbl-muted" text-anchor="middle">exit</text>
+
+        <rect x="418" y="54" width="118" height="34" rx="16" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="477" y="75" class="svg-lbl-accent" text-anchor="middle">Terminated</text>
+
+        <!-- Waiting state below -->
+        <line x1="326" y1="88" x2="294" y2="122" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="336" y="110" class="svg-lbl-muted">I/O wait</text>
+        <rect x="196" y="118" width="112" height="32" rx="15" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/><text x="252" y="138" class="svg-lbl" text-anchor="middle">Waiting / Block</text>
+        <line x1="210" y1="118" x2="176" y2="88" class="svg-wire-accent" stroke-width="1.8"/>
+        <text x="160" y="110" class="svg-lbl-muted">I/O done</text>
+
+        <rect x="20" y="158" width="520" height="22" rx="5" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="280" y="173" class="svg-lbl-muted" text-anchor="middle">Threads share: Code, Data, Heap, Open Files  |  Private per Thread: Stack, Registers, PC</text>
+      </svg>`
+    },
+
+    'fig-os-cpu-gantt': {
+      caption: 'Fig. OS2.1: CPU Scheduling Gantt Chart (Round Robin q = 2) & Core Formulas (TAT = CT − AT, WT = TAT − BT)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="CPU Scheduling Gantt Chart and Formulas">
+        <text x="280" y="20" class="svg-fig-sub" text-anchor="middle">Example Round Robin (q = 2) Gantt Chart</text>
+        <!-- Gantt Bars -->
+        <rect x="34" y="40" width="80" height="44" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="74" y="66" class="svg-lbl-accent" text-anchor="middle">P₁ (2)</text>
+        <rect x="114" y="40" width="80" height="44" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/><text x="154" y="66" class="svg-lbl-red" text-anchor="middle">P₂ (2)</text>
+        <rect x="194" y="40" width="80" height="44" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="234" y="66" class="svg-lbl-accent" text-anchor="middle">P₃ (2)</text>
+        <rect x="274" y="40" width="80" height="44" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="314" y="66" class="svg-lbl-accent" text-anchor="middle">P₁ (2)</text>
+        <rect x="354" y="40" width="44" height="44" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/><text x="376" y="66" class="svg-lbl-red" text-anchor="middle">P₂</text>
+        <rect x="398" y="40" width="128" height="44" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="462" y="66" class="svg-lbl-accent" text-anchor="middle">P₁ (done)</text>
+
+        <!-- Timeline numbers -->
+        <text x="34" y="100" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <text x="114" y="100" class="svg-lbl-muted" text-anchor="middle">2</text>
+        <text x="194" y="100" class="svg-lbl-muted" text-anchor="middle">4</text>
+        <text x="274" y="100" class="svg-lbl-muted" text-anchor="middle">6</text>
+        <text x="354" y="100" class="svg-lbl-muted" text-anchor="middle">8</text>
+        <text x="398" y="100" class="svg-lbl-muted" text-anchor="middle">9</text>
+        <text x="526" y="100" class="svg-lbl-muted" text-anchor="middle">12</text>
+
+        <rect x="34" y="114" width="492" height="58" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="280" y="135" class="svg-lbl-accent" text-anchor="middle">TAT = CT − AT   •   WT = TAT − BT   •   RT = First Start − AT</text>
+        <text x="280" y="157" class="svg-lbl-muted" text-anchor="middle">FCFS: Convoy Effect | SJF/SRTF: Min Avg WT | Priority: Aging fixes Starvation</text>
+      </svg>`
+    },
+
+    'fig-os-deadlock-rag': {
+      caption: 'Fig. OS3.1: Resource Allocation Graph (RAG Cycle) & Banker’s Safety Algorithm (Need = Max − Allocation)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Resource Allocation Graph and Bankers Algorithm">
+        <text x="145" y="18" class="svg-fig-sub" text-anchor="middle">(a) RAG Cycle (Single Instance = Deadlock!)</text>
+        <!-- P1 & P2 circles -->
+        <circle cx="80" cy="86" r="22" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/><text x="80" y="91" class="svg-lbl-accent" text-anchor="middle">P₁</text>
+        <circle cx="212" cy="86" r="22" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/><text x="212" y="91" class="svg-lbl-red" text-anchor="middle">P₂</text>
+        <!-- R1 & R2 rects -->
+        <rect x="128" y="30" width="36" height="28" rx="3" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/><circle cx="146" cy="44" r="3.5" fill="var(--primary)"/>
+        <rect x="128" y="114" width="36" height="28" rx="3" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/><circle cx="146" cy="128" r="3.5" fill="var(--red)"/>
+        <!-- Edges forming cycle -->
+        <line x1="98" y1="70" x2="128" y2="48" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="164" y1="48" x2="194" y2="70" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="194" y1="102" x2="164" y2="124" stroke="var(--red)" stroke-width="1.8"/>
+        <line x1="128" y1="124" x2="98" y2="102" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="146" y="166" class="svg-lbl-red" text-anchor="middle">Multi-Instance Cycle ⇒ Necessary, NOT Sufficient</text>
+
+        <line x1="286" y1="14" x2="286" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) 4 Coffman &amp; Banker’s</text>
+        <rect x="304" y="32" width="234" height="68" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="421" y="50" class="svg-lbl-accent" text-anchor="middle">1. Mutual Exclusion  •  2. Hold &amp; Wait</text>
+        <text x="421" y="70" class="svg-lbl-accent" text-anchor="middle">3. No Preemption  •  4. Circular Wait</text>
+        <text x="421" y="88" class="svg-lbl-muted" text-anchor="middle">Break ANY 1 ⇒ Deadlock Impossible</text>
+
+        <rect x="304" y="110" width="234" height="58" rx="6" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="421" y="130" class="svg-lbl-red" text-anchor="middle">Banker’s: Need = Max − Allocation</text>
+        <text x="421" y="148" class="svg-lbl" text-anchor="middle">Safe if Need_i ≤ Work ⇒ Work += Alloc_i</text>
+        <text x="421" y="162" class="svg-lbl-muted" text-anchor="middle">Unsafe ≠ Guaranteed Deadlock</text>
+      </svg>`
+    },
+
+    'fig-os-paging-tlb': {
+      caption: 'Fig. OS4.1: Paging Address Translation via TLB & Page Table ((p, d) → (f, d)) & Effective Access Time (EAT)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Paging Address Translation with TLB">
+        <!-- Logical Addr -->
+        <rect x="20" y="42" width="118" height="32" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <line x1="79" y1="42" x2="79" y2="74" class="svg-wire"/>
+        <text x="49" y="62" class="svg-lbl-accent" text-anchor="middle">Page p</text>
+        <text x="108" y="62" class="svg-lbl" text-anchor="middle">Offset d</text>
+        <text x="79" y="34" class="svg-lbl-muted" text-anchor="middle">Logical Addr</text>
+
+        <!-- TLB -->
+        <line x1="138" y1="54" x2="178" y2="54" class="svg-wire-accent" stroke-width="2"/>
+        <rect x="178" y="28" width="114" height="52" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <text x="235" y="49" class="svg-lbl-red" text-anchor="middle">TLB (Fast)</text>
+        <text x="235" y="66" class="svg-lbl-muted" text-anchor="middle">Hit α: t_TLB + t_m</text>
+
+        <!-- Page Table (Miss) -->
+        <line x1="235" y1="80" x2="235" y2="100" stroke="var(--red)" stroke-dasharray="3 2"/>
+        <rect x="178" y="100" width="114" height="44" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="235" y="120" class="svg-lbl-accent" text-anchor="middle">Page Table</text>
+        <text x="235" y="135" class="svg-lbl-muted" text-anchor="middle">Miss: t_TLB + 2t_m</text>
+
+        <!-- Physical Addr -->
+        <line x1="292" y1="54" x2="352" y2="66" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="292" y1="122" x2="352" y2="80" class="svg-wire"/>
+        <rect x="352" y="54" width="118" height="32" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="411" y1="54" x2="411" y2="86" class="svg-wire"/>
+        <text x="381" y="74" class="svg-lbl-accent" text-anchor="middle">Frame f</text>
+        <text x="440" y="74" class="svg-lbl" text-anchor="middle">Offset d</text>
+        <text x="411" y="44" class="svg-lbl-muted" text-anchor="middle">Physical Addr</text>
+        <rect x="484" y="42" width="56" height="58" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="512" y="74" class="svg-lbl-accent" text-anchor="middle">RAM</text>
+
+        <rect x="20" y="152" width="520" height="24" rx="5" class="svg-comp" stroke="var(--primary)"/>
+        <text x="280" y="168" class="svg-lbl" text-anchor="middle">EAT = α(t_TLB + t_m) + (1 − α)(t_TLB + 2t_m)  |  FIFO has Belady’s Anomaly; LRU/OPT do NOT</text>
+      </svg>`
+    },
+
+    'fig-os-disk-raid': {
+      caption: 'Fig. OS5.1: Disk Scheduling (SSTF / SCAN / C-SCAN), RAID Levels (0 / 1 / 5 / 6 / 10) & Unix Inode Block Pointers',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="RAID Levels and Unix Inode">
+        <text x="148" y="18" class="svg-fig-sub" text-anchor="middle">(a) RAID Comparison (N Disks, Size S)</text>
+        <rect x="20" y="28" width="256" height="26" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="148" y="45" class="svg-lbl" text-anchor="middle">RAID 0 (Stripe): Cap N·S • Fault Tol = 0</text>
+        <rect x="20" y="58" width="256" height="26" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="148" y="75" class="svg-lbl-accent" text-anchor="middle">RAID 1 (Mirror): Cap N·S/2 • Tol = 1/pair</text>
+        <rect x="20" y="88" width="256" height="26" rx="4" class="svg-comp" stroke="var(--red)"/><text x="148" y="105" class="svg-lbl-red" text-anchor="middle">RAID 5 (Dist Parity): (N−1)S • Tol = 1</text>
+        <rect x="20" y="118" width="256" height="26" rx="4" class="svg-comp" stroke="var(--red)"/><text x="148" y="135" class="svg-lbl-red" text-anchor="middle">RAID 6 (Dual Parity): (N−2)S • Tol = 2</text>
+        <rect x="20" y="148" width="256" height="26" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="148" y="165" class="svg-lbl-accent" text-anchor="middle">RAID 10 (1+0): N·S/2 • Best DB Perf</text>
+
+        <line x1="292" y1="14" x2="292" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="424" y="18" class="svg-fig-sub" text-anchor="middle">(b) Unix Inode Structure</text>
+        <rect x="312" y="28" width="224" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="424" y="48" class="svg-lbl-accent" text-anchor="middle">12 Direct Ptrs → 12 × B</text>
+        <rect x="312" y="66" width="224" height="32" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="424" y="86" class="svg-lbl" text-anchor="middle">1 Single Indir → k × B</text>
+        <rect x="312" y="104" width="224" height="32" rx="5" class="svg-comp" stroke="var(--red)"/><text x="424" y="124" class="svg-lbl-red" text-anchor="middle">1 Double Indir → k² × B</text>
+        <rect x="312" y="142" width="224" height="32" rx="5" class="svg-tri-fill" stroke="var(--red)"/><text x="424" y="162" class="svg-lbl-red" text-anchor="middle">1 Triple Indir → k³ × B  (k=B/P)</text>
+      </svg>`
+    },
+
+    'fig-coa-pipeline-cache': {
+      caption: 'Fig. OS6.1: 5-Stage RISC CPU Pipeline (IF → ID → EX → MEM → WB) & Cache Address Fields (Tag | Index | Offset)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Five Stage CPU Pipeline and Cache Address">
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(a) 5-Stage RISC Pipeline (Speedup ≈ k in Ideal Steady State)</text>
+        <rect x="26" y="30" width="90" height="38" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="71" y="53" class="svg-lbl-accent" text-anchor="middle">IF (Fetch)</text>
+        <line x1="116" y1="49" x2="132" y2="49" class="svg-wire-accent"/>
+        <rect x="132" y="30" width="90" height="38" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/><text x="177" y="53" class="svg-lbl" text-anchor="middle">ID (Decode)</text>
+        <line x1="222" y1="49" x2="238" y2="49" class="svg-wire-accent"/>
+        <rect x="238" y="30" width="90" height="38" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/><text x="283" y="53" class="svg-lbl-red" text-anchor="middle">EX (ALU)</text>
+        <line x1="328" y1="49" x2="344" y2="49" class="svg-wire-accent"/>
+        <rect x="344" y="30" width="90" height="38" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/><text x="389" y="53" class="svg-lbl" text-anchor="middle">MEM</text>
+        <line x1="434" y1="49" x2="450" y2="49" class="svg-wire-accent"/>
+        <rect x="450" y="30" width="90" height="38" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="495" y="53" class="svg-lbl-accent" text-anchor="middle">WB</text>
+
+        <text x="280" y="88" class="svg-lbl-muted" text-anchor="middle">Hazards: Structural • Data (RAW/WAR/WAW → Forwarding) • Control (Branch Pred.)</text>
+
+        <!-- Cache Address Split -->
+        <text x="280" y="112" class="svg-fig-sub" text-anchor="middle">(b) Cache Memory Physical Address Split</text>
+        <rect x="40" y="120" width="220" height="30" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/><text x="150" y="139" class="svg-lbl-red" text-anchor="middle">TAG (remaining bits)</text>
+        <rect x="260" y="120" width="140" height="30" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/><text x="330" y="139" class="svg-lbl-accent" text-anchor="middle">INDEX (log₂ S)</text>
+        <rect x="400" y="120" width="120" height="30" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="460" y="139" class="svg-lbl" text-anchor="middle">OFFSET (log₂ B)</text>
+
+        <text x="280" y="170" class="svg-lbl-accent" text-anchor="middle">AMAT = HitTime + MissRate × MissPenalty  |  Amdahl: S = 1 / [(1 − P) + P/N]</text>
+      </svg>`
+    },
+
+    'fig-se-sdlc-agile': {
+      caption: 'Fig. SE7.1: Waterfall / V-Model SDLC vs Agile Scrum Sprint Cycle (Backlog → Sprint → Daily Scrum → Increment)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="SDLC Waterfall vs Agile Scrum Cycle">
+        <!-- Waterfall -->
+        <text x="132" y="18" class="svg-fig-sub" text-anchor="middle">(a) Waterfall (Sequential)</text>
+        <rect x="20" y="28" width="90" height="22" rx="3" class="svg-tri-fill" stroke="var(--primary)"/><text x="65" y="43" class="svg-lbl-accent" text-anchor="middle">Req / SRS</text>
+        <rect x="52" y="54" width="90" height="22" rx="3" class="svg-comp" stroke="var(--primary)"/><text x="97" y="69" class="svg-lbl" text-anchor="middle">Design</text>
+        <rect x="84" y="80" width="90" height="22" rx="3" class="svg-tri-fill" stroke="var(--primary)"/><text x="129" y="95" class="svg-lbl-accent" text-anchor="middle">Coding</text>
+        <rect x="116" y="106" width="90" height="22" rx="3" class="svg-comp" stroke="var(--red)"/><text x="161" y="121" class="svg-lbl-red" text-anchor="middle">Testing</text>
+        <rect x="148" y="132" width="90" height="22" rx="3" class="svg-tri-fill" stroke="var(--primary)"/><text x="193" y="147" class="svg-lbl" text-anchor="middle">Deploy</text>
+        <text x="132" y="172" class="svg-lbl-muted" text-anchor="middle">Best for fixed, stable requirements</text>
+
+        <line x1="262" y1="14" x2="262" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Agile Scrum -->
+        <text x="412" y="18" class="svg-fig-sub" text-anchor="middle">(b) Agile Scrum Sprint (2–4 wks)</text>
+        <circle cx="412" cy="92" r="52" fill="none" stroke="var(--primary)" stroke-width="2.4" stroke-dasharray="6 3"/>
+        <rect x="282" y="76" width="76" height="32" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="320" y="96" class="svg-lbl-accent" text-anchor="middle">Backlog</text>
+        <text x="412" y="54" class="svg-lbl-red" text-anchor="middle">Daily Scrum (15m)</text>
+        <text x="412" y="96" class="svg-lbl-accent" text-anchor="middle">SPRINT</text>
+        <text x="412" y="132" class="svg-lbl-muted" text-anchor="middle">Review &amp; Retro</text>
+        <rect x="466" y="76" width="76" height="32" rx="5" class="svg-tri-fill" stroke="var(--red)"/><text x="504" y="96" class="svg-lbl-red" text-anchor="middle">Increment</text>
+        <text x="412" y="172" class="svg-lbl-muted" text-anchor="middle">Roles: PO • Scrum Master • Dev Team</text>
+      </svg>`
+    },
+
+    'fig-se-uml-patterns': {
+      caption: 'Fig. SE8.1: UML 2.5 Class Relationships (Inheritance, Aggregation ◇, Composition ◆) & SOLID / GoF Design Pattern Map',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="UML Relationships and SOLID Design Patterns">
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(a) UML 2.5 Class Relationships</text>
+        <rect x="28" y="30" width="244" height="28" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="150" y="48" class="svg-lbl-accent" text-anchor="middle">Inheritance (IS-A):  ───▷</text>
+        <rect x="288" y="30" width="244" height="28" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="410" y="48" class="svg-lbl" text-anchor="middle">Realization (Interface):  - - -▷</text>
+        <rect x="28" y="64" width="244" height="28" rx="4" class="svg-comp" stroke="var(--red)"/><text x="150" y="82" class="svg-lbl-red" text-anchor="middle">Aggregation (HAS-A, weak):  ◇───</text>
+        <rect x="288" y="64" width="244" height="28" rx="4" class="svg-tri-fill" stroke="var(--red)"/><text x="410" y="82" class="svg-lbl-red" text-anchor="middle">Composition (Strong, owns):  ◆───</text>
+
+        <rect x="28" y="106" width="504" height="66" rx="7" class="svg-comp" stroke="var(--primary)"/>
+        <text x="280" y="126" class="svg-fig-sub" text-anchor="middle">SOLID Principles &amp; GoF Pattern Families</text>
+        <text x="280" y="145" class="svg-lbl" text-anchor="middle">S (SRP) • O (OCP) • L (LSP) • I (ISP) • D (DIP — Depend on Abstractions)</text>
+        <text x="280" y="162" class="svg-lbl-muted" text-anchor="middle">Creational: Singleton/Factory/Builder | Structural: Adapter/Facade | Behavioral: Observer/Strategy</text>
+      </svg>`
+    },
+
+    'fig-se-testing-git': {
+      caption: 'Fig. SE9.1: Software Testing Pyramid, McCabe Cyclomatic Complexity V(G) = E − N + 2 & Git 4-Stage Workflow',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Testing Pyramid and Git Workflow">
+        <!-- Pyramid -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">(a) Testing Pyramid</text>
+        <polygon points="135,30 85,72 185,72" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="135" y="64" class="svg-lbl-red" text-anchor="middle">E2E / UAT</text>
+        <polygon points="85,72 56,112 214,112 185,72" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="135" y="96" class="svg-lbl-accent" text-anchor="middle">Integration</text>
+        <polygon points="56,112 28,152 242,152 214,112" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="135" y="137" class="svg-lbl-accent" text-anchor="middle">Unit Tests (Fast, Many)</text>
+        <text x="135" y="172" class="svg-lbl-muted" text-anchor="middle">V(G) = E − N + 2 = P + 1  |  BVA: 4n + 1</text>
+
+        <line x1="270" y1="14" x2="270" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Git Workflow -->
+        <text x="414" y="18" class="svg-fig-sub" text-anchor="middle">(b) Git 4-Stage Workflow</text>
+        <rect x="288" y="38" width="112" height="34" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="344" y="59" class="svg-lbl" text-anchor="middle">Working Dir</text>
+        <line x1="400" y1="55" x2="424" y2="55" class="svg-wire-accent"/>
+        <text x="412" y="47" class="svg-lbl-muted" text-anchor="middle">add</text>
+        <rect x="424" y="38" width="112" height="34" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="480" y="59" class="svg-lbl-accent" text-anchor="middle">Staging Area</text>
+
+        <line x1="480" y1="72" x2="480" y2="104" class="svg-wire-accent"/>
+        <text x="502" y="92" class="svg-lbl-muted">commit</text>
+        <rect x="424" y="104" width="112" height="34" rx="5" class="svg-comp" stroke="var(--red)"/><text x="480" y="125" class="svg-lbl-red" text-anchor="middle">Local Repo</text>
+        <line x1="424" y1="121" x2="400" y2="121" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="412" y="113" class="svg-lbl-muted" text-anchor="middle">push</text>
+        <rect x="288" y="104" width="112" height="34" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="344" y="125" class="svg-lbl-accent" text-anchor="middle">Remote (GitHub)</text>
+        <text x="414" y="168" class="svg-lbl-muted" text-anchor="middle">git pull = fetch + merge | rebase = linear</text>
+      </svg>`
+    },
+
+    'fig-web-dom-eventloop': {
+      caption: 'Fig. WB10.1: JavaScript Single-Threaded Event Loop (Call Stack → Web APIs → Microtask Priority → Macrotask) & CSS Box Model',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="JavaScript Event Loop and CSS Box Model">
+        <!-- Event Loop -->
+        <text x="155" y="18" class="svg-fig-sub" text-anchor="middle">(a) JavaScript Event Loop Priority</text>
+        <rect x="24" y="34" width="94" height="90" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="71" y="72" class="svg-lbl-accent" text-anchor="middle">Call Stack</text>
+        <text x="71" y="90" class="svg-lbl-muted" text-anchor="middle">(Sync LIFO)</text>
+
+        <rect x="148" y="34" width="132" height="38" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="214" y="57" class="svg-lbl-red" text-anchor="middle">Web APIs (Timers/Fetch)</text>
+
+        <rect x="148" y="84" width="132" height="32" rx="6" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="214" y="104" class="svg-lbl-red" text-anchor="middle">1. Microtasks (Promise)</text>
+
+        <rect x="148" y="124" width="132" height="32" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="214" y="144" class="svg-lbl-accent" text-anchor="middle">2. Macrotasks (Timeout)</text>
+
+        <text x="152" y="175" class="svg-lbl-muted" text-anchor="middle">Sync → ALL Microtasks → Next Macrotask</text>
+
+        <line x1="298" y1="14" x2="298" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- CSS Box Model -->
+        <text x="430" y="18" class="svg-fig-sub" text-anchor="middle">(b) CSS Box Model</text>
+        <rect x="322" y="32" width="216" height="126" rx="5" fill="none" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="4 2"/>
+        <text x="430" y="46" class="svg-lbl-red" text-anchor="middle">Margin (outside)</text>
+        <rect x="344" y="54" width="172" height="86" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="2"/>
+        <text x="430" y="68" class="svg-lbl-accent" text-anchor="middle">Border</text>
+        <rect x="366" y="76" width="128" height="48" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="430" y="96" class="svg-lbl" text-anchor="middle">Padding</text>
+        <text x="430" y="114" class="svg-lbl-accent" text-anchor="middle">Content</text>
+        <text x="430" y="175" class="svg-lbl-muted" text-anchor="middle">box-sizing: border-box includes pad+bdr</text>
+      </svg>`
     }
   };
 
