@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v52', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v52', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v52', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v52', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v52', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v53', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v53', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v53', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v53', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v53', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1466,8 +1466,7 @@ $('#globalSearch').addEventListener('input', (e) => {
     state.caSearchQuery = state.searchQuery;
     $('#caSearchInput').value = state.searchQuery;
     renderCurrentAffairs();
-  } else {
-    if (state.activeView !== 'editorials') switchView('editorials');
+  } else if (state.activeView === 'editorials') {
     renderFeed();
     renderReader();
   }

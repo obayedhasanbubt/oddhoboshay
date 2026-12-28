@@ -5,7 +5,7 @@
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
   const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v2';
-  const ASSET_VER = '20261229v52';
+  const ASSET_VER = '20261229v53';
 
   // 1. Clean URL immediately: capture ?ref=... then strip ?v=... / ?ref=... so address bar stays spotless!
   (function cleanAddressBar() {
@@ -937,6 +937,10 @@
 
     inp.addEventListener('input', () => {
       clearTimeout(sState.debounceTimer);
+      if (!inp.value.trim()) {
+        renderUniversalDropdown('');
+        return;
+      }
       sState.debounceTimer = setTimeout(() => {
         renderUniversalDropdown(inp.value);
       }, 280);
