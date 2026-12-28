@@ -4486,3 +4486,73 @@ body.mobile-drawer-open {
   .career-kv-grid, .power-limit-grid { grid-template-columns: 1fr; }
   .cadre-grid, .viva-session-grid { grid-template-columns: 1fr; }
 }
+
+/* ==================== ALL-BANGLADESH JOB DIRECTORY (36 ORGANIZATIONS) ==================== */
+.agency-nav-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.agency-dir-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 13px;
+}
+.agency-dir-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+  border-top: 3px solid var(--primary);
+  background: var(--surface);
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.agency-dir-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  box-shadow: 0 8px 20px rgba(15, 118, 110, 0.12);
+}
+.agency-dir-title {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.38;
+  margin-top: 2px;
+}
+.agency-dir-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 4px 0;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.agency-sector-pill {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid rgba(15, 118, 110, 0.25);
+}
+.agency-type-pill {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+}
+@media (max-width: 640px) {
+  .agency-dir-grid { grid-template-columns: 1fr; }
+}

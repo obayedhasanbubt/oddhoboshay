@@ -4,7 +4,7 @@
 // 3) View 21: Segregated Written Exam Archive (BCS 34th–46th + Specialized Tracks + Live Sync to 896 Subject Care Written Problems)
 
 (function () {
-  const ASSET_VER = '20261229v46';
+  const ASSET_VER = '20261229v47';
 
   const st = {
     // Lazy caches
@@ -19,7 +19,10 @@
     cadreCat: 'all',
     cadreSearch: '',
     openCadreId: null,
-    activeAgencyId: null,
+    activeAgencyId: null, // null = Directory Grid view; string = Full Detail view
+    agencySector: 'all',
+    agencyEligibility: 'all',
+    agencySearch: '',
     calc: {
       grade: 9,
       location: 'dhaka', // 'dhaka' | 'metro' | 'other'
@@ -85,9 +88,6 @@
     if (st.careerData) return st.careerData;
     const res = await fetch(`./data/career-guide.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     st.careerData = await res.json();
-    if (!st.activeAgencyId && st.careerData.otherAgencies?.[0]) {
-      st.activeAgencyId = st.careerData.otherAgencies[0].id;
-    }
     return st.careerData;
   }
 
@@ -181,14 +181,14 @@
 
     el.innerHTML = `
       <div class="hero-banner bn-text" style="margin-bottom:18px;">
-        <h2>🏛️ বাংলাদেশ সরকারি চাকরি ও বিসিএস পূর্ণাঙ্গ ক্যারিয়ার গাইড</h2>
-        <p>নতুনদের জন্য A–Z গাইড: BCS ২৬টি ক্যাডার, প্রমোশন টাইমলাইন, ক্ষমতা বনাম সীমাবদ্ধতা (BB, NSI, DGFI, ভোক্তা অধিকার AD, IBA, BUET IICT) ও জাতীয় বেতন স্কেল ২০১৫ ক্যালকুলেটর।</p>
+        <h2>🏛️ বাংলাদেশ সরকারি, স্বায়ত্তশাসিত ও শীর্ষ চাকরির পূর্ণাঙ্গ ক্যারিয়ার গাইড</h2>
+        <p>BCS ২৬টি ক্যাডার + Power (PGCB/BPDB/BREB/DESCO/NESCO/EGCB/NPCBL), পেট্রোবাংলা ও গ্যাস ফিল্ড, ব্যাংক, বীমা, বিচারক (BJS), দুদক, সশস্ত্র বাহিনী, প্রকৌশল, টেলিকম, বিমান, বন্দর ও আন্তর্জাতিক সংস্থা — Technical ও Non-Technical সব চাকরি এক জায়গায়!</p>
       </div>
 
       <div class="chip-group" style="margin-bottom:16px;">
         <button type="button" class="chip ${st.careerTab === 'intro' ? 'active' : ''}" data-ctab="intro">🏛️ BCS পরিচিতি (A–Z)</button>
         <button type="button" class="chip ${st.careerTab === 'cadres' ? 'active' : ''}" data-ctab="cadres">📋 ২৬টি BCS ক্যাডার (${(data.bcsCadres || []).length})</button>
-        <button type="button" class="chip ${st.careerTab === 'agencies' ? 'active' : ''}" data-ctab="agencies">🏢 সব সরকারি ও শীর্ষ চাকরি (${(data.otherAgencies || []).length})</button>
+        <button type="button" class="chip ${st.careerTab === 'agencies' ? 'active' : ''}" data-ctab="agencies">🏢 সব সরকারি ও স্বায়ত্তশাসিত চাকরি (${(data.otherAgencies || []).length})</button>
         <button type="button" class="chip ${st.careerTab === 'calculator' ? 'active' : ''}" data-ctab="calculator">💰 বেতন ও পেনশন ক্যালকুলেটর</button>
       </div>
 
@@ -345,66 +345,171 @@
 
   function renderAgenciesTab(body, data) {
     const agencies = data.otherAgencies || [];
-    const active = agencies.find(a => a.id === st.activeAgencyId) || agencies[0];
-    if (!active) return;
+    const sectors = [...new Set(agencies.map(a => a.sector || 'Other'))];
+    const eligOpts = [
+      { id: 'all', lbl: 'সব (Tech + Non-Tech)' },
+      { id: 'Technical / Engineering', lbl: '⚙️ Technical / Engineering' },
+      { id: 'Non-Technical / General', lbl: '📋 Non-Technical / General' },
+      { id: 'Both (Tech & General)', lbl: '🔀 Both (Tech & General)' }
+    ];
 
+    const q = st.agencySearch.trim().toLowerCase();
+    const filtered = agencies.filter(a => {
+      if (st.agencySector !== 'all' && (a.sector || 'Other') !== st.agencySector) return false;
+      if (st.agencyEligibility !== 'all' && (a.eligibilityType || 'Both (Tech & General)') !== st.agencyEligibility) return false;
+      if (!q) return true;
+      return `${a.nameBn} ${a.nameEn} ${a.sector} ${a.orgType} ${a.entryPosts} ${a.authority} ${a.postingLocations} ${a.examPattern}`.toLowerCase().includes(q);
+    });
+
+    // Detail View for a selected organization
+    if (st.activeAgencyId) {
+      const idx = agencies.findIndex(a => a.id === st.activeAgencyId);
+      const active = idx >= 0 ? agencies[idx] : null;
+      if (!active) {
+        st.activeAgencyId = null;
+      } else {
+        const prev = idx > 0 ? agencies[idx - 1] : null;
+        const next = idx < agencies.length - 1 ? agencies[idx + 1] : null;
+        body.innerHTML = `
+          <div class="agency-nav-row">
+            <button type="button" class="btn btn-outline btn-sm" id="btnBackAgencyDir">← সব প্রতিষ্ঠান (${agencies.length})</button>
+            <div class="row-gap">
+              ${prev ? `<button type="button" class="btn btn-outline btn-sm" data-goto-aid="${esc(prev.id)}">← ${esc(prev.nameBn.split('(')[0].trim().slice(0, 22))}</button>` : ''}
+              ${next ? `<button type="button" class="btn btn-outline btn-sm" data-goto-aid="${esc(next.id)}">${esc(next.nameBn.split('(')[0].trim().slice(0, 22))} →</button>` : ''}
+            </div>
+          </div>
+
+          <div class="card-panel bn-text">
+            <div class="row-gap" style="justify-content:space-between;align-items:flex-start;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
+              <div>
+                <div class="row-gap" style="margin-bottom:6px;flex-wrap:wrap;gap:6px;">
+                  <span class="agency-sector-pill">${esc(active.sector || 'General')}</span>
+                  <span class="agency-type-pill">${esc(active.orgType || 'সরকারি')}</span>
+                  <span class="bcs-tag">${esc(active.eligibilityType || 'Both')}</span>
+                </div>
+                <h3 style="margin:0;color:var(--navy);">${esc(active.icon || '🏢')} ${esc(active.nameBn)}</h3>
+                <div class="small muted">${esc(active.nameEn || '')} • নিয়ন্ত্রক কর্তৃপক্ষ: <strong>${esc(active.authority || '')}</strong></div>
+              </div>
+              <span class="bcs-tag" style="font-size:13px;padding:5px 11px;">${esc(active.startingSalary || '')}</span>
+            </div>
+
+            <div class="career-kv-grid" style="margin:12px 0;">
+              <div class="career-kv-box"><strong>🚪 প্রবেশ পদসমূহ (Entry Posts)</strong><p>${esc(active.entryPosts || '')}</p></div>
+              <div class="career-kv-box"><strong>📍 পোস্টিং লোকেশন</strong><p>${esc(active.postingLocations || '')}</p></div>
+              <div class="career-kv-box" style="grid-column:1/-1;"><strong>📝 পরীক্ষার ধরন ও প্রস্তুতি</strong><p>${esc(active.examPattern || '')}</p></div>
+            </div>
+
+            <h4 style="margin:12px 0 6px;color:var(--navy);">🪜 পদসোপান (Promotion Ladder)</h4>
+            <div class="promo-ladder-strip" style="margin-bottom:14px;">
+              ${(active.promotionLadder || []).map((step, si) => `<span class="ladder-pill">${esc(step)}</span>${si < active.promotionLadder.length - 1 ? '<span class="ladder-arrow">→</span>' : ''}`).join('')}
+            </div>
+
+            <div class="power-limit-grid">
+              <div class="power-box">
+                <h4>✅ কী কী ক্ষমতা ও কাজ করতে পারবেন</h4>
+                <ul>${(active.powersAndAuthority || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+              </div>
+              <div class="limit-box">
+                <h4>⛔ কী করতে পারবেন না / আইনি সীমাবদ্ধতা</h4>
+                <ul>${(active.whatYouCannotDo || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+              </div>
+            </div>
+
+            <div class="power-limit-grid" style="margin-top:12px;">
+              <div class="pros-box">
+                <h4>🌟 সুবিধা (Pros)</h4>
+                <ul>${(active.pros || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+              </div>
+              <div class="cons-box">
+                <h4>⚠️ চ্যালেঞ্জ ও সীমাবদ্ধতা (Cons)</h4>
+                <ul>${(active.cons || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+              </div>
+            </div>
+          </div>
+        `;
+        body.querySelector('#btnBackAgencyDir')?.addEventListener('click', () => {
+          st.activeAgencyId = null;
+          renderAgenciesTab(body, data);
+        });
+        body.querySelectorAll('[data-goto-aid]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            st.activeAgencyId = btn.dataset.gotoAid;
+            renderAgenciesTab(body, data);
+            body.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        });
+        return;
+      }
+    }
+
+    // Browse Directory Grid View (All 36 Organizations across 9 sectors!)
     body.innerHTML = `
-      <div class="topic-pills-row" style="margin-bottom:14px;">
-        ${agencies.map(a => `
-          <button type="button" class="topic-pill-btn ${a.id === active.id ? 'active' : ''}" data-aid="${esc(a.id)}">
-            ${esc(a.icon || '🏢')} ${esc(a.nameBn.split('(')[0].trim())}
-          </button>
-        `).join('')}
-      </div>
-
-      <div class="card-panel bn-text">
-        <div class="row-gap" style="justify-content:space-between;align-items:flex-start;margin-bottom:10px;">
-          <div>
-            <h3 style="margin:0;color:var(--navy);">${esc(active.icon || '🏢')} ${esc(active.nameBn)}</h3>
-            <div class="small muted">${esc(active.nameEn || '')} • নিয়ন্ত্রক কর্তৃপক্ষ: <strong>${esc(active.authority || '')}</strong></div>
-          </div>
-          <span class="bcs-tag">${esc(active.startingSalary || '')}</span>
+      <div class="card-panel bn-text" style="margin-bottom:14px;">
+        <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+          <div class="small muted">মোট <strong>${filtered.length}</strong> / ${agencies.length} টি প্রতিষ্ঠান দেখানো হচ্ছে — যেকোনো কার্ডে ক্লিক করলে পূর্ণাঙ্গ ক্ষমতা, বেতন, প্রমোশন ও পরীক্ষার ধরন খুলবে!</div>
+          <input type="text" id="agencySearchInput" class="text-input" style="max-width:300px;" value="${esc(st.agencySearch)}" placeholder="খুঁজুন: PGCB, BREB, DESCO, NESCO, পেট্রোবাংলা, বীমা, Judge..." />
         </div>
-
-        <div class="career-kv-grid" style="margin:12px 0;">
-          <div class="career-kv-box"><strong>🚪 প্রবেশ পদসমূহ</strong><p>${esc(active.entryPosts || '')}</p></div>
-          <div class="career-kv-box"><strong>📍 পোস্টিং লোকেশন</strong><p>${esc(active.postingLocations || '')}</p></div>
-          <div class="career-kv-box" style="grid-column:1/-1;"><strong>📝 পরীক্ষার ধরন ও প্রস্তুতি</strong><p>${esc(active.examPattern || '')}</p></div>
+        <div class="chip-group" style="margin-bottom:8px;">
+          <button type="button" class="chip ${st.agencySector === 'all' ? 'active' : ''}" data-asec="all">All Sectors (${agencies.length})</button>
+          ${sectors.map(sec => {
+            const cnt = agencies.filter(a => (a.sector || 'Other') === sec).length;
+            return `<button type="button" class="chip ${st.agencySector === sec ? 'active' : ''}" data-asec="${esc(sec)}">${esc(sec)} (${cnt})</button>`;
+          }).join('')}
         </div>
-
-        <h4 style="margin:12px 0 6px;color:var(--navy);">🪜 পদসোপান (Promotion Ladder)</h4>
-        <div class="promo-ladder-strip" style="margin-bottom:14px;">
-          ${(active.promotionLadder || []).map((step, si) => `<span class="ladder-pill">${esc(step)}</span>${si < active.promotionLadder.length - 1 ? '<span class="ladder-arrow">→</span>' : ''}`).join('')}
-        </div>
-
-        <div class="power-limit-grid">
-          <div class="power-box">
-            <h4>✅ কী কী ক্ষমতা ও কাজ করতে পারবেন</h4>
-            <ul>${(active.powersAndAuthority || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-          </div>
-          <div class="limit-box">
-            <h4>⛔ কী করতে পারবেন না / আইনি সীমাবদ্ধতা</h4>
-            <ul>${(active.whatYouCannotDo || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-          </div>
-        </div>
-
-        <div class="power-limit-grid" style="margin-top:12px;">
-          <div class="pros-box">
-            <h4>🌟 সুবিধা (Pros)</h4>
-            <ul>${(active.pros || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-          </div>
-          <div class="cons-box">
-            <h4>⚠️ চ্যালেঞ্জ ও সীমাবদ্ধতা (Cons)</h4>
-            <ul>${(active.cons || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-          </div>
+        <div class="chip-group" style="margin:0;">
+          ${eligOpts.map(e => `<button type="button" class="chip ${st.agencyEligibility === e.id ? 'active' : ''}" data-aelig="${esc(e.id)}">${esc(e.lbl)}</button>`).join('')}
         </div>
       </div>
+
+      ${filtered.length === 0 ? `<div class="empty-state bn-text">এই ফিল্টারে কোনো প্রতিষ্ঠান পাওয়া যায়নি — সার্চ বা ফিল্টার পরিবর্তন করুন।</div>` : `
+        <div class="agency-dir-grid bn-text">
+          ${filtered.map(a => `
+            <div class="agency-dir-card" data-aid="${esc(a.id)}" role="button" tabindex="0">
+              <div class="row-gap" style="justify-content:space-between;gap:6px;flex-wrap:wrap;">
+                <span class="agency-sector-pill">${esc(a.sector || 'General')}</span>
+                <span class="agency-type-pill">${esc(a.orgType || 'সরকারি')}</span>
+              </div>
+              <div class="agency-dir-title">${esc(a.icon || '🏢')} ${esc(a.nameBn)}</div>
+              <div class="small muted">${esc(a.nameEn || '')}</div>
+              <div class="agency-dir-meta small">
+                <div><strong>🚪 পদ:</strong> ${esc(String(a.entryPosts || '').slice(0, 72))}${String(a.entryPosts || '').length > 72 ? '…' : ''}</div>
+                <div><strong>💵 বেতন:</strong> ${esc(String(a.startingSalary || '').slice(0, 64))}${String(a.startingSalary || '').length > 64 ? '…' : ''}</div>
+              </div>
+              <div class="row-gap" style="justify-content:space-between;margin-top:auto;padding-top:8px;border-top:1px dashed var(--border);">
+                <span class="bcs-tag" style="font-size:11px;">${esc(a.eligibilityType || 'Both')}</span>
+                <span class="small" style="font-weight:700;color:var(--primary);">বিস্তারিত দেখুন →</span>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `}
     `;
 
-    body.querySelectorAll('[data-aid]').forEach(btn => {
+    body.querySelector('#agencySearchInput')?.addEventListener('input', (e) => {
+      st.agencySearch = e.target.value;
+      renderAgenciesTab(body, data);
+    });
+    body.querySelectorAll('[data-asec]').forEach(btn => {
       btn.addEventListener('click', () => {
-        st.activeAgencyId = btn.dataset.aid;
+        st.agencySector = btn.dataset.asec;
         renderAgenciesTab(body, data);
+      });
+    });
+    body.querySelectorAll('[data-aelig]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        st.agencyEligibility = btn.dataset.aelig;
+        renderAgenciesTab(body, data);
+      });
+    });
+    body.querySelectorAll('.agency-dir-card').forEach(card => {
+      const open = () => {
+        st.activeAgencyId = card.dataset.aid;
+        renderAgenciesTab(body, data);
+        body.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+      card.addEventListener('click', open);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
       });
     });
   }
