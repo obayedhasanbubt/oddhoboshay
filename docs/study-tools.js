@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v50';
+  const ASSET_VER = '20261229v51';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -484,7 +484,7 @@
   async function renderSyllabusTracker() {
     const el = document.getElementById('syllabusTrackerContainer');
     if (!el) return;
-    el.innerHTML = `<div class="empty-state">📊 সিলেবাস প্রগ্রেস লোড হচ্ছে...</div>`;
+    el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>সিলেবাস প্রগ্রেস প্রস্তুত হচ্ছে...</span></div>`;
     const catalog = await ensureAllSubjectsForTracker();
     const mastered = new Set(loadMasteredList());
 
@@ -1262,6 +1262,28 @@
     update();
   }
 
+  function initScrollFabs() {
+    const topBtn = document.getElementById('btnScrollTop');
+    const botBtn = document.getElementById('btnScrollBottom');
+    if (!topBtn || !botBtn) return;
+
+    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    botBtn.addEventListener('click', () => {
+      const h = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+      window.scrollTo({ top: h, behavior: 'smooth' });
+    });
+
+    const syncState = () => {
+      const y = window.scrollY || document.documentElement.scrollTop || 0;
+      const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      topBtn.classList.toggle('is-dim', y < 120);
+      botBtn.classList.toggle('is-dim', maxY < 160 || y >= maxY - 120);
+    };
+    window.addEventListener('scroll', syncState, { passive: true });
+    window.addEventListener('resize', syncState, { passive: true });
+    syncState();
+  }
+
   function boot() {
     initLogoRefresh();
     initThemePicker();
@@ -1269,6 +1291,7 @@
     initZenMode();
     initMobileExperience();
     initReadingProgressBar();
+    initScrollFabs();
     updateNotesBadge();
     updateSidebarProgressBadge();
     syncTimerDisplays();

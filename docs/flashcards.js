@@ -3,7 +3,7 @@
 
 (function () {
   const FC_KEY = 'oddhoboshay_flashcards_v1';
-  const ASSET_VER = '20261229v50';
+  const ASSET_VER = '20261229v51';
 
   const DECKS = [
     { id: 'constitution', label: '⚖️ সংবিধানের অনুচ্ছেদ', desc: 'গুরুত্বপূর্ণ অনুচ্ছেদ ও মূল বিষয়বস্তু' },
@@ -190,18 +190,17 @@
         const parsed = JSON.parse(localStorage.getItem('bcs_hub_study_progress_v1') || '{}');
         localList = Array.isArray(parsed.mistakes) ? parsed.mistakes : [];
       } catch {}
-      const letters = ['A', 'B', 'C', 'D'];
       const seen = new Set();
       cloudList.forEach((m, i) => {
         const q = m.question_text || '';
         if (!q || seen.has(q)) return;
         seen.add(q);
-        const ansTxt = (m.options || [])[m.correct_ans] || '';
+        const ansTxt = cleanAnswerText((m.options || [])[m.correct_ans] || '');
         cards.push({
           id: `mb_c_${m.id || i}`,
           front: q,
           frontSub: m.subject_name || m.source_tag || 'Mistake Bank',
-          back: `উত্তর (${letters[m.correct_ans] || '—'}): ${ansTxt}`,
+          back: ansTxt,
           backSub: String(m.explanation || '').slice(0, 260),
           isMath: true
         });
@@ -210,12 +209,12 @@
         const q = m.q || '';
         if (!q || seen.has(q)) return;
         seen.add(q);
-        const ansTxt = (m.options || [])[m.ans] || '';
+        const ansTxt = cleanAnswerText((m.options || [])[m.ans] || '');
         cards.push({
           id: `mb_l_${i}`,
           front: q,
           frontSub: m.sourceLabel || m.tag || 'Mistake Bank',
-          back: `উত্তর (${letters[m.ans] || '—'}): ${ansTxt}`,
+          back: ansTxt,
           backSub: String(m.exp || '').slice(0, 260),
           isMath: true
         });
@@ -224,6 +223,14 @@
 
     if (deckId !== 'mistakes') state.deckCache[deckId] = cards;
     return cards;
+  }
+
+  function cleanAnswerText(raw = '') {
+    return String(raw || '')
+      .replace(/^\s*উত্তর\s*\([^)]+\)\s*[:：-]\s*/i, '')
+      .replace(/^\s*(?:Answer|Ans)\s*\(?[A-Dক-ঘ]?\)?\s*[:：-]\s*/i, '')
+      .replace(/^\s*[A-Dক-ঘ][.)]\s+/, '')
+      .trim();
   }
 
   function renderMathText(txt, isMath) {
@@ -245,8 +252,8 @@
     const card = pool[correctIdx];
     const distractors = shuffle(pool.filter((_, i) => i !== correctIdx)).slice(0, 3);
     const options = shuffle([
-      { text: card.back, ok: true },
-      ...distractors.map(d => ({ text: d.back, ok: false }))
+      { text: cleanAnswerText(card.back), ok: true },
+      ...distractors.map(d => ({ text: cleanAnswerText(d.back), ok: false }))
     ]);
     return { card, options };
   }
@@ -370,7 +377,7 @@
         </div>
       </div>
 
-      ${state.loading ? `<div class="empty-state">🃏 কার্ড লোড হচ্ছে...</div>` : state.cards.length === 0 ? `
+      ${state.loading ? `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>কার্ড প্রস্তুত হচ্ছে...</span></div>` : state.cards.length === 0 ? `
         <div class="empty-state bn-text">
           ${state.deckId === 'mistakes' ? '🎉 আপনার Mistake Bank-এ এখনো কোনো ভুল প্রশ্ন নেই! কোনো পরীক্ষা দিলে ভুল প্রশ্নগুলো এখানে কার্ড হিসেবে চলে আসবে।' : 'এই ডেকে কোনো কার্ড পাওয়া যায়নি।'}
         </div>

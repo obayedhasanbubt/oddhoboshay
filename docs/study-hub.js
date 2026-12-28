@@ -101,7 +101,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v50', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v51', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -109,7 +109,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v50', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v51', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -120,7 +120,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v50`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v51`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -128,7 +128,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v50`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v51`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -259,6 +259,9 @@
         hub.activeTopicTab = 'guide';
         hub.topicPracticeAnswers = {};
         saveNavState();
+        try {
+          history.pushState({ view: 'subject-care', sub: 'subject-book', subjectId: hub.activeSubjectId, topicIdx: 0 }, '', '#subject-care');
+        } catch {}
         renderSubjectCare();
       });
     });
@@ -667,7 +670,7 @@
     const idx = await ensureBanksIndexLoaded();
     const activeMeta = idx.banks.find(b => b.id === hub.activeBankId) || idx.banks[0];
     if (!hub.loadedBanks[activeMeta.id]) {
-      el.innerHTML = `<div class="empty-state">⚡ ${esc(activeMeta.name)} (${activeMeta.sizeKB || 600} KB) লোড হচ্ছে...</div>`;
+      el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>${esc(activeMeta.name)} প্রস্তুত হচ্ছে...</span></div>`;
     }
     const bank = await loadSingleBank(activeMeta.id);
     if (!bank) {
@@ -765,7 +768,7 @@
       </div>
 
       <div class="info-callout" style="margin-bottom:14px;">
-        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span> <span class="bcs-tag">⚡ ${activeMeta.sizeKB || '—'} KB</span><br/>
+        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span> <span class="bcs-tag">✓ ${bank.questions.length}টি যাচাইকৃত প্রশ্ন</span><br/>
         <span class="small bn-text">${esc(bank.desc)}</span>
       </div>
 
@@ -1151,7 +1154,7 @@
 
     drawer.classList.remove('hidden');
     backdrop?.classList.remove('hidden');
-    bodyEl.innerHTML = `<div class="empty-state">📖 মূল বইয়ের প্রাসঙ্গিক অংশ লোড হচ্ছে...</div>`;
+    bodyEl.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>মূল বইয়ের প্রাসঙ্গিক অংশ প্রস্তুত হচ্ছে...</span></div>`;
     if (ctxEl) {
       ctxEl.innerHTML = refObj.correctOpt
         ? `<strong>✅ সঠিক উত্তর:</strong> ${esc(refObj.correctOpt)} <span class="small muted">• নিচে মিলানো লাইনটি হাইলাইট করা হয়েছে</span>`
@@ -1224,6 +1227,23 @@
       updateBadges();
       const scView = document.getElementById('view-subject-care');
       if (scView && scView.classList.contains('active')) renderSubjectCare();
+    },
+    renderView: (v) => {
+      if (v === 'exam-tracks') renderExamTracks();
+      if (v === 'subject-care') renderSubjectCare();
+      if (v === 'job-solution') renderJobSolution();
+      if (v === 'mistake-bank') renderMistakeBank();
+    },
+    restoreFromHistory: (stObj = {}) => {
+      if (stObj.sub === 'subject-book' && stObj.subjectId) {
+        hub.activeSubjectId = stObj.subjectId;
+        hub.activeTopicIdx = Number(stObj.topicIdx || 0);
+      } else {
+        hub.activeSubjectId = null;
+        hub.activeRefHighlight = null;
+      }
+      saveNavState();
+      renderSubjectCare();
     }
   };
 

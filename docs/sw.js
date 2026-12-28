@@ -1,23 +1,23 @@
 // অধ্যবসায় Service Worker — Network-First with Offline Cache Fallback (100% Free PWA)
-const CACHE_NAME = 'oddhoboshay-cache-20261229v50';
+const CACHE_NAME = 'oddhoboshay-cache-20261229v51';
 
 const CORE_SHELL = [
   './',
   './index.html',
-  './styles.css?v=20261229v50',
-  './app.js?v=20261229v50',
-  './math-render.js?v=20261229v50',
-  './cloud-platform.js?v=20261229v50',
-  './study-hub.js?v=20261229v50',
-  './smart-search.js?v=20261229v50',
-  './study-tools.js?v=20261229v50',
-  './flashcards.js?v=20261229v50',
-  './career-viva-written.js?v=20261229v50',
+  './styles.css?v=20261229v51',
+  './app.js?v=20261229v51',
+  './math-render.js?v=20261229v51',
+  './cloud-platform.js?v=20261229v51',
+  './study-hub.js?v=20261229v51',
+  './smart-search.js?v=20261229v51',
+  './study-tools.js?v=20261229v51',
+  './flashcards.js?v=20261229v51',
+  './career-viva-written.js?v=20261229v51',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
-  './data/study/catalog.json?v=20261229v50',
-  './data/study/banks-index.json?v=20261229v50'
+  './data/study/catalog.json?v=20261229v51',
+  './data/study/banks-index.json?v=20261229v51'
 ];
 
 self.addEventListener('install', (event) => {

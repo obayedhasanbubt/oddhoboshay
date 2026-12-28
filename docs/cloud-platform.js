@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v50';
+  const ASSET_VER = '20261229v51';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -2835,7 +2835,14 @@
     renderPostExamCoachHtml,
     reportQuestion,
     renderCloudMistakeBank,
-    openExamReviewModal
+    openExamReviewModal,
+    renderView: (v) => {
+      if (v === 'profile') renderProfileView();
+      if (v === 'custom-exam') renderCustomExamView();
+      if (v === 'leaderboard') renderLeaderboardView();
+      if (v === 'mistake-bank') renderCloudMistakeBank();
+      if (v === 'admin') renderAdminView();
+    }
   };
 
   if (document.readyState === 'loading') {

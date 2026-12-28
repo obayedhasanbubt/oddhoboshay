@@ -4,7 +4,7 @@
 // 3) View 21: Segregated Written Exam Archive (BCS 34th–46th + Specialized Tracks + Live Sync to 896 Subject Care Written Problems)
 
 (function () {
-  const ASSET_VER = '20261229v50';
+  const ASSET_VER = '20261229v51';
 
   const st = {
     // Lazy caches
@@ -224,7 +224,7 @@
     const el = document.getElementById('careerGuideContainer');
     if (!el) return;
     if (!st.careerData) {
-      el.innerHTML = `<div class="empty-state">🏛️ ক্যারিয়ার গাইড লোড হচ্ছে...</div>`;
+      el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>ক্যারিয়ার গাইড প্রস্তুত হচ্ছে...</span></div>`;
     }
     let data;
     try {
@@ -559,6 +559,9 @@
     body.querySelectorAll('.agency-dir-card').forEach(card => {
       const open = () => {
         st.activeAgencyId = card.dataset.aid;
+        try {
+          history.pushState({ view: 'career-guide', sub: 'agency-detail', agencyId: st.activeAgencyId }, '', '#career-guide');
+        } catch {}
         renderAgenciesTab(body, data);
         body.scrollIntoView({ behavior: 'smooth', block: 'start' });
       };
@@ -722,7 +725,7 @@
     const el = document.getElementById('vivaHubContainer');
     if (!el) return;
     if (!st.vivaData) {
-      el.innerHTML = `<div class="empty-state">🎤 ভাইভা এক্সপেরিয়েন্স হাব লোড হচ্ছে...</div>`;
+      el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>ভাইভা এক্সপেরিয়েন্স হাব প্রস্তুত হচ্ছে...</span></div>`;
     }
     let data;
     try {
@@ -819,6 +822,9 @@
         stopMockTimer();
         st.activeSessionId = btn.dataset.sid;
         st.vivaMode = 'read';
+        try {
+          history.pushState({ view: 'viva-hub', sub: 'viva-session', sessionId: st.activeSessionId }, '', '#viva-hub');
+        } catch {}
         renderViva();
       });
     });
@@ -831,6 +837,9 @@
         st.mockGood = 0;
         st.mockRetry = 0;
         st.mockDone = false;
+        try {
+          history.pushState({ view: 'viva-hub', sub: 'viva-session', sessionId: st.activeSessionId }, '', '#viva-hub');
+        } catch {}
         startMockTimer();
         renderViva();
       });
@@ -966,7 +975,7 @@
     const el = document.getElementById('writtenArchiveContainer');
     if (!el) return;
     if (!st.writtenData) {
-      el.innerHTML = `<div class="empty-state">✍️ লিখিত পরীক্ষার আর্কাইভ লোড হচ্ছে...</div>`;
+      el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>লিখিত পরীক্ষার আর্কাইভ প্রস্তুত হচ্ছে...</span></div>`;
     }
     let data, cat;
     try {
@@ -1113,7 +1122,7 @@
     st.vaultSubjectId = activeMeta.id;
 
     if (!st.subjectWrittenCache[activeMeta.id]) {
-      body.innerHTML = `<div class="empty-state">📚 ${esc(activeMeta.name)} লিখিত সমাধান লোড হচ্ছে...</div>`;
+      body.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>${esc(activeMeta.name)} লিখিত সমাধান প্রস্তুত হচ্ছে...</span></div>`;
       const mod = await fetch(`./data/study/${activeMeta.file}?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
       const items = [];
       (mod.topics || []).forEach((t, ti) => {
@@ -1197,6 +1206,17 @@
   window.CareerVivaWritten = {
     renderCareer,
     renderViva,
-    renderWritten
+    renderWritten,
+    restoreFromHistory: (stObj = {}) => {
+      if (stObj.view === 'career-guide') {
+        st.careerTab = stObj.sub === 'agency-detail' ? 'agencies' : st.careerTab;
+        st.activeAgencyId = stObj.sub === 'agency-detail' ? (stObj.agencyId || null) : null;
+        renderCareer();
+      } else if (stObj.view === 'viva-hub') {
+        stopMockTimer();
+        st.activeSessionId = stObj.sub === 'viva-session' ? (stObj.sessionId || null) : null;
+        renderViva();
+      }
+    }
   };
 })();

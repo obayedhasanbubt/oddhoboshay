@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v50', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v50', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v50', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v50', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v50', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v51', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v51', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v51', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v51', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v51', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1344,12 +1344,17 @@ function openSettingsModal() {
     : 'No Gemini key set yet (all free features still active).';
 }
 
-function switchView(viewName) {
+function switchView(viewName, opts = {}) {
   state.activeView = viewName;
   try {
     sessionStorage.setItem('bcs_hub_active_view', viewName);
-    if (window.location.hash !== `#${viewName}`) {
-      history.replaceState(null, '', `#${viewName}`);
+    const nextHash = `#${viewName}`;
+    if (!opts.fromPopstate) {
+      if (opts.replace) {
+        history.replaceState({ view: viewName }, '', nextHash);
+      } else if (window.location.hash !== nextHash || history.state?.sub) {
+        history.pushState({ view: viewName }, '', nextHash);
+      }
     }
   } catch {}
   $$('.view-section').forEach(s => s.classList.remove('active'));
@@ -1373,11 +1378,52 @@ function switchView(viewName) {
 
   if (window.StudyTools?.syncMobileBottomActive) window.StudyTools.syncMobileBottomActive(viewName);
 
-  // On mobile/tablet, smoothly jump to top of view after closing drawer
+  // On popstate, also trigger StudyHub & Cloud views to stay synced
+  if (opts.fromPopstate) {
+    if (window.StudyHub?.renderView) window.StudyHub.renderView(viewName);
+    if (window.BCSCloud?.renderView) window.BCSCloud.renderView(viewName);
+  }
+
+  // Smoothly jump to top when changing view on mobile/tablet
   if (window.innerWidth <= 1040 && targetSec) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 }
+
+// Keep browser Back/Forward strictly inside the SPA!
+window.addEventListener('popstate', (e) => {
+  // Close open slide-over drawer or modal cleanly before navigating
+  const srcDrawer = document.getElementById('sourceRefDrawer');
+  if (srcDrawer && !srcDrawer.classList.contains('hidden')) {
+    if (window.closeSourceRefDrawer) window.closeSourceRefDrawer();
+    return;
+  }
+  const revModal = document.getElementById('examReviewModal');
+  if (revModal && !revModal.classList.contains('hidden')) {
+    revModal.classList.add('hidden');
+    return;
+  }
+  const authModal = document.getElementById('authModal');
+  if (authModal && !authModal.classList.contains('hidden')) {
+    authModal.classList.add('hidden');
+    document.body.classList.remove('modal-open');
+    return;
+  }
+  if (document.body.classList.contains('mobile-drawer-open') && window.StudyTools?.closeMobileDrawer) {
+    window.StudyTools.closeMobileDrawer();
+  }
+
+  const st = e.state || {};
+  const fromHash = (window.location.hash || '').replace(/^#/, '').trim();
+  const targetView = st.view || fromHash || 'profile';
+
+  switchView(targetView, { fromPopstate: true });
+  if (targetView === 'subject-care' && window.StudyHub?.restoreFromHistory) {
+    window.StudyHub.restoreFromHistory(st);
+  } else if ((targetView === 'career-guide' || targetView === 'viva-hub') && window.CareerVivaWritten?.restoreFromHistory) {
+    window.CareerVivaWritten.restoreFromHistory(st);
+  }
+});
 
 // Wire Global Events
 $$('.nav-item').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
@@ -1635,6 +1681,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   if (forceProfile || isReload) {
     if (window.StudyTools?.collapseAllGroups) window.StudyTools.collapseAllGroups(true);
+    try { history.replaceState({ view: 'profile' }, '', '#profile'); } catch {}
     const profBtn = document.querySelector('.nav-item[data-view="profile"]');
     if (profBtn) profBtn.click();
     return;
@@ -1645,6 +1692,8 @@ window.addEventListener('DOMContentLoaded', () => {
   if (!savedView) {
     try { savedView = sessionStorage.getItem('bcs_hub_active_view') || ''; } catch {}
   }
+  const initialView = savedView || 'subject-care';
+  try { history.replaceState({ view: initialView }, '', `#${initialView}`); } catch {}
   if (savedView && savedView !== 'subject-care') {
     const btn = document.querySelector(`.nav-item[data-view="${savedView}"]`);
     if (btn) btn.click();
