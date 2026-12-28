@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v58';
+  const ASSET_VER = '20261229v59';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -1702,7 +1702,7 @@
     return `
       <div class="confidence-insight-box bn-text" id="${esc(containerId)}">
         <div class="conf-head">
-          <strong>🧠 স্মার্ট কনফিডেন্স অ্যানালাইসিস (Hybrid Auto + 🤔 ট্যাগ)</strong>
+          <strong>🧠 স্মার্ট কনফিডেন্স অ্যানালাইসিস</strong>
           <span class="small muted">আন্দাজে সঠিক হওয়া প্রশ্নগুলোও ধরে ফেলা হয়েছে!</span>
         </div>
         <div class="conf-pills-row">
