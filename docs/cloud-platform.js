@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v55';
+  const ASSET_VER = '20261229v56';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -77,6 +77,7 @@
     notices: [],
     attempts: [],
     mistakes: [],
+    masteredMistakes: [],
     leaderboard: [],
     leaderboardCat: 'all',
     authMode: 'login', // 'login' | 'signup' | 'forgot'
@@ -113,8 +114,30 @@
     adminReports: [],
     adminNotices: [],
     adminSearch: '',
-    // Mistake Retest State
-    mistakeRetest: { active: false, submitted: false, questions: [], answers: {} }
+    // Mistake-to-Mastery Exam & Hub State
+    mistakeRetest: {
+      active: false,
+      submitted: false,
+      mode: 'active', // 'active' (recovery exam) | 'mastered' (vault mega-revision)
+      questions: [],
+      answers: {},
+      negMark: 0,
+      viewStyle: 'cards', // 'cards' | 'sheet'
+      strictOmrLock: false,
+      timerSec: 0,
+      interval: null,
+      startTs: 0,
+      summary: null
+    },
+    mistakeUi: {
+      tab: 'active', // 'active' | 'mastered'
+      studyMode: 'read', // 'read' | 'self'
+      subjectFilter: 'all',
+      examCount: 20,
+      examNeg: 0,
+      strict2x: false,
+      selfAnswers: {}
+    }
   };
 
   function esc(str = '') {
@@ -387,6 +410,8 @@
     cloud.profile = null;
     cloud.attempts = [];
     cloud.mistakes = [];
+    cloud.masteredMistakes = [];
+    stopMistakeTimer();
     updateAuthUI();
     toast('সফলভাবে লগআউট হয়েছে।');
     const active = document.querySelector('.view-section.active')?.id;
@@ -420,10 +445,12 @@
 
       const [attempts, mistakes] = await Promise.all([
         sbFetch(`/rest/v1/exam_attempts?user_id=eq.${encodeURIComponent(cloud.user.id)}&order=created_at.desc&limit=100`),
-        sbFetch(`/rest/v1/mistake_bank?user_id=eq.${encodeURIComponent(cloud.user.id)}&mastered=eq.false&order=updated_at.desc&limit=200`)
+        sbFetch(`/rest/v1/mistake_bank?user_id=eq.${encodeURIComponent(cloud.user.id)}&order=updated_at.desc&limit=400`)
       ]);
       cloud.attempts = Array.isArray(attempts) ? attempts : [];
-      cloud.mistakes = Array.isArray(mistakes) ? mistakes : [];
+      const allM = Array.isArray(mistakes) ? mistakes : [];
+      cloud.mistakes = allM.filter(r => !r.mastered);
+      cloud.masteredMistakes = allM.filter(r => r.mastered);
 
       // Hydrate local mastered topics from cloud
       if (cloud.profile?.mastered_topics && Array.isArray(cloud.profile.mastered_topics)) {
@@ -503,7 +530,7 @@
   }
 
   // ==================== CLOUD SAVE: EXAM ATTEMPTS, MISTAKES, STREAK, REPORTS ====================
-  async function saveExamAttempt({ category, title, questions, answers, negMark, durationSec }) {
+  async function saveExamAttempt({ category, title, questions, answers, negMark, durationSec, skipMistakeUpsert = false }) {
     if (!cloud.user?.id) return null;
     if (cloud.profile?.is_blocked) {
       toast('আপনার অ্যাকাউন্টটি বর্তমানে স্থগিত রয়েছে। অ্যাডমিনের সাথে যোগাযোগ করুন।');
@@ -571,7 +598,7 @@
     if (saved) cloud.attempts.unshift(saved);
 
     // Save wrong answers to Cloud Mistake Bank
-    if (wrongItems.length > 0) {
+    if (!skipMistakeUpsert && wrongItems.length > 0) {
       await upsertMistakes(wrongItems);
     }
 
@@ -1061,11 +1088,34 @@
     body.querySelector('#btnPrintCert')?.addEventListener('click', () => window.print());
   }
 
+  const MISTAKE_META_FALLBACK_KEY = 'oddhoboshay_mistake_meta_v1';
+  function getMistakeMetaMap() {
+    if (window.StudyTools?.getMistakeMetaStore) {
+      return window.StudyTools.getMistakeMetaStore() || {};
+    }
+    try { return JSON.parse(localStorage.getItem(MISTAKE_META_FALLBACK_KEY) || '{}') || {}; } catch { return {}; }
+  }
+  function saveMistakeMetaMap(map) {
+    if (window.StudyTools?.setMistakeMetaStore) {
+      window.StudyTools.setMistakeMetaStore(map);
+    } else {
+      try { localStorage.setItem(MISTAKE_META_FALLBACK_KEY, JSON.stringify(map || {})); } catch {}
+    }
+  }
+
   async function upsertMistakes(wrongItems) {
     if (!cloud.user?.id || !wrongItems.length) return;
     const dedupMap = new Map();
+    const meta = getMistakeMetaMap();
+    const nowIso = new Date().toISOString();
     wrongItems.forEach(({ q, chosen, subj }) => {
       const qHash = hashQuestion(q.q);
+      const prevMeta = meta[qHash] || { missCount: 0, streak: 0 };
+      meta[qHash] = {
+        missCount: Number(prevMeta.missCount || 0) + 1,
+        streak: 0,
+        updatedAt: nowIso
+      };
       if (!dedupMap.has(qHash)) {
         dedupMap.set(qHash, {
           user_id: cloud.user.id,
@@ -1078,10 +1128,11 @@
           source_tag: q.tag || q.examTag || subj || 'Exam',
           subject_name: subj || 'General',
           mastered: false,
-          updated_at: new Date().toISOString()
+          updated_at: nowIso
         });
       }
     });
+    saveMistakeMetaMap(meta);
     const payload = [...dedupMap.values()];
     try {
       await sbFetch('/rest/v1/mistake_bank?on_conflict=user_id,question_hash', {
@@ -1089,8 +1140,11 @@
         headers: { 'Prefer': 'resolution=merge-duplicates,return=minimal' },
         body: JSON.stringify(payload)
       });
-      const fresh = await sbFetch(`/rest/v1/mistake_bank?user_id=eq.${encodeURIComponent(cloud.user.id)}&mastered=eq.false&order=updated_at.desc&limit=200`);
-      cloud.mistakes = Array.isArray(fresh) ? fresh : cloud.mistakes;
+      const fresh = await sbFetch(`/rest/v1/mistake_bank?user_id=eq.${encodeURIComponent(cloud.user.id)}&order=updated_at.desc&limit=400`);
+      if (Array.isArray(fresh)) {
+        cloud.mistakes = fresh.filter(r => !r.mastered);
+        cloud.masteredMistakes = fresh.filter(r => r.mastered);
+      }
       updateAuthUI();
     } catch (err) {
       console.warn('Mistake sync warning:', err.message);
@@ -2649,7 +2703,153 @@
     });
   }
 
-  // ==================== VIEW 10 (UPGRADED): CLOUD MISTAKE BANK + RE-TEST ====================
+  // ==================== VIEW 10 (UPGRADED): 5-FEATURE MISTAKE-TO-MASTERY EXAM SYSTEM ====================
+  function stopMistakeTimer() {
+    if (cloud.mistakeRetest.interval) {
+      clearInterval(cloud.mistakeRetest.interval);
+      cloud.mistakeRetest.interval = null;
+    }
+  }
+
+  function startMistakeExam({ sourceTab = 'active', pool = null }) {
+    const ui = cloud.mistakeUi;
+    const rt = cloud.mistakeRetest;
+    const srcArr = Array.isArray(pool) ? pool : (sourceTab === 'mastered' ? cloud.masteredMistakes : cloud.mistakes);
+    if (!srcArr.length) {
+      toast('এই তালিকায় পরীক্ষা দেওয়ার মতো কোনো প্রশ্ন নেই।');
+      return;
+    }
+    const cnt = ui.examCount === 0 ? srcArr.length : Math.min(ui.examCount, srcArr.length);
+    const picked = shuffleArray(srcArr).slice(0, cnt);
+
+    stopMistakeTimer();
+    rt.active = true;
+    rt.submitted = false;
+    rt.mode = sourceTab;
+    rt.questions = picked;
+    rt.answers = {};
+    rt.negMark = Number(ui.examNeg || 0);
+    rt.timerSec = Math.max(180, Math.min(3600, picked.length * 45));
+    rt.startTs = Date.now();
+    rt.summary = null;
+
+    rt.interval = setInterval(() => {
+      rt.timerSec--;
+      const disp = document.getElementById('mistakeExamTimer');
+      if (disp) disp.textContent = '⏱ ' + formatTimeMMSS(rt.timerSec);
+      if (rt.timerSec <= 0) submitMistakeExam();
+    }, 1000);
+
+    renderCloudMistakeBank();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  async function submitMistakeExam() {
+    const rt = cloud.mistakeRetest;
+    const ui = cloud.mistakeUi;
+    if (rt.submitted) return;
+    stopMistakeTimer();
+    rt.submitted = true;
+
+    const meta = getMistakeMetaMap();
+    const nowIso = new Date().toISOString();
+    let right = 0, wrong = 0, skipped = 0;
+    let masteredNow = 0, halfStep = 0, keptWrong = 0;
+    const toMasterIds = [];
+
+    rt.questions.forEach((m, idx) => {
+      const ch = rt.answers[idx];
+      const qHash = m.question_hash || hashQuestion(m.question_text);
+      const prev = meta[qHash] || { missCount: 1, streak: 0 };
+
+      if (ch === undefined || ch === null) {
+        skipped++;
+        if (rt.mode === 'active') keptWrong++;
+      } else if (ch === m.correct_ans) {
+        right++;
+        if (rt.mode === 'active') {
+          const curStreak = Number(prev.streak || 0);
+          if (!ui.strict2x || curStreak >= 1) {
+            toMasterIds.push(m.id);
+            meta[qHash] = { ...prev, streak: 2, updatedAt: nowIso };
+            masteredNow++;
+          } else {
+            meta[qHash] = { ...prev, streak: 1, updatedAt: nowIso };
+            halfStep++;
+          }
+        }
+      } else {
+        wrong++;
+        if (rt.mode === 'active') {
+          meta[qHash] = {
+            ...prev,
+            missCount: Math.max(1, Number(prev.missCount || 1)) + 1,
+            streak: 0,
+            updatedAt: nowIso
+          };
+          keptWrong++;
+        }
+      }
+    });
+
+    saveMistakeMetaMap(meta);
+
+    if (rt.mode === 'active' && toMasterIds.length > 0) {
+      try {
+        const idList = toMasterIds.map(encodeURIComponent).join(',');
+        await sbFetch(`/rest/v1/mistake_bank?id=in.(${idList})`, {
+          method: 'PATCH',
+          headers: { 'Prefer': 'return=minimal' },
+          body: JSON.stringify({ mastered: true, updated_at: nowIso })
+        });
+        const idSet = new Set(toMasterIds);
+        const moved = cloud.mistakes.filter(x => idSet.has(x.id)).map(x => ({ ...x, mastered: true, updated_at: nowIso }));
+        cloud.mistakes = cloud.mistakes.filter(x => !idSet.has(x.id));
+        cloud.masteredMistakes = [...moved, ...cloud.masteredMistakes];
+        updateAuthUI();
+      } catch (err) {
+        console.warn('Auto-mastery batch PATCH skipped:', err.message);
+      }
+    }
+
+    const negCut = wrong * Number(rt.negMark || 0);
+    const netScore = Math.max(0, Number((right - negCut).toFixed(2)));
+    const attempted = right + wrong;
+    const accNum = attempted > 0 ? Number(((right / attempted) * 100).toFixed(1)) : 0;
+    const durationSec = Math.max(1, Math.round((Date.now() - rt.startTs) / 1000));
+
+    rt.summary = { right, wrong, skipped, negCut, netScore, accNum, masteredNow, halfStep, keptWrong };
+
+    // Record inside Exam Journey & award XP without re-inserting mistakes
+    const mappedQs = rt.questions.map(m => ({
+      q: m.question_text,
+      options: m.options || [],
+      ans: m.correct_ans,
+      exp: m.explanation || '',
+      tag: m.source_tag || m.subject_name || 'Mistake Recovery',
+      subjectName: m.subject_name || 'General',
+      src: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text)
+    }));
+    const examTitle = rt.mode === 'mastered'
+      ? `Mastered Vault Mega Revision (${rt.questions.length} Q)`
+      : `Mistake Recovery Exam (${rt.questions.length} Q${ui.strict2x ? ' • 2× Strict' : ''})`;
+    saveExamAttempt({
+      category: 'mistake-recovery',
+      title: examTitle,
+      questions: mappedQs,
+      answers: rt.answers,
+      negMark: rt.negMark,
+      durationSec,
+      skipMistakeUpsert: true
+    }).catch(() => {});
+
+    if (rt.mode === 'active' && masteredNow > 0) {
+      toast(`🏆 দারুণ! ${masteredNow}টি ভুল প্রশ্ন পরীক্ষায় সঠিক করে অটো-মাস্টার করেছেন!`);
+    }
+    renderCloudMistakeBank();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   function renderCloudMistakeBank() {
     const el = document.getElementById('mistakeBankContainer');
     if (!el) return;
@@ -2657,10 +2857,10 @@
     if (!cloud.user) {
       el.innerHTML = `
         <div class="guest-wall-card">
-          <div class="guest-wall-icon">❌</div>
-          <h2 class="bn-text">Cloud Mistake Bank (ভুল প্রশ্ন ব্যাংক)</h2>
+          <div class="guest-wall-icon">💡</div>
+          <h2 class="bn-text">Mistake-to-Mastery Bank (ভুল জয়ের স্মার্ট ল্যাব)</h2>
           <p class="bn-text muted" style="max-width:560px;margin:10px auto 20px;">
-            পরীক্ষায় যেসব প্রশ্ন ভুল করবেন সেগুলো অটোমেটিক আপনার অ্যাকাউন্টে জমা থাকবে — যেন যেকোনো সময় মোবাইল বা পিসি থেকে শুধু ভুল প্রশ্নগুলো আবার পড়ে রি-টেস্ট দিতে পারেন!
+            পরীক্ষায় যেসব প্রশ্ন ভুল করবেন সেগুলো এখানে জমা থাকবে — <strong>Active Recall &amp; Spaced Repetition</strong> পদ্ধতিতে আবার পরীক্ষা দিয়ে সঠিক উত্তর করলেই প্রশ্নটি অটো-মাস্টার্ড হয়ে <strong>🏆 জয় করা প্রশ্নের ভল্টে</strong> চলে যাবে!
           </p>
           <div class="row-gap" style="justify-content:center;">
             <button class="btn btn-primary" id="btnMbSignup">✨ ফ্রি অ্যাকাউন্ট খুলুন</button>
@@ -2673,148 +2873,413 @@
       return;
     }
 
-    const list = cloud.mistakes || [];
-    const letters = ['A', 'B', 'C', 'D'];
+    const activeList = cloud.mistakes || [];
+    const masteredList = cloud.masteredMistakes || [];
+    const ui = cloud.mistakeUi;
     const rt = cloud.mistakeRetest;
+    const meta = getMistakeMetaMap();
+    const letters = ['A', 'B', 'C', 'D'];
+    const bnLetters = ['ক', 'খ', 'গ', 'ঘ'];
 
+    // ==================== RUNNING / SUBMITTED MISTAKE RECOVERY EXAM ====================
     if (rt.active) {
-      let scoreHtml = '';
-      if (rt.submitted) {
-        let right = 0, wrong = 0;
-        rt.questions.forEach((m, idx) => {
-          if (rt.answers[idx] === m.correct_ans) right++;
-          else wrong++;
-        });
-        scoreHtml = `
-          <div class="score-banner">
-            <h3 style="margin:0 0 6px;color:#fff;">🔁 Mistake Re-Test Complete!</h3>
-            <div>✅ Mastered This Round: <strong>${right} / ${rt.questions.length}</strong> &nbsp;|&nbsp; ❌ Still Need Revision: <strong>${wrong}</strong></div>
-            <div class="row-gap" style="margin-top:10px;">
-              <button class="btn btn-sm btn-light-ghost" id="btnMarkRightMastered">✓ Mark All ${right} Correct Answers as Mastered</button>
-              <button class="btn btn-sm btn-light-ghost" id="btnExitRetest">← Back to Mistake Bank</button>
+      const isLive = !rt.submitted;
+      const showOmrSheet = isLive && rt.viewStyle === 'sheet';
+      let resultHtml = '';
+
+      if (rt.submitted && rt.summary) {
+        const s = rt.summary;
+        const tier = getGrowthTier(s.accNum);
+        resultHtml = `
+          <div class="score-banner bn-text">
+            <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
+              <div>
+                <span class="growth-banner-pill">${tier.icon} ${tier.label}</span>
+                <h3 style="margin:5px 0 2px;color:#fff;">${rt.mode === 'mastered' ? '🏆 Mastered Vault রিভিশন সম্পন্ন!' : '🎯 Mistake Recovery Exam সম্পন্ন!'}</h3>
+                <p class="small" style="margin:0;opacity:0.95;">${rt.mode === 'active'
+                  ? (s.masteredNow > 0 ? `দারুণ জয়! এই রাউন্ডে আপনি ${s.masteredNow}টি ভুল অটো-মাস্টার করেছেন${s.halfStep > 0 ? ` • আরও ${s.halfStep}টি ১/২ ধাপ পার!` : ''}!` : tier.msg)
+                  : tier.msg}</p>
+              </div>
+              <div class="row-gap">
+                ${rt.mode === 'active' && activeList.length > 0 ? `<button type="button" class="btn btn-sm btn-light-ghost" id="btnRetryRemaining">🔁 বাকি ভুলগুলো (${activeList.length})</button>` : ''}
+                <button type="button" class="btn btn-sm btn-light-ghost" id="btnPrintMistakeResult">🖨 Print</button>
+                <button type="button" class="btn btn-sm btn-light-ghost" id="btnExitRetest">← Mistake Bank</button>
+              </div>
             </div>
+            <div class="scorecard-stats">
+              <div><span>Net Score</span><strong>${s.netScore} / ${rt.questions.length}</strong></div>
+              <div><span>সঠিক ✅</span><strong>${s.right}</strong></div>
+              ${rt.mode === 'active' ? `<div><span>অটো-মাস্টার্ড 🏆</span><strong>${s.masteredNow}</strong></div>` : `<div><span>রিভিশনযোগ্য 📖</span><strong>${s.wrong}</strong></div>`}
+              ${rt.mode === 'active' && s.halfStep > 0 ? `<div><span>১/২ ধাপ পার ⭐</span><strong>${s.halfStep}</strong></div>` : ''}
+              ${rt.mode === 'active' ? `<div><span>ডাবল রিভিশনে 🔁</span><strong>${s.keptWrong}</strong></div>` : `<div><span>স্কিপ ⏭</span><strong>${s.skipped}</strong></div>`}
+              <div><span>Accuracy</span><strong>${s.accNum.toFixed(1)}%</strong></div>
+            </div>
+            <p class="small" style="opacity:0.92;margin-top:8px;">
+              ${rt.mode === 'active'
+                ? '💡 যেগুলো ঠিক করেছেন সেগুলো স্বয়ংক্রিয়ভাবে <strong>🏆 জয় করা প্রশ্নের ভল্টে</strong> সরে গেছে; বাকিগুলো ডাবল রিভিশনের জন্য এখানেই সংরক্ষিত আছে!'
+                : '💡 এই রিভিশনের রেজাল্টও আপনার <strong>Exam Journey</strong>-তে সেভ হয়েছে।'}
+            </p>
           </div>
+          ${renderPostExamCoachHtml(rt.mode === 'mastered' ? 'Mastered Vault Revision' : 'Mistake Recovery Exam', s.right, s.wrong, s.skipped)}
         `;
       }
 
+      const omrSheetHtml = showOmrSheet ? `
+        <aside class="omr-sheet-panel" aria-label="BPSC OMR Bubble Sheet">
+          <div class="omr-sheet-head">
+            <strong>📄 OMR উত্তরপত্র</strong>
+            <span class="small muted">${Object.keys(rt.answers).length}/${rt.questions.length} Filled</span>
+          </div>
+          <div class="omr-sheet-grid">
+            ${rt.questions.map((m, qIdx) => {
+              const chosen = rt.answers[qIdx];
+              const isLocked = rt.strictOmrLock && chosen !== undefined;
+              const rowLbls = /[\u0980-\u09FF]/.test(m.question_text || '') ? bnLetters : letters;
+              return `
+                <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}">
+                  <button type="button" class="omr-qnum" data-scroll-q="mb-q-${qIdx}">${qIdx + 1}</button>
+                  <div class="omr-bubbles">
+                    ${[0, 1, 2, 3].map(oi => `
+                      <button type="button" class="omr-bubble ${chosen === oi ? 'filled' : ''}" data-rqi="${qIdx}" data-roi="${oi}" ${isLocked ? 'disabled' : ''}>${rowLbls[oi]}</button>
+                    `).join('')}
+                  </div>
+                  ${isLocked ? '<span class="omr-lock-ico" title="Locked">🔒</span>' : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </aside>
+      ` : '';
+
       el.innerHTML = `
-        <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;">
-          <button class="btn btn-outline btn-sm" id="btnExitRetestTop">← Back to Mistake Bank</button>
-          ${!rt.submitted ? `<button class="btn btn-primary btn-sm" id="btnSubmitRetest">✓ Submit Re-Test</button>` : ''}
+        <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn btn-outline btn-sm" id="btnExitRetestTop">← Back to Mistake Bank</button>
+          <span class="bcs-tag">${rt.mode === 'mastered' ? '🏆 Mastered Vault Revision' : '🎯 Mistake Recovery Exam'} • ${rt.questions.length} প্রশ্ন${rt.negMark > 0 ? ` • -${rt.negMark} Neg` : ''}</span>
         </div>
-        ${scoreHtml}
-        ${rt.questions.map((m, idx) => {
-          const chosen = rt.answers[idx];
-          const reveal = rt.submitted;
-          return `
-            <div class="mcq-card">
-              <div class="card-meta-top"><span class="bcs-tag">Q${idx + 1} • ${esc(m.source_tag || m.subject_name)}</span></div>
-              <div class="mcq-question">${esc(m.question_text)}</div>
-              <div class="mcq-options">
-                ${(m.options || []).map((opt, oi) => {
-                  let cls = 'mcq-opt';
-                  if (reveal) {
-                    if (oi === m.correct_ans) cls += ' is-correct';
-                    else if (chosen === oi) cls += ' is-wrong';
-                  } else if (chosen === oi) cls += ' is-selected';
-                  return `<button class="${cls}" data-rqi="${idx}" data-roi="${oi}" ${reveal ? 'disabled' : ''}>
-                    <strong>${letters[oi]}.</strong> ${esc(opt)}${reveal && oi === m.correct_ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
-                  </button>`;
-                }).join('')}
+
+        ${isLive ? `
+          <div class="omr-bar">
+            <div>🎯 <strong>Recovery Live Exam</strong> • Answered: <strong>${Object.keys(rt.answers).length}/${rt.questions.length}</strong>${ui.strict2x && rt.mode === 'active' ? ' • <span class="bcs-tag">🛡️ ২× Strict</span>' : ''}</div>
+            <div class="row-gap">
+              <div class="chip-group" style="margin:0;">
+                <button type="button" class="chip ${rt.viewStyle === 'cards' ? 'active' : ''}" id="btnMbStyleCards">📝 Cards</button>
+                <button type="button" class="chip ${rt.viewStyle === 'sheet' ? 'active' : ''}" id="btnMbStyleSheet">📄 OMR Sheet</button>
               </div>
-              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>` : ''}
-              ${reveal ? renderMcqActionBar({ q: m.question_text, options: m.options, ans: m.correct_ans, exp: m.explanation }, { sourceLabel: m.subject_name || m.source_tag || 'Mistake Bank', fallbackSrc: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text), idxKey: `mbrt_${idx}`, alreadyOpen: true }) : ''}
+              <label class="omr-lock-toggle" title="একবার বৃত্ত ভরাট করলে আর পরিবর্তন করা যাবে না">
+                <input type="checkbox" id="cbMbStrictLock" ${rt.strictOmrLock ? 'checked' : ''} />
+                <span>🔒 Lock</span>
+              </label>
+              <span id="mistakeExamTimer" style="font-weight:800;font-size:15px;">⏱ ${formatTimeMMSS(rt.timerSec)}</span>
+              <button type="button" class="btn btn-sm btn-primary" id="btnSubmitRetest">✓ Submit &amp; Auto-Check</button>
             </div>
-          `;
-        }).join('')}
+          </div>
+        ` : resultHtml}
+
+        <div class="${showOmrSheet ? 'omr-exam-layout' : ''}">
+          <div class="omr-questions-col">
+            ${rt.questions.map((m, idx) => {
+              const chosen = rt.answers[idx];
+              const reveal = rt.submitted;
+              const isLocked = isLive && rt.strictOmrLock && chosen !== undefined;
+              const rowLbls = /[\u0980-\u09FF]/.test(m.question_text || '') ? bnLetters : letters;
+              return `
+                <div class="mcq-card" id="mb-q-${idx}">
+                  <div class="card-meta-top">
+                    <span class="bcs-tag">Q${idx + 1} • ${esc(m.subject_name || m.source_tag || 'Exam')}</span>
+                    ${isLive && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                  </div>
+                  <div class="mcq-question">${esc(m.question_text)}</div>
+                  <div class="mcq-options">
+                    ${(m.options || []).map((opt, oi) => {
+                      let cls = 'mcq-opt';
+                      if (reveal) {
+                        if (oi === m.correct_ans) cls += ' is-correct';
+                        else if (chosen === oi) cls += ' is-wrong';
+                      } else if (chosen === oi) {
+                        cls += ' is-selected';
+                      }
+                      return `<button type="button" class="${cls}" data-rqi="${idx}" data-roi="${oi}" ${reveal || isLocked ? 'disabled' : ''}>
+                        <strong>${rowLbls[oi]}.</strong> ${esc(opt)}${reveal && oi === m.correct_ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
+                      </button>`;
+                    }).join('')}
+                  </div>
+                  ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>` : ''}
+                  ${reveal ? renderMcqActionBar({ q: m.question_text, options: m.options, ans: m.correct_ans, exp: m.explanation }, { sourceLabel: m.subject_name || m.source_tag || 'Mistake Bank', fallbackSrc: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text), idxKey: `mbrt_${idx}`, alreadyOpen: true }) : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+          ${omrSheetHtml}
+        </div>
+
+        ${isLive ? `
+          <div style="text-align:center;margin:20px 0;">
+            <button type="button" class="btn btn-primary" id="btnSubmitRetestBottom" style="padding:12px 28px;font-size:15px;">✓ Submit Exam &amp; Auto-Clear Mastered →</button>
+          </div>
+        ` : ''}
       `;
 
-      const exit = () => { rt.active = false; renderCloudMistakeBank(); };
+      const exit = () => { stopMistakeTimer(); rt.active = false; renderCloudMistakeBank(); };
       el.querySelector('#btnExitRetestTop')?.addEventListener('click', exit);
       el.querySelector('#btnExitRetest')?.addEventListener('click', exit);
-      el.querySelector('#btnSubmitRetest')?.addEventListener('click', () => { rt.submitted = true; renderCloudMistakeBank(); });
-      el.querySelectorAll('.mcq-opt[data-rqi]').forEach(btn => {
+      el.querySelector('#btnPrintMistakeResult')?.addEventListener('click', () => window.print());
+      el.querySelector('#btnRetryRemaining')?.addEventListener('click', () => {
+        ui.tab = 'active';
+        ui.subjectFilter = 'all';
+        startMistakeExam({ sourceTab: 'active', pool: activeList });
+      });
+      el.querySelector('#btnMbStyleCards')?.addEventListener('click', () => { rt.viewStyle = 'cards'; renderCloudMistakeBank(); });
+      el.querySelector('#btnMbStyleSheet')?.addEventListener('click', () => { rt.viewStyle = 'sheet'; renderCloudMistakeBank(); });
+      el.querySelector('#cbMbStrictLock')?.addEventListener('change', (e) => { rt.strictOmrLock = e.target.checked; renderCloudMistakeBank(); });
+      el.querySelectorAll('.omr-qnum[data-scroll-q]').forEach(btn => {
         btn.addEventListener('click', () => {
-          rt.answers[Number(btn.dataset.rqi)] = Number(btn.dataset.roi);
+          document.getElementById(btn.dataset.scrollQ)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      });
+      el.querySelector('#btnSubmitRetest')?.addEventListener('click', submitMistakeExam);
+      el.querySelector('#btnSubmitRetestBottom')?.addEventListener('click', submitMistakeExam);
+      el.querySelectorAll('[data-rqi]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qi = Number(btn.dataset.rqi);
+          if (rt.strictOmrLock && rt.answers[qi] !== undefined) return;
+          rt.answers[qi] = Number(btn.dataset.roi);
           renderCloudMistakeBank();
         });
       });
-      el.querySelector('#btnMarkRightMastered')?.addEventListener('click', async () => {
-        const rightIds = rt.questions.filter((m, idx) => rt.answers[idx] === m.correct_ans).map(m => m.id);
-        for (const id of rightIds) {
-          try {
-            await sbFetch(`/rest/v1/mistake_bank?id=eq.${encodeURIComponent(id)}`, {
-              method: 'PATCH',
-              headers: { 'Prefer': 'return=minimal' },
-              body: JSON.stringify({ mastered: true })
-            });
-          } catch {}
-        }
-        cloud.mistakes = cloud.mistakes.filter(m => !rightIds.includes(m.id));
-        updateAuthUI();
-        rt.active = false;
-        renderCloudMistakeBank();
-        toast(`✅ ${rightIds.length}টি প্রশ্ন Mastered হিসেবে চিহ্নিত হয়েছে!`);
-      });
-      bindMcqActionBar(el);
+      if (rt.submitted) bindMcqActionBar(el);
       return;
     }
 
+    // ==================== MISTAKE-TO-MASTERY HUB (ACTIVE + MASTERED VAULT) ====================
+    const isMasteredTab = ui.tab === 'mastered';
+    const tabSourceList = isMasteredTab ? masteredList : activeList;
+    const totalTracked = activeList.length + masteredList.length;
+    const masteryPct = totalTracked > 0 ? Math.round((masteredList.length / totalTracked) * 100) : 0;
+
+    // Subject counts for current tab
+    const subjCountMap = {};
+    tabSourceList.forEach(m => {
+      const s = String(m.subject_name || m.source_tag || 'General').trim();
+      subjCountMap[s] = (subjCountMap[s] || 0) + 1;
+    });
+    const subjEntries = Object.entries(subjCountMap).sort((a, b) => b[1] - a[1]);
+    if (ui.subjectFilter !== 'all' && !subjCountMap[ui.subjectFilter]) ui.subjectFilter = 'all';
+
+    const filteredList = ui.subjectFilter === 'all'
+      ? tabSourceList
+      : tabSourceList.filter(m => String(m.subject_name || m.source_tag || 'General').trim() === ui.subjectFilter);
+
+    const isSelf = ui.studyMode === 'self';
+
     el.innerHTML = `
-      <div class="hero-banner bn-text" style="margin-bottom:18px;">
+      <div class="hero-banner bn-text" style="margin-bottom:16px;">
         <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;gap:12px;">
           <div>
-            <span class="growth-banner-pill">💡 ভুল থেকেই সেরা প্রস্তুতি</span>
-            <h2 style="margin:6px 0 4px;">Mistake-to-Mastery Bank (${list.length}টি রিভিশনযোগ্য প্রশ্ন)</h2>
-            <p style="margin:0;">যেকোনো ভুল প্রশ্ন মানেই শেখার নতুন সুযোগ! ব্যাখ্যা পড়ে "✓ Mastered" দিন অথবা ছোট রি-টেস্ট দিয়ে আত্মবিশ্বাস বাড়ান।</p>
+            <span class="growth-banner-pill">🧠 Active Recall • Spaced Repetition</span>
+            <h2 style="margin:6px 0 4px;">Mistake-to-Mastery Exam Lab</h2>
+            <p style="margin:0;">ম্যানুয়ালি মুছে ফেলা নয় — <strong>পরীক্ষা দিয়ে সঠিক উত্তর করলেই</strong> ভুলগুলো অটো ক্লিয়ার হয়ে <strong>🏆 জয় করা প্রশ্নের ভল্টে</strong> জমা হবে; আবার ভুল হলে ডাবল রিভিশনে থাকবে!</p>
           </div>
-          ${list.length > 0 ? `<button class="btn btn-light-ghost" id="btnStartMistakeRetest" style="font-weight:700;">🔁 রিভিশন রি-টেস্ট দিন (${Math.min(20, list.length)})</button>` : ''}
+          <div class="mistake-hero-stat">
+            <span>মোট জয় করা</span>
+            <strong>${masteredList.length} / ${totalTracked} (${masteryPct}%)</strong>
+          </div>
         </div>
+        ${totalTracked > 0 ? `
+          <div class="mistake-mastery-bar">
+            <div class="mistake-mastery-fill" style="width:${Math.max(masteredList.length > 0 ? 5 : 0, masteryPct)}%"></div>
+          </div>
+        ` : ''}
       </div>
 
-      ${list.length === 0 ? `<div class="empty-state">🎉 দারুণ! কোনো অমীমাংসিত প্রশ্ন বাকি নেই। <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks</strong> থেকে নতুন অনুশীলন শুরু করুন।</div>` : list.map((m, idx) => `
-        <div class="mcq-card">
-          <div class="card-meta-top">
-            <span class="bcs-tag">${esc(m.subject_name || m.source_tag || 'Exam')}</span>
-            <button class="btn btn-sm btn-outline btn-master-mistake" data-mid="${esc(m.id)}">✓ Mastered (Remove)</button>
+      <!-- ACTIVE vs MASTERED VAULT TABS -->
+      <div class="chip-group" style="margin-bottom:14px;">
+        <button type="button" class="chip ${!isMasteredTab ? 'active' : ''}" data-mtab="active">🎯 রিভিশনযোগ্য ভুল (${activeList.length})</button>
+        <button type="button" class="chip ${isMasteredTab ? 'active' : ''}" data-mtab="mastered">🏆 জয় করা প্রশ্ন — Mastered Vault (${masteredList.length})</button>
+      </div>
+
+      <!-- MISTAKE RECOVERY EXAM LAUNCHER -->
+      ${tabSourceList.length > 0 ? `
+        <div class="mistake-exam-launcher bn-text">
+          <div class="ml-head">
+            <strong>${isMasteredTab ? '🔁 জয় করা প্রশ্নগুলোর মেগা রিভিশন টেস্ট' : '🎯 Mistake Recovery Exam সাজান'}</strong>
+            <span class="small muted">${filteredList.length}টি প্রশ্ন পাওয়া গেছে</span>
           </div>
-          <div class="mcq-question">${esc(m.question_text)}</div>
-          <div class="mcq-options">
-            ${(m.options || []).map((opt, oi) => {
-              let cls = 'mcq-opt';
-              if (oi === m.correct_ans) cls += ' is-correct';
-              else if (m.chosen_ans === oi) cls += ' is-wrong';
-              return `<div class="${cls}" style="cursor:default;"><strong>${letters[oi]}.</strong> ${esc(opt)}${oi === m.correct_ans ? '<span class="mcq-tick-mark"> ✓</span>' : m.chosen_ans === oi ? ' ✗ (আপনার উত্তর)' : ''}</div>`;
-            }).join('')}
+          <div class="ml-grid">
+            <div>
+              <label class="form-label">সাবজেক্ট ফিল্টার</label>
+              <select id="mbSubjFilter" class="select-input">
+                <option value="all" ${ui.subjectFilter === 'all' ? 'selected' : ''}>🌐 সব সাবজেক্ট (${tabSourceList.length})</option>
+                ${subjEntries.map(([sn, cnt]) => `<option value="${esc(sn)}" ${ui.subjectFilter === sn ? 'selected' : ''}>${esc(sn)} (${cnt})</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="form-label">প্রশ্ন সংখ্যা</label>
+              <select id="mbExamCount" class="select-input">
+                ${[10, 20, 30].map(n => `<option value="${n}" ${ui.examCount === n ? 'selected' : ''}>${n}টি প্রশ্ন</option>`).join('')}
+                <option value="0" ${ui.examCount === 0 ? 'selected' : ''}>সবগুলো (${filteredList.length}টি)</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label">নেগেটিভ মার্ক</label>
+              <select id="mbExamNeg" class="select-input">
+                <option value="0" ${ui.examNeg === 0 ? 'selected' : ''}>0.00 (Practice)</option>
+                <option value="0.25" ${ui.examNeg === 0.25 ? 'selected' : ''}>-0.25 (Bank / EEE)</option>
+                <option value="0.5" ${ui.examNeg === 0.5 ? 'selected' : ''}>-0.50 (BCS Standard)</option>
+              </select>
+            </div>
+            ${!isMasteredTab ? `
+              <label class="ml-strict-toggle" title="অন করলে একই ভুল প্রশ্ন পরপর ২ বার পরীক্ষায় সঠিক না হওয়া পর্যন্ত ক্লিয়ার হবে না!">
+                <input type="checkbox" id="cbMbStrict2x" ${ui.strict2x ? 'checked' : ''} />
+                <span><strong>🛡️ ২× Strict Mastery</strong><br/><span class="small muted">পরপর ২ বার ঠিক হলে ক্লিয়ার</span></span>
+              </label>
+            ` : '<div></div>'}
           </div>
-          <div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>
-          ${renderMcqActionBar({ q: m.question_text, options: m.options, ans: m.correct_ans, exp: m.explanation }, { sourceLabel: m.subject_name || m.source_tag || 'Mistake Bank', fallbackSrc: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text), idxKey: `mb_${idx}`, alreadyOpen: true })}
+          <div class="row-gap" style="justify-content:space-between;margin-top:12px;flex-wrap:wrap;gap:10px;">
+            <button type="button" class="btn btn-primary" id="btnStartMistakeRetest">
+              ${isMasteredTab ? '🔁 জয় করা প্রশ্ন রিভিশন টেস্ট শুরু করুন →' : `🎯 Mistake Recovery Exam শুরু করুন (${ui.examCount === 0 ? filteredList.length : Math.min(ui.examCount, filteredList.length)} Q) →`}
+            </button>
+            <div class="chip-group" style="margin:0;">
+              <button type="button" class="chip ${!isSelf ? 'active' : ''}" data-mmode="read">📖 Read Mode (উত্তর খোলা)</button>
+              <button type="button" class="chip ${isSelf ? 'active' : ''}" data-mmode="self">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
+            </div>
+          </div>
         </div>
-      `).join('')}
+      ` : ''}
+
+      ${isSelf && filteredList.length > 0 ? `
+        <div class="self-check-banner bn-text">
+          🧠 <strong>নিজে যাচাই মোড:</strong> আগে মনে মনে উত্তর ভাবুন বা অপশনে ক্লিক করুন — এরপর নিচের <strong>✅ উত্তর ও ব্যাখ্যা দেখুন</strong> বাটনে ক্লিক করে মিলিয়ে নিন! (চূড়ান্তভাবে ক্লিয়ার করতে উপরের <strong>🎯 Mistake Recovery Exam</strong> দিন।)
+        </div>
+      ` : ''}
+
+      ${filteredList.length === 0 ? `
+        <div class="empty-state bn-text">
+          ${isMasteredTab
+            ? '🏆 এখনো কোনো প্রশ্ন জয় করা ভল্টে নেই। রিভিশনযোগ্য ভুলগুলোর ওপর <strong>🎯 Mistake Recovery Exam</strong> দিলেই সঠিক উত্তরগুলো এখানে জমতে থাকবে!'
+            : '🎉 দারুণ! এই মুহূর্তে কোনো অমীমাংসিত ভুল প্রশ্ন নেই। <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks</strong>-এ নতুন অনুশীলন শুরু করুন।'}
+        </div>
+      ` : filteredList.map((m, idx) => {
+        const qHash = m.question_hash || hashQuestion(m.question_text);
+        const mm = meta[qHash] || { missCount: 1, streak: 0 };
+        const selfChosen = ui.selfAnswers[m.id];
+        const reveal = !isSelf || selfChosen !== undefined;
+        const rowLbls = /[\u0980-\u09FF]/.test(m.question_text || '') ? bnLetters : letters;
+        return `
+          <div class="mcq-card" id="mb-card-${esc(m.id)}">
+            <div class="card-meta-top" style="flex-wrap:wrap;gap:6px;">
+              <div class="row-gap" style="flex-wrap:wrap;gap:6px;">
+                <span class="bcs-tag">${esc(m.subject_name || m.source_tag || 'Exam')}</span>
+                ${!isMasteredTab && Number(mm.missCount || 1) >= 2 ? `<span class="mistake-repeat-pill">🔁 আবার রিভিশন (${mm.missCount}×)</span>` : ''}
+                ${!isMasteredTab && Number(mm.streak || 0) === 1 ? `<span class="mistake-streak-pill">⭐ ১/২ ধাপ পার</span>` : ''}
+                ${isMasteredTab ? `<span class="mistake-conquered-pill">🏆 পরীক্ষায় জয় করা হয়েছে</span>` : `<span class="mistake-auto-hint">🎯 পরীক্ষায় ঠিক করলেই অটো-ক্লিয়ার</span>`}
+              </div>
+              ${isMasteredTab ? `<button type="button" class="btn btn-sm btn-outline btn-restore-mistake" data-mid="${esc(m.id)}">↩️ রিভিশনে ফিরান</button>` : ''}
+            </div>
+            <div class="mcq-question">${esc(m.question_text)}</div>
+            <div class="mcq-options">
+              ${(m.options || []).map((opt, oi) => {
+                let cls = 'mcq-opt';
+                if (reveal) {
+                  if (oi === m.correct_ans) cls += ' is-correct';
+                  else if (isSelf && selfChosen === oi) cls += ' is-wrong';
+                  else if (!isSelf && m.chosen_ans === oi) cls += ' is-wrong';
+                }
+                return `<button type="button" class="${cls}" ${isSelf ? `data-mbself-id="${esc(m.id)}" data-mbself-oi="${oi}" data-mbself-ans="${m.correct_ans}"` : 'disabled style="cursor:default;"'}>
+                  <strong>${rowLbls[oi]}.</strong> ${esc(opt)}${reveal && oi === m.correct_ans ? '<span class="mcq-tick-mark"> ✓</span>' : (!isSelf && m.chosen_ans === oi ? ' ✗ (আগের উত্তর)' : '')}
+                </button>`;
+              }).join('')}
+            </div>
+            <div class="mcq-exp${reveal ? '' : ' hidden'}"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>
+            ${renderMcqActionBar({ q: m.question_text, options: m.options, ans: m.correct_ans, exp: m.explanation }, { sourceLabel: m.subject_name || m.source_tag || 'Mistake Bank', fallbackSrc: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text), idxKey: `mb_${idx}`, alreadyOpen: reveal })}
+          </div>
+        `;
+      }).join('')}
     `;
     bindMcqActionBar(el);
 
-    el.querySelector('#btnStartMistakeRetest')?.addEventListener('click', () => {
-      rt.active = true;
-      rt.submitted = false;
-      rt.questions = shuffleArray(list).slice(0, 20);
-      rt.answers = {};
-      renderCloudMistakeBank();
+    el.querySelectorAll('[data-mtab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ui.tab = btn.dataset.mtab;
+        ui.subjectFilter = 'all';
+        ui.selfAnswers = {};
+        renderCloudMistakeBank();
+      });
     });
 
-    el.querySelectorAll('.btn-master-mistake').forEach(btn => {
+    el.querySelectorAll('[data-mmode]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ui.studyMode = btn.dataset.mmode;
+        ui.selfAnswers = {};
+        renderCloudMistakeBank();
+      });
+    });
+
+    el.querySelector('#mbSubjFilter')?.addEventListener('change', (e) => {
+      ui.subjectFilter = e.target.value;
+      renderCloudMistakeBank();
+    });
+    el.querySelector('#mbExamCount')?.addEventListener('change', (e) => {
+      ui.examCount = Number(e.target.value);
+      renderCloudMistakeBank();
+    });
+    el.querySelector('#mbExamNeg')?.addEventListener('change', (e) => {
+      ui.examNeg = Number(e.target.value);
+    });
+    el.querySelector('#cbMbStrict2x')?.addEventListener('change', (e) => {
+      ui.strict2x = e.target.checked;
+    });
+
+    el.querySelector('#btnStartMistakeRetest')?.addEventListener('click', () => {
+      startMistakeExam({ sourceTab: ui.tab, pool: filteredList });
+    });
+
+    el.querySelectorAll('[data-mbself-id]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mid = btn.dataset.mbselfId;
+        const chosenOi = Number(btn.dataset.mbselfOi);
+        const ansOi = Number(btn.dataset.mbselfAns);
+        ui.selfAnswers[mid] = chosenOi;
+        const card = document.getElementById(`mb-card-${mid}`);
+        if (card) {
+          const opts = card.querySelectorAll('.mcq-options .mcq-opt');
+          opts.forEach((ob, idx) => {
+            ob.classList.remove('is-correct', 'is-wrong');
+            ob.querySelector('.mcq-tick-mark')?.remove();
+            if (idx === ansOi) {
+              ob.classList.add('is-correct');
+              const tk = document.createElement('span');
+              tk.className = 'mcq-tick-mark';
+              tk.textContent = ' ✓';
+              ob.appendChild(tk);
+            } else if (idx === chosenOi) {
+              ob.classList.add('is-wrong');
+            }
+          });
+          card.querySelector('.mcq-exp')?.classList.remove('hidden');
+          const tBtn = card.querySelector('.btn-mcq-toggle-ans');
+          if (tBtn) {
+            tBtn.classList.add('is-on');
+            tBtn.textContent = '✅ উত্তর ও ব্যাখ্যা (লুকান)';
+          }
+        }
+      });
+    });
+
+    el.querySelectorAll('.btn-restore-mistake').forEach(btn => {
       btn.addEventListener('click', async () => {
         const id = btn.dataset.mid;
         try {
           await sbFetch(`/rest/v1/mistake_bank?id=eq.${encodeURIComponent(id)}`, {
             method: 'PATCH',
             headers: { 'Prefer': 'return=minimal' },
-            body: JSON.stringify({ mastered: true })
+            body: JSON.stringify({ mastered: false, updated_at: new Date().toISOString() })
           });
-          cloud.mistakes = cloud.mistakes.filter(x => x.id !== id);
+          const item = cloud.masteredMistakes.find(x => x.id === id);
+          cloud.masteredMistakes = cloud.masteredMistakes.filter(x => x.id !== id);
+          if (item) cloud.mistakes.unshift({ ...item, mastered: false });
           updateAuthUI();
           renderCloudMistakeBank();
-          toast('✅ প্রশ্নটি Mastered হিসেবে সরানো হয়েছে!');
+          toast('↩️ প্রশ্নটি পুনরায় রিভিশনযোগ্য ভুলের তালিকায় যোগ করা হয়েছে!');
         } catch (err) {
           toast('সমস্যা: ' + err.message);
         }

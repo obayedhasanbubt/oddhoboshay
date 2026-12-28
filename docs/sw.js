@@ -1,24 +1,24 @@
 // অধ্যবসায় Service Worker — Network-First with Offline Cache Fallback (100% Free PWA)
-const CACHE_NAME = 'oddhoboshay-cache-20261229v55';
+const CACHE_NAME = 'oddhoboshay-cache-20261229v56';
 
 const CORE_SHELL = [
   './',
   './index.html',
-  './styles.css?v=20261229v55',
-  './app.js?v=20261229v55',
-  './math-render.js?v=20261229v55',
-  './cloud-platform.js?v=20261229v55',
-  './study-hub.js?v=20261229v55',
-  './smart-search.js?v=20261229v55',
-  './study-tools.js?v=20261229v55',
-  './study-highlighter.js?v=20261229v55',
-  './flashcards.js?v=20261229v55',
-  './career-viva-written.js?v=20261229v55',
+  './styles.css?v=20261229v56',
+  './app.js?v=20261229v56',
+  './math-render.js?v=20261229v56',
+  './cloud-platform.js?v=20261229v56',
+  './study-hub.js?v=20261229v56',
+  './smart-search.js?v=20261229v56',
+  './study-tools.js?v=20261229v56',
+  './study-highlighter.js?v=20261229v56',
+  './flashcards.js?v=20261229v56',
+  './career-viva-written.js?v=20261229v56',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
-  './data/study/catalog.json?v=20261229v55',
-  './data/study/banks-index.json?v=20261229v55'
+  './data/study/catalog.json?v=20261229v56',
+  './data/study/banks-index.json?v=20261229v56'
 ];
 
 self.addEventListener('install', (event) => {

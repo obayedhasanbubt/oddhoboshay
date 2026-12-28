@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v55';
+  const ASSET_VER = '20261229v56';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -914,16 +914,29 @@
       return {
         quickNotes: Array.isArray(parsed.quickNotes) ? parsed.quickNotes : [],
         chapterNotes: parsed.chapterNotes && typeof parsed.chapterNotes === 'object' ? parsed.chapterNotes : {},
-        highlights: parsed.highlights && typeof parsed.highlights === 'object' ? parsed.highlights : {}
+        highlights: parsed.highlights && typeof parsed.highlights === 'object' ? parsed.highlights : {},
+        mistakeMeta: parsed.mistakeMeta && typeof parsed.mistakeMeta === 'object' ? parsed.mistakeMeta : {}
       };
     } catch {
-      return { quickNotes: [], chapterNotes: {}, highlights: {} };
+      return { quickNotes: [], chapterNotes: {}, highlights: {}, mistakeMeta: {} };
     }
   }
 
   let notesStore = loadNotesStore();
   let notesSearchQuery = '';
   let hlFilterStyle = 'all';
+
+  function getMistakeMetaStore() {
+    if (!notesStore.mistakeMeta || typeof notesStore.mistakeMeta !== 'object') {
+      notesStore.mistakeMeta = {};
+    }
+    return notesStore.mistakeMeta;
+  }
+
+  function setMistakeMetaStore(map) {
+    notesStore.mistakeMeta = (map && typeof map === 'object') ? map : {};
+    saveNotesStore();
+  }
 
   function getHighlightsStore() {
     if (!notesStore.highlights || typeof notesStore.highlights !== 'object') {
@@ -1265,7 +1278,21 @@
         });
         if (byId.size) mergedHl[ctxKey] = [...byId.values()].slice(0, 80);
       });
-      notesStore = { quickNotes: [...mergedQuickMap.values()], chapterNotes: mergedCh, highlights: mergedHl };
+      const mergedMeta = { ...(quick_notes.mistakeMeta || {}) };
+      Object.entries(localN.mistakeMeta || {}).forEach(([k, v]) => {
+        if (!v || typeof v !== 'object') return;
+        const prev = mergedMeta[k];
+        if (!prev) {
+          mergedMeta[k] = v;
+        } else {
+          const newer = String(v.updatedAt || '') >= String(prev.updatedAt || '') ? v : prev;
+          mergedMeta[k] = {
+            ...newer,
+            missCount: Math.max(Number(prev.missCount || 0), Number(v.missCount || 0))
+          };
+        }
+      });
+      notesStore = { quickNotes: [...mergedQuickMap.values()], chapterNotes: mergedCh, highlights: mergedHl, mistakeMeta: mergedMeta };
       try { localStorage.setItem(NOTES_KEY, JSON.stringify(notesStore)); } catch {}
       updateNotesBadge();
       window.StudyHighlighter?.refreshActiveContainer?.();
@@ -1350,6 +1377,8 @@
     setChapterNote,
     getHighlightsStore,
     setHighlightsStore,
+    getMistakeMetaStore,
+    setMistakeMetaStore,
     hydrateFromCloud,
     updateSidebarProgressBadge,
     updateNotesBadge,
