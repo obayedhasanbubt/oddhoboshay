@@ -3205,6 +3205,365 @@
         <text x="472" y="123" class="svg-lbl-muted" text-anchor="middle">SAT, 3-SAT</text>
         <text x="424" y="176" class="svg-lbl-muted" text-anchor="middle">NP-Hard ⊇ NP-Complete (e.g. Halting)</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // IT & CSE BOOK 2: DBMS, SQL QUERIES, NORMALIZATION & TRANSACTIONS (10 SVGs)
+    // =========================================================================
+    'fig-db-3schema-arch': {
+      caption: 'Fig. DB1.1: ANSI-SPARC 3-Schema Architecture (External/View, Conceptual/Logical, Internal/Physical) & Data Independence',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="ANSI-SPARC 3-Schema Architecture">
+        <!-- External Views -->
+        <rect x="34" y="16" width="110" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="89" y="36" class="svg-lbl-accent" text-anchor="middle">View 1 (User A)</text>
+        <rect x="170" y="16" width="110" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="225" y="36" class="svg-lbl-accent" text-anchor="middle">View 2 (Bank UI)</text>
+        <rect x="306" y="16" width="110" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="361" y="36" class="svg-lbl-accent" text-anchor="middle">View 3 (Report)</text>
+        <text x="486" y="36" class="svg-lbl-muted" text-anchor="middle">External Level</text>
+
+        <!-- Mapping 1 -->
+        <line x1="89" y1="48" x2="225" y2="76" class="svg-wire-accent"/>
+        <line x1="225" y1="48" x2="225" y2="76" class="svg-wire-accent"/>
+        <line x1="361" y1="48" x2="225" y2="76" class="svg-wire-accent"/>
+        <rect x="430" y="54" width="114" height="20" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.2"/>
+        <text x="487" y="68" class="svg-lbl-red" text-anchor="middle">Logical Data Indep.</text>
+
+        <!-- Conceptual Level -->
+        <rect x="74" y="76" width="302" height="34" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <text x="225" y="97" class="svg-fig-sub" text-anchor="middle">Conceptual Schema (Tables, Keys, Constraints)</text>
+        <text x="486" y="97" class="svg-lbl-muted" text-anchor="middle">Logical Level</text>
+
+        <!-- Mapping 2 -->
+        <line x1="225" y1="110" x2="225" y2="136" class="svg-wire-accent"/>
+        <rect x="430" y="113" width="114" height="20" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="487" y="127" class="svg-lbl-accent" text-anchor="middle">Physical Data Indep.</text>
+
+        <!-- Internal Level -->
+        <rect x="74" y="136" width="302" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="225" y="156" class="svg-lbl-accent" text-anchor="middle">Internal Schema (B+-Tree, Hashing, File Blocks)</text>
+        <text x="486" y="156" class="svg-lbl-muted" text-anchor="middle">Physical Level</text>
+        <text x="225" y="182" class="svg-lbl-muted" text-anchor="middle">Logical Indep. (harder) vs Physical Indep. (easier to achieve)</text>
+      </svg>`
+    },
+
+    'fig-db-er-notation': {
+      caption: 'Fig. DB1.2: ER Diagram Notations — Strong/Weak Entity, Attributes (Key/Composite/Multivalued/Derived) & Relationship Cardinality',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="ER Diagram Notation Symbols">
+        <!-- Strong Entity -->
+        <rect x="24" y="24" width="112" height="34" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="80" y="45" class="svg-lbl-accent" text-anchor="middle">EMPLOYEE</text>
+        <text x="80" y="72" class="svg-lbl-muted" text-anchor="middle">Strong Entity</text>
+
+        <!-- Weak Entity -->
+        <rect x="160" y="24" width="116" height="34" fill="none" stroke="var(--red)" stroke-width="1.8"/>
+        <rect x="165" y="29" width="106" height="24" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="218" y="45" class="svg-lbl-red" text-anchor="middle">DEPENDENT</text>
+        <text x="218" y="72" class="svg-lbl-muted" text-anchor="middle">Weak Entity</text>
+
+        <!-- Relationship -->
+        <polygon points="354,18 408,41 354,64 300,41" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="354" y="45" class="svg-lbl-accent" text-anchor="middle">Works_In</text>
+        <text x="354" y="74" class="svg-lbl-muted" text-anchor="middle">Relationship</text>
+
+        <!-- Identifying Relationship -->
+        <polygon points="484,18 538,41 484,64 430,41" fill="none" stroke="var(--red)" stroke-width="1.6"/>
+        <polygon points="484,24 528,41 484,58 440,41" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="484" y="45" class="svg-lbl-red" text-anchor="middle">Has</text>
+        <text x="484" y="74" class="svg-lbl-muted" text-anchor="middle">Identifying (Weak)</text>
+
+        <!-- Attributes Row -->
+        <ellipse cx="80" cy="116" rx="48" ry="20" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="80" y="120" class="svg-lbl-accent" text-anchor="middle" text-decoration="underline">Emp_ID</text>
+        <text x="80" y="148" class="svg-lbl-muted" text-anchor="middle">Key Attribute</text>
+
+        <ellipse cx="218" cy="116" rx="52" ry="22" fill="none" stroke="var(--primary)" stroke-width="1.6"/>
+        <ellipse cx="218" cy="116" rx="45" ry="16" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="218" y="120" class="svg-lbl" text-anchor="middle">Phone</text>
+        <text x="218" y="148" class="svg-lbl-muted" text-anchor="middle">Multivalued (New Tbl)</text>
+
+        <ellipse cx="354" cy="116" rx="48" ry="20" class="svg-comp" stroke="var(--red)" stroke-width="1.6" stroke-dasharray="5 3"/>
+        <text x="354" y="120" class="svg-lbl-red" text-anchor="middle">Age</text>
+        <text x="354" y="148" class="svg-lbl-muted" text-anchor="middle">Derived (from DOB)</text>
+
+        <rect x="424" y="96" width="118" height="40" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.3"/>
+        <text x="483" y="113" class="svg-lbl" text-anchor="middle">M : N ⇒ New Table</text>
+        <text x="483" y="128" class="svg-lbl-muted" text-anchor="middle">1 : N ⇒ FK on N-side</text>
+
+        <text x="280" y="176" class="svg-lbl-accent" text-anchor="middle">Total Participation (Double Line ═══)  |  Partial Participation (Single Line ───)</text>
+      </svg>`
+    },
+
+    'fig-db-rel-algebra': {
+      caption: 'Fig. DB2.1: Relational Algebra Core Operators (σ, π, ⋈, ÷, ×) & SQL Logical Execution Order',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Relational Algebra Operators and SQL Execution Order">
+        <text x="148" y="18" class="svg-fig-sub" text-anchor="middle">(a) Relational Algebra Operators</text>
+        <rect x="20" y="30" width="256" height="26" rx="4" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="148" y="47" class="svg-lbl-accent" text-anchor="middle">σ (Select rows)  |  π (Project cols)</text>
+        <rect x="20" y="62" width="256" height="26" rx="4" class="svg-comp" stroke="var(--primary)"/>
+        <text x="148" y="79" class="svg-lbl" text-anchor="middle">ρ (Rename)  |  ∪ ∩ − (Union-Compat.)</text>
+        <rect x="20" y="94" width="256" height="26" rx="4" class="svg-comp" stroke="var(--red)"/>
+        <text x="148" y="111" class="svg-lbl-red" text-anchor="middle">× (Cross)  |  ⋈ (Join = σ(R × S))</text>
+        <rect x="20" y="126" width="256" height="26" rx="4" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="148" y="143" class="svg-lbl-red" text-anchor="middle">÷ (Division: "FOR ALL" Queries)</text>
+        <text x="148" y="172" class="svg-lbl-muted" text-anchor="middle">π removes duplicates; SQL SELECT keeps them</text>
+
+        <line x1="292" y1="14" x2="292" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="424" y="18" class="svg-fig-sub" text-anchor="middle">(b) SQL Logical Execution Order</text>
+        <rect x="318" y="28" width="212" height="20" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="424" y="42" class="svg-lbl-accent" text-anchor="middle">1. FROM / JOIN</text>
+        <rect x="318" y="52" width="212" height="20" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="424" y="66" class="svg-lbl" text-anchor="middle">2. WHERE (row filter)</text>
+        <rect x="318" y="76" width="212" height="20" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="424" y="90" class="svg-lbl" text-anchor="middle">3. GROUP BY</text>
+        <rect x="318" y="100" width="212" height="20" rx="4" class="svg-comp" stroke="var(--red)"/><text x="424" y="114" class="svg-lbl-red" text-anchor="middle">4. HAVING (group filter)</text>
+        <rect x="318" y="124" width="212" height="20" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="424" y="138" class="svg-lbl-accent" text-anchor="middle">5. SELECT → DISTINCT</text>
+        <rect x="318" y="148" width="212" height="20" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="424" y="162" class="svg-lbl" text-anchor="middle">6. ORDER BY → LIMIT/OFFSET</text>
+        <text x="424" y="181" class="svg-lbl-muted" text-anchor="middle">WHERE cannot use SELECT aliases!</text>
+      </svg>`
+    },
+
+    'fig-db-sql-joins': {
+      caption: 'Fig. DB3.1: SQL Joins Venn Diagrams (INNER, LEFT OUTER, RIGHT OUTER, FULL OUTER) & NULL Three-Valued Logic',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="SQL Joins Venn Diagrams">
+        <!-- INNER -->
+        <circle cx="54" cy="68" r="28" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+        <circle cx="84" cy="68" r="28" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+        <ellipse cx="69" cy="68" rx="13" ry="23" fill="var(--primary)" opacity="0.45"/>
+        <text x="69" y="112" class="svg-lbl-accent" text-anchor="middle">INNER JOIN</text>
+        <text x="69" y="126" class="svg-lbl-muted" text-anchor="middle">A ∩ B only</text>
+
+        <!-- LEFT -->
+        <circle cx="188" cy="68" r="28" fill="var(--primary)" opacity="0.35" stroke="var(--primary)" stroke-width="1.8"/>
+        <circle cx="218" cy="68" r="28" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="203" y="112" class="svg-lbl-accent" text-anchor="middle">LEFT OUTER</text>
+        <text x="203" y="126" class="svg-lbl-muted" text-anchor="middle">All A + Match B</text>
+
+        <!-- RIGHT -->
+        <circle cx="322" cy="68" r="28" fill="none" stroke="var(--red)" stroke-width="1.8"/>
+        <circle cx="352" cy="68" r="28" fill="var(--red)" opacity="0.35" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="337" y="112" class="svg-lbl-red" text-anchor="middle">RIGHT OUTER</text>
+        <text x="337" y="126" class="svg-lbl-muted" text-anchor="middle">Match A + All B</text>
+
+        <!-- FULL -->
+        <circle cx="456" cy="68" r="28" fill="var(--red)" opacity="0.30" stroke="var(--red)" stroke-width="1.8"/>
+        <circle cx="486" cy="68" r="28" fill="var(--primary)" opacity="0.30" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="471" y="112" class="svg-lbl-red" text-anchor="middle">FULL OUTER</text>
+        <text x="471" y="126" class="svg-lbl-muted" text-anchor="middle">All A ∪ All B</text>
+
+        <rect x="28" y="142" width="504" height="32" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.3"/>
+        <text x="280" y="156" class="svg-lbl" text-anchor="middle">CROSS JOIN: m × n rows  |  NULL = NULL ⇒ UNKNOWN (use IS NULL / IS NOT NULL)</text>
+        <text x="280" y="169" class="svg-lbl-red" text-anchor="middle">COUNT(*) counts NULL rows; COUNT(col) ignores NULLs!</text>
+      </svg>`
+    },
+
+    'fig-db-fd-closure': {
+      caption: 'Fig. DB5.1: Functional Dependency Closure (X⁺) & L / M / R Attribute Classification for Finding All Candidate Keys',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Functional Dependency Closure and LMR Candidate Key Method">
+        <rect x="24" y="24" width="160" height="58" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="104" y="46" class="svg-lbl-accent" text-anchor="middle">L-Only (LHS only)</text>
+        <text x="104" y="64" class="svg-lbl-muted" text-anchor="middle">MUST be in EVERY CK</text>
+
+        <rect x="200" y="24" width="160" height="58" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="280" y="46" class="svg-lbl-red" text-anchor="middle">M (Both LHS &amp; RHS)</text>
+        <text x="280" y="64" class="svg-lbl-muted" text-anchor="middle">Test combos with L</text>
+
+        <rect x="376" y="24" width="160" height="58" rx="7" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="456" y="46" class="svg-lbl" text-anchor="middle">R-Only (RHS only)</text>
+        <text x="456" y="64" class="svg-lbl-muted" text-anchor="middle">NEVER in any CK</text>
+
+        <rect x="24" y="96" width="512" height="76" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="280" y="116" class="svg-fig-sub" text-anchor="middle">Armstrong’s Axioms &amp; Lossless Test</text>
+        <text x="280" y="135" class="svg-lbl" text-anchor="middle">1. Reflexivity (Y ⊆ X ⇒ X → Y)  •  2. Augmentation (X→Y ⇒ XZ→YZ)  •  3. Transitivity</text>
+        <text x="280" y="153" class="svg-lbl-red" text-anchor="middle">Lossless R = R₁ ∪ R₂ ⇔ (R₁ ∩ R₂) → R₁  OR  (R₁ ∩ R₂) → R₂</text>
+        <text x="280" y="167" class="svg-lbl-muted" text-anchor="middle">None (nowhere in FDs) ⇒ MUST be in every Candidate Key!</text>
+      </svg>`
+    },
+
+    'fig-db-norm-ladder': {
+      caption: 'Fig. DB6.1: Normalization Ladder (1NF → 2NF → 3NF → BCNF → 4NF → 5NF) & Lossless / Dependency Preservation',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Database Normalization Ladder 1NF to 5NF">
+        <rect x="20" y="128" width="84" height="36" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="62" y="144" class="svg-lbl-accent" text-anchor="middle">1NF</text>
+        <text x="62" y="157" class="svg-lbl-muted" text-anchor="middle">Atomic cols</text>
+
+        <rect x="108" y="106" width="84" height="58" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="150" y="128" class="svg-lbl-accent" text-anchor="middle">2NF</text>
+        <text x="150" y="143" class="svg-lbl-muted" text-anchor="middle">No Partial</text>
+        <text x="150" y="155" class="svg-lbl-muted" text-anchor="middle">FD</text>
+
+        <rect x="196" y="82" width="90" height="82" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="241" y="108" class="svg-lbl-accent" text-anchor="middle">3NF</text>
+        <text x="241" y="124" class="svg-lbl-muted" text-anchor="middle">No Trans. FD</text>
+        <text x="241" y="139" class="svg-lbl-accent" text-anchor="middle">Lossless ✓</text>
+        <text x="241" y="153" class="svg-lbl-accent" text-anchor="middle">Dep-Pres ✓</text>
+
+        <rect x="290" y="56" width="94" height="108" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/>
+        <text x="337" y="82" class="svg-lbl-red" text-anchor="middle">BCNF</text>
+        <text x="337" y="98" class="svg-lbl-muted" text-anchor="middle">Every LHS =</text>
+        <text x="337" y="112" class="svg-lbl-muted" text-anchor="middle">Superkey</text>
+        <text x="337" y="131" class="svg-lbl-accent" text-anchor="middle">Lossless ✓</text>
+        <text x="337" y="146" class="svg-lbl-red" text-anchor="middle">Dep-Pres ?</text>
+
+        <rect x="388" y="36" width="76" height="128" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="426" y="76" class="svg-lbl-accent" text-anchor="middle">4NF</text>
+        <text x="426" y="94" class="svg-lbl-muted" text-anchor="middle">No MVD</text>
+        <text x="426" y="108" class="svg-lbl-muted" text-anchor="middle">(X ↠ Y)</text>
+
+        <rect x="468" y="18" width="74" height="146" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="505" y="62" class="svg-lbl-accent" text-anchor="middle">5NF</text>
+        <text x="505" y="80" class="svg-lbl-muted" text-anchor="middle">No Join</text>
+        <text x="505" y="94" class="svg-lbl-muted" text-anchor="middle">Dep (PJNF)</text>
+
+        <text x="280" y="180" class="svg-lbl-muted" text-anchor="middle">Higher Normal Form ⇒ Less Redundancy, More Joins on Read!</text>
+      </svg>`
+    },
+
+    'fig-db-btree-index': {
+      caption: 'Fig. DB7.1: B+-Tree Multi-Level Index (Internal Routing Keys + Linked Leaf Blocks for Fast Range Queries) & bfr = ⌊B / R⌋',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="B plus Tree Multi-Level Database Index">
+        <!-- Root Node -->
+        <rect x="200" y="20" width="160" height="32" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/>
+        <text x="280" y="40" class="svg-lbl-red" text-anchor="middle">Root: [ 30 | 60 ]</text>
+
+        <!-- Arrows to leaves -->
+        <line x1="230" y1="52" x2="100" y2="86" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="280" y1="52" x2="280" y2="86" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="330" y1="52" x2="460" y2="86" class="svg-wire-accent" stroke-width="1.8"/>
+
+        <!-- Leaf Nodes -->
+        <rect x="30" y="86" width="136" height="36" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="98" y="108" class="svg-lbl-accent" text-anchor="middle">[10, 20] → Data</text>
+
+        <rect x="212" y="86" width="136" height="36" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="280" y="108" class="svg-lbl-accent" text-anchor="middle">[30, 45, 50]</text>
+
+        <rect x="394" y="86" width="136" height="36" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="462" y="108" class="svg-lbl-accent" text-anchor="middle">[60, 75, 90]</text>
+
+        <!-- Doubly linked leaf arrows -->
+        <line x1="166" y1="104" x2="212" y2="104" stroke="var(--red)" stroke-width="2"/>
+        <polygon points="205,100 212,104 205,108" fill="var(--red)"/>
+        <line x1="348" y1="104" x2="394" y2="104" stroke="var(--red)" stroke-width="2"/>
+        <polygon points="387,100 394,104 387,108" fill="var(--red)"/>
+
+        <rect x="30" y="138" width="500" height="36" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.3"/>
+        <text x="280" y="153" class="svg-lbl" text-anchor="middle">All Data Pointers in LEAVES Only ⇒ Higher Internal Fan-Out &amp; Shorter Height!</text>
+        <text x="280" y="167" class="svg-lbl-muted" text-anchor="middle">bfr = ⌊B / R⌋  |  Internal: p·P_b + (p−1)·K ≤ B  |  Range Scan = Sequential Leaf Links</text>
+      </svg>`
+    },
+
+    'fig-db-query-opt': {
+      caption: 'Fig. DB8.1: Heuristic Query Optimization Tree — Pushing Selection (σ) & Projection (π) Below Join (⋈) Cuts Intermediate Cost',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Query Optimization Pushdown Tree">
+        <!-- Left: Unoptimized -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">(a) Unoptimized (Expensive!)</text>
+        <rect x="85" y="28" width="100" height="24" rx="4" class="svg-comp" stroke="var(--red)"/><text x="135" y="44" class="svg-lbl-red" text-anchor="middle">π_name</text>
+        <line x1="135" y1="52" x2="135" y2="66" class="svg-wire"/>
+        <rect x="65" y="66" width="140" height="24" rx="4" class="svg-comp" stroke="var(--red)"/><text x="135" y="82" class="svg-lbl-red" text-anchor="middle">σ_dept='IT'</text>
+        <line x1="135" y1="90" x2="135" y2="106" class="svg-wire"/>
+        <rect x="95" y="106" width="80" height="24" rx="4" class="svg-tri-fill" stroke="var(--red)"/><text x="135" y="122" class="svg-lbl" text-anchor="middle">⋈</text>
+        <line x1="115" y1="130" x2="72" y2="148" class="svg-wire"/>
+        <line x1="155" y1="130" x2="198" y2="148" class="svg-wire"/>
+        <text x="68" y="162" class="svg-lbl-muted" text-anchor="middle">EMP (100k)</text>
+        <text x="200" y="162" class="svg-lbl-muted" text-anchor="middle">DEPT (50)</text>
+
+        <text x="278" y="96" class="svg-lbl-accent" text-anchor="middle">⇒</text>
+
+        <!-- Right: Optimized -->
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) Optimized (Push σ Down!)</text>
+        <rect x="372" y="28" width="100" height="24" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="422" y="44" class="svg-lbl-accent" text-anchor="middle">π_name</text>
+        <line x1="422" y1="52" x2="422" y2="70" class="svg-wire-accent"/>
+        <rect x="382" y="70" width="80" height="24" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="422" y="86" class="svg-lbl-accent" text-anchor="middle">⋈</text>
+        <line x1="402" y1="94" x2="354" y2="114" class="svg-wire-accent"/>
+        <line x1="442" y1="94" x2="490" y2="114" class="svg-wire-accent"/>
+        <rect x="304" y="114" width="100" height="24" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="354" y="130" class="svg-lbl-accent" text-anchor="middle">σ_dept='IT'</text>
+        <rect x="444" y="114" width="92" height="24" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="490" y="130" class="svg-lbl" text-anchor="middle">DEPT (50)</text>
+        <line x1="354" y1="138" x2="354" y2="150" class="svg-wire"/>
+        <text x="354" y="162" class="svg-lbl-muted" text-anchor="middle">EMP (→ 2k)</text>
+        <text x="422" y="179" class="svg-lbl-accent" text-anchor="middle">Hash Join Cost ≈ 3(b_r + b_s)</text>
+      </svg>`
+    },
+
+    'fig-db-tx-acid': {
+      caption: 'Fig. DB9.1: Transaction State Machine, ACID Properties & Conflict Serializability Precedence Graph (Acyclic ⇒ Serializable)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Transaction State Machine and Precedence Graph">
+        <!-- State flow -->
+        <rect x="18" y="34" width="76" height="30" rx="14" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="56" y="53" class="svg-lbl-accent" text-anchor="middle">Active</text>
+        <line x1="94" y1="49" x2="122" y2="49" class="svg-wire-accent"/>
+
+        <rect x="122" y="34" width="104" height="30" rx="14" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="174" y="53" class="svg-lbl" text-anchor="middle">Part. Commit</text>
+        <line x1="226" y1="49" x2="254" y2="49" class="svg-wire-accent"/>
+
+        <rect x="254" y="34" width="90" height="30" rx="14" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="299" y="53" class="svg-lbl-accent" text-anchor="middle">Committed</text>
+
+        <!-- Failed & Aborted below -->
+        <line x1="56" y1="64" x2="56" y2="96" stroke="var(--red)" stroke-width="1.6"/>
+        <line x1="174" y1="64" x2="112" y2="96" stroke="var(--red)" stroke-width="1.6"/>
+        <rect x="34" y="96" width="84" height="28" rx="14" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="76" y="114" class="svg-lbl-red" text-anchor="middle">Failed</text>
+        <line x1="118" y1="110" x2="152" y2="110" stroke="var(--red)" stroke-width="1.6"/>
+        <rect x="152" y="96" width="84" height="28" rx="14" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="194" y="114" class="svg-lbl-red" text-anchor="middle">Aborted</text>
+        <line x1="236" y1="110" x2="299" y2="110" class="svg-wire"/>
+        <line x1="299" y1="64" x2="299" y2="96" class="svg-wire"/>
+        <text x="299" y="114" class="svg-lbl-muted" text-anchor="middle">Terminated</text>
+
+        <!-- Precedence Graph Box on right -->
+        <rect x="366" y="20" width="174" height="108" rx="7" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="453" y="38" class="svg-fig-sub" text-anchor="middle">Precedence Graph</text>
+        <circle cx="404" cy="76" r="16" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="404" y="80" class="svg-lbl-accent" text-anchor="middle">T₁</text>
+        <circle cx="502" cy="76" r="16" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="502" y="80" class="svg-lbl-red" text-anchor="middle">T₂</text>
+        <path d="M 420 68 Q 453 48 486 68" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+        <path d="M 486 84 Q 453 104 420 84" fill="none" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="453" y="118" class="svg-lbl-red" text-anchor="middle">Cycle ⇒ NOT Serializable!</text>
+
+        <rect x="18" y="142" width="522" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.3"/>
+        <text x="279" y="162" class="svg-lbl-accent" text-anchor="middle">ACID: Atomicity (Undo) • Consistency • Isolation (Locks/MVCC) • Durability (Redo/WAL)</text>
+      </svg>`
+    },
+
+    'fig-db-2pl-aries': {
+      caption: 'Fig. DB10.1: Strict 2PL Locking, ARIES 3-Phase WAL Recovery (Analysis → Redo → Undo) & Distributed CAP Theorem',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Strict 2PL, ARIES Recovery and CAP Theorem">
+        <!-- Left: 2PL graph -->
+        <text x="108" y="18" class="svg-fig-sub" text-anchor="middle">(a) Two-Phase Locking</text>
+        <line x1="26" y1="120" x2="190" y2="120" class="svg-wire"/>
+        <line x1="26" y1="30" x2="26" y2="120" class="svg-wire"/>
+        <polyline points="26,118 104,40 128,40 184,118" fill="none" stroke="var(--primary)" stroke-width="2.4"/>
+        <line x1="104" y1="40" x2="104" y2="120" stroke="var(--red)" stroke-dasharray="3 2"/>
+        <text x="64" y="72" class="svg-lbl-accent" text-anchor="middle">Grow</text>
+        <text x="156" y="72" class="svg-lbl-red" text-anchor="middle">Shrink</text>
+        <text x="104" y="135" class="svg-lbl-red" text-anchor="middle">Lock Pt</text>
+        <text x="108" y="154" class="svg-lbl-muted" text-anchor="middle">Strict 2PL: hold X-locks</text>
+        <text x="108" y="168" class="svg-lbl-muted" text-anchor="middle">until COMMIT / ABORT</text>
+
+        <!-- Middle: ARIES -->
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(b) ARIES WAL Recovery</text>
+        <rect x="212" y="34" width="136" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="280" y="54" class="svg-lbl-accent" text-anchor="middle">1. Analysis (Forward)</text>
+        <line x1="280" y1="66" x2="280" y2="78" class="svg-wire-accent"/>
+        <rect x="212" y="78" width="136" height="32" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="280" y="98" class="svg-lbl" text-anchor="middle">2. Redo (Repeat History)</text>
+        <line x1="280" y1="110" x2="280" y2="122" class="svg-wire-accent"/>
+        <rect x="212" y="122" width="136" height="32" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="280" y="142" class="svg-lbl-red" text-anchor="middle">3. Undo (Backward + CLR)</text>
+        <text x="280" y="170" class="svg-lbl-muted" text-anchor="middle">STEAL / NO-FORCE Policy</text>
+
+        <!-- Right: CAP Triangle -->
+        <text x="458" y="18" class="svg-fig-sub" text-anchor="middle">(c) CAP Theorem</text>
+        <polygon points="458,34 388,142 528,142" fill="var(--primary)" opacity="0.1" stroke="var(--primary)" stroke-width="2"/>
+        <text x="458" y="29" class="svg-lbl-accent" text-anchor="middle">C (Consistency)</text>
+        <text x="382" y="156" class="svg-lbl-accent" text-anchor="middle">A (Avail.)</text>
+        <text x="530" y="156" class="svg-lbl-red" text-anchor="middle">P (Part.)</text>
+        <text x="458" y="102" class="svg-lbl-red" text-anchor="middle">Pick 2 of 3</text>
+        <text x="458" y="118" class="svg-lbl-muted" text-anchor="middle">CP: Mongo/HBase</text>
+        <text x="458" y="132" class="svg-lbl-muted" text-anchor="middle">AP: Cassandra/Dyn</text>
+        <text x="458" y="174" class="svg-lbl-muted" text-anchor="middle">2PC = Atomic Dist. Commit</text>
+      </svg>`
     }
   };
 

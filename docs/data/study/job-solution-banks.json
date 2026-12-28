@@ -70783,6 +70783,2406 @@
           "ans": 1,
           "tag": "BB AP",
           "exp": "==Backtracking== সাধারণত **DFS** চালিয়ে বৈধ সমাধান (feasibility) খোঁজে; ==Branch-and-Bound== **Best-First/PQ** ও Upper/Lower Bound দিয়ে অপটিমাল সমাধান খোঁজে!"
+        },
+        {
+          "q": "In the ANSI-SPARC 3-schema architecture, how many Conceptual (Logical) schemas exist for a single database?",
+          "options": [
+            "Zero",
+            "Exactly one",
+            "One per user group",
+            "One per table"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "ANSI-SPARC স্থাপত্যে External View **একাধিক** হতে পারে, কিন্তু একটি ডাটাবেসের জন্য ==Conceptual (Logical) Schema ঠিক ১টি== এবং Internal (Physical) Schemaও ঠিক ১টি থাকে।"
+        },
+        {
+          "q": "Adding a B+ Tree index to an existing table without rewriting application queries is an example of:",
+          "options": [
+            "Logical data independence",
+            "Physical data independence",
+            "View independence",
+            "External abstraction"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "ইনডেক্স যোগ করা Internal (Physical) স্তরের পরিবর্তন, যা Conceptual ও External স্তরকে প্রভাবিত করে না → ==Physical data independence==।"
+        },
+        {
+          "q": "Which type of data independence is generally MORE difficult to achieve in a DBMS?",
+          "options": [
+            "Physical data independence",
+            "Logical data independence",
+            "Hardware independence",
+            "Storage independence"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "অ্যাপ্লিকেশন ও ভিউগুলো সরাসরি Conceptual (Logical) গঠনের ওপর নির্ভরশীল হওয়ায় টেবিল বিভাজন/কলাম পরিবর্তন লুকিয়ে রাখা ==Logical data independence== অর্জন করা বেশি কঠিন।"
+        },
+        {
+          "q": "The collection of information (rows) stored in a database at a particular moment is called a:",
+          "options": [
+            "Database schema",
+            "Database instance (state)",
+            "Intension",
+            "Data dictionary"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "ডিজাইন/কাঠামোকে বলে **Schema (Intension)**, আর নির্দিষ্ট মুহূর্তে সঞ্চিত প্রকৃত ডেটাকে বলে ==Database instance (Extension / State)==।"
+        },
+        {
+          "q": "Which system component stores metadata such as table names, column types, constraints, and user privileges?",
+          "options": [
+            "Buffer Pool",
+            "Data Dictionary (System Catalog)",
+            "Recovery Log",
+            "Lock Table"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Metadata (ডেটা সম্পর্কে ডেটা) সংরক্ষিত থাকে ==Data Dictionary (System Catalog)==-এ।"
+        },
+        {
+          "q": "In an ER diagram, a double rectangle represents a:",
+          "options": [
+            "Strong entity set",
+            "Weak entity set",
+            "Multivalued attribute",
+            "Derived attribute"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Chen নোটেশনে **ডাবল আয়তক্ষেত্র** = ==Weak entity set==, ডাবল রম্বস = Identifying relationship, ডাবল ওভাল = Multivalued attribute।"
+        },
+        {
+          "q": "How is a multivalued attribute represented in a standard ER diagram?",
+          "options": [
+            "Dashed oval",
+            "Double oval",
+            "Underlined oval",
+            "Double rectangle"
+          ],
+          "ans": 1,
+          "tag": "PGCB IT",
+          "exp": "একটি এনটিটির একাধিক মান থাকতে পারলে (যেমন একাধিক ফোন নম্বর) তাকে ==Double oval== দিয়ে দেখানো হয় এবং ম্যাপিংয়ে আলাদা টেবিল লাগে।"
+        },
+        {
+          "q": "What does a dashed oval indicate in an ER diagram?",
+          "options": [
+            "Key attribute",
+            "Composite attribute",
+            "Derived attribute",
+            "Foreign key"
+          ],
+          "ans": 2,
+          "tag": "BCC AP",
+          "exp": "অন্য সংরক্ষিত অ্যাট্রিবিউট থেকে গণনাযোগ্য অ্যাট্রিবিউটকে (যেমন `DOB` থেকে `Age`) ==Derived attribute== বলে, যা ড্যাশড ওভালে আঁকা হয়।"
+        },
+        {
+          "q": "In an ER diagram, total participation of an entity set in a relationship is shown by a:",
+          "options": [
+            "Dashed line",
+            "Arrow",
+            "Double line",
+            "Dotted diamond"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "এনটিটি সেটের প্রতিটি ইনস্ট্যান্সকে অবশ্যই রিলেশনশিপে অংশ নিতে হলে তা ==Double line== দ্বারা দেখানো হয়।"
+        },
+        {
+          "q": "What is the minimum number of tables required to represent a binary M:N relationship between two strong entities?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "Formula: `T_min(M:N) = 2 (entities) + 1 (junction table)` = ==3 tables==।"
+        },
+        {
+          "q": "When converting a binary 1:N relationship (with total participation on the N-side) to relations, the 1-side primary key is placed:",
+          "options": [
+            "As a foreign key in the N-side table",
+            "As a foreign key in the 1-side table",
+            "Only in a mandatory third table",
+            "As a multivalued attribute"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "রিডানড্যান্সি ও মাল্টিভ্যালুড কলাম এড়াতে সর্বদা 1-side-এর PK-কে ==N-side টেবিলে Foreign Key== হিসেবে রাখা হয়।"
+        },
+        {
+          "q": "How is the Primary Key of a weak entity set formed during ER-to-relational mapping?",
+          "options": [
+            "Partial key alone",
+            "Owner entity primary key alone",
+            "Composite of Owner entity PK and Weak entity partial key (discriminator)",
+            "Always an auto-increment surrogate key only"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "Formula: `PK(Weak) = PK(Owner) ∪ Discriminator(Weak)` → ==Composite of Owner PK and partial key==।"
+        },
+        {
+          "q": "What is the minimum number of tables needed for two strong entities connected by a 1:1 relationship with TOTAL participation on BOTH sides?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE Govt IT",
+          "exp": "উভয় পক্ষ Total 1:1 হলে দুটি Strong Entity ও রিলেশনশিপকে কোনো NULL ছাড়াই ==1টি টেবিলে== একীভূত করা যায়!"
+        },
+        {
+          "q": "Which ER construct allows a relationship set itself to participate in another relationship set?",
+          "options": [
+            "Specialization",
+            "Generalization",
+            "Aggregation",
+            "Weakening"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "ER মডেলে Relationship-এর ওপর সরাসরি Relationship আঁকা যায় না; ==Aggregation== পুরো `(Entity–Rel–Entity)` গ্রুপকে একটি উচ্চতর এনটিটি বানিয়ে সেটি সম্ভব করে।"
+        },
+        {
+          "q": "A binary relationship `Supervises` connecting `Employee` to `Employee` (degree 1) is called a:",
+          "options": [
+            "Ternary relationship",
+            "Unary / Recursive relationship",
+            "Weak relationship",
+            "Identifying relationship"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "একই এনটিটি সেট ভিন্ন রোলে (Supervisor, Subordinate) নিজের সাথে যুক্ত হলে তাকে ==Unary / Recursive relationship== বলে (1:N হলে 1টি টেবিলেই self-FK)।"
+        },
+        {
+          "q": "Which legacy database model organizes records strictly as a tree (single parent per child) and struggles with direct M:N relationships?",
+          "options": [
+            "Relational Model",
+            "Network Model",
+            "Hierarchical Model",
+            "Graph Model"
+          ],
+          "ans": 2,
+          "tag": "BPDB IT",
+          "exp": "==Hierarchical Model== (যেমন IBM IMS) ট্রি কাঠামো অনুসরণ করে যেখানে প্রতিটি চাইল্ডের ঠিক ১টি প্যারেন্ট থাকে; M:N সম্পর্ক সরাসরি দেখানো যায় না।"
+        },
+        {
+          "q": "A strong entity `Student` has a multivalued attribute `Skills` and a composite attribute `Address(city, zip)`. How many tables are needed strictly to map `Student` alone?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Composite `Address` ফ্ল্যাট হয়ে `Student` টেবিলেই কলাম হয় (`city`, `zip`), কিন্তু Multivalued `Skills`-এর জন্য +1 আলাদা টেবিল লাগে → `1 + 1` = ==2 tables==।"
+        },
+        {
+          "q": "Which EER-to-relational mapping strategy creates ONLY subclass tables (no superclass table) without losing entities or duplicating data?",
+          "options": [
+            "Partial and Overlapping",
+            "Partial and Disjoint",
+            "Total and Overlapping",
+            "Total and Disjoint"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE Govt IT",
+          "exp": "কেবল সাবক্লাস টেবিল পদ্ধতিতে **Total** নিশ্চিত করে কেউ বাদ যাবে না এবং **Disjoint** নিশ্চিত করে কেউ ডুপ্লিকেট হবে না → ==Total and Disjoint==।"
+        },
+        {
+          "q": "If a strong entity schema has 2 strong entities, 1 weak entity (owned by one of them), 1 M:N relationship, and 1 multivalued attribute, what is the minimum number of tables?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Formula: `Strong(2) + Weak(1) + M:N(1) + Multivalued(1)` = ==5 tables== (Identifying relationship আলাদা টেবিল নেয় না)।"
+        },
+        {
+          "q": "Which term describes the bottom-up design process of combining multiple similar entity sets (`Savings`, `Current`) into a higher-level entity set (`Account`)?",
+          "options": [
+            "Specialization",
+            "Generalization",
+            "Normalization",
+            "Denormalization"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "একাধিক সাবক্লাস থেকে সাধারণ বৈশিষ্ট্য নিয়ে সুপারক্লাস তৈরির **Bottom-Up** প্রক্রিয়া হলো ==Generalization== (আর Top-Down হলো Specialization)।"
+        },
+        {
+          "q": "In the Relational Model, the number of attributes (columns) in a relation is called its:",
+          "options": [
+            "Cardinality",
+            "Degree (Arity)",
+            "Domain",
+            "Tuple count"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "কলাম সংখ্যা = ==Degree (Arity)== এবং সারি সংখ্যা = Cardinality।"
+        },
+        {
+          "q": "Which constraint guarantees that NO attribute of a Primary Key (including any part of a composite PK) can hold a NULL value?",
+          "options": [
+            "Domain Integrity",
+            "Entity Integrity",
+            "Referential Integrity",
+            "Semantic Integrity"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Entity Integrity Constraint== বাধ্যতামূলক করে যে PK বা তার কোনো অংশ কখনোই `NULL` হবে না।"
+        },
+        {
+          "q": "A minimal superkey is formally defined as a:",
+          "options": [
+            "Foreign Key",
+            "Surrogate Key",
+            "Candidate Key",
+            "Secondary Key"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "যার কোনো প্রকৃত উপসেট Superkey নয় এমন ন্যূনতম Superkey-কে ==Candidate Key== বলে।"
+        },
+        {
+          "q": "Can a Foreign Key column contain duplicate values or NULL values (assuming no extra UNIQUE/NOT NULL constraints)?",
+          "options": [
+            "Neither duplicates nor NULLs",
+            "Duplicates allowed, NULLs forbidden",
+            "NULLs allowed, duplicates forbidden",
+            "Both duplicates and NULLs are allowed"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE Govt IT",
+          "exp": "1:N সম্পর্কে বহু চাইল্ড একই প্যারেন্টকে রেফার করে (duplicate OK), এবং partial participation-এ FK `NULL` হতে পারে → ==Both duplicates and NULLs are allowed==।"
+        },
+        {
+          "q": "A relation R(A, B, C, D) has only one candidate key {A}. How many superkeys does R have?",
+          "options": [
+            "4",
+            "8",
+            "15",
+            "16"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Formula: `N_SK = 2^(n − k) = 2^(4 − 1) = 2^3` = ==8==।"
+        },
+        {
+          "q": "A relation R(A, B, C, D) has two candidate keys {A} and {B}. How many superkeys does R have?",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "16"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Inclusion-Exclusion: `2^(4−1) + 2^(4−1) − 2^(4−2) = 8 + 8 − 4` = ==12==।"
+        },
+        {
+          "q": "Which of the following is NOT one of the 6 fundamental (primitive) operators of classic Relational Algebra?",
+          "options": [
+            "Selection (σ)",
+            "Projection (π)",
+            "Set Difference (−)",
+            "Set Intersection (∩)"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "৬টি মৌলিক অপারেটর হলো `σ, π, ρ, ∪, −, ×`। ==Set Intersection (∩)== একটি **Derived** অপারেটর (`R ∩ S = R − (R − S)`)।"
+        },
+        {
+          "q": "Which SQL query is strictly equivalent to the Relational Algebra expression `π_city(Customer)`?",
+          "options": [
+            "SELECT city FROM Customer;",
+            "SELECT DISTINCT city FROM Customer;",
+            "SELECT ALL city FROM Customer;",
+            "SELECT COUNT(city) FROM Customer;"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "RA-এর Projection `π` স্বয়ংক্রিয়ভাবে ডুপ্লিকেট টাপল মুছে দেয় (Set semantics); তাই সঠিক সমতুল্য ==`SELECT DISTINCT city FROM Customer;`=="
+        },
+        {
+          "q": "Two relations R and S are said to be union-compatible when:",
+          "options": [
+            "They have the same number of rows",
+            "They share the same Primary Key name",
+            "They have the same degree and compatible corresponding domains",
+            "They belong to the same tablespace"
+          ],
+          "ans": 2,
+          "tag": "PGCB IT",
+          "exp": "`∪`, `∩`, `−`-এর জন্য উভয় রিলেশনের **সমান কলাম সংখ্যা (degree)** এবং অনুরূপ কলামের **সামঞ্জস্যপূর্ণ ডোমেইন** থাকতে হবে।"
+        },
+        {
+          "q": "If relation R has degree 3 and 5 rows, and S has degree 4 and 6 rows, what are the degree and cardinality of `R × S`?",
+          "options": [
+            "Degree 7, Cardinality 11",
+            "Degree 12, Cardinality 30",
+            "Degree 7, Cardinality 30",
+            "Degree 12, Cardinality 11"
+          ],
+          "ans": 2,
+          "tag": "BCC AP",
+          "exp": "`deg(R × S) = 3 + 4 = 7` এবং `∣R × S∣ = 5 × 6 = 30` → ==Degree 7, Cardinality 30==।"
+        },
+        {
+          "q": "What does a Natural Join `R ⋈ S` produce when R and S have NO common attribute names?",
+          "options": [
+            "An empty relation",
+            "A syntax error",
+            "The Cartesian product R × S",
+            "Only NULL rows"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "সাধারণ কলাম না থাকলে শর্ত `θ` শূন্য-সত্য (vacuously true) হয়, তাই Natural Join ==`R × S` (Cartesian Product)== ফেরত দেয়!"
+        },
+        {
+          "q": "Which Relational Algebra operator directly answers \"FOR ALL\" queries (e.g., customers with accounts at ALL branches)?",
+          "options": [
+            "Intersection (∩)",
+            "Natural Join (⋈)",
+            "Division (÷)",
+            "Anti-Join (▷)"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "সর্বজনীন কোয়ান্টিফিকেশন (\"FOR ALL\") প্রকাশে ==Division (`÷`)== অপারেটর ব্যবহৃত হয়।"
+        },
+        {
+          "q": "If `∣R(A, B)∣ = 15` and `∣S(B)∣ = 4`, what is the MAXIMUM possible number of tuples in `R ÷ S`?",
+          "options": [
+            "0",
+            "3",
+            "4",
+            "11"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Formula: `max(∣R ÷ S∣) = ⌊[[∣R∣|∣S∣]]⌋ = ⌊[[15|4]]⌋` = ==3==।"
+        },
+        {
+          "q": "What is the minimum possible number of tuples in a Left Outer Join `R ⟕ S` if `∣R∣ = 12` and `∣S∣ = 20`?",
+          "options": [
+            "0",
+            "12",
+            "20",
+            "32"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`R ⟕ S` বাম টেবিল `R`-এর **সব** টাপল সংরক্ষণ করে (ম্যাচ না হলে `NULL`সহ) → ন্যূনতম `∣R∣` = ==12==।"
+        },
+        {
+          "q": "Which referential integrity action automatically deletes matching child rows when a parent row is deleted?",
+          "options": [
+            "ON DELETE RESTRICT",
+            "ON DELETE SET NULL",
+            "ON DELETE CASCADE",
+            "ON DELETE NO ACTION"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "==`ON DELETE CASCADE`== প্যারেন্ট মুছলে স্বয়ংক্রিয়ভাবে সংশ্লিষ্ট সব চাইল্ড সারিও মুছে ফেলে।"
+        },
+        {
+          "q": "Which query language is non-procedural and uses tuple variables `{ t | P(t) }`, serving as the theoretical foundation of SQL?",
+          "options": [
+            "Relational Algebra",
+            "Tuple Relational Calculus (TRC)",
+            "Domain Relational Calculus (DRC)",
+            "QBE"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "SQL-এর গাণিতিক ভিত্তি হলো ==Tuple Relational Calculus (TRC)==; QBE-এর ভিত্তি DRC এবং অপটিমাইজারের ভিত্তি RA।"
+        },
+        {
+          "q": "The TRC expression `{ t | ¬(t ∈ Employee) }` is rejected in real DBMSs because it is:",
+          "options": [
+            "Procedurally invalid",
+            "An unsafe expression producing potentially infinite tuples",
+            "Missing a projection",
+            "Violating union compatibility"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`Employee`-এ নেই এমন সম্ভাব্য টাপল সংখ্যা অসীম — এটি ==unsafe expression== কারণ Active Domain সীমাবদ্ধ নয়।"
+        },
+        {
+          "q": "According to Codd’s Theorem, pure Relational Algebra has the EXACT same expressive power as:",
+          "options": [
+            "Full SQL including Recursion and Aggregates",
+            "Safe TRC and Safe DRC",
+            "Unrestricted (Unsafe) TRC",
+            "Turing Machines"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Codd’s Theorem: ==RA ≡ Safe TRC ≡ Safe DRC==। খাঁটি RA/TRC-তে Aggregate বা Recursion নেই।"
+        },
+        {
+          "q": "Given R = {1, 2, 3, 4} and S = {3, 4, 5}, what is `R − (R − S)`?",
+          "options": [
+            "{1, 2}",
+            "{5}",
+            "{3, 4}",
+            "{1, 2, 3, 4, 5}"
+          ],
+          "ans": 2,
+          "tag": "PGCB IT",
+          "exp": "`R − S = {1, 2}`; এরপর `R − {1, 2} = {3, 4}` (যা `R ∩ S`-এর সমান) → =={3, 4}==।"
+        },
+        {
+          "q": "Which operation CANNOT be expressed in basic Relational Algebra (without extensions)?",
+          "options": [
+            "Set Intersection",
+            "Natural Join",
+            "Division",
+            "Transitive Closure (recursive supervisor chain)"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "মৌলিক RA-তে ফিক্সড-পয়েন্ট বা লুপ নেই বলে অনির্দিষ্ট গভীরতার ==Transitive Closure (recursive chain)== প্রকাশ করা যায় না।"
+        },
+        {
+          "q": "Which SQL command family includes `GRANT` and `REVOKE`?",
+          "options": [
+            "DDL",
+            "DML",
+            "DCL",
+            "TCL"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`GRANT` ও `REVOKE` হলো ==DCL (Data Control Language)== কমান্ড যা ব্যবহারকারীর অনুমতি নিয়ন্ত্রণ করে।"
+        },
+        {
+          "q": "Which SQL command removes all rows from a table quickly, resets identity/auto-increment counters, does NOT accept a WHERE clause, and preserves the table structure?",
+          "options": [
+            "DELETE",
+            "TRUNCATE",
+            "DROP",
+            "REVOKE"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==`TRUNCATE`== (DDL) পেজ ডি-অ্যালোকেশন করে সব সারি দ্রুত মুছে দেয়, identity রিসেট করে ও কাঠামো অক্ষত রাখে (`WHERE` নেয় না)।"
+        },
+        {
+          "q": "What is the correct logical execution order of the core SQL clauses?",
+          "options": [
+            "SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY",
+            "FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY",
+            "FROM → GROUP BY → WHERE → HAVING → SELECT → ORDER BY",
+            "WHERE → FROM → GROUP BY → SELECT → HAVING → ORDER BY"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "প্রকৃত ক্রম: ==`FROM → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT`=="
+        },
+        {
+          "q": "Why does referencing a `SELECT` column alias inside a `WHERE` clause produce an error in standard SQL?",
+          "options": [
+            "Aliases are only allowed for numeric columns",
+            "WHERE executes logically BEFORE SELECT",
+            "WHERE only supports uppercase names",
+            "Aliases require GROUP BY first"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "`WHERE` (ধাপ ২) চলে `SELECT` (ধাপ ৫)-এর **আগে** — তখন alias তৈরিই হয়নি! তাই কেবল `ORDER BY` (ধাপ ৭)-এ alias বৈধ।"
+        },
+        {
+          "q": "Which clause filters GROUPS AFTER `GROUP BY` has been applied?",
+          "options": [
+            "WHERE",
+            "ON",
+            "HAVING",
+            "DISTINCT"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`WHERE` ব্যক্তিগত সারি (গ্রুপিংয়ের আগে) ফিল্টার করে, আর ==`HAVING`== গ্রুপ (গ্রুপিংয়ের পরে) ফিল্টার করে।"
+        },
+        {
+          "q": "A table `Scores(val)` contains 5 rows: `10, 20, NULL, 30, NULL`. What do `COUNT(*)` and `AVG(val)` return?",
+          "options": [
+            "5 and 12",
+            "3 and 20",
+            "5 and 20",
+            "3 and 12"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`COUNT(*)` সব সারি গোনে = ==5==; `AVG(val) = (10+20+30) / 3 = 60 / 3` = ==20== (NULL উপেক্ষিত হয়!)।"
+        },
+        {
+          "q": "What does `SELECT SUM(salary) FROM Employee;` return when `Employee` has ZERO rows?",
+          "options": [
+            "0",
+            "NULL",
+            "-1",
+            "Syntax error"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "ফাঁকা টেবিলে `COUNT(*)` দেয় `0`, কিন্তু `SUM`, `AVG`, `MIN`, `MAX` সর্বদা ==`NULL`== দেয়!"
+        },
+        {
+          "q": "In SQL three-valued logic (3VL), what does the expression `NULL = NULL` evaluate to?",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "UNKNOWN",
+            "0"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "SQL-এ অজানা মানের সমতাও অজানা → `NULL = NULL` দেয় ==`UNKNOWN`== (তাই সর্বদা `IS NULL` ব্যবহার করতে হয়)।"
+        },
+        {
+          "q": "In SQL 3VL, what do `FALSE AND UNKNOWN` and `TRUE OR UNKNOWN` evaluate to, respectively?",
+          "options": [
+            "UNKNOWN and UNKNOWN",
+            "FALSE and TRUE",
+            "FALSE and UNKNOWN",
+            "UNKNOWN and TRUE"
+          ],
+          "ans": 1,
+          "tag": "PGCB IT",
+          "exp": "`min(0, 0.5) = 0` → ==`FALSE`==; `max(1, 0.5) = 1` → ==`TRUE`==!"
+        },
+        {
+          "q": "Table A has `[1, 1, 2, NULL]` and Table B has `[1, 2, 2, NULL]`. How many rows does `A INNER JOIN B ON A.k = B.k` return?",
+          "options": [
+            "2",
+            "4",
+            "5",
+            "6"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Key `1`: `2 × 1 = 2`; Key `2`: `1 × 2 = 2`; `NULL` ম্যাচ করে না! মোট = `2 + 2` = ==4 rows==।"
+        },
+        {
+          "q": "For the same tables A = `[1, 1, 2, NULL]` and B = `[1, 2, 2, NULL]`, how many rows does `A LEFT OUTER JOIN B ON A.k = B.k` return?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "4টি INNER ম্যাচ + বাম টেবিলের 1টি আনম্যাচড `NULL` সারি = ==5 rows==।"
+        },
+        {
+          "q": "Which statement about `UNION` vs `UNION ALL` is TRUE?",
+          "options": [
+            "UNION ALL is slower because it sorts rows",
+            "UNION removes duplicates and treats two NULLs as equal",
+            "UNION preserves duplicate rows",
+            "UNION ALL requires identical table names"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==`UNION`== ডুপ্লিকেট বাদ দেয় এবং দুটি `NULL`-কে সমান ধরে ১বার রাখে; `UNION ALL` দ্রুত কারণ ডুপ্লিকেট কাটে না।"
+        },
+        {
+          "q": "If a `LEFT JOIN` includes a filter `WHERE right_table.status = 'ACTIVE'`, what happens to unmatched left rows?",
+          "options": [
+            "They are preserved with status = NULL",
+            "They are filtered out, turning the LEFT JOIN into an INNER JOIN",
+            "A runtime error is thrown",
+            "They get status = ACTIVE automatically"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "`NULL = 'ACTIVE'` → `UNKNOWN` হওয়ায় `WHERE` আনম্যাচড সারিগুলো বাদ দেয় → ফলে ==LEFT JOIN পরিণত হয় INNER JOIN-এ==!"
+        },
+        {
+          "q": "Which SQL wildcard pattern in `LIKE` matches strings starting with `B` that have EXACTLY 4 characters?",
+          "options": [
+            "B%",
+            "B___",
+            "B__",
+            "B_*"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "প্রতিটি `_` ঠিক ১টি অক্ষর বোঝায়; `B` + ৩টি `_` = ==`B___`== (ঠিক ৪ অক্ষর)।"
+        },
+        {
+          "q": "What does `NULLIF(10, 10)` return in standard SQL?",
+          "options": [
+            "10",
+            "0",
+            "NULL",
+            "FALSE"
+          ],
+          "ans": 2,
+          "tag": "BCC AP",
+          "exp": "দুটি আর্গুমেন্ট সমান হলে `NULLIF(a, b)` ==`NULL`== ফেরত দেয় (অসমান হলে প্রথমটি `a` দেয়)।"
+        },
+        {
+          "q": "Which SQL set operator returns rows present in the first query but NOT in the second query (called `MINUS` in Oracle)?",
+          "options": [
+            "UNION",
+            "INTERSECT",
+            "EXCEPT",
+            "CROSS JOIN"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`A − B` (Set Difference) হলো ANSI SQL-এ ==`EXCEPT`== (Oracle-এ `MINUS`)।"
+        },
+        {
+          "q": "How does `GROUP BY col` handle multiple rows where `col` is `NULL`?",
+          "options": [
+            "Ignores all NULL rows",
+            "Puts each NULL row into its own separate group",
+            "Groups ALL NULL rows together into a single NULL group",
+            "Raises a constraint error"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`GROUP BY` ও `DISTINCT` ক্লজে সব `NULL` মানকে ==একই একক NULL গ্রুপে== একত্র করা হয়!"
+        },
+        {
+          "q": "Table `Customer` has 12 rows and Table `Branch` has 5 rows. How many rows does `SELECT * FROM Customer CROSS JOIN Branch;` return?",
+          "options": [
+            "12",
+            "17",
+            "60",
+            "5"
+          ],
+          "ans": 2,
+          "tag": "BPDB IT",
+          "exp": "`CROSS JOIN` = Cartesian product = `12 × 5` = ==60 rows==।"
+        },
+        {
+          "q": "What is the meaning of `x BETWEEN 10 AND 20` in SQL?",
+          "options": [
+            "10 < x < 20",
+            "10 <= x <= 20",
+            "10 <= x < 20",
+            "10 < x <= 20"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "SQL-এ `BETWEEN` সর্বদা উভয় প্রান্ত অন্তর্ভুক্ত (**inclusive**) → ==`10 <= x <= 20`=="
+        },
+        {
+          "q": "Which SQL command saves the current transaction’s DML changes permanently to the database?",
+          "options": [
+            "SAVEPOINT",
+            "COMMIT",
+            "GRANT",
+            "TRUNCATE"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==`COMMIT`== (TCL) বর্তমান ট্রানজ্যাকশনের সব পরিবর্তন স্থায়ীভাবে সংরক্ষণ করে।"
+        },
+        {
+          "q": "Table `A(id)` = `[1, 2, 3, 4]` and `B(id)` = `[2, NULL]`. How many rows does `SELECT id FROM A WHERE id NOT IN (SELECT id FROM B);` return?",
+          "options": [
+            "3",
+            "2",
+            "1",
+            "0"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "`id NOT IN (2, NULL)` ≡ `id != 2 AND id != NULL` → `TRUE AND UNKNOWN` = `UNKNOWN` (বা `FALSE`)! ফলে ==0 rows== রিটার্ন হয়!"
+        },
+        {
+          "q": "Which construct safely avoids the `NOT IN` NULL trap without needing an extra `IS NOT NULL` filter?",
+          "options": [
+            "!= ANY",
+            "NOT EXISTS",
+            "!= ALL",
+            "HAVING COUNT(*)"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "==`NOT EXISTS`== (বা `LEFT JOIN ... WHERE right.pk IS NULL`) কেবল ম্যাচিং সারির অস্তিত্ব চেক করে — NULL-এ কখনো ভেঙে পড়ে না!"
+        },
+        {
+          "q": "For salaries `[100, 90, 90, 80]`, what values does `DENSE_RANK() OVER (ORDER BY sal DESC)` assign?",
+          "options": [
+            "1, 2, 3, 4",
+            "1, 2, 2, 4",
+            "1, 2, 2, 3",
+            "1, 1, 2, 3"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`DENSE_RANK()` টাই হলে সমান র্যাংক দেয় ও কোনো সংখ্যা এড়ায় না → ==`1, 2, 2, 3`== (`RANK()` দিত `1, 2, 2, 4`)।"
+        },
+        {
+          "q": "Which ranking function produces gaps after ties (e.g., `1, 2, 2, 4`)?",
+          "options": [
+            "ROW_NUMBER()",
+            "RANK()",
+            "DENSE_RANK()",
+            "NTILE()"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==`RANK()`== টাইয়ের পর স্কিপ/গ্যাপ তৈরি করে (`1, 2, 2, 4`)।"
+        },
+        {
+          "q": "Which SQL query accurately returns the 2nd highest salary even when multiple employees tie for the highest salary?",
+          "options": [
+            "SELECT sal FROM Emp ORDER BY sal DESC LIMIT 1 OFFSET 1;",
+            "SELECT MAX(sal) FROM Emp WHERE sal < (SELECT MAX(sal) FROM Emp);",
+            "SELECT MIN(sal) FROM Emp WHERE sal < (SELECT MAX(sal) FROM Emp);",
+            "SELECT sal FROM Emp WHERE sal = MAX(sal) - 1;"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==`SELECT MAX(sal) FROM Emp WHERE sal < (SELECT MAX(sal) FROM Emp);`== সর্বোচ্চ বেতনের চেয়ে কম বেতনগুলোর সর্বোচ্চটি দেয় (টাই ও NULL-নিরাপদ!)।"
+        },
+        {
+          "q": "In SQL, what is `x > ALL (10, 20, 30)` logically equivalent to (assuming no NULLs)?",
+          "options": [
+            "x > 10",
+            "x > 20",
+            "x > 30",
+            "x = 30"
+          ],
+          "ans": 2,
+          "tag": "PGCB IT",
+          "exp": "`ALL` মানে সবার চেয়ে বড় → `x > MAX(10, 20, 30)` অর্থাৎ ==`x > 30`=="
+        },
+        {
+          "q": "Which operator is equivalent to `IN` in standard SQL?",
+          "options": [
+            "= ALL",
+            "= ANY",
+            "EXISTS",
+            "BETWEEN"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "তালিকার যেকোনো একটির সাথে সমান ⇒ `IN` ≡ ==`= ANY`== (আর `NOT IN` ≡ `<> ALL`)।"
+        },
+        {
+          "q": "Where can a Window Function such as `ROW_NUMBER() OVER (...)` NOT be placed directly?",
+          "options": [
+            "SELECT list",
+            "ORDER BY clause",
+            "WHERE clause",
+            "Inside a CTE definition"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Window Function `SELECT` ধাপে গণনা হয় — তাই ==`WHERE` clause== (বা `GROUP BY`/`HAVING`)-এ সরাসরি ব্যবহার অবৈধ!"
+        },
+        {
+          "q": "Which window function retrieves the value from the PREVIOUS row within a partition without using a self-join?",
+          "options": [
+            "LEAD()",
+            "LAG()",
+            "FIRST_VALUE()",
+            "NTILE()"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==`LAG()`== আগের সারির মান আনে; `LEAD()` পরের সারির মান আনে।"
+        },
+        {
+          "q": "Which feature allows SQL to express recursive / transitive closure queries such as finding an entire employee reporting tree?",
+          "options": [
+            "Simple View",
+            "Recursive CTE (WITH RECURSIVE)",
+            "DISTINCT",
+            "HAVING"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Anchor + Recursive মেম্বারযুক্ত ==`WITH RECURSIVE` CTE== গ্রাফ/হায়ারার্কি/Transitive Closure প্রকাশ করে।"
+        },
+        {
+          "q": "Which statement accurately describes a standard (non-materialized) SQL View?",
+          "options": [
+            "It physically copies all table rows onto disk",
+            "It is a virtual table storing only the query definition",
+            "It cannot be used for security",
+            "It automatically creates a B+ Tree index"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "সাধারণ ভিউ হলো ==Virtual Table== — কোনো ডেটা ডিস্কে কপি করে না, কেবল কুয়েরি ডেফিনিশন রাখে।"
+        },
+        {
+          "q": "A view that physically caches its query result on disk for fast analytical reads and must be refreshed when base data changes is called a:",
+          "options": [
+            "Simple View",
+            "Inline View",
+            "Materialized View",
+            "Read-only Alias"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "==Materialized View== (SQL Server-এ Indexed View) ফলাফল ডিস্কে সংরক্ষণ করে ও `REFRESH` করতে হয়।"
+        },
+        {
+          "q": "What does `WITH CHECK OPTION` enforce on an updatable SQL view?",
+          "options": [
+            "Prevents SELECT without a password",
+            "Rejects INSERT/UPDATE rows that do not satisfy the view’s WHERE clause",
+            "Encrypts view output",
+            "Converts the view into a materialized view"
+          ],
+          "ans": 1,
+          "tag": "BCC AP",
+          "exp": "==`WITH CHECK OPTION`== নিশ্চিত করে যে ভিউ দিয়ে যোগ বা আপডেট করা সারি অবশ্যই ভিউয়ের `WHERE` শর্ত মেনে চলবে।"
+        },
+        {
+          "q": "Which of the following is TRUE about a User-Defined Function (UDF) compared to a Stored Procedure?",
+          "options": [
+            "A UDF can execute COMMIT and ROLLBACK freely",
+            "A UDF MUST return a value and can be called inside a SELECT clause",
+            "A Stored Procedure can be called directly in a WHERE clause",
+            "A UDF cannot accept input parameters"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==UDF অবশ্যই ১টি মান return করে এবং `SELECT`/`WHERE` ক্লজে ব্যবহার করা যায়== (কিন্তু সাধারণত `COMMIT`/DML নিষিদ্ধ)।"
+        },
+        {
+          "q": "Which type of trigger executes automatically to allow updates on a complex (multi-table join) view?",
+          "options": [
+            "BEFORE INSERT",
+            "AFTER UPDATE",
+            "INSTEAD OF",
+            "ON TRUNCATE"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "কমপ্লেক্স ভিউয়ের ওপর DML এলে ভিউর বদলে ==`INSTEAD OF`== ট্রিগার চলে বেস টেবিলগুলোতে কাস্টম আপডেট ঘটায়।"
+        },
+        {
+          "q": "What is the correct lifecycle order of an explicit SQL Cursor?",
+          "options": [
+            "OPEN → DECLARE → FETCH → CLOSE",
+            "DECLARE → OPEN → FETCH → CLOSE → DEALLOCATE",
+            "FETCH → OPEN → DECLARE → CLOSE",
+            "DECLARE → FETCH → OPEN → DEALLOCATE"
+          ],
+          "ans": 1,
+          "tag": "BPDB IT",
+          "exp": "সঠিক ক্রম: ==`DECLARE → OPEN → FETCH → CLOSE → DEALLOCATE`=="
+        },
+        {
+          "q": "Which SQL query detects duplicate email addresses in a `Customer` table?",
+          "options": [
+            "SELECT email FROM Customer WHERE COUNT(*) > 1;",
+            "SELECT email, COUNT(*) FROM Customer GROUP BY email HAVING COUNT(*) > 1;",
+            "SELECT DISTINCT email FROM Customer;",
+            "SELECT email FROM Customer ORDER BY email DESC;"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "গ্রুপ করে অ্যাগ্রিগেট ফিল্টার: ==`GROUP BY email HAVING COUNT(*) > 1`=="
+        },
+        {
+          "q": "In a correlated subquery, how often is the inner query logically evaluated?",
+          "options": [
+            "Only once before the outer query starts",
+            "Once for each candidate row of the outer query",
+            "Only once after the outer query finishes",
+            "Never (it is skipped by the optimizer)"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "বাইরের কলাম রেফার করার কারণে Correlated Subquery যৌক্তিকভাবে ==বাইরের প্রতিটি সারির জন্য ১ বার== চলে।"
+        },
+        {
+          "q": "Which defense is the gold standard against SQL Injection attacks in banking applications?",
+          "options": [
+            "Hiding SQL errors from HTML",
+            "Using Parameterized Queries / Prepared Statements",
+            "Converting input to uppercase",
+            "Using Views instead of tables"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Parameterized Queries / Prepared Statements== কোড ও ইউজার ডেটা সম্পূর্ণ আলাদা করে — ফলে SQL Injection অসম্ভব হয়!"
+        },
+        {
+          "q": "Given `Emp(id, name, mgr_id, sal)`, which query finds employees who earn MORE than their own manager?",
+          "options": [
+            "SELECT e.name FROM Emp e JOIN Emp m ON e.id = m.mgr_id WHERE e.sal > m.sal;",
+            "SELECT e.name FROM Emp e JOIN Emp m ON e.mgr_id = m.id WHERE e.sal > m.sal;",
+            "SELECT name FROM Emp WHERE sal > MAX(sal);",
+            "SELECT name FROM Emp WHERE mgr_id IS NULL;"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "কর্মী `e`-এর ম্যানেজার হলো `m` যেখানে ==`e.mgr_id = m.id`==; এরপর শর্ত `e.sal > m.sal`!"
+        },
+        {
+          "q": "Which of the following inference rules is INVALID for functional dependencies?",
+          "options": [
+            "If X → YZ, then X → Y and X → Z",
+            "If XY → Z, then X → Z and Y → Z",
+            "If X → Y and WY → Z, then WX → Z",
+            "If X → Y and X → Z, then X → YZ"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "ডানপক্ষ (RHS) ভাঙা বৈধ (Decomposition rule), কিন্তু **বামপক্ষ (LHS) ভাঙা সম্পূর্ণ অবৈধ!** `XY → Z` থেকে `X → Z` বা `Y → Z` সিদ্ধান্ত নেওয়া যায় না। সঠিক উত্তর: ==If XY → Z, then X → Z and Y → Z=="
+        },
+        {
+          "q": "Given R(A, B, C, D, E) with F = { A → B, BC → E, ED → A }, which attribute(s) MUST appear in every candidate key?",
+          "options": [
+            "A and B",
+            "C and D",
+            "B and E",
+            "Only D"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "LHS-এ আছে `{A, B, C, D, E}` এবং RHS-এ আছে `{B, E, A}`। তাই **L-Only** (যারা কখনো ডানপক্ষে আসেনি) হলো `{C, D}`। ফলে `C` ও `D` প্রতিটি Candidate Key-তে অবশ্যই থাকবে! (CK গুলো: `ACD, BCD, CDE`)। সঠিক উত্তর: ==C and D=="
+        },
+        {
+          "q": "How many candidate keys does R(A, B, C, D) have under F = { AB → C, C → D, D → A }?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "L-Only হলো `{B}` (B কখনো RHS-এ নেই!), R-Only = `∅`, M = `{A, C, D}`। পরীক্ষা করো:\n• `BA⁺ = {A,B,C,D}` ✓ (CK)\n• `BC⁺ = {B,C,D,A}` ✓ (CK)\n• `BD⁺ = {B,D,A,C}` ✓ (CK)\nমোট Candidate Key = ==3== (`AB, BC, BD`)।"
+        },
+        {
+          "q": "For relation R(A, B, C, D, E) with F = { AB → C, B → D, C → E }, which attributes are Non-Prime?",
+          "options": [
+            "C, D, E",
+            "D, E only",
+            "B, C, D",
+            "A, B only"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "L-Only = `{A, B}` (`A` ও `B` ডানপক্ষে নেই!)। `(AB)⁺ = {A, B, C, D, E}` ⇒ একমাত্র Candidate Key = `AB`। তাই Prime = `{A, B}` এবং Non-Prime = ==`{C, D, E}`==।"
+        },
+        {
+          "q": "Deleting the only customer of a newly opened bank branch accidentally erases the branch address and phone number. This is an example of:",
+          "options": [
+            "Insertion Anomaly",
+            "Deletion Anomaly",
+            "Modification Anomaly",
+            "Lost Update Anomaly"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "একটি টুপল (গ্রাহক) মুছে ফেলার ফলে অন্য একটি স্বতন্ত্র তথ্য (শাখার ঠিকানা ও ফোন) অজান্তেই হারিয়ে যাওয়াকে **==Deletion Anomaly==** বলে।"
+        },
+        {
+          "q": "Which statement about Armstrong’s Axioms is TRUE?",
+          "options": [
+            "They are sound but incomplete",
+            "They are complete but unsound",
+            "They are both sound and complete",
+            "Union must be added as a 4th independent axiom"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Reflexivity, Augmentation ও Transitivity হলো **==both sound and complete==** — কোনো ভুল FD তৈরি করে না (Sound) এবং `F⁺`-এর সব বৈধ FD তৈরি করতে সক্ষম (Complete)। Union/Decomposition এগুলো থেকেই প্রমাণ করা যায়।"
+        },
+        {
+          "q": "An attribute that does NOT appear on either side (LHS or RHS) of any functional dependency in F:",
+          "options": [
+            "Is never part of any candidate key",
+            "Must be in every candidate key",
+            "Is always a non-prime attribute",
+            "Can be dropped from the relation schema"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "কোনো FD-তেই না থাকা (None/Isolated) অ্যাট্রিবিউট অন্য কোনো অ্যাট্রিবিউট থেকে নির্ণীত হতে পারে না। তাই `X⁺ = R` পেতে হলে এটি **==must be in every candidate key==**!"
+        },
+        {
+          "q": "Let F = { A → B, B → C, A → C }. Which of the following is the minimal (canonical) cover?",
+          "options": [
+            "{ A → B, A → C }",
+            "{ A → B, B → C }",
+            "{ B → C, A → C }",
+            "{ A → B, B → C, A → C }"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Transitivity অনুযায়ী `A → B` এবং `B → C` থেকেই `A → C` পাওয়া যায় (`A⁺ = {A, B, C}`)। তাই `A → C` Redundant — বাদ দিলে ==`{ A → B, B → C }`==।"
+        },
+        {
+          "q": "What is the maximum possible number of candidate keys in a relation with 4 attributes?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "16"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Sperner’s theorem অনুযায়ী `n` অ্যাট্রিবিউটে সর্বোচ্চ Candidate Key = `C(n, ⌊n/2⌋)`। `n = 4` ⇒ `C(4, 2) = [[4×3|2]]` = ==6== (যেমন সব 2-অ্যাট্রিবিউট কম্বিনেশন: `AB, AC, AD, BC, BD, CD`)।"
+        },
+        {
+          "q": "Which condition guarantees that a binary decomposition R = R₁ ∪ R₂ is Lossless-Join under F?",
+          "options": [
+            "R₁ ∩ R₂ = ∅",
+            "(R₁ ∩ R₂) → R₁  OR  (R₁ ∩ R₂) → R₂",
+            "F = F₁ ∪ F₂",
+            "Both R₁ and R₂ must be in BCNF"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Binary Lossless-Join শর্ত হলো কমন অ্যাট্রিবিউট সেটটি অন্তত `R₁` অথবা `R₂`-এর Superkey হবে, অর্থাৎ ==`(R₁ ∩ R₂) → R₁ OR (R₁ ∩ R₂) → R₂`==।"
+        },
+        {
+          "q": "Decomposing R(A, B, C) with F = { A → B, C → B } into R₁(A, B) and R₂(B, C) is:",
+          "options": [
+            "Lossless and dependency preserving",
+            "Lossy and dependency preserving",
+            "Lossless but not dependency preserving",
+            "Lossy and not dependency preserving"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "• **Lossless Check**: `R₁ ∩ R₂ = {B}`। `B⁺ = {B}` — এটি `R₁` বা `R₂` কারোরই সুপারকি নয় ⇒ **Lossy!**\n• **Dep. Pres. Check**: `A → B` আছে `R₁`-এ এবং `C → B` আছে `R₂`-এ ⇒ **Dependency Preserving!**\nসঠিক উত্তর: ==Lossy and dependency preserving=="
+        },
+        {
+          "q": "Given F = { A → B, B → C, C → A }, which statement about Minimal Cover is TRUE?",
+          "options": [
+            "It is strictly unique",
+            "It has 2 FDs",
+            "It is NOT unique (multiple minimal covers exist)",
+            "It has no cycle"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "চক্রাকার সমতা (`A↔B↔C`)-তে ক্রম বদলালে একাধিক সমতুল্য Minimal Cover হয় — যেমন `{A→B, B→C, C→A}` এবং `{A→C, C→B, B→A}`! তাই ==It is NOT unique==।"
+        },
+        {
+          "q": "A bad (lossy) decomposition creates problems on Natural Join because it generates:",
+          "options": [
+            "Fewer tuples than the original relation",
+            "NULL primary keys in every table",
+            "Extra false (spurious) tuples",
+            "Duplicate column names"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "সর্বদা `R ⊆ π_R₁(R) ⋈ π_R₂(R)` হয় — কোনো প্রকৃত টুপল হারায় না, বরং বাড়তি মিথ্যা বা **==extra false (spurious) tuples==** তৈরি হয়!"
+        },
+        {
+          "q": "For any two attribute sets X and Y under FD set F, which relation ALWAYS holds?",
+          "options": [
+            "(X ∪ Y)⁺ = X⁺ ∪ Y⁺",
+            "X⁺ ∪ Y⁺ ⊆ (X ∪ Y)⁺",
+            "(X ∩ Y)⁺ = X⁺ ∩ Y⁺",
+            "(X⁺)⁺ ≠ X⁺"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "`X ⊆ X∪Y` এবং `Y ⊆ X∪Y` হওয়ায় Monotonicity অনুযায়ী `X⁺ ⊆ (X∪Y)⁺` এবং `Y⁺ ⊆ (X∪Y)⁺`, অর্থাৎ ==`X⁺ ∪ Y⁺ ⊆ (X ∪ Y)⁺`==। (উদাহরণ: `AB → C` থাকলে সমান চিহ্ন মিথ্যা!)।"
+        },
+        {
+          "q": "Which of the following FDs is TRIVIAL?",
+          "options": [
+            "AB → C",
+            "AB → BC",
+            "ABC → AC",
+            "A → B"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`X → Y` ট্রাইভিয়াল হবে যদি এবং কেবল যদি `Y ⊆ X` হয়। এখানে `{A, C} ⊆ {A, B, C}` ⇒ ==`ABC → AC`== ট্রাইভিয়াল (`AB → BC` কেবল non-trivial, কারণ `C ∉ AB`)।"
+        },
+        {
+          "q": "Given R(A, B, C, D) with F = { A → B, B → C, C → D }. What is the minimal cover?",
+          "options": [
+            "{ A → B, B → C, C → D }",
+            "{ A → D, B → C }",
+            "{ A → B, A → C, A → D }",
+            "{ A → C, C → D }"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "সব RHS singleton, সব LHS singleton, এবং কোনো একটি FD বাদ দিলে অন্যগুলো দিয়ে তা ফিরে পাওয়া যায় না (যেমন `B → C` বাদ দিলে `B⁺ = {B}`)। তাই ==`{ A → B, B → C, C → D }`== নিজেই Minimal Cover!"
+        },
+        {
+          "q": "In the Chase Table (Tableau) test for n-ary lossless-join decomposition, if a conflict arises between `aⱼ` and `bᵢⱼ` in column j, which symbol wins?",
+          "options": [
+            "Always bᵢⱼ",
+            "Always aⱼ",
+            "The symbol from the largest relation",
+            "The symbol from the first row only"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Chase Table-এ `aⱼ` হলো আসল সম্পর্কিত মান (distinguished variable)। দুটি সারির মান এক করার সময় যদি একটি `aⱼ` ও অন্যটি `bᵢⱼ` হয়, তবে **==always aⱼ==** প্রাধান্য পায়!"
+        },
+        {
+          "q": "Which statement about testing FD equivalence (F ≡ G) is CORRECT?",
+          "options": [
+            "Just check that F and G have the same number of FDs",
+            "Check only F ⊆ G⁺",
+            "Check both F ⊆ G⁺ and G ⊆ F⁺",
+            "Compare only the LHS attributes"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "দুটি FD সেটের সমতার সংজ্ঞাই হলো `F⁺ = G⁺`, যার ব্যবহারিক পরীক্ষা: **==check both F ⊆ G⁺ and G ⊆ F⁺==**।"
+        },
+        {
+          "q": "For R(A, B, C, D) with F = { A → B, B → C, C → D, D → A }, what is A⁺ and how many candidate keys exist?",
+          "options": [
+            "A⁺ = {A, B}; 1 CK",
+            "A⁺ = {A, B, C, D}; 4 CKs",
+            "A⁺ = {A, B, C}; 2 CKs",
+            "A⁺ = {A, B, C, D}; 1 CK"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "চক্র `A → B → C → D → A`-এর কারণে প্রতিটি একক অ্যাট্রিবিউটের ক্লোজারই `{A, B, C, D}`! তাই `A⁺ = {A, B, C, D}` এবং Candidate Key মোট ==4টি== (`A, B, C, D`)।"
+        },
+        {
+          "q": "Can a functional dependency be PROVEN to hold universally by inspecting a single valid table instance (snapshot)?",
+          "options": [
+            "Yes, always",
+            "Yes, if there are more than 100 rows",
+            "No — a snapshot can only disprove (violate) an FD, not prove it",
+            "Only for numeric columns"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "FD হলো **schema-level semantic business rule**। কোনো বর্তমান স্ন্যাপশট দেখে কেবল **লঙ্ঘন** প্রমাণ করা যায় (দুটি সারিতে `t₁[X] = t₂[X]` কিন্তু `t₁[Y] ≠ t₂[Y]`), কিন্তু ভবিষ্যতেও সত্য থাকবে তা প্রমাণ করা যায় না! সঠিক উত্তর: ==No — a snapshot can only disprove (violate) an FD, not prove it=="
+        },
+        {
+          "q": "Which Normal Form ALWAYS guarantees BOTH Lossless-Join AND Dependency-Preserving decomposition?",
+          "options": [
+            "2NF",
+            "3NF",
+            "BCNF",
+            "4NF"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "**==3NF==** (Bernstein’s Synthesis Algorithm-এর মাধ্যমে) সর্বদা Lossless-Join এবং Dependency Preservation দুটোই নিশ্চিত করে। BCNF সর্বদা Lossless হলেও Dependency হারাতে পারে!"
+        },
+        {
+          "q": "Every relation schema with EXACTLY two attributes R(A, B) is ALWAYS in:",
+          "options": [
+            "Only 1NF",
+            "Only 2NF",
+            "Only 3NF, not BCNF",
+            "BCNF"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE",
+          "exp": "২টি অ্যাট্রিবিউটে সম্ভাব্য Non-trivial FD কেবল `A → B` বা `B → A` (বা দুটোই, বা কোনোটিই না) — সব ক্ষেত্রেই LHS একটি Superkey! তাই তা **==সর্বদা BCNF==**।"
+        },
+        {
+          "q": "Given R(A, B, C) with F = { AB → C, C → B }. What is the highest normal form of R?",
+          "options": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "BCNF"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "CKs = `{AB, AC}` ⇒ সবাই Prime (`Non-Prime = ∅`) ⇒ **3NF ✓**! কিন্তু `C → B`-এ `C` Superkey নয় ⇒ **BCNF ✗**। সঠিক উত্তর: ==3NF=="
+        },
+        {
+          "q": "A relation is in 3NF and has NO overlapping candidate keys. It is GUARANTEED to be in:",
+          "options": [
+            "2NF only",
+            "BCNF",
+            "4NF",
+            "5NF"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "3NF কিন্তু BCNF নয় — এর একমাত্র কারণ হলো কোনো Non-SK → Prime FD, যা কেবল Overlapping Candidate Keys থাকলেই সম্ভব! তাই overlapping না থাকলে তা **==নিশ্চিতভাবে BCNF==**।"
+        },
+        {
+          "q": "In R(A, B, C, D) with CK = { AB } and FD B → C (where C is non-prime), which normal form is violated FIRST?",
+          "options": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "BCNF"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`B` হলো Candidate Key `AB`-এর একটি প্রকৃত উপসেট, এবং `C` হলো Non-Prime ⇒ এটি একটি **Partial FD**! তাই প্রথমেই **==2NF==** ভঙ্গ হয়েছে।"
+        },
+        {
+          "q": "Which of the following is automatically in 2NF regardless of its functional dependencies?",
+          "options": [
+            "Any table with 4 columns",
+            "Any table where every candidate key is a single attribute",
+            "Any table with composite primary key",
+            "Any table with foreign keys"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "একক-অ্যাট্রিবিউট Candidate Key-এর কোনো অ-শূন্য প্রকৃত উপসেট (proper non-empty subset) নেই বলে Partial FD সম্ভব নয়! তাই **==every CK is a single attribute==** হলেই স্বয়ংক্রিয়ভাবে 2NF।"
+        },
+        {
+          "q": "Employee(EmpID, Phone, Email) stores 2 independent phone numbers and 3 independent email addresses per employee using 6 rows. What normal form is violated?",
+          "options": [
+            "2NF",
+            "3NF",
+            "BCNF",
+            "4NF"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "কোনো Non-trivial FD নেই (All-key ⇒ BCNF ✓), কিন্তু দুটি স্বাধীন multivalued অ্যাট্রিবিউট (`EmpID ↠ Phone`, `EmpID ↠ Email`) `2 × 3 = 6` কার্টেসিয়ান সারি তৈরি করছে ⇒ **==4NF==** লঙ্ঘিত!"
+        },
+        {
+          "q": "If X → Y holds in relation R, which statement about Multivalued Dependency (MVD) is TRUE?",
+          "options": [
+            "X ↠ Y always holds",
+            "X ↠ Y never holds",
+            "Y ↠ X always holds",
+            "Only if R is in 4NF"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "প্রতিটি Functional Dependency একটি বিশেষ Multivalued Dependency! অর্থাৎ `X → Y ⇒` **==`X ↠ Y always holds`==** (বিপরীতটি সত্য নয়!)।"
+        },
+        {
+          "q": "5NF (Project-Join Normal Form / PJNF) specifically eliminates anomalies caused by:",
+          "options": [
+            "Partial dependencies",
+            "Transitive dependencies",
+            "Non-trivial Join Dependencies not implied by CKs",
+            "Null foreign keys"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "**==5NF (PJNF)==** দূর করে এমন Non-trivial Join Dependency যা Candidate Keys দ্বারা implied নয় (যেমন ৩-মুখী `Supplier–Part–Project` চক্রাকার সম্পর্ক)।"
+        },
+        {
+          "q": "In the 3NF Synthesis Algorithm, why do we add an extra relation containing a Candidate Key if none of the synthesized tables already contains one?",
+          "options": [
+            "To improve SELECT speed",
+            "To guarantee Lossless-Join property",
+            "To satisfy 1NF atomicity",
+            "To convert 3NF to 4NF"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Minimal Cover গ্রুপ করে টেবিল বানালে Dependency Preservation নিশ্চিত হয়; কিন্তু **==Lossless-Join==** নিশ্চিত করতে অন্তত একটি টেবিলে মূল Candidate Key থাকা বাধ্যতামূলক!"
+        },
+        {
+          "q": "Consider R(A, B, C, D) with F = { A → B, B → C, C → D }. What is its highest normal form?",
+          "options": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "BCNF"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "CK = `{A}` (একক অ্যাট্রিবিউট ⇒ 2NF ✓)। কিন্তু `B → C` ও `C → D`-এ `B, C` সুপারকি নয় এবং `C, D` Non-Prime ⇒ Transitive FD ⇒ 3NF ✗! সর্বোচ্চ NF = ==2NF=="
+        },
+        {
+          "q": "What is the main difference between Star Schema and Snowflake Schema in OLAP data warehouses?",
+          "options": [
+            "Star normalizes dimensions to 3NF; Snowflake denormalizes",
+            "Star keeps denormalized dimensions for fewer joins; Snowflake normalizes dimensions",
+            "Star cannot hold foreign keys",
+            "Snowflake does not use a fact table"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "**==Star Schema==** Dimension টেবিলগুলো Denormalized রাখে যাতে কম Join-এ দ্রুত বিশ্লেষণ হয়; **Snowflake Schema** Dimension গুলোকে 3NF-এ ভেঙে স্পেস বাঁচায় কিন্তু Join বাড়ায়।"
+        },
+        {
+          "q": "Which statement about BCNF decomposition of a relation R is ALWAYS true?",
+          "options": [
+            "It is lossless and dependency preserving",
+            "It is lossless, but may NOT be dependency preserving",
+            "It is dependency preserving, but may be lossy",
+            "It always removes MVDs"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "BCNF Decomposition `X → Y`-এ `XY` ও `R − Y` বানায় যেখানে `(XY) ∩ (R−Y) = X → Y` ⇒ **সর্বদা Lossless**, তবে **Dependency Preservation নাও থাকতে পারে**! সঠিক উত্তর: ==It is lossless, but may NOT be dependency preserving=="
+        },
+        {
+          "q": "For an officer having 4 languages and 5 projects (independent), splitting from 1 un-split BCNF table into two 4NF tables changes rows per officer from:",
+          "options": [
+            "9 to 20",
+            "20 to 9",
+            "16 to 9",
+            "20 to 4"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "একত্রে রাখলে `m × n = 4 × 5 = 20` সারি; 4NF-এ ভাঙলে `m + n = 4 + 5 = 9` সারি! সঠিক উত্তর: ==20 to 9=="
+        },
+        {
+          "q": "Which of the following is the TRUE inclusion hierarchy of normal forms?",
+          "options": [
+            "1NF ⊆ 2NF ⊆ 3NF ⊆ BCNF ⊆ 4NF ⊆ 5NF",
+            "5NF ⊆ 4NF ⊆ BCNF ⊆ 3NF ⊆ 2NF ⊆ 1NF",
+            "3NF ⊆ BCNF ⊆ 2NF ⊆ 1NF",
+            "BCNF ⊆ 4NF ⊆ 3NF"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "প্রতিটি উচ্চতর নরমাল ফর্ম তার নিচের সবগুলোর শর্ত পূরণ করে — তাই সেট-অন্তর্ভুক্তি হিসেবে **==5NF ⊆ 4NF ⊆ BCNF ⊆ 3NF ⊆ 2NF ⊆ 1NF==** (প্রতিটি BCNF টেবিল অবশ্যই 3NF!)।"
+        },
+        {
+          "q": "Storing `UnitPriceAtPurchase` inside an `OrderItem` table alongside a FK to `Product(UnitPrice)` is an example of:",
+          "options": [
+            "A 1NF violation error",
+            "Intentional controlled denormalization for historical snapshot accuracy",
+            "A 5NF cyclic join dependency",
+            "A dangling pointer"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "পণ্যের দাম ভবিষ্যতে বদলালেও পুরোনো ইনভয়েস/রসিদের দাম অপরিবর্তিত রাখতে `UnitPriceAtPurchase` কপি রাখা একটি **==intentional controlled denormalization==**!"
+        },
+        {
+          "q": "In R(A, B, C, D) with F = { A → B, B → C, C → A }, Candidate Keys are {AD, BD, CD}. What is its highest normal form?",
+          "options": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "BCNF"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "CKs = `{AD, BD, CD}` ⇒ Prime = `{A, B, C, D}` (Non-Prime = `∅`) ⇒ **3NF ✓**! কিন্তু `A → B`-এ `A` সুপারকি নয় (কারণ `D` নেই!) ⇒ **BCNF ✗**। সর্বোচ্চ NF = ==3NF=="
+        },
+        {
+          "q": "Which constraint characterizes a Trivial MVD `X ↠ Y` in relation R?",
+          "options": [
+            "X ∩ Y = ∅",
+            "Y ⊆ X  or  X ∪ Y = R",
+            "X is always a composite key",
+            "R has only 1 row"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "MVD `X ↠ Y` ট্রাইভিয়াল হবে যদি **`Y ⊆ X` অথবা `X ∪ Y = R`** হয় (কারণ তখন অন্য কোনো স্বাধীন তৃতীয় সেট `Z = R − XY` থাকে না!)। সঠিক উত্তর: ==Y ⊆ X or X ∪ Y = R=="
+        },
+        {
+          "q": "When normalizing a table strictly for **Core Banking Ledger Transactions** (high-concurrency balance transfers), DBAs strongly prefer:",
+          "options": [
+            "Unnormalized single flat table",
+            "3NF / BCNF for ACID integrity",
+            "Star Schema with duplicated customer info",
+            "CSV text files"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "কোর ব্যাংকিং OLTP লেনদেনে Modification Anomaly সম্পূর্ণ রোধ ও ACID ইনটিগ্রিটি বজায় রাখতে **==3NF / BCNF==** অপরিহার্য।"
+        },
+        {
+          "q": "Which normal form allows a non-trivial FD `X → A` where X is NOT a superkey, provided A is a prime attribute?",
+          "options": [
+            "Only BCNF",
+            "3NF (not BCNF)",
+            "4NF",
+            "5NF"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "**==3NF==** `X → A`-কে অনুমতি দেয় যখন `A` Prime হয় (এমনকি `X` সুপারকি না হলেও), কিন্তু BCNF-এ এই ছাড়টি সম্পূর্ণ নিষিদ্ধ!"
+        },
+        {
+          "q": "What is the average rotational latency of a 7200 RPM hard disk drive?",
+          "options": [
+            "2.08 ms",
+            "4.17 ms",
+            "8.33 ms",
+            "16.67 ms"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "1 full revolution = `[[60|7200]] s = 8.33 ms`। গড় rotational latency = **½ revolution** = `[[8.33|2]]` = ==4.17 ms==।"
+        },
+        {
+          "q": "A file has 50,000 records of 150 bytes each stored unspanned in 4096-byte blocks. What is the blocking factor (bfr) and number of blocks?",
+          "options": [
+            "bfr = 27, blocks = 1,852",
+            "bfr = 28, blocks = 1,786",
+            "bfr = 27, blocks = 1,851",
+            "bfr = 26, blocks = 1,924"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "`bfr = ⌊[[4096|150]]⌋ = ⌊27.306⌋ = 27`। মোট ব্লক `b = ⌈[[50,000|27]]⌉ = ⌈1851.85⌉ = 1,852`। সঠিক উত্তর: ==bfr = 27, blocks = 1,852=="
+        },
+        {
+          "q": "How many wasted bytes per block remain in the unspanned setup of B = 4096 B and R = 150 B?",
+          "options": [
+            "27 bytes",
+            "46 bytes",
+            "104 bytes",
+            "150 bytes"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "মোট ব্যবহৃত = `bfr × R = 27 × 150 = 4,050 B`। অপচয় = `4,096 − 4,050` = ==46 bytes==।"
+        },
+        {
+          "q": "Which index type is ALWAYS Dense (never Sparse)?",
+          "options": [
+            "Primary Index",
+            "Clustering Index",
+            "Secondary Index",
+            "Multi-level L2 Index"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "**==Secondary Index==** একটি unsorted (non-ordering) কলামের ওপর তৈরি হয়, তাই প্রতিটি রেকর্ডের জন্যই ১টি এন্ট্রি থাকা বাধ্যতামূলক — এটি কখনোই Sparse হতে পারে না!"
+        },
+        {
+          "q": "Given B = 512 B, search key K = 9 B, block pointer P_b = 6 B, and record pointer P_r = 7 B, what is the maximum INTERNAL order `p` of a B+-Tree?",
+          "options": [
+            "24",
+            "31",
+            "34",
+            "56"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "B+-Tree Internal নোডে কোনো `P_r` নেই: `p·P_b + (p−1)·K ≤ B` ⇒ `6p + 9(p−1) ≤ 512` ⇒ `15p ≤ 521` ⇒ `p = ⌊521/15⌋` = ==34==। (24 হলো B-Tree, আর 31 হলো B+-Tree Leaf!)।"
+        },
+        {
+          "q": "For the same parameters (B = 512, K = 9, P_b = 6, P_r = 7), what is the maximum order `p` of a standard B-Tree?",
+          "options": [
+            "22",
+            "24",
+            "31",
+            "34"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "B-Tree-তে প্রতিটি নোডে `P_r` থাকে: `6p + 16(p−1) ≤ 512` ⇒ `22p ≤ 528` ⇒ `p` = ==24==।"
+        },
+        {
+          "q": "Why do modern RDBMS engines (PostgreSQL, MySQL InnoDB, Oracle) prefer B+-Trees over B-Trees?",
+          "options": [
+            "B+-Trees allow duplicate keys only",
+            "B+-Trees keep data pointers only in linked leaves, giving higher fan-out, shorter height, and fast range scans",
+            "B+-Trees take less memory in leaf nodes",
+            "B+-Trees never need node splitting"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "B+-Tree-এর Internal নোডে ডেটা পয়েন্টার না থাকায় **Fan-out বেশি ও উচ্চতা কম**, এবং পাতাগুলো লিংকড লিস্টে যুক্ত থাকায় **Range Query অসাধারণ দ্রুত**! সঠিক উত্তর: ==B+-Trees keep data pointers only in linked leaves, giving higher fan-out, shorter height, and fast range scans=="
+        },
+        {
+          "q": "During a B+-Tree LEAF node split, what happens to the separator key sent to the parent node?",
+          "options": [
+            "It is deleted from both leaves",
+            "It is moved (pushed up) and removed from the leaf",
+            "It is copied up (remains in the right leaf too)",
+            "It is placed in the root only"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "সব ডেটা পয়েন্টার পাতায় থাকা বাধ্যতামূলক বলে **Leaf Split-এ কী-টি ==copied up== হয়** (ডান পাতাতেও থাকে, প্যারেন্টেও কপি যায়!)। কেবল Internal Split-এ *push up* হয়!"
+        },
+        {
+          "q": "How many Primary (or Clustering) indexes can a single database table have at most?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "Unlimited"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "একটি টেবিলের ফিজিক্যাল রেকর্ডগুলো একসাথে কেবল **==১টি==** ক্রমে (ordering field) সাজানো থাকতে পারে! তাই Primary বা Clustering Index সর্বোচ্চ ১টি (কিন্তু Secondary Index অনেকগুলো হতে পারে)।"
+        },
+        {
+          "q": "In Extendible Hashing with Global Depth `d = 4`, a bucket has Local Depth `d′ = 2`. How many directory entries point to this bucket?",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "8"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "ডিরেক্টরি স্লট সংখ্যা = `2^(d − d′) = 2^(4 − 2) = 2²` = ==4==।"
+        },
+        {
+          "q": "In Extendible Hashing, when a bucket overflows and its Local Depth `d′` is STRICTLY LESS than Global Depth `d` (`d′ < d`), what happens?",
+          "options": [
+            "The directory doubles immediately",
+            "Only the overflowing bucket splits; directory size stays unchanged",
+            "All buckets in the file merge",
+            "An overflow chain is permanently appended"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`d′ < d` হলে ওই বাকেটটি আগে থেকেই একাধিক ডিরেক্টরি এন্ট্রি শেয়ার করছে — তাই **==only the overflowing bucket splits; directory size stays unchanged==** (`d′` কেবল ১ বাড়ে)!"
+        },
+        {
+          "q": "Which index structure is BEST suited for an OLAP column like `Gender` or `AccountStatus` (very low cardinality) with heavy `AND`/`OR` filtering?",
+          "options": [
+            "Primary Sparse Index",
+            "Static Hash Index",
+            "Bitmap Index",
+            "Clustered B-Tree on Gender"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "কম Cardinality ও Read-mostly `AND/OR` ফিল্টারিংয়ে CPU বিটওয়াইজ অপারেশনযুক্ত **==Bitmap Index==** সবচেয়ে দ্রুত ও কম্প্যাক্ট!"
+        },
+        {
+          "q": "What is a \"Covering Index\" (used for Index-Only Scan)?",
+          "options": [
+            "An index covering every table in the database",
+            "An index containing all columns referenced by a query so the base table heap is never accessed",
+            "A backup copy of the primary key",
+            "A hash index over encrypted columns"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "কোয়েরির `SELECT`, `WHERE` ও `ORDER BY`-এর সব কলাম একটি ইনডেক্সেই থাকলে টেবিল ডেটা পেজ না পড়েই সরাসরি ইনডেক্স থেকে উত্তর মেলে — একেই **==Covering Index==** বলে!"
+        },
+        {
+          "q": "If a B+-Tree index fan-out (index blocking factor) is `bfrᵢ = 100`, what is the maximum number of leaf entries searchable in 3 index levels (height = 3 levels: root, L1, leaf)?",
+          "options": [
+            "10,000",
+            "100,000",
+            "1,000,000",
+            "10,000,000"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "সর্বোচ্চ ক্ষমতা = `bfrᵢ^3 = 100 × 100 × 100` = ==1,000,000== (১০ লাখ!) মাত্র ৩টি পেজ পড়েই!"
+        },
+        {
+          "q": "Which file organization has the worst performance for Range Queries (`WHERE Salary BETWEEN 30000 AND 60000`)?",
+          "options": [
+            "B+-Tree Index",
+            "Sorted Sequential File",
+            "Hash File Organization",
+            "Clustered Primary File"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "হ্যাশ ফাংশন কী-এর ক্রম (order) ধ্বংস করে দেয়! তাই রেঞ্জ কোয়েরিতে **==Hash File Organization==** পুরো ফাইল স্ক্যান করতে বাধ্য হয়।"
+        },
+        {
+          "q": "In Linear Hashing, which bucket is split when an overflow occurs in any bucket?",
+          "options": [
+            "Always the overflowing bucket",
+            "The bucket pointed to by the `next` split pointer",
+            "The bucket with the fewest records",
+            "Bucket 0 always"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Linear Hashing-এর বৈশিষ্ট্যই হলো এটি ডিরেক্টরি ছাড়া ক্রমান্বয়ে বাকেট split করে — যেকোনো ওভারফ্লোতে **`next` split pointer-এর বাকেটটিই** split হয় (আর ওভারফ্লো হওয়া বাকেটে অস্থায়ী overflow page লাগে)! সঠিক উত্তর: ==The bucket pointed to by the `next` split pointer=="
+        },
+        {
+          "q": "In MySQL InnoDB, a Secondary Index leaf node stores the Secondary Key together with:",
+          "options": [
+            "The physical disk cylinder address",
+            "The full table row copy",
+            "The Primary Key value (causing a second lookup if non-covering)",
+            "A bitmap vector"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "InnoDB হলো Clustered (Index-Organized Table)। সেখানে Secondary Index পাতায় থাকে **`<SecondaryKey, PrimaryKey>`** — যাতে পেজ স্প্লিটে রেকর্ড সরলেও Secondary Index আপডেট করতে না হয়!"
+        },
+        {
+          "q": "Which disk access component usually takes the SMALLEST fraction of time when reading a single 4 KB random block from a 7200 RPM HDD?",
+          "options": [
+            "Seek Time",
+            "Rotational Latency",
+            "Transfer Time",
+            "Seek + Rotational Latency"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "Seek ≈ 8 ms ও Rotational Latency ≈ 4.17 ms-এর তুলনায় একটি 4 KB ব্লকের **==Transfer Time==** মাত্র ≈ 0.04 ms (১% এরও কম!)।"
+        },
+        {
+          "q": "For a B+-Tree leaf node (block B = 1024 B, K = 10 B, P_r = 6 B, P_b = 8 B), what is the exact `p_leaf`?",
+          "options": [
+            "62",
+            "63",
+            "64",
+            "128"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Leaf সমীকরণ: `p_leaf·(K + P_r) + P_b ≤ B` ⇒ `16·p_leaf + 8 ≤ 1024` ⇒ `16·p_leaf ≤ 1016` ⇒ `p_leaf = ⌊1016/16⌋ = ⌊63.5⌋` = ==63==।"
+        },
+        {
+          "q": "What is the main advantage of Spanned over Unspanned record organization?",
+          "options": [
+            "Faster single-record retrieval always",
+            "Eliminates wasted space per block and supports records larger than block size B",
+            "Eliminates all index overhead",
+            "Enables range queries on hash files"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Spanned রেকর্ড ব্লকের শেষের ফাঁকা জায়গা পূর্ণ ব্যবহার করে এবং **`R > B`** আকারের বড় রেকর্ড সংরক্ষণ করতে পারে (যদিও একটি রেকর্ড পড়তে কখনো ২টি ব্লক লাগতে পারে)। সঠিক উত্তর: ==Eliminates wasted space per block and supports records larger than block size B=="
+        },
+        {
+          "q": "In the query processing pipeline, which component translates SQL into an internal Relational Algebra expression and checks syntax and schema?",
+          "options": [
+            "Evaluation Engine",
+            "Buffer Manager",
+            "Parser and Translator",
+            "Lock Manager"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "==Parser and Translator== SQL সিনট্যাক্স, টেবিল ও কলামের নাম (system catalog দেখে) যাচাই করে query-কে Relational Algebra ট্রি-তে রূপান্তর করে।"
+        },
+        {
+          "q": "During external sort-merge with M available memory buffer blocks, what is the maximum merge fan-in (number of runs merged in one pass)?",
+          "options": [
+            "M",
+            "M − 1",
+            "M − 2",
+            "M / 2"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "মোট `M` ব্লকের মধ্যে **১টি ব্লক আউটপুট বাফার** হিসেবে সংরক্ষিত থাকে ⇒ বাকি ==M − 1== ব্লক ইনপুট রান বাফার হিসেবে ব্যবহৃত হয়।"
+        },
+        {
+          "q": "A file has B = 1,000 blocks and RAM buffer has M = 11 blocks. How many merge passes (excluding initial run creation) are needed in external sort-merge?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "10"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Initial runs = `⌈1000 / 11⌉ = 91`। Fan-in = `M − 1 = 10`। Passes `P = ⌈log₁₀(91)⌉ =` ==2== (Pass 1: 91 → 10 runs, Pass 2: 10 → 1 run)।"
+        },
+        {
+          "q": "Using the file from above (B = 1,000, M = 11), what is the total number of block transfers in external sort-merge including writing the final sorted file?",
+          "options": [
+            "2,000",
+            "4,000",
+            "5,000",
+            "6,000"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE",
+          "exp": "Formula: `2B(1 + P) = 2 × 1000 × (1 + 2) =` ==6,000 block transfers==। (পাইপলাইন করলে শেষ write বাদ দিয়ে 5,000 হয়।)"
+        },
+        {
+          "q": "What is the maximum number of blocks that can be sorted using a classic 2-pass external merge sort (1 run-creation pass + 1 merge pass) with M = 50 buffer blocks?",
+          "options": [
+            "2,450",
+            "2,500",
+            "2,550",
+            "1,250"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "১টি মার্জ পাসে সর্বোচ্চ `B_max = M(M − 1) = 50 × 49 =` ==2,450 blocks== সর্ট করা যায়!"
+        },
+        {
+          "q": "For a Block Nested-Loop Join between r (b_r blocks, outer) and s (b_s blocks, inner) with M buffer blocks, how many block transfers are required in the worst case?",
+          "options": [
+            "b_r + b_s",
+            "b_r + n_r · b_s",
+            "b_r + ⌈b_r / (M − 2)⌉ · b_s",
+            "3(b_r + b_s)"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "BNLJ-তে `M − 2` ব্লক outer-এর জন্য, `1` ব্লক inner ও `1` ব্লক output-এর জন্য লাগে ⇒ ==b_r + ⌈b_r / (M − 2)⌉ · b_s== ট্রান্সফার।"
+        },
+        {
+          "q": "When performing a Block Nested-Loop Join without indexes, which relation should be chosen as the outer relation to minimize I/O cost?",
+          "options": [
+            "The relation with more tuples (n)",
+            "The relation with fewer disk blocks (b)",
+            "The relation with larger tuple width",
+            "Either relation gives identical cost"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "মোট inner স্ক্যান সংখ্যা `⌈b_outer / (M − 2)⌉` ⇒ ==কম ব্লকযুক্ত (smaller b)== রিলেশনকে outer বানালে ট্রান্সফার ও সিক উভয়ই সর্বনিম্ন হয়!"
+        },
+        {
+          "q": "What is the typical I/O cost (block transfers) of a Grace Hash Join when no recursive partitioning is needed?",
+          "options": [
+            "b_r + b_s",
+            "2(b_r + b_s)",
+            "3(b_r + b_s)",
+            "b_r · b_s"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "পার্টিশন পাসে read + write = `2(b_r + b_s)` এবং build-probe পাসে read = `(b_r + b_s)` ⇒ মোট ==3(b_r + b_s)==।"
+        },
+        {
+          "q": "Which join algorithm CANNOT be used directly for a non-equi join such as R.salary < S.max_salary?",
+          "options": [
+            "Nested-Loop Join",
+            "Block Nested-Loop Join",
+            "Hash Join",
+            "Theta-filtered Cross Product"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==Hash Join== কেবল সমান মান (`=`) একই বাকেটে পাঠায় — তাই `<`, `>`, `BETWEEN`-এর মতো non-equi join-এ এটি ব্যবহার করা যায় না!"
+        },
+        {
+          "q": "Suppose r has 400 blocks and s has 200 blocks, and both are ALREADY sorted on the join attribute. What is the I/O cost of Sort-Merge Join (ignoring seeks)?",
+          "options": [
+            "600 blocks",
+            "1,200 blocks",
+            "1,800 blocks",
+            "80,000 blocks"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "আগে থেকেই সর্টেড থাকলে সর্ট খরচ শূন্য! কেবল ১ বার merge স্ক্যান লাগে: `b_r + b_s = 400 + 200 =` ==600 blocks==।"
+        },
+        {
+          "q": "A table has b_r = 4,000 blocks and a secondary (unclustered) B+-tree index of height h_i = 3. A non-key equality query matches n = 500 tuples on distinct blocks. Which plan is cheaper in disk seeks?",
+          "options": [
+            "Secondary B+-tree (503 seeks)",
+            "Linear Full Table Scan (1 seek + 4,000 transfers)",
+            "Both take identical time",
+            "Cannot be determined without tuple width"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Secondary index-এ `503`টি র‍্যান্ডম সিক ≈ `503 × 4 ms = 2,012 ms`, কিন্তু Full Scan-এ `1` সিক + `4,000 × 0.1 ms = 404 ms` ⇒ ==Linear Full Table Scan== প্রায় ৫ গুণ দ্রুত!"
+        },
+        {
+          "q": "Which algebraic transformation is the MOST impactful heuristic rule in query optimization?",
+          "options": [
+            "Push joins below selections",
+            "Perform Cartesian products first",
+            "Push selections (σ) and projections (π) below joins (⋈)",
+            "Remove all primary keys before joining"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==Push σ and π down before ⋈== মধ্যবর্তী সারি ও কলাম সংখ্যা শুরুতেই কমিয়ে জয়েন খরচ বহুগুণ হ্রাস করে (Fig. DB8.1)।"
+        },
+        {
+          "q": "For relation r with n_r = 50,000 tuples and V(dept, r) = 25 distinct departments, what is the estimated cardinality of σ_(dept=\"IT\")(r) under uniformity?",
+          "options": [
+            "25",
+            "2,000",
+            "5,000",
+            "25,000"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`∣σ_(A=v)(r)∣ = n_r / V(A, r) = 50,000 / 25 =` ==2,000 tuples==।"
+        },
+        {
+          "q": "Under the independence assumption, if predicate θ₁ has selectivity 0.2 and θ₂ has selectivity 0.3, what is the estimated selectivity of θ₁ OR θ₂?",
+          "options": [
+            "0.06",
+            "0.44",
+            "0.50",
+            "0.56"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "`s(θ₁ ∨ θ₂) = 1 − (1 − 0.2)(1 − 0.3) = 1 − (0.8 × 0.7) = 1 − 0.56 =` ==0.44== (অথবা `0.2 + 0.3 − 0.06 = 0.44`)।"
+        },
+        {
+          "q": "Relation r has n_r = 1,000, V(A, r) = 100 and relation s has n_s = 2,000, V(A, s) = 50. What is the estimated size of r ⋈_A s (neither key)?",
+          "options": [
+            "20,000",
+            "40,000",
+            "200,000",
+            "2,000,000"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "Formula: `n_r · n_s / max(V(A, r), V(A, s)) = (1,000 × 2,000) / max(100, 50) = 2,000,000 / 100 =` ==20,000 tuples==।"
+        },
+        {
+          "q": "Which type of histogram places approximately the same number of tuples into each bucket, handling skewed data accurately?",
+          "options": [
+            "Equi-width histogram",
+            "Equi-depth (equi-height) histogram",
+            "Binary histogram",
+            "Circular histogram"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Equi-depth histogram== প্রতিটি বাকেটে সমান সংখ্যক টাপল রাখে বলে skewed ডেটা ডিস্ট্রিবিউশনে অনেক নিখুঁত সিলেক্টিভিটি অনুমান দেয়।"
+        },
+        {
+          "q": "Why does PostgreSQL / System R primarily restrict its dynamic programming join search space to left-deep join trees?",
+          "options": [
+            "Right-deep trees give incorrect results",
+            "Left-deep trees reduce search space and enable pipelining of outer results",
+            "Hash joins fail on bushy trees",
+            "Left-deep trees eliminate the need for statistics"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Left-deep ট্রি-তে ডান চাইল্ড সর্বদা base relation থাকে ⇒ **search space কমে (`n!`)** এবং মধ্যবর্তী ফলাফল ডিস্কে না লিখে **pipelining** করা যায়।"
+        },
+        {
+          "q": "In pipelined query evaluation, intermediate tuples are passed directly from producer to consumer without writing them to temporary disk files. What is the main advantage?",
+          "options": [
+            "Eliminates the need for indexes",
+            "Saves temporary disk I/O and lowers latency to first tuple",
+            "Guarantees serializability",
+            "Replaces B+-trees with hash tables"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Pipelining== মধ্যবর্তী ফলাফল মেমোরিতেই পাস করে বলে temp disk write/read I/O বাঁচে এবং প্রথম আউটপুট টাপল অতি দ্রুত আসে (low latency)।"
+        },
+        {
+          "q": "Which SQL WHERE clause is SARGable (allows efficient B+-tree index range scan on column tx_date)?",
+          "options": [
+            "WHERE YEAR(tx_date) = 2026",
+            "WHERE tx_date >= '2026-01-01' AND tx_date < '2027-01-01'",
+            "WHERE DATE_FORMAT(tx_date, '%Y') = '2026'",
+            "WHERE tx_date + 0 >= 20260101"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "ইনডেক্সড কলামের ওপর ফাংশন (`YEAR()`, `DATE_FORMAT()`) বা গাণিতিক অপারেশন চাপালে B+-tree ইনডেক্স কাজ করে না! ==WHERE tx_date >= ... AND tx_date < ...== হলো SARGable।"
+        },
+        {
+          "q": "What is the worst-case block transfer count of Binary Search on a primary ordered file with b_r = 1,024 blocks for a unique key equality query?",
+          "options": [
+            "5",
+            "10",
+            "11",
+            "512"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "`⌈log₂(1,024)⌉ =` ==10 blocks== (10 transfers + 10 seeks)। (সতর্কতা: `2^10 = 1024` পূর্ণ শক্তি বলে `⌈log₂(1024)⌉ = 10`, কিন্তু `b_r = 1025` হলে 11!)"
+        },
+        {
+          "q": "Which ACID property ensures that once a transaction successfully executes COMMIT, its updates survive even a sudden power failure or system crash?",
+          "options": [
+            "Atomicity",
+            "Consistency",
+            "Isolation",
+            "Durability"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "==Durability== নিশ্চিত করে COMMIT-এর পর পরিবর্তন স্থায়ীভাবে সংরক্ষিত থাকে (Recovery Manager ও Redo WAL-এর মাধ্যমে)।"
+        },
+        {
+          "q": "Which DBMS subsystem is primarily responsible for enforcing the Atomicity (\"all-or-nothing\") property of transactions?",
+          "options": [
+            "Query Optimizer",
+            "Recovery Manager (Undo Log)",
+            "Lock Manager",
+            "Buffer Pool Allocator"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "অসম্পূর্ণ বা failed ট্রানজ্যাকশনের সব পরিবর্তন ফিরিয়ে নিয়ে ==Atomicity== রক্ষা করে **Recovery Manager (Undo Log)**।"
+        },
+        {
+          "q": "In the transaction state diagram, which state immediately follows the execution of the final statement of a transaction before changes are flushed permanently?",
+          "options": [
+            "Active",
+            "Partially Committed",
+            "Committed",
+            "Terminated"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "শেষ স্টেটমেন্ট চলার পর কিন্তু লগ/ডেটা ডিস্কে ফ্লাশ হওয়ার আগ পর্যন্ত অবস্থাটি ==Partially Committed== (Fig. DB9.1)।"
+        },
+        {
+          "q": "Transaction T₂ reads a value written by uncommitted T₁, and then T₁ rolls back. Which concurrency anomaly has occurred?",
+          "options": [
+            "Lost Update",
+            "Dirty Read",
+            "Phantom Read",
+            "Write Skew"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "অকমিটেড (পরে রোলব্যাক হওয়া) ডেটা পড়াই হলো ==Dirty Read (W-R conflict)==।"
+        },
+        {
+          "q": "Transaction T₁ executes SELECT COUNT(*) WHERE balance > 50000 twice; between the two reads, T₂ inserts a new row with balance = 80000 and commits, so T₁ sees a different count. This is:",
+          "options": [
+            "Dirty Read",
+            "Lost Update",
+            "Phantom Read",
+            "Cascading Rollback"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "একই range query দুবার চালালে নতুন INSERT/DELETE হওয়া সারি চলে আসাই ==Phantom Read== (gap/predicate lock ছাড়া আটকানো যায় না)।"
+        },
+        {
+          "q": "Which inclusion hierarchy among schedule classes is ALWAYS TRUE?",
+          "options": [
+            "Recoverable ⊂ Cascadeless ⊂ Strict",
+            "Strict ⊂ Cascadeless ⊂ Recoverable",
+            "Cascadeless ⊂ Strict ⊂ Recoverable",
+            "Recoverable ⊂ Strict ⊂ Cascadeless"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "প্রতিটি Strict শিডিউলই Cascadeless (ACA), এবং প্রতিটি Cascadeless শিডিউলই Recoverable ⇒ ==Strict ⊂ Cascadeless ⊂ Recoverable==।"
+        },
+        {
+          "q": "Consider schedule S: R₁(A), W₂(A), R₂(B), W₁(B). Which statement is TRUE?",
+          "options": [
+            "S is conflict serializable with order T₁ → T₂",
+            "S is conflict serializable with order T₂ → T₁",
+            "S is NOT conflict serializable (cycle T₁ ↔ T₂)",
+            "S has no conflicting operations"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`R₁(A) → W₂(A)` থেকে এজ **`T₁ → T₂`** এবং `R₂(B) → W₁(B)` থেকে এজ **`T₂ → T₁`** ⇒ সাইকেল বিদ্যমান ⇒ ==NOT conflict serializable==!"
+        },
+        {
+          "q": "Consider schedule S: R₁(X), W₁(X), R₂(X), W₂(Y), C₂, C₁. How is S classified?",
+          "options": [
+            "Strict",
+            "Cascadeless only",
+            "Recoverable only",
+            "Non-Recoverable"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE",
+          "exp": "`T₂` অকমিটেড `X` পড়েছে (`W₁(X) ... R₂(X)`), কিন্তু **`C₂` হয়েছে `C₁`-এর আগে**! তাই ==Non-Recoverable==।"
+        },
+        {
+          "q": "Which two operations on the same data item X by different transactions DO NOT conflict?",
+          "options": [
+            "R₁(X) and W₂(X)",
+            "W₁(X) and R₂(X)",
+            "W₁(X) and W₂(X)",
+            "R₁(X) and R₂(X)"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "Conflict-এর জন্য অন্তত একটি WRITE থাকা আবশ্যক! তাই ==R₁(X) and R₂(X)== কখনোই conflict করে না।"
+        },
+        {
+          "q": "When can a schedule be View Serializable WITHOUT being Conflict Serializable?",
+          "options": [
+            "Only when all transactions are read-only",
+            "Only when the schedule contains blind writes",
+            "Only under READ UNCOMMITTED isolation",
+            "Never — both classes are identical"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "==Blind write== (আগে না পড়েই সরাসরি `W(X)`) থাকলেই কেবল একটি শিডিউল View Serializable হওয়া সত্ত্বেও Non-Conflict-Serializable হতে পারে!"
+        },
+        {
+          "q": "What is the time complexity of testing Conflict Serializability vs testing View Serializability of a schedule?",
+          "options": [
+            "Both are O(n)",
+            "Polynomial (Precedence Graph) vs NP-Complete",
+            "NP-Complete vs Polynomial",
+            "Both are O(n log n)"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Precedence Graph সাইকেল টেস্ট ==Polynomial O(V + E)==, কিন্তু View Serializability যাচাই ==NP-Complete==!"
+        },
+        {
+          "q": "What additional guarantee does Strict 2PL provide over Basic 2PL?",
+          "options": [
+            "Eliminates all deadlocks",
+            "Guarantees strict, cascadeless, and recoverable schedules by holding X-locks until commit/abort",
+            "Allows lock upgrades during the shrinking phase",
+            "Prevents all starvation without timestamps"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Strict 2PL== সব **Exclusive (X) লক COMMIT/ABORT পর্যন্ত ধরে রাখে**, ফলে Cascadeless, Recoverable ও Strict নিশ্চিত হয় (যদিও deadlock হতে পারে)।"
+        },
+        {
+          "q": "Which locking protocol holds ALL locks (both Shared S and Exclusive X) until the transaction commits or aborts, ensuring commit order matches serialization order?",
+          "options": [
+            "Basic 2PL",
+            "Strict 2PL",
+            "Rigorous 2PL",
+            "Optimistic Locking"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==Rigorous 2PL== সব S ও X উভয় লকই COMMIT/ABORT পর্যন্ত ধরে রাখে — ফলে ট্রানজ্যাকশনগুলো ঠিক তাদের commit ক্রমেই serialize হয়!"
+        },
+        {
+          "q": "Which lock-based protocol is guaranteed to be DEADLOCK-FREE without needing a Wait-For Graph or timestamps?",
+          "options": [
+            "Basic 2PL",
+            "Conservative (Static) 2PL",
+            "Strict 2PL",
+            "Rigorous 2PL"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "==Conservative (Static) 2PL== শুরুতেই সব প্রয়োজনীয় লক একসাথে দাবি করে (hold-and-wait শর্ত ভাঙে) ⇒ তাই এটি **Deadlock-Free**!"
+        },
+        {
+          "q": "In the Wait-Die deadlock prevention scheme, T₁ (TS = 10, older) requests a lock currently held by T₂ (TS = 25, younger). What happens?",
+          "options": [
+            "T₁ dies (aborts)",
+            "T₁ waits for T₂",
+            "T₂ is wounded (aborted)",
+            "Deadlock occurs immediately"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "**Wait-Die** হলো Non-Preemptive: ছোট TS (Older) **WAITS**, বড় TS (Younger) **DIES**! এখানে `10 < 25` ⇒ ==T₁ waits for T₂==।"
+        },
+        {
+          "q": "In the Wound-Wait scheme, T₁ (TS = 10, older) requests a lock currently held by T₂ (TS = 25, younger). What happens?",
+          "options": [
+            "T₁ waits for T₂",
+            "T₁ aborts immediately",
+            "T₂ is wounded (aborted & restarted) and T₁ proceeds",
+            "Both T₁ and T₂ abort"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "**Wound-Wait** হলো Preemptive: Older `T₁` (`10 < 25`) ==wounds (aborts) younger T₂== ও নিজে লক নিয়ে এগিয়ে যায়!"
+        },
+        {
+          "q": "Under the Thomas Write Rule, when a transaction T_i issues W_i(Q) with TS(T_i) ≥ R-TS(Q) and TS(T_i) < W-TS(Q), what action is taken?",
+          "options": [
+            "Abort and restart T_i",
+            "Abort the younger transaction",
+            "Ignore the obsolete write W_i(Q) and let T_i continue",
+            "Wait until W-TS(Q) decreases"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Thomas Write Rule অনুযায়ী এমন obsolete write ==IGNORE== করা হয় — ফলে `T_i` অকারণে abort হয় না!"
+        },
+        {
+          "q": "In Multi-Version Concurrency Control (MVCC), what is the signature concurrency benefit for mixed read/write workloads?",
+          "options": [
+            "Writers never block writers",
+            "Readers never block writers and writers never block readers",
+            "Transactions never need transaction logs",
+            "Deadlocks become impossible for all writes"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==MVCC== পুরনো রো সংস্করণ সংরক্ষণ করে বলে **Readers কখনো Writers-কে ব্লক করে না এবং Writers কখনো Readers-কে ব্লক করে না!**"
+        },
+        {
+          "q": "What is the DEFAULT SQL transaction isolation level in PostgreSQL and Oracle?",
+          "options": [
+            "READ UNCOMMITTED",
+            "READ COMMITTED",
+            "REPEATABLE READ",
+            "SERIALIZABLE"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "PostgreSQL, Oracle ও SQL Server-এর ডিফল্ট আইসোলেশন লেভেল হলো ==READ COMMITTED== (MySQL InnoDB-এর ডিফল্ট হলো `REPEATABLE READ`)!"
+        },
+        {
+          "q": "In ANSI SQL, which isolation level prevents Dirty Reads and Non-Repeatable Reads, yet still theoretically allows Phantom Reads?",
+          "options": [
+            "READ UNCOMMITTED",
+            "READ COMMITTED",
+            "REPEATABLE READ",
+            "SERIALIZABLE"
+          ],
+          "ans": 2,
+          "tag": "BIBM",
+          "exp": "ANSI স্ট্যান্ডার্ড অনুযায়ী ==REPEATABLE READ== Dirty ও Non-Repeatable Read আটকায় কিন্তু Phantom Read অনুমোদন করতে পারে।"
+        },
+        {
+          "q": "Which buffer management policy combination is used by modern high-performance RDBMS engines like PostgreSQL, Oracle, and SQL Server (requiring both Undo and Redo)?",
+          "options": [
+            "No-Steal / Force",
+            "No-Steal / No-Force",
+            "Steal / Force",
+            "Steal / No-Force"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "==Steal / No-Force== সবচেয়ে দ্রুত runtime পারফরম্যান্স দেয় — কারণ অকমিটেড dirty page ডিস্কে যেতে পারে (Undo লাগে) এবং commit-এ dirty page ফ্লাশ বাধ্যতামূলক নয় (Redo লাগে)।"
+        },
+        {
+          "q": "Under the Write-Ahead Logging (WAL) Undo rule, before a dirty data page P can be flushed to disk, what must already be flushed to stable log storage?",
+          "options": [
+            "The entire table checkpoint",
+            "All log records up to and including P’s pageLSN",
+            "The transaction commit record",
+            "The shadow page table"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "WAL Undo নিয়ম: **`flushedLSN ≥ pageLSN`** — অর্থাৎ ওই পেজের পরিবর্তনের ==লগ রেকর্ড আগে ডিস্কে যেতে হবে==!"
+        },
+        {
+          "q": "In the Deferred Update (No-Steal / No-Force) recovery scheme, which operations are required after a system crash?",
+          "options": [
+            "Undo only",
+            "Redo only",
+            "Both Undo and Redo",
+            "Neither Undo nor Redo"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "No-Steal হওয়ায় অকমিটেড পরিবর্তন কখনো ডিস্কে যায় না ⇒ ==Redo only (No-Undo/Redo)==!"
+        },
+        {
+          "q": "What is the correct execution order of the three phases in the ARIES crash recovery algorithm?",
+          "options": [
+            "Undo → Redo → Analysis",
+            "Redo → Analysis → Undo",
+            "Analysis → Redo → Undo",
+            "Analysis → Undo → Redo"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "ARIES-এর ৩ ধাপ (Fig. DB10.1b): ==1. Analysis (Forward) → 2. Redo (Repeat History) → 3. Undo (Backward + CLR)==!"
+        },
+        {
+          "q": "In ARIES, during the Redo phase, a log record with LSN = 120 for dirty page P is SKIPPED if the page read from disk has:",
+          "options": [
+            "pageLSN < 120",
+            "pageLSN ≥ 120",
+            "pageLSN = 0",
+            "prevLSN = 120"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "ডিস্ক পেজে যদি **`pageLSN ≥ 120`** থাকে, তবে LSN 120-এর পরিবর্তন আগেই ডিস্কে স্থায়ীভাবে পৌঁছে গেছে ⇒ ==SKIP Redo==!"
+        },
+        {
+          "q": "What is the primary purpose of writing a Compensation Log Record (CLR) with undoNextLSN during the ARIES Undo phase?",
+          "options": [
+            "To compress old committed transactions",
+            "To ensure Undo is never undone if another crash occurs during recovery",
+            "To replace the Dirty Page Table",
+            "To speed up SQL SELECT queries"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "==CLR (`undoNextLSN`)== নিশ্চিত করে যে Undo চলাকালীন বারবার ক্র্যাশ করলেও একই কাজ বারবার Undo করতে হবে না (bounded recovery)!"
+        },
+        {
+          "q": "Which statement accurately describes Shadow Paging compared to WAL logging?",
+          "options": [
+            "Shadow paging eliminates data fragmentation completely",
+            "Shadow paging requires no Undo/Redo logs but suffers fragmentation and poor concurrency",
+            "Shadow paging is the standard recovery engine in PostgreSQL",
+            "Shadow paging uses CLR records on every commit"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "Shadow Paging-এ লগ লাগে না ও রিকভারি তাৎক্ষণিক, কিন্তু **data fragmentation, high commit overhead এবং দুর্বল concurrency** এর বড় সীমাবদ্ধতা।"
+        },
+        {
+          "q": "In vertical fragmentation of a relational table R, which rule guarantees lossless reconstruction via natural join?",
+          "options": [
+            "Every fragment must have the same number of columns",
+            "The primary key of R must be included in every fragment",
+            "All fragments must be sorted alphabetically",
+            "No column may be nullable"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "প্রতিটি vertical ফ্র্যাগমেন্টে ==Primary Key থাকা বাধ্যতামূলক==, যাতে `R₁ ⋈_(PK) R₂` করে losslessly মূল `R` ফিরিয়ে আনা যায়।"
+        },
+        {
+          "q": "In Two-Phase Commit (2PC), how many total network messages are exchanged in a failure-free commit with n participant nodes (including acknowledgments)?",
+          "options": [
+            "2n",
+            "3n",
+            "4n",
+            "n²"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Phase 1 (`n` prepare + `n` vote) + Phase 2 (`n` commit/abort + `n` ack) = ==4n messages==!"
+        },
+        {
+          "q": "What is the most critical known weakness of the Two-Phase Commit (2PC) protocol?",
+          "options": [
+            "It allows partial commits when one node votes NO",
+            "It is a blocking protocol when the coordinator crashes after participants vote YES",
+            "It only works with NoSQL databases",
+            "It cannot commit across two tables"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Participant-রা `VOTE_COMMIT` পাঠানোর পর Coordinator ক্র্যাশ করলে সবাই `READY` অবস্থায় লক ধরে ==BLOCKED== হয়ে থাকে!"
+        },
+        {
+          "q": "According to Brewer’s CAP Theorem, when a network partition (P) occurs in a distributed database, the system must choose between:",
+          "options": [
+            "Consistency (C) and Atomicity (A)",
+            "Consistency (C) and Availability (A)",
+            "Durability (D) and Latency (L)",
+            "Partition Tolerance (P) and Scalability (S)"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "নেটওয়ার্ক পার্টিশন (`P`) ঘটলে ডিস্ট্রিবিউটেড সিস্টেমকে হয় ==Consistency (CP)== নতুবা ==Availability (AP)== বেছে নিতে হয় (Fig. DB10.1c)!"
+        },
+        {
+          "q": "Which distributed database is classically classified as an AP (Availability + Partition Tolerance, tunable eventual consistency) system?",
+          "options": [
+            "Apache Cassandra",
+            "Apache HBase",
+            "etcd / ZooKeeper",
+            "Google Spanner"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "==Apache Cassandra== (DynamoDB-এর মতো) একটি ক্লাসিক **AP / PA-EL** সিস্টেম; HBase, ZooKeeper/etcd ও Spanner হলো **CP**।"
+        },
+        {
+          "q": "In the BASE model commonly contrasted with ACID, what does the acronym BASE stand for?",
+          "options": [
+            "Binary, Atomic, Serial, Eventual",
+            "Basically Available, Soft state, Eventual consistency",
+            "Balanced, Asynchronous, Strict, Elastic",
+            "Buffered, Accessible, Secure, Extensible"
+          ],
+          "ans": 1,
+          "tag": "BIBM",
+          "exp": "BASE = ==Basically Available, Soft state, Eventual consistency== (AP NoSQL সিস্টেমের মূল দর্শন)।"
+        },
+        {
+          "q": "With replication factor N = 5, which read/write quorum pair (W, R) guarantees strong read consistency (R + W > N)?",
+          "options": [
+            "W = 1, R = 2",
+            "W = 2, R = 2",
+            "W = 2, R = 3",
+            "W = 3, R = 3"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE",
+          "exp": "`R + W > N` হতে হবে! এখানে `3 + 3 = 6 > 5` ⇒ ==W = 3, R = 3== (অন্যগুলোর যোগফল ≤ 5)।"
+        },
+        {
+          "q": "Which NoSQL database family is BEST suited for detecting multi-hop money-laundering / fraud rings across connected bank accounts?",
+          "options": [
+            "Key-Value Store (Redis)",
+            "Document Store (MongoDB)",
+            "Wide-Column Store (Cassandra)",
+            "Graph Database (Neo4j)"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "==Graph Database (Neo4j)== index-free adjacency দিয়ে deep relationship traversal (`A → B → C → D`) মুহূর্তেই সম্পন্ন করে — AML ও fraud ring-এ অপ্রতিরোধ্য!"
+        },
+        {
+          "q": "Which NoSQL store is ideal for ultra-low-latency (sub-millisecond) in-memory session storage, OTP codes with TTL, and API rate limiting?",
+          "options": [
+            "Redis (Key-Value)",
+            "Neo4j (Graph)",
+            "HBase (Wide-Column)",
+            "BigQuery (OLAP)"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "==Redis== ইন-মেমোরি Key-Value স্টোর, যেখানে `O(1)` সাব-মিলিসেকেন্ড অ্যাক্সেস ও built-in TTL সুবিধা আছে।"
+        },
+        {
+          "q": "What is the primary trade-off of a Star Schema compared to a Snowflake Schema in a data warehouse?",
+          "options": [
+            "Star schema uses fewer joins (faster queries) but has higher dimension data redundancy",
+            "Star schema strictly enforces 3NF",
+            "Snowflake schema has zero join operations",
+            "Star schema cannot store numeric measures"
+          ],
+          "ans": 0,
+          "tag": "BIBM",
+          "exp": "==Star Schema==-এর dimension টেবিলগুলো denormalized ⇒ **কম JOIN ও দ্রুত BI query**, তবে সামান্য বেশি ডেটা redundancy থাকে!"
+        },
+        {
+          "q": "In OLAP multidimensional analysis, moving from yearly total deposits down to quarterly and monthly branch deposits is called:",
+          "options": [
+            "Roll-up",
+            "Drill-down",
+            "Slice",
+            "Pivot"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "সারসংক্ষেপ (year) থেকে বিস্তারিত (quarter → month) স্তরে যাওয়াকে ==Drill-down== বলে (বিপরীতটি হলো Roll-up)।"
+        },
+        {
+          "q": "Why do modern OLAP analytical warehouses (like ClickHouse, BigQuery, Parquet) store data in COLUMN-oriented format instead of row-oriented format?",
+          "options": [
+            "To speed up single-row ATM withdrawals",
+            "To read only queried columns and achieve vastly higher compression for aggregations",
+            "To eliminate primary keys",
+            "To support Two-Phase Commit"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "OLAP query (`SUM(amount)`) কেবল কয়েকটি কলাম পড়ে! ==Column-oriented storage== অপ্রয়োজনীয় কলাম স্কিপ করে ও একই টাইপের ডেটায় দুর্দান্ত compression দেয়।"
+        },
+        {
+          "q": "A Raft / Paxos consensus cluster uses N = 5 nodes. What is the maximum number of simultaneous node failures it can tolerate while staying available?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Majority quorum = `⌊5/2⌋ + 1 = 3`টি জীবিত নোড লাগে ⇒ সর্বোচ্চ **`f = ⌊(5 − 1)/2⌋ =` ==2 node failures==** সহ্য করতে পারে!"
         }
       ]
     },
