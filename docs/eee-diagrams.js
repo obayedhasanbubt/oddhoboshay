@@ -3564,6 +3564,338 @@
         <text x="458" y="132" class="svg-lbl-muted" text-anchor="middle">AP: Cassandra/Dyn</text>
         <text x="458" y="174" class="svg-lbl-muted" text-anchor="middle">2PC = Atomic Dist. Commit</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // IT & CSE BOOK 3: COMPUTER NETWORKS, SUBNETTING, CLOUD & SECURITY (10 SVGs)
+    // =========================================================================
+    'fig-net-osi-tcpip': {
+      caption: 'Fig. NT1.1: OSI 7-Layer vs TCP/IP 4-Layer Encapsulation (Data → Segment → Packet → Frame → Bits) & Device Layer Map',
+      svg: `<svg viewBox="0 0 560 195" class="eee-svg" role="img" aria-label="OSI 7 Layer vs TCP/IP 4 Layer Model">
+        <text x="115" y="16" class="svg-fig-sub" text-anchor="middle">OSI 7 Layers</text>
+        <text x="275" y="16" class="svg-fig-sub" text-anchor="middle">PDU / Header</text>
+        <text x="440" y="16" class="svg-fig-sub" text-anchor="middle">TCP/IP &amp; Devices</text>
+
+        <rect x="30" y="24" width="170" height="20" rx="3" class="svg-tri-fill" stroke="var(--primary)"/><text x="115" y="38" class="svg-lbl-accent" text-anchor="middle">7. Application</text>
+        <rect x="30" y="46" width="170" height="20" rx="3" class="svg-tri-fill" stroke="var(--primary)"/><text x="115" y="60" class="svg-lbl-accent" text-anchor="middle">6. Presentation</text>
+        <rect x="30" y="68" width="170" height="20" rx="3" class="svg-tri-fill" stroke="var(--primary)"/><text x="115" y="82" class="svg-lbl-accent" text-anchor="middle">5. Session</text>
+        <rect x="30" y="92" width="170" height="20" rx="3" class="svg-comp" stroke="var(--red)"/><text x="115" y="106" class="svg-lbl-red" text-anchor="middle">4. Transport (TCP/UDP)</text>
+        <rect x="30" y="116" width="170" height="20" rx="3" class="svg-comp" stroke="var(--primary)"/><text x="115" y="130" class="svg-lbl-accent" text-anchor="middle">3. Network (IP/ICMP)</text>
+        <rect x="30" y="140" width="170" height="20" rx="3" class="svg-comp" stroke="var(--primary)"/><text x="115" y="154" class="svg-lbl" text-anchor="middle">2. Data Link (MAC/Eth)</text>
+        <rect x="30" y="164" width="170" height="20" rx="3" class="svg-tri-fill" stroke="var(--red)"/><text x="115" y="178" class="svg-lbl-red" text-anchor="middle">1. Physical (Bits/Volt)</text>
+
+        <!-- PDUs -->
+        <rect x="218" y="24" width="114" height="64" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="275" y="60" class="svg-lbl-accent" text-anchor="middle">Data / Message</text>
+        <rect x="218" y="92" width="114" height="20" rx="4" class="svg-comp" stroke="var(--red)"/><text x="275" y="106" class="svg-lbl-red" text-anchor="middle">Segment / Dgram</text>
+        <rect x="218" y="116" width="114" height="20" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="275" y="130" class="svg-lbl-accent" text-anchor="middle">Packet (IP)</text>
+        <rect x="218" y="140" width="114" height="20" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="275" y="154" class="svg-lbl" text-anchor="middle">Frame (Hdr+FCS)</text>
+        <rect x="218" y="164" width="114" height="20" rx="4" class="svg-tri-fill" stroke="var(--red)"/><text x="275" y="178" class="svg-lbl-red" text-anchor="middle">Bits (0 / 1)</text>
+
+        <!-- TCP/IP & Devices -->
+        <rect x="350" y="24" width="184" height="64" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="442" y="50" class="svg-lbl-accent" text-anchor="middle">Application Layer</text><text x="442" y="68" class="svg-lbl-muted" text-anchor="middle">Gateway / Proxy / WAF</text>
+        <rect x="350" y="92" width="184" height="20" rx="4" class="svg-comp" stroke="var(--red)"/><text x="442" y="106" class="svg-lbl-red" text-anchor="middle">Transport (Ports)</text>
+        <rect x="350" y="116" width="184" height="20" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="442" y="130" class="svg-lbl-accent" text-anchor="middle">Internet • Router (L3)</text>
+        <rect x="350" y="140" width="184" height="44" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="442" y="158" class="svg-lbl" text-anchor="middle">Link / Net Access</text><text x="442" y="174" class="svg-lbl-muted" text-anchor="middle">Switch (L2) • Hub/Repeater (L1)</text>
+      </svg>`
+    },
+
+    'fig-net-arq-crc': {
+      caption: 'Fig. NT2.1: Sliding Window ARQ Efficiency (Stop-and-Wait 1/(1+2a), GBN W≤2ᵏ−1, SR W≤2ᵏ⁻¹) & CRC Modulo-2 Checksum',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Sliding Window ARQ Efficiency and CRC">
+        <!-- Left: Stop and Wait vs Sliding Window -->
+        <text x="145" y="18" class="svg-fig-sub" text-anchor="middle">(a) ARQ Timeline (a = T_p / T_t)</text>
+        <line x1="60" y1="32" x2="60" y2="148" class="svg-wire" stroke-width="2"/>
+        <line x1="220" y1="32" x2="220" y2="148" class="svg-wire" stroke-width="2"/>
+        <text x="60" y="28" class="svg-lbl-accent" text-anchor="middle">Sender</text>
+        <text x="220" y="28" class="svg-lbl-red" text-anchor="middle">Receiver</text>
+
+        <rect x="52" y="38" width="16" height="22" class="svg-tri-fill" stroke="var(--primary)"/>
+        <line x1="68" y1="38" x2="220" y2="74" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="68" y1="60" x2="220" y2="96" class="svg-wire-accent" stroke-width="1.8"/>
+        <text x="144" y="64" class="svg-lbl-accent" text-anchor="middle">Data (T_t)</text>
+        <line x1="220" y1="98" x2="60" y2="132" stroke="var(--red)" stroke-width="1.8" stroke-dasharray="4 2"/>
+        <text x="144" y="128" class="svg-lbl-red" text-anchor="middle">ACK (T_p)</text>
+        <text x="140" y="168" class="svg-lbl" text-anchor="middle">S&amp;W η = 1 / (1 + 2a)  |  a = T_p / T_t</text>
+
+        <line x1="268" y1="14" x2="268" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Window Sizes & CRC -->
+        <text x="414" y="18" class="svg-fig-sub" text-anchor="middle">(b) Window Limits &amp; Error Control</text>
+        <rect x="288" y="30" width="250" height="34" rx="5" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="413" y="45" class="svg-lbl-accent" text-anchor="middle">Go-Back-N (k-bit seq): W_s ≤ 2ᵏ − 1</text>
+        <text x="413" y="58" class="svg-lbl-muted" text-anchor="middle">W_r = 1 | Resend whole window on loss</text>
+
+        <rect x="288" y="70" width="250" height="34" rx="5" class="svg-comp" stroke="var(--red)"/>
+        <text x="413" y="85" class="svg-lbl-red" text-anchor="middle">Selective Repeat: W_s = W_r ≤ 2ᵏ⁻¹</text>
+        <text x="413" y="98" class="svg-lbl-muted" text-anchor="middle">Buffers out-of-order; resend lost only</text>
+
+        <rect x="288" y="110" width="250" height="34" rx="5" class="svg-comp" stroke="var(--primary)"/>
+        <text x="413" y="125" class="svg-lbl" text-anchor="middle">CRC (deg r): Append r zeros, XOR div</text>
+        <text x="413" y="138" class="svg-lbl-muted" text-anchor="middle">Rem = 0 ⇒ No Error | Detects burst ≤ r</text>
+
+        <rect x="288" y="150" width="250" height="24" rx="5" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="413" y="166" class="svg-lbl-accent" text-anchor="middle">Hamming: 2ʳ ≥ m + r + 1 (d_min ≥ 2t+1)</text>
+      </svg>`
+    },
+
+    'fig-net-csmacd-vlan': {
+      caption: 'Fig. NT2.2: Ethernet 802.3 Frame Format (64–1518 B), CSMA/CD Min Frame (L ≥ 2·T_p·B = 512 b) & 802.1Q VLAN Tag',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Ethernet Frame and CSMA/CD Minimum Frame">
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(a) IEEE 802.3 Ethernet Frame Structure (64 – 1518 Bytes)</text>
+        <rect x="18" y="32" width="58" height="44" class="svg-comp" stroke="var(--primary)"/><text x="47" y="51" class="svg-lbl-muted" text-anchor="middle">Pre+SFD</text><text x="47" y="66" class="svg-lbl-muted" text-anchor="middle">7+1 B</text>
+        <rect x="76" y="32" width="66" height="44" class="svg-tri-fill" stroke="var(--primary)"/><text x="109" y="51" class="svg-lbl-accent" text-anchor="middle">Dst MAC</text><text x="109" y="66" class="svg-lbl-muted" text-anchor="middle">6 B</text>
+        <rect x="142" y="32" width="66" height="44" class="svg-tri-fill" stroke="var(--primary)"/><text x="175" y="51" class="svg-lbl-accent" text-anchor="middle">Src MAC</text><text x="175" y="66" class="svg-lbl-muted" text-anchor="middle">6 B</text>
+        <rect x="208" y="32" width="58" height="44" class="svg-comp" stroke="var(--red)" stroke-dasharray="3 2"/><text x="237" y="51" class="svg-lbl-red" text-anchor="middle">802.1Q</text><text x="237" y="66" class="svg-lbl-muted" text-anchor="middle">4 B*</text>
+        <rect x="266" y="32" width="50" height="44" class="svg-comp" stroke="var(--primary)"/><text x="291" y="51" class="svg-lbl" text-anchor="middle">Type</text><text x="291" y="66" class="svg-lbl-muted" text-anchor="middle">2 B</text>
+        <rect x="316" y="32" width="164" height="44" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/><text x="398" y="51" class="svg-lbl-accent" text-anchor="middle">Payload (Data + Pad)</text><text x="398" y="66" class="svg-lbl-muted" text-anchor="middle">46 – 1500 Bytes (MTU)</text>
+        <rect x="480" y="32" width="62" height="44" class="svg-comp" stroke="var(--red)"/><text x="511" y="51" class="svg-lbl-red" text-anchor="middle">FCS/CRC</text><text x="511" y="66" class="svg-lbl-muted" text-anchor="middle">4 B</text>
+
+        <rect x="26" y="92" width="248" height="78" rx="6" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="150" y="112" class="svg-lbl-accent" text-anchor="middle">CSMA/CD Collision Condition</text>
+        <text x="150" y="131" class="svg-lbl-red" text-anchor="middle">T_t ≥ 2 · T_p  ⇒  L_min = 2 · T_p · B</text>
+        <text x="150" y="149" class="svg-lbl-muted" text-anchor="middle">10 Mbps Ethernet ⇒ 64 B = 512 bits</text>
+        <text x="150" y="162" class="svg-lbl-muted" text-anchor="middle">Binary Exponential Backoff on collision</text>
+
+        <rect x="288" y="92" width="250" height="78" rx="6" class="svg-comp" stroke="var(--red)"/>
+        <text x="413" y="112" class="svg-lbl-red" text-anchor="middle">ALOHA, CSMA/CA &amp; STP</text>
+        <text x="413" y="130" class="svg-lbl" text-anchor="middle">Pure ALOHA: S_max = 18.4% (G=0.5)</text>
+        <text x="413" y="146" class="svg-lbl" text-anchor="middle">Slotted ALOHA: S_max = 36.8% (G=1)</text>
+        <text x="413" y="162" class="svg-lbl-muted" text-anchor="middle">Wi-Fi: CSMA/CA (RTS/CTS) • STP 802.1D</text>
+      </svg>`
+    },
+
+    'fig-net-ipv4-cidr': {
+      caption: 'Fig. NT3.1: IPv4 CIDR /n Subnetting (Usable Hosts = 2³²⁻ⁿ − 2), VLSM Blocks & RFC 1918 Private Address Ranges',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="IPv4 CIDR Subnetting and Private Ranges">
+        <!-- 32-bit IPv4 split bar -->
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(a) 32-Bit IPv4 Address with CIDR /n Prefix</text>
+        <rect x="34" y="28" width="318" height="36" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="193" y="50" class="svg-lbl-accent" text-anchor="middle">Network Prefix (n bits) — Fixed</text>
+        <rect x="352" y="28" width="174" height="36" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <text x="439" y="50" class="svg-lbl-red" text-anchor="middle">Host ID (h = 32 − n bits)</text>
+
+        <text x="193" y="79" class="svg-lbl-muted" text-anchor="middle">e.g. /26 ⇒ Mask 255.255.255.192</text>
+        <text x="439" y="79" class="svg-lbl-red" text-anchor="middle">Block=64 | Usable=62 hosts</text>
+
+        <!-- Private RFC 1918 Box -->
+        <rect x="34" y="96" width="244" height="78" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="156" y="114" class="svg-lbl-accent" text-anchor="middle">RFC 1918 Private Ranges (NAT)</text>
+        <text x="156" y="131" class="svg-lbl" text-anchor="middle">10.0.0.0 / 8  (16.7M IPs)</text>
+        <text x="156" y="146" class="svg-lbl" text-anchor="middle">172.16.0.0 / 12  (172.16–172.31)</text>
+        <text x="156" y="161" class="svg-lbl" text-anchor="middle">192.168.0.0 / 16  (65,536 IPs)</text>
+
+        <!-- Key IPv4/IPv6 Facts Box -->
+        <rect x="292" y="96" width="234" height="78" rx="6" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="409" y="114" class="svg-lbl-red" text-anchor="middle">Subnet Formulas &amp; IPv6</text>
+        <text x="409" y="131" class="svg-lbl" text-anchor="middle">Usable Hosts = 2³²⁻ⁿ − 2</text>
+        <text x="409" y="146" class="svg-lbl-muted" text-anchor="middle">Loopback: 127.0.0.1 | APIPA: 169.254/16</text>
+        <text x="409" y="161" class="svg-lbl-accent" text-anchor="middle">IPv6: 128-bit • 40 B Fixed Header</text>
+      </svg>`
+    },
+
+    'fig-net-routing-ospf': {
+      caption: 'Fig. NT4.1: Routing Protocols — RIP (Distance-Vector), OSPF (Link-State Dijkstra SPF) & BGP (Path-Vector Between AS)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="RIP OSPF and BGP Routing Protocols">
+        <rect x="18" y="28" width="166" height="106" rx="7" class="svg-comp" stroke="var(--primary)" stroke-width="1.7"/>
+        <text x="101" y="50" class="svg-fig-sub" text-anchor="middle">RIP (IGP)</text>
+        <text x="101" y="68" class="svg-lbl-accent" text-anchor="middle">Distance-Vector</text>
+        <text x="101" y="86" class="svg-lbl-muted" text-anchor="middle">Bellman-Ford Algo</text>
+        <text x="101" y="102" class="svg-lbl-red" text-anchor="middle">Max Hop = 15 (16=∞)</text>
+        <text x="101" y="118" class="svg-lbl-muted" text-anchor="middle">UDP 520 • AD = 120</text>
+
+        <rect x="197" y="28" width="166" height="106" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="280" y="50" class="svg-fig-sub" text-anchor="middle">OSPF (IGP)</text>
+        <text x="280" y="68" class="svg-lbl-accent" text-anchor="middle">Link-State (LSDB)</text>
+        <text x="280" y="86" class="svg-lbl-muted" text-anchor="middle">Dijkstra SPF Tree</text>
+        <text x="280" y="102" class="svg-lbl-accent" text-anchor="middle">Cost = RefBW / BW</text>
+        <text x="280" y="118" class="svg-lbl-muted" text-anchor="middle">IP Proto 89 • AD = 110</text>
+
+        <rect x="376" y="28" width="166" height="106" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <text x="459" y="50" class="svg-fig-sub" text-anchor="middle">BGP-4 (EGP)</text>
+        <text x="459" y="68" class="svg-lbl-red" text-anchor="middle">Path-Vector (AS)</text>
+        <text x="459" y="86" class="svg-lbl-muted" text-anchor="middle">Policy + AS_PATH</text>
+        <text x="459" y="102" class="svg-lbl-red" text-anchor="middle">Backbone of Internet</text>
+        <text x="459" y="118" class="svg-lbl-muted" text-anchor="middle">TCP 179 • eBGP AD=20</text>
+
+        <rect x="18" y="146" width="524" height="28" rx="6" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="280" y="164" class="svg-lbl" text-anchor="middle">Longest Prefix Match Wins!  |  SDN separates Control Plane (Controller) from Data Plane (OpenFlow)</text>
+      </svg>`
+    },
+
+    'fig-net-tcp-handshake': {
+      caption: 'Fig. NT5.1: TCP 3-Way Handshake (SYN → SYN-ACK → ACK) & Congestion Control Sawtooth (Slow Start, AIMD, Fast Recovery)',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="TCP 3-Way Handshake and Congestion Control Sawtooth">
+        <!-- Left: 3-Way Handshake -->
+        <text x="128" y="17" class="svg-fig-sub" text-anchor="middle">(a) TCP 3-Way Handshake</text>
+        <line x1="56" y1="30" x2="56" y2="156" class="svg-wire" stroke-width="2"/>
+        <line x1="200" y1="30" x2="200" y2="156" class="svg-wire" stroke-width="2"/>
+        <text x="56" y="27" class="svg-lbl-accent" text-anchor="middle">Client</text>
+        <text x="200" y="27" class="svg-lbl-red" text-anchor="middle">Server</text>
+
+        <line x1="56" y1="44" x2="200" y2="70" class="svg-wire-accent" stroke-width="2"/>
+        <text x="128" y="48" class="svg-lbl-accent" text-anchor="middle">1. SYN (seq=x)</text>
+        <line x1="200" y1="78" x2="56" y2="106" stroke="var(--red)" stroke-width="2"/>
+        <text x="128" y="88" class="svg-lbl-red" text-anchor="middle">2. SYN-ACK (y, x+1)</text>
+        <line x1="56" y1="116" x2="200" y2="142" class="svg-wire-accent" stroke-width="2"/>
+        <text x="128" y="124" class="svg-lbl-accent" text-anchor="middle">3. ACK (ack=y+1)</text>
+        <text x="128" y="174" class="svg-lbl-muted" text-anchor="middle">Teardown: 4-Way FIN • TIME_WAIT=2MSL</text>
+
+        <line x1="252" y1="14" x2="252" y2="182" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Congestion Sawtooth -->
+        <text x="406" y="17" class="svg-fig-sub" text-anchor="middle">(b) TCP cwnd Congestion Sawtooth</text>
+        <line x1="280" y1="150" x2="538" y2="150" class="svg-wire" stroke-width="1.6"/>
+        <line x1="280" y1="30" x2="280" y2="150" class="svg-wire" stroke-width="1.6"/>
+        <text x="274" y="34" class="svg-lbl-muted" text-anchor="end">cwnd</text>
+        <text x="530" y="164" class="svg-lbl-muted" text-anchor="end">RTT</text>
+
+        <!-- ssthresh dashed line -->
+        <line x1="280" y1="88" x2="532" y2="88" stroke="var(--red)" stroke-dasharray="4 3"/>
+        <text x="285" y="83" class="svg-lbl-red">ssthresh</text>
+
+        <!-- Curve: Slow start exp -> AIMD linear -> drop -> 3 dupACK half -> AIMD -->
+        <path d="M 280 148 Q 320 140 340 88 L 415 38 L 415 92 L 495 44 L 495 148" fill="none" stroke="var(--primary)" stroke-width="2.4"/>
+        <text x="314" y="128" class="svg-lbl-accent">SS (×2)</text>
+        <text x="372" y="54" class="svg-lbl-accent">AIMD (+1)</text>
+        <text x="444" y="42" class="svg-lbl-red">3-DupACK: /2</text>
+        <text x="506" y="120" class="svg-lbl-red">TO→1</text>
+        <text x="406" y="176" class="svg-lbl-muted" text-anchor="middle">Reno: Fast Recovery | Tahoe: always cwnd=1</text>
+      </svg>`
+    },
+
+    'fig-net-dns-http': {
+      caption: 'Fig. NT6.1: DNS Resolution Hierarchy (Root → TLD → Authoritative, Port 53) & Core Application Protocols (HTTP/SMTP/IMAP/FTP)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="DNS Resolution Hierarchy and Application Ports">
+        <!-- DNS flow -->
+        <text x="155" y="18" class="svg-fig-sub" text-anchor="middle">(a) DNS Hierarchy (UDP/TCP 53)</text>
+        <rect x="20" y="66" width="66" height="36" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="53" y="88" class="svg-lbl-accent" text-anchor="middle">Client</text>
+        <rect x="112" y="66" width="76" height="36" rx="5" class="svg-comp" stroke="var(--red)"/><text x="150" y="82" class="svg-lbl-red" text-anchor="middle">Resolver</text><text x="150" y="95" class="svg-lbl-muted" text-anchor="middle">(Cache)</text>
+
+        <line x1="86" y1="84" x2="112" y2="84" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="188" y1="74" x2="218" y2="42" class="svg-wire-accent"/>
+        <line x1="188" y1="84" x2="218" y2="84" class="svg-wire-accent"/>
+        <line x1="188" y1="94" x2="218" y2="126" class="svg-wire-accent"/>
+
+        <rect x="218" y="28" width="90" height="28" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="263" y="46" class="svg-lbl-accent" text-anchor="middle">Root (.)</text>
+        <rect x="218" y="70" width="90" height="28" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="263" y="88" class="svg-lbl" text-anchor="middle">TLD (.com/.bd)</text>
+        <rect x="218" y="112" width="90" height="28" rx="4" class="svg-comp" stroke="var(--red)"/><text x="263" y="130" class="svg-lbl-red" text-anchor="middle">Auth NS</text>
+        <text x="164" y="168" class="svg-lbl-muted" text-anchor="middle">A (IPv4) • AAAA (IPv6) • MX • CNAME • PTR</text>
+
+        <line x1="322" y1="14" x2="322" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Ports card -->
+        <text x="440" y="18" class="svg-fig-sub" text-anchor="middle">(b) Essential Ports</text>
+        <rect x="336" y="28" width="208" height="142" rx="7" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="350" y="50" class="svg-lbl-accent">• HTTP / HTTPS: 80 / 443</text>
+        <text x="350" y="70" class="svg-lbl">• HTTP/3: QUIC over UDP 443</text>
+        <text x="350" y="90" class="svg-lbl-red">• SMTP (Push): 25 / 587</text>
+        <text x="350" y="110" class="svg-lbl">• POP3 / IMAP: 110 / 143</text>
+        <text x="350" y="130" class="svg-lbl">• FTP Ctrl / Data: 21 / 20</text>
+        <text x="350" y="150" class="svg-lbl-accent">• SSH: 22  •  SNMP: 161/162</text>
+      </svg>`
+    },
+
+    'fig-net-crypto-rsa': {
+      caption: 'Fig. NT7.1: Asymmetric RSA Encryption & Digital Signature Flow (Encrypt: Public Key; Sign: Private Key) + AES/SHA',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="RSA Encryption and Digital Signature Flow">
+        <!-- Confidentiality -->
+        <text x="280" y="18" class="svg-fig-sub" text-anchor="middle">(a) Confidentiality (RSA Encryption: C = Mᵉ mod n)</text>
+        <rect x="28" y="30" width="90" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="73" y="50" class="svg-lbl-accent" text-anchor="middle">Plaintext M</text>
+        <line x1="118" y1="46" x2="152" y2="46" class="svg-wire-accent" stroke-width="2"/>
+        <rect x="152" y="28" width="110" height="36" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="207" y="44" class="svg-lbl-accent" text-anchor="middle">Encrypt</text><text x="207" y="57" class="svg-lbl-muted" text-anchor="middle">Bob Public (e, n)</text>
+        <line x1="262" y1="46" x2="296" y2="46" class="svg-wire-accent" stroke-width="2"/>
+        <rect x="296" y="28" width="112" height="36" rx="5" class="svg-comp" stroke="var(--red)"/><text x="352" y="44" class="svg-lbl-red" text-anchor="middle">Decrypt</text><text x="352" y="57" class="svg-lbl-muted" text-anchor="middle">Bob Private (d, n)</text>
+        <line x1="408" y1="46" x2="442" y2="46" class="svg-wire-accent" stroke-width="2"/>
+        <rect x="442" y="30" width="90" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="487" y="50" class="svg-lbl-accent" text-anchor="middle">Plaintext M</text>
+
+        <!-- Digital Signature -->
+        <text x="280" y="90" class="svg-fig-sub" text-anchor="middle">(b) Integrity &amp; Non-Repudiation (Digital Signature)</text>
+        <rect x="28" y="102" width="90" height="32" rx="5" class="svg-tri-fill" stroke="var(--red)"/><text x="73" y="122" class="svg-lbl-red" text-anchor="middle">SHA-256(M)</text>
+        <line x1="118" y1="118" x2="152" y2="118" stroke="var(--red)" stroke-width="2"/>
+        <rect x="152" y="100" width="110" height="36" rx="5" class="svg-comp" stroke="var(--red)"/><text x="207" y="116" class="svg-lbl-red" text-anchor="middle">Sign</text><text x="207" y="129" class="svg-lbl-muted" text-anchor="middle">Alice Private Key</text>
+        <line x1="262" y1="118" x2="296" y2="118" stroke="var(--red)" stroke-width="2"/>
+        <rect x="296" y="100" width="112" height="36" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="352" y="116" class="svg-lbl-accent" text-anchor="middle">Verify</text><text x="352" y="129" class="svg-lbl-muted" text-anchor="middle">Alice Public Key</text>
+        <line x1="408" y1="118" x2="442" y2="118" class="svg-wire-accent" stroke-width="2"/>
+        <rect x="442" y="102" width="90" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="487" y="122" class="svg-lbl-accent" text-anchor="middle">Valid ✓</text>
+
+        <rect x="28" y="148" width="504" height="26" rx="5" class="svg-comp" stroke="var(--primary)"/>
+        <text x="280" y="165" class="svg-lbl" text-anchor="middle">AES: 128b block (10/12/14 rounds)  |  DH: gᵃᵇ mod p  |  Birthday Attack: 2ⁿ/² ops</text>
+      </svg>`
+    },
+
+    'fig-net-tls-pki': {
+      caption: 'Fig. NT8.1: TLS 1.3 1-RTT Handshake (ECDHE Forward Secrecy) & X.509 PKI CA Chain of Trust + IPsec Tunnel Mode',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="TLS 1.3 Handshake and PKI CA Chain">
+        <!-- Left: TLS 1.3 -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) TLS 1.3 (1-RTT + PFS)</text>
+        <line x1="56" y1="30" x2="56" y2="144" class="svg-wire" stroke-width="2"/>
+        <line x1="224" y1="30" x2="224" y2="144" class="svg-wire" stroke-width="2"/>
+        <line x1="56" y1="44" x2="224" y2="66" class="svg-wire-accent" stroke-width="2"/>
+        <text x="140" y="48" class="svg-lbl-accent" text-anchor="middle">ClientHello + KeyShare</text>
+        <line x1="224" y1="74" x2="56" y2="96" stroke="var(--red)" stroke-width="2"/>
+        <text x="140" y="80" class="svg-lbl-red" text-anchor="middle">ServerHello + Cert + Fin</text>
+        <line x1="56" y1="106" x2="224" y2="128" class="svg-wire-accent" stroke-width="2"/>
+        <text x="140" y="112" class="svg-lbl-accent" text-anchor="middle">Finished + App Data!</text>
+        <text x="140" y="162" class="svg-lbl-muted" text-anchor="middle">ECDHE ⇒ Perfect Forward Secrecy</text>
+        <text x="140" y="176" class="svg-lbl-muted" text-anchor="middle">No RSA key transport / RC4 / SHA-1</text>
+
+        <line x1="274" y1="14" x2="274" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: X.509 Chain -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) X.509 PKI &amp; IPsec</text>
+        <rect x="334" y="28" width="168" height="28" rx="5" class="svg-tri-fill" stroke="var(--red)"/><text x="418" y="46" class="svg-lbl-red" text-anchor="middle">Root CA (Self-Signed)</text>
+        <line x1="418" y1="56" x2="418" y2="68" class="svg-wire-accent"/>
+        <rect x="334" y="68" width="168" height="28" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="418" y="86" class="svg-lbl-accent" text-anchor="middle">Intermediate CA</text>
+        <line x1="418" y1="96" x2="418" y2="108" class="svg-wire-accent"/>
+        <rect x="334" y="108" width="168" height="28" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="418" y="126" class="svg-lbl" text-anchor="middle">Server Leaf Cert (OCSP)</text>
+        <rect x="294" y="144" width="248" height="30" rx="5" class="svg-comp" stroke="var(--primary)"/>
+        <text x="418" y="163" class="svg-lbl-muted" text-anchor="middle">IPsec: ESP (Enc+Auth) | Tunnel = New IP Hdr</text>
+      </svg>`
+    },
+
+    'fig-net-firewall-cloud': {
+      caption: 'Fig. NT9.1: Defense-in-Depth DMZ Architecture (Firewall, WAF, IDS/IPS) & Cloud IaaS / PaaS / SaaS Shared Responsibility',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Defense in Depth DMZ and Cloud Shared Responsibility">
+        <!-- Left: DMZ -->
+        <text x="165" y="18" class="svg-fig-sub" text-anchor="middle">(a) Defense-in-Depth DMZ</text>
+        <rect x="18" y="56" width="58" height="44" rx="6" class="svg-comp" stroke="var(--red)"/><text x="47" y="82" class="svg-lbl-red" text-anchor="middle">Internet</text>
+        <line x1="76" y1="78" x2="92" y2="78" stroke="var(--red)" stroke-width="2"/>
+        <rect x="92" y="42" width="44" height="72" rx="4" class="svg-tri-fill" stroke="var(--red)"/><text x="114" y="72" class="svg-lbl-red" text-anchor="middle">Ext</text><text x="114" y="87" class="svg-lbl-red" text-anchor="middle">FW</text>
+        <line x1="136" y1="78" x2="152" y2="78" class="svg-wire-accent"/>
+        <rect x="152" y="34" width="76" height="88" rx="6" class="svg-comp" stroke="var(--primary)" stroke-dasharray="4 2"/>
+        <text x="190" y="52" class="svg-lbl-accent" text-anchor="middle">DMZ</text>
+        <text x="190" y="72" class="svg-lbl" text-anchor="middle">WAF / Web</text>
+        <text x="190" y="90" class="svg-lbl-muted" text-anchor="middle">DNS / Mail</text>
+        <text x="190" y="108" class="svg-lbl-muted" text-anchor="middle">IPS Inline</text>
+        <line x1="228" y1="78" x2="242" y2="78" class="svg-wire-accent"/>
+        <rect x="242" y="42" width="42" height="72" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="263" y="72" class="svg-lbl-accent" text-anchor="middle">Int</text><text x="263" y="87" class="svg-lbl-accent" text-anchor="middle">FW</text>
+        <line x1="284" y1="78" x2="298" y2="78" class="svg-wire-accent"/>
+        <rect x="298" y="52" width="44" height="52" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="320" y="82" class="svg-lbl-accent" text-anchor="middle">DB</text>
+        <text x="178" y="148" class="svg-lbl-muted" text-anchor="middle">IDS: Passive Alert | IPS: Inline Block</text>
+        <text x="178" y="164" class="svg-lbl-red" text-anchor="middle">Zero Trust: "Never Trust, Always Verify"</text>
+
+        <line x1="354" y1="14" x2="354" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Cloud Responsibility -->
+        <text x="456" y="18" class="svg-fig-sub" text-anchor="middle">(b) Cloud Service Models</text>
+        <rect x="370" y="34" width="54" height="106" rx="4" class="svg-comp" stroke="var(--primary)"/>
+        <text x="397" y="52" class="svg-lbl-accent" text-anchor="middle">IaaS</text>
+        <rect x="372" y="60" width="50" height="44" fill="var(--red)" opacity="0.22"/><text x="397" y="86" class="svg-lbl-red" text-anchor="middle">You</text>
+        <rect x="372" y="106" width="50" height="32" fill="var(--primary)" opacity="0.22"/><text x="397" y="126" class="svg-lbl-accent" text-anchor="middle">CSP</text>
+
+        <rect x="430" y="34" width="54" height="106" rx="4" class="svg-comp" stroke="var(--primary)"/>
+        <text x="457" y="52" class="svg-lbl-accent" text-anchor="middle">PaaS</text>
+        <rect x="432" y="60" width="50" height="24" fill="var(--red)" opacity="0.22"/><text x="457" y="76" class="svg-lbl-red" text-anchor="middle">You</text>
+        <rect x="432" y="86" width="50" height="52" fill="var(--primary)" opacity="0.22"/><text x="457" y="116" class="svg-lbl-accent" text-anchor="middle">CSP</text>
+
+        <rect x="490" y="34" width="54" height="106" rx="4" class="svg-comp" stroke="var(--primary)"/>
+        <text x="517" y="52" class="svg-lbl-accent" text-anchor="middle">SaaS</text>
+        <rect x="492" y="60" width="50" height="14" fill="var(--red)" opacity="0.22"/>
+        <rect x="492" y="76" width="50" height="62" fill="var(--primary)" opacity="0.22"/><text x="517" y="112" class="svg-lbl-accent" text-anchor="middle">CSP</text>
+
+        <text x="456" y="158" class="svg-lbl-muted" text-anchor="middle">99.99% = 52.6 min/yr downtime</text>
+        <text x="456" y="172" class="svg-lbl-accent" text-anchor="middle">RPO (data loss) | RTO (recovery time)</text>
+      </svg>`
     }
   };
 

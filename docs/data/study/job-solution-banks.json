@@ -73183,6 +73183,2406 @@
           "ans": 1,
           "tag": "BUET CSE",
           "exp": "Majority quorum = `⌊5/2⌋ + 1 = 3`টি জীবিত নোড লাগে ⇒ সর্বোচ্চ **`f = ⌊(5 − 1)/2⌋ =` ==2 node failures==** সহ্য করতে পারে!"
+        },
+        {
+          "q": "In the OSI reference model, which layer is responsible for process-to-process delivery using port numbers?",
+          "options": [
+            "Network Layer (L3)",
+            "Data Link Layer (L2)",
+            "Transport Layer (L4)",
+            "Session Layer (L5)"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "Transport Layer (L4) 16-bit **Port Number** ব্যবহার করে ==Process-to-Process== (end-to-end) যোগাযোগ নিশ্চিত করে। (L2 = Node-to-Node, L3 = Host-to-Host)।"
+        },
+        {
+          "q": "Which OSI layer is the ONLY layer that adds both a header AND a trailer (FCS/CRC) during encapsulation?",
+          "options": [
+            "Physical Layer",
+            "Data Link Layer",
+            "Network Layer",
+            "Transport Layer"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Data Link Layer (L2)== ফ্রেমের শুরুতে Header এবং শেষে **FCS/CRC Trailer** যুক্ত করে এরর ডিটেকশন করে।"
+        },
+        {
+          "q": "What is the correct encapsulation PDU order moving TOP to BOTTOM down the OSI stack?",
+          "options": [
+            "Packet → Segment → Frame → Data → Bits",
+            "Data → Segment → Packet → Frame → Bits",
+            "Data → Frame → Packet → Segment → Bits",
+            "Segment → Data → Packet → Frame → Bits"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "সঠিক ক্রম: App/Pres/Sess (**Data**) → Transport (**Segment**) → Network (**Packet**) → Data Link (**Frame**) → Physical (**Bits**)।"
+        },
+        {
+          "q": "How many duplex point-to-point links are required to connect 10 routers in a Full Mesh topology?",
+          "options": [
+            "10",
+            "20",
+            "45",
+            "90"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "Formula: `n(n − 1) / 2 = 10 × 9 / 2` = ==45 duplex links==।"
+        },
+        {
+          "q": "A 10-port unmanaged Ethernet switch and a 10-port hub are compared. How many Collision Domains and Broadcast Domains does the SWITCH have (default single VLAN)?",
+          "options": [
+            "1 Collision, 1 Broadcast",
+            "10 Collision, 1 Broadcast",
+            "10 Collision, 10 Broadcast",
+            "1 Collision, 10 Broadcast"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Switch প্রতিটি পোর্টে Collision Domain আলাদা করে (**10**), কিন্তু Broadcast ফ্রেম সব পোর্টে ফ্লাড করে তাই Broadcast Domain = ==1==।"
+        },
+        {
+          "q": "Which device operates primarily at Layer 3 (Network Layer) and breaks up Broadcast Domains by default?",
+          "options": [
+            "Hub",
+            "Repeater",
+            "Bridge",
+            "Router"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "==Router (L3)== IP হেডার দেখে ফরওয়ার্ড করে এবং প্রতিটি ইন্টারফেসে আলাদা Broadcast Domain তৈরি করে (Broadcast ফরওয়ার্ড করে না)।"
+        },
+        {
+          "q": "A 1,000-Byte packet is transmitted over a 2 Mbps link. What is the transmission delay (T_t)?",
+          "options": [
+            "0.5 ms",
+            "2 ms",
+            "4 ms",
+            "8 ms"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`L = 1000 × 8 = 8,000 bits`, `R = 2×10⁶ bps` ⇒ `T_t = 8,000 / (2×10⁶)` = ==4 ms==।"
+        },
+        {
+          "q": "A signal travels 400 km through an optical fiber at v = 2×10⁸ m/s. What is the propagation delay (T_p)?",
+          "options": [
+            "0.2 ms",
+            "1 ms",
+            "2 ms",
+            "4 ms"
+          ],
+          "ans": 2,
+          "tag": "BCC AP",
+          "exp": "`d = 400,000 m`, `T_p = 4×10⁵ / (2×10⁸) = 0.002 s` = ==2 ms==।"
+        },
+        {
+          "q": "If the link bandwidth R is doubled while packet size L and distance d remain constant, how do T_t and T_p change?",
+          "options": [
+            "Both T_t and T_p are halved",
+            "T_t is halved; T_p remains unchanged",
+            "T_t remains unchanged; T_p is halved",
+            "T_t is doubled; T_p remains unchanged"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`T_t = L/R` (R দ্বিগুণ হলে অর্ধেক হয়), কিন্তু `T_p = d/v` ব্যান্ডউইথ নিরপেক্ষ তাই ==অপরিবর্তিত== থাকে।"
+        },
+        {
+          "q": "What is the maximum Nyquist bit rate of a noiseless channel with bandwidth B = 4 kHz using M = 16 signal levels?",
+          "options": [
+            "8 kbps",
+            "16 kbps",
+            "32 kbps",
+            "64 kbps"
+          ],
+          "ans": 2,
+          "tag": "BTCL IT",
+          "exp": "`C = 2 B log₂(M) = 2 × 4000 × log₂(16) = 8000 × 4` = ==32 kbps==।"
+        },
+        {
+          "q": "A noisy channel has bandwidth B = 20 kHz and SNR = 20 dB. Which linear SNR value must be substituted into Shannon’s formula?",
+          "options": [
+            "20",
+            "100",
+            "200",
+            "1000"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`SNR_linear = 10^(20/10) = 10²` = ==100== (সরাসরি 20 বসানো মারাত্মক ভুল!)।"
+        },
+        {
+          "q": "A channel has bandwidth B = 1 MHz and linear SNR = 31. What is its theoretical Shannon capacity?",
+          "options": [
+            "4 Mbps",
+            "5 Mbps",
+            "6 Mbps",
+            "31 Mbps"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`C = 10⁶ × log₂(1 + 31) = 10⁶ × log₂(32) = 10⁶ × 5` = ==5 Mbps==।"
+        },
+        {
+          "q": "A link has bandwidth 100 Mbps and RTT = 40 ms. What is the round-trip Bandwidth-Delay Product (BDP) in Kilobytes (decimal)?",
+          "options": [
+            "50 KB",
+            "250 KB",
+            "500 KB",
+            "4,000 KB"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "`BDP = 10⁸ × 0.04 = 4,000,000 bits = 500,000 Bytes` = ==500 KB==।"
+        },
+        {
+          "q": "A file passes through 4 serial links of speeds 40 Mbps, 8 Mbps, 100 Mbps, and 25 Mbps. Ignoring overheads, what is the maximum end-to-end throughput?",
+          "options": [
+            "8 Mbps",
+            "25 Mbps",
+            "43.25 Mbps",
+            "100 Mbps"
+          ],
+          "ans": 0,
+          "tag": "BCC AP",
+          "exp": "Bottleneck link থ্রুপুট নির্ধারণ করে: `min(40, 8, 100, 25)` = ==8 Mbps==।"
+        },
+        {
+          "q": "Which switching technique reserves a dedicated path and fixed bandwidth for the entire duration of communication, causing zero queuing delay during transfer?",
+          "options": [
+            "Datagram Packet Switching",
+            "Circuit Switching",
+            "Message Switching",
+            "Statistical Multiplexing"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Circuit Switching== (যেমন PSTN) কল শুরুর আগে dedicated path রিজার্ভ করে, ফলে ট্রান্সফারে queuing delay শূন্য থাকে।"
+        },
+        {
+          "q": "A 4-hop path (3 intermediate routers) carries 6 equal packets, each with transmission time T_t = 5 ms. Ignoring propagation and queuing delays, what is the total store-and-forward delivery time?",
+          "options": [
+            "30 ms",
+            "40 ms",
+            "45 ms",
+            "120 ms"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Formula: `(k + N − 1) × T_t = (4 + 6 − 1) × 5 = 9 × 5` = ==45 ms==।"
+        },
+        {
+          "q": "If a modem transmits at 2,400 baud using 16-QAM (16 distinct symbols), what is the bit rate?",
+          "options": [
+            "2,400 bps",
+            "4,800 bps",
+            "9,600 bps",
+            "38,400 bps"
+          ],
+          "ans": 2,
+          "tag": "BTCL IT",
+          "exp": "`Bit Rate = Baud × log₂(M) = 2400 × log₂(16) = 2400 × 4` = ==9,600 bps==।"
+        },
+        {
+          "q": "Which optical fiber type uses a very narrow core (~9 µm) and laser source to eliminate modal dispersion for long-haul WAN links?",
+          "options": [
+            "Multi-Mode Fiber (MMF)",
+            "Single-Mode Fiber (SMF)",
+            "UTP Cat6a",
+            "Coaxial RG-6"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Single-Mode Fiber (SMF)== সরু কোর ও লেজার ব্যবহার করে দীর্ঘ দূরত্বে (১০–১০০+ km) উচ্চ গতির যোগাযোগ দেয়।"
+        },
+        {
+          "q": "In the OSI model, encryption, compression, and character encoding (e.g., ASCII/UTF-8) conceptually belong to which layer?",
+          "options": [
+            "Session Layer (L5)",
+            "Presentation Layer (L6)",
+            "Application Layer (L7)",
+            "Transport Layer (L4)"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Presentation Layer (L6)== ডেটা ট্রান্সলেশন, কম্প্রেশন ও এনক্রিপশন পরিচালনা করে।"
+        },
+        {
+          "q": "Which device connects two completely different network architectures or application-layer protocol stacks (e.g., legacy mail/VoIP protocol translation)?",
+          "options": [
+            "Repeater",
+            "Hub",
+            "Layer 2 Switch",
+            "Gateway"
+          ],
+          "ans": 3,
+          "tag": "BCC AP",
+          "exp": "==Gateway (L7)== ভিন্ন প্রোটোকল স্ট্যাকের মধ্যে অনুবাদক (protocol converter) হিসেবে কাজ করে।"
+        },
+        {
+          "q": "In HDLC bit stuffing, what bit is automatically inserted by the sender after encountering five consecutive 1s in the data payload?",
+          "options": [
+            "Another 1",
+            "A single 0",
+            "A FLAG byte 01111110",
+            "An ESC byte"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "ডেটার ভেতরে ফ্ল্যাগ (`01111110` — ছয়টি `1`) তৈরি হওয়া ঠেকাতে পরপর পাঁচটি `1`-এর পর একটি ==0== স্টাফ করা হয়।"
+        },
+        {
+          "q": "If a data word contains m = 7 bits (ASCII), what is the minimum number of Hamming parity bits r needed for single-bit error correction?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "`2^r ≥ m + r + 1`: `r=3 ⇒ 8 ≥ 11` (মিথ্যা), `r=4 ⇒ 16 ≥ 12` (সত্য) ⇒ ==4 parity bits== (মোট 11-bit codeword)।"
+        },
+        {
+          "q": "What is the minimum Hamming distance (d_min) required to CORRECT up to t = 2 bit errors?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Formula: `d_min ≥ 2t + 1 = 2(2) + 1` = ==5==।"
+        },
+        {
+          "q": "If a CRC generator polynomial is G(x) = x⁵ + x² + 1, how many zeros must be appended to the data frame before modulo-2 division?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "ans": 2,
+          "tag": "BTCL IT",
+          "exp": "সর্বোচ্চ ঘাত (degree) `r = 5` (6-bit divisor `100101`), তাই শেষে ==5টি শূন্য== যোগ করতে হয়।"
+        },
+        {
+          "q": "Which error-checking technique is used in the 4-Byte FCS trailer of an IEEE 802.3 Ethernet frame?",
+          "options": [
+            "Even Parity",
+            "16-bit 1s Complement Checksum",
+            "CRC-32",
+            "Hamming(7,4)"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "Ethernet ফ্রেমের 4-Byte (32-bit) FCS ফিল্ডে ==CRC-32== ব্যবহৃত হয়।"
+        },
+        {
+          "q": "In Stop-and-Wait ARQ, if the propagation delay T_p equals the transmission delay T_t (so a = 1), what is the link efficiency?",
+          "options": [
+            "25%",
+            "33.3%",
+            "50%",
+            "100%"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`η = 1 / (1 + 2a) = 1 / (1 + 2) = 1/3` ≈ ==33.3%==।"
+        },
+        {
+          "q": "For a Go-Back-N ARQ protocol using k = 4 bits for sequence numbers, what is the maximum sender window size W_s?",
+          "options": [
+            "7",
+            "8",
+            "15",
+            "16"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "GBN-এ `W_s ≤ 2^k − 1 = 2⁴ − 1` = ==15== (এবং `W_r = 1`)।"
+        },
+        {
+          "q": "For a Selective Repeat ARQ protocol using k = 4 bits for sequence numbers, what is the maximum sender window size W_s?",
+          "options": [
+            "4",
+            "7",
+            "8",
+            "15"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "Selective Repeat-এ `W_s = W_r ≤ 2^(k−1) = 2³` = ==8==।"
+        },
+        {
+          "q": "Which ARQ protocol buffers out-of-order correctly received frames at the receiver and retransmits ONLY the lost frame?",
+          "options": [
+            "Stop-and-Wait",
+            "Go-Back-N",
+            "Selective Repeat",
+            "Pure ALOHA"
+          ],
+          "ans": 2,
+          "tag": "BCC AP",
+          "exp": "==Selective Repeat ARQ== আউট-অফ-অর্ডার ফ্রেম বাফার করে (`W_r = W_s`) এবং কেবল হারানো ফ্রেমটিই পুনরায় পাঠায়।"
+        },
+        {
+          "q": "What is the maximum theoretical throughput of Slotted ALOHA, and at what offered load G does it occur?",
+          "options": [
+            "18.4% at G = 0.5",
+            "18.4% at G = 1.0",
+            "36.8% at G = 0.5",
+            "36.8% at G = 1.0"
+          ],
+          "ans": 3,
+          "tag": "BTCL IT",
+          "exp": "Slotted ALOHA: `S = G e^(−G)` এর সর্বোচ্চ মান `1/e ≈` ==36.8%==, যা ঘটে ==G = 1.0==-এ।"
+        },
+        {
+          "q": "In standard 10 Mbps CSMA/CD Ethernet with maximum round-trip delay 51.2 µs, what is the minimum frame size (excluding preamble/SFD)?",
+          "options": [
+            "46 Bytes",
+            "64 Bytes",
+            "128 Bytes",
+            "512 Bytes"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`L_min = 2 T_p × B = 51.2 µs × 10 Mbps = 512 bits` = ==64 Bytes== (যার ন্যূনতম payload 46 B)।"
+        },
+        {
+          "q": "In CSMA/CD Binary Exponential Backoff, after how many consecutive failed collision attempts is a frame finally discarded?",
+          "options": [
+            "8",
+            "10",
+            "15",
+            "16"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE Govt IT",
+          "exp": "ব্যাকঅফ এক্সপোনেন্ট `k = 10`-এ ক্যাপ হয়, তবে মোট ==16== বার কলিশনের পর ফ্রেম ড্রপ করে।"
+        },
+        {
+          "q": "Which IEEE 802.11 Wi-Fi mechanism specifically mitigates the Hidden Terminal problem?",
+          "options": [
+            "CSMA/CD Jam Signal",
+            "RTS/CTS Handshake with NAV",
+            "802.1Q VLAN Tagging",
+            "Binary Exponential Token Passing"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Hidden Terminal সমস্যার সমাধানে Wi-Fi (802.11) ==RTS/CTS + NAV (virtual carrier sensing)== ব্যবহার করে।"
+        },
+        {
+          "q": "How long is a standard IEEE 802.3 MAC address, and what are its two 24-bit halves called?",
+          "options": [
+            "32-bit; Network + Host",
+            "48-bit; OUI + Device NIC ID",
+            "64-bit; Prefix + Interface ID",
+            "128-bit; Global + Subnet"
+          ],
+          "ans": 1,
+          "tag": "BCC AP",
+          "exp": "MAC ঠিকানা ==48-bit (6 Bytes)==: প্রথম 24-bit **OUI (vendor)** এবং শেষ 24-bit **NIC/device serial**।"
+        },
+        {
+          "q": "What is the maximum standard untagged Ethernet payload (MTU) and total untagged frame size (excluding preamble/SFD)?",
+          "options": [
+            "1460 B MTU, 1500 B frame",
+            "1500 B MTU, 1518 B frame",
+            "1500 B MTU, 1522 B frame",
+            "1518 B MTU, 1526 B frame"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "MTU = ==1500 B==; Header+Trailer (`6+6+2+4 = 18 B`) যোগ করলে ==1518 B== (802.1Q ট্যাগসহ 1522 B)।"
+        },
+        {
+          "q": "What does a Layer 2 switch do when it receives a unicast frame whose Destination MAC address is NOT yet in its CAM table?",
+          "options": [
+            "Drops the frame silently",
+            "Sends an ICMP unreachable error",
+            "Floods the frame out all ports except the incoming port",
+            "Forwards it only to the default gateway router"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "Unknown Unicast ফ্রেমকে সুইচ ইনকামিং পোর্ট বাদে বাকি ==সব পোর্টে ফ্লাড== করে এবং রিপ্লাই এলে MAC শিখে নেয়।"
+        },
+        {
+          "q": "How many bytes does an IEEE 802.1Q VLAN tag add to an Ethernet frame, and how many usable VLAN IDs exist?",
+          "options": [
+            "2 Bytes; 254 IDs",
+            "4 Bytes; 4094 IDs",
+            "4 Bytes; 4096 IDs",
+            "8 Bytes; 65534 IDs"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "802.1Q ট্যাগ ==4 Bytes== (12-bit VLAN ID ⇒ `0` ও `4095` সংরক্ষিত, তাই ==4094==টি ব্যবহারযোগ্য VLAN)।"
+        },
+        {
+          "q": "To allow devices in VLAN 10 to communicate with devices in VLAN 20, which device or function is strictly required?",
+          "options": [
+            "Hub",
+            "Repeater",
+            "Router / Layer 3 Switch (Inter-VLAN Routing)",
+            "STP Blocking Port"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "প্রতিটি VLAN আলাদা Broadcast Domain (ভিন্ন IP subnet), তাই আন্তঃ-VLAN যোগাযোগে ==Router বা L3 Switch== লাগে।"
+        },
+        {
+          "q": "In Spanning Tree Protocol (STP IEEE 802.1D), which switch is elected as the Root Bridge?",
+          "options": [
+            "The switch with the highest IP address",
+            "The switch with the lowest Bridge ID (Priority + MAC)",
+            "The switch with the highest port count",
+            "The switch with the highest MAC address"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "STP-তে ==সর্বনিম্ন Bridge ID (Priority + MAC)== ধারী সুইচ Root Bridge নির্বাচিত হয় (ডিফল্ট Priority = 32768)।"
+        },
+        {
+          "q": "Which standard reduces STP convergence time from 30–50 seconds down to roughly 1–2 seconds?",
+          "options": [
+            "IEEE 802.1Q",
+            "IEEE 802.1D",
+            "IEEE 802.1w (RSTP)",
+            "IEEE 802.3af"
+          ],
+          "ans": 2,
+          "tag": "BCC AP",
+          "exp": "==IEEE 802.1w (Rapid STP / RSTP)== Listening ও Blocking স্টেট একীভূত করে Discarding করে দ্রুত কনভার্জ করে।"
+        },
+        {
+          "q": "Which of the following IPv4 addresses belongs to the RFC 1918 Private address space?",
+          "options": [
+            "172.15.20.1",
+            "172.24.10.5",
+            "172.32.0.1",
+            "192.169.1.1"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Class B RFC 1918 রেঞ্জ **`172.16.0.0 – 172.31.255.255` (`/12`)**; তাই ==172.24.10.5== একমাত্র প্রাইভেট ঠিকানা!"
+        },
+        {
+          "q": "What is the purpose of an automatically assigned 169.254.x.x address on a Windows/Linux host?",
+          "options": [
+            "Loopback self-test",
+            "Multicast routing",
+            "APIPA link-local fallback when DHCP fails",
+            "Public DNS resolution"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "DHCP সার্ভার থেকে IP না পেলে OS স্বয়ংক্রিয়ভাবে ==169.254.0.0/16 (APIPA)== বসিয়ে নেয়।"
+        },
+        {
+          "q": "How many usable host addresses are available in a /27 IPv4 subnet?",
+          "options": [
+            "14",
+            "30",
+            "32",
+            "62"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`h = 32 − 27 = 5` ⇒ `2⁵ − 2 = 32 − 2` = ==30 usable hosts==।"
+        },
+        {
+          "q": "Which subnet mask corresponds to CIDR notation /26?",
+          "options": [
+            "255.255.255.128",
+            "255.255.255.192",
+            "255.255.255.224",
+            "255.255.255.240"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "শেষ অকটেটে 2টি নেটওয়ার্ক বিট (`11000000₂ = 192`) ⇒ ==255.255.255.192==।"
+        },
+        {
+          "q": "What is the Broadcast address of the subnet containing host 192.168.5.75/26?",
+          "options": [
+            "192.168.5.63",
+            "192.168.5.95",
+            "192.168.5.127",
+            "192.168.5.255"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`/26` ব্লক সাইজ = `64` (`0, 64, 128, 192`)। `75` পড়ে `64–127` ব্লকে ⇒ Broadcast = ==192.168.5.127==।"
+        },
+        {
+          "q": "Which CIDR prefix is the most efficient standard choice for a point-to-point WAN link requiring exactly 2 usable router IPs (excluding RFC 3021 /31)?",
+          "options": [
+            "/28",
+            "/29",
+            "/30",
+            "/32"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==/30== (`255.255.255.252`) ঠিক `2² − 2 = 2`টি ব্যবহারযোগ্য হোস্ট IP দেয়।"
+        },
+        {
+          "q": "Which single supernet CIDR route exactly aggregates 192.168.8.0/24, .9.0/24, .10.0/24, and .11.0/24?",
+          "options": [
+            "192.168.8.0/21",
+            "192.168.8.0/22",
+            "192.168.8.0/23",
+            "192.168.0.0/20"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "4টি `/24` ব্লক ⇒ `24 − log₂(4) = 22`; `8 mod 4 = 0` ⇒ ==192.168.8.0/22==।"
+        },
+        {
+          "q": "An IPv4 header has IHL = 11 (in binary 1011). What is the total length of the IPv4 header in Bytes?",
+          "options": [
+            "11 Bytes",
+            "20 Bytes",
+            "44 Bytes",
+            "60 Bytes"
+          ],
+          "ans": 2,
+          "tag": "BCC AP",
+          "exp": "IHL ফিল্ড `4-Byte` ওয়ার্ড গণনা করে: `11 × 4` = ==44 Bytes== (রেঞ্জ 20–60 B)।"
+        },
+        {
+          "q": "In an IPv4 packet fragmented at a router, which unit is used by the 13-bit Fragment Offset field?",
+          "options": [
+            "1 bit",
+            "1 Byte",
+            "4 Bytes",
+            "8 Bytes"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE Govt IT",
+          "exp": "IPv4 Fragment Offset সর্বদা ==8-Byte== ইউনিটে পরিমাপ করা হয়।"
+        },
+        {
+          "q": "A 3,000-Byte IPv4 datagram (20 B header + 2,980 B data) traverses a link with MTU = 1,000 B. What is the maximum payload size allowed in the FIRST fragment?",
+          "options": [
+            "972 Bytes",
+            "976 Bytes",
+            "980 Bytes",
+            "1,000 Bytes"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`floor((1000 − 20) / 8) × 8 = floor(122.5) × 8 = 122 × 8` = ==976 Bytes==!"
+        },
+        {
+          "q": "Where are fragmented IPv4 packets normally reassembled?",
+          "options": [
+            "At the very next router hop",
+            "Only at the final destination host",
+            "At the core switch using CAM table",
+            "At the DHCP server"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "IPv4 ফ্র্যাগমেন্টগুলো পুনরায় জোড়া লাগানো হয় কেবল ==চূড়ান্ত Destination Host==-এ (কারণ অংশগুলো ভিন্ন পথেও পৌঁছাতে পারে)।"
+        },
+        {
+          "q": "What is the transmission mode of an ARP Request and an ARP Reply on an Ethernet LAN?",
+          "options": [
+            "Unicast Request, Broadcast Reply",
+            "Broadcast Request, Unicast Reply",
+            "Broadcast Request, Broadcast Reply",
+            "Multicast Request, Anycast Reply"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "ARP Request = **Broadcast** (`FF:FF:FF:FF:FF:FF`), ARP Reply = ==Unicast==।"
+        },
+        {
+          "q": "Which exact sequence of messages completes the DHCP IP address lease negotiation?",
+          "options": [
+            "SYN → SYN-ACK → ACK → FIN",
+            "Discover → Offer → Request → ACK",
+            "Request → Discover → ACK → Offer",
+            "Hello → LSDB → SPF → Update"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "DHCP-এর ৪ ধাপ = **DORA**: ==Discover → Offer → Request → ACK== (UDP 67/68)।"
+        },
+        {
+          "q": "How does traceroute/tracert discover intermediate routers along a path to a destination?",
+          "options": [
+            "Sending ARP requests to every router",
+            "Incrementing IP TTL (1, 2, 3...) and collecting ICMP Time Exceeded replies",
+            "Querying BGP routing tables directly",
+            "Reading the Ethernet FCS field"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "`traceroute` ক্রমান্বয়ে ==TTL = 1, 2, 3...== পাঠায়; TTL `0` হলে প্রতিটি রাউটার ICMP Time Exceeded (Type 11) ফেরত পাঠায়।"
+        },
+        {
+          "q": "Which technology allows hundreds of private RFC 1918 hosts to share a SINGLE public IPv4 address simultaneously?",
+          "options": [
+            "Static NAT",
+            "PAT (NAT Overload)",
+            "RARP",
+            "APIPA"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==PAT (Port Address Translation / NAT Overload)== অনন্য Source Port নম্বর দিয়ে বহু প্রাইভেট IP-কে ১টি পাবলিক IP-তে ম্যাপ করে।"
+        },
+        {
+          "q": "What is the fixed base header size of an IPv6 packet?",
+          "options": [
+            "20 Bytes",
+            "32 Bytes",
+            "40 Bytes",
+            "60 Bytes"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "IPv6-এর স্থির বেস হেডার ==40 Bytes== (কোনো Header Checksum নেই এবং Options যায় Extension Header-এ)।"
+        },
+        {
+          "q": "Which of the following is the VALID RFC 5952 compressed form of 2001:0db8:0000:0000:0001:0000:0000:0001?",
+          "options": [
+            "2001:db8::1::1",
+            "2001:db8::1:0:0:1",
+            "2001:db8:0:0:1::1",
+            "2001:db8::001:000:000:1"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "একটি ঠিকানায় `::` **মাত্র একবার** ব্যবহারযোগ্য; সমান দৈর্ঘ্যের রান হলে প্রথমটি (`0000:0000`) সংকুচিত হয় ⇒ ==2001:db8::1:0:0:1==।"
+        },
+        {
+          "q": "Which IPv6 address type replaces traditional IPv4 Broadcast addresses?",
+          "options": [
+            "Anycast",
+            "Multicast (ff00::/8)",
+            "Loopback (::1)",
+            "APIPA"
+          ],
+          "ans": 1,
+          "tag": "BCC AP",
+          "exp": "IPv6-এ কোনো Broadcast নেই — এর কাজ করে ==Multicast (`ff00::/8`)==।"
+        },
+        {
+          "q": "What prefix identifies an IPv6 Link-Local Unicast address required on every IPv6-enabled interface?",
+          "options": [
+            "2000::/3",
+            "fc00::/7",
+            "fe80::/10",
+            "ff00::/8"
+          ],
+          "ans": 2,
+          "tag": "BTCL IT",
+          "exp": "Link-Local Unicast প্রিফিক্স হলো ==fe80::/10== (আর Global Unicast `2000::/3`, Unique Local `fc00::/7`)।"
+        },
+        {
+          "q": "Which IPv6 protocol replaces ARP for mapping IPv6 addresses to MAC addresses?",
+          "options": [
+            "RARP",
+            "NDP (Neighbor Discovery Protocol via ICMPv6)",
+            "DHCPv6",
+            "BGP"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "IPv6-এ ARP-এর বদলে ==NDP (ICMPv6 NS/NA বার্তা)== ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which routing plane is responsible for looking up the forwarding table and physically switching each arriving packet to an outgoing port?",
+          "options": [
+            "Control Plane",
+            "Data Plane (Forwarding)",
+            "Management Plane",
+            "Session Plane"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Data Plane (Forwarding)== হার্ডওয়্যার গতিতে প্রতিটি প্যাকেট আউটগোয়িং ইন্টারফেসে পাঠায়; Control Plane রাউটিং টেবিল তৈরি করে।"
+        },
+        {
+          "q": "A router learns a route to 10.1.0.0/16 via Static (AD=1), 10.1.2.0/24 via RIP (AD=120), and 10.1.2.0/24 via OSPF (AD=110). Which route is selected for packet destination 10.1.2.55?",
+          "options": [
+            "Static 10.1.0.0/16",
+            "RIP 10.1.2.0/24",
+            "OSPF 10.1.2.0/24",
+            "Load-balanced equally across all three"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE Govt IT",
+          "exp": "প্রথমে LPM ⇒ `/24` জিতল (Static `/16` বাদ!)। এরপর `/24`-এ **OSPF AD=110** বনাম RIP AD=120 ⇒ ==OSPF 10.1.2.0/24== জিতে!"
+        },
+        {
+          "q": "What is the default Administrative Distance (AD) of OSPF, RIP, eBGP, and Static routes respectively?",
+          "options": [
+            "110, 120, 20, 1",
+            "120, 110, 200, 1",
+            "90, 110, 20, 0",
+            "110, 120, 200, 0"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "সঠিক AD মান: OSPF ==110==, RIP ==120==, eBGP ==20==, Static ==1== (Connected=0, EIGRP=90, iBGP=200)।"
+        },
+        {
+          "q": "Which core algorithm powers Distance-Vector routing protocols like RIP?",
+          "options": [
+            "Dijkstra SPF",
+            "Bellman-Ford",
+            "Kruskal MST",
+            "Diffie-Hellman"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "RIP-এর মতো Distance-Vector প্রোটোকল ==Bellman-Ford== সমীকরণ ব্যবহার করে।"
+        },
+        {
+          "q": "In RIP, what is the maximum valid hop count and what hop count represents Infinity (unreachable)?",
+          "options": [
+            "14 valid, 15 infinity",
+            "15 valid, 16 infinity",
+            "16 valid, 17 infinity",
+            "254 valid, 255 infinity"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "RIP-এ সর্বোচ্চ বৈধ হপ ==15== এবং ==16 = Infinity (Unreachable)==।"
+        },
+        {
+          "q": "Which transport protocol and port number are used by RIP routing updates?",
+          "options": [
+            "TCP Port 179",
+            "UDP Port 520",
+            "IP Protocol 89",
+            "UDP Port 53"
+          ],
+          "ans": 1,
+          "tag": "BCC AP",
+          "exp": "RIP চলে ==UDP Port 520==-এ (OSPF = IP Proto 89, BGP = TCP 179)।"
+        },
+        {
+          "q": "Which RIP mechanism stops a router from advertising a route back out of the exact same interface from which it was learned?",
+          "options": [
+            "Dijkstra Pruning",
+            "Split Horizon",
+            "Longest Prefix Match",
+            "Route Aggregation"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Split Horizon== যে ইন্টারফেস দিয়ে রাউট শেখা হয়েছে সেখানেই তা ফেরত পাঠানো নিষিদ্ধ করে Count-to-Infinity ঠেকায়।"
+        },
+        {
+          "q": "Which algorithm does OSPF run on its synchronized Link-State Database (LSDB) to compute the loop-free shortest path tree?",
+          "options": [
+            "Bellman-Ford",
+            "Dijkstra SPF",
+            "Prim MST",
+            "Ford-Fulkerson"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "OSPF প্রতিটি এরিয়ার LSDB-এর ওপর ==Dijkstra Shortest Path First (SPF)== অ্যালগরিদম চালায়।"
+        },
+        {
+          "q": "Which IP Protocol number is used directly by OSPF (without TCP or UDP)?",
+          "options": [
+            "6",
+            "17",
+            "88",
+            "89"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE Govt IT",
+          "exp": "OSPF সরাসরি IP হেডারে চলে — **IP Protocol ==89==** (88 = EIGRP, 6 = TCP, 17 = UDP)।"
+        },
+        {
+          "q": "Using the default OSPF reference bandwidth of 100 Mbps, what is the OSPF cost assigned to a 1 Gbps GigabitEthernet link?",
+          "options": [
+            "0.1",
+            "1",
+            "10",
+            "100"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`100 / 1000 = 0.1` — কিন্তু OSPF-এ ন্যূনতম কস্ট সর্বদা পূর্ণসংখ্যা ==1==!"
+        },
+        {
+          "q": "In multi-area OSPF, which area MUST exist and connect all other areas via ABRs?",
+          "options": [
+            "Area 1",
+            "Area 0 (Backbone Area)",
+            "Area 255",
+            "Stub Area 10"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==Area 0 (Backbone Area)== বাধ্যতামূলক এবং অন্য সব এরিয়া ABR-এর মাধ্যমে Area 0-এ যুক্ত হয়।"
+        },
+        {
+          "q": "In an OSPF broadcast multi-access segment where all routers have default priority 1, how is the Designated Router (DR) elected?",
+          "options": [
+            "Lowest MAC address",
+            "Lowest Router ID",
+            "Highest Router ID",
+            "Oldest uptime automatically"
+          ],
+          "ans": 2,
+          "tag": "BTCL IT",
+          "exp": "সমান Priority হলে ==সর্বোচ্চ Router ID== ধারী রাউটার DR নির্বাচিত হয়।"
+        },
+        {
+          "q": "Which routing protocol is the sole Exterior Gateway Protocol (EGP) interconnecting Autonomous Systems across the global Internet?",
+          "options": [
+            "OSPFv3",
+            "RIPv2",
+            "BGP-4",
+            "IS-IS"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "==BGP-4== হলো ইন্টারনেটের একমাত্র মানসম্মত Path-Vector EGP।"
+        },
+        {
+          "q": "Which transport protocol and port number are used by BGP peering sessions?",
+          "options": [
+            "UDP Port 179",
+            "TCP Port 179",
+            "IP Protocol 89",
+            "TCP Port 520"
+          ],
+          "ans": 1,
+          "tag": "BCC AP",
+          "exp": "BGP নির্ভরযোগ্য ==TCP Port 179==-এর ওপর চলে।"
+        },
+        {
+          "q": "How does BGP prevent routing loops between Autonomous Systems?",
+          "options": [
+            "Max hop limit of 15",
+            "Checking whether its own AS number already appears in AS_PATH",
+            "Running Split Horizon on every TCP packet",
+            "Running Dijkstra SPF across the Internet"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "BGP আপডেটের **`AS_PATH`**-এ নিজের AS নম্বর দেখলেই লুপ ঠেকাতে রাউটটি ==ড্রপ করে==।"
+        },
+        {
+          "q": "Assuming equal BGP Weight, which path attribute beats shortest AS_PATH to choose an AS’s preferred outbound exit?",
+          "options": [
+            "MED (Lowest)",
+            "LOCAL_PREF (Highest)",
+            "Origin (Incomplete)",
+            "Router ID (Lowest)"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE Govt IT",
+          "exp": "BGP ক্রম: Weight → ==LOCAL_PREF (Highest)== → Locally originated → Shortest AS_PATH।"
+        },
+        {
+          "q": "What is the size of an MPLS shim label header inserted between Layer 2 and Layer 3, and how many bits carry the Label value?",
+          "options": [
+            "16-bit header, 12-bit label",
+            "32-bit header, 20-bit label",
+            "40-byte header, 24-bit label",
+            "64-bit header, 32-bit label"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "MPLS শিম হেডার ==32-bit (4 B)==: **20-bit Label** + 3-bit TC + 1-bit S + 8-bit TTL।"
+        },
+        {
+          "q": "What operation does a core MPLS LSR (Label Switch Router) perform on incoming labeled packets?",
+          "options": [
+            "Full IP longest-prefix lookup",
+            "Label SWAP (replacing incoming label with outgoing label)",
+            "ICMP Time Exceeded generation",
+            "BGP AS_PATH appending"
+          ],
+          "ans": 1,
+          "tag": "BTCL IT",
+          "exp": "Ingress LER লেবেল PUSH করে, কোর **LSR** শুধু ==SWAP== করে, এবং Egress LER লেবেল POP করে।"
+        },
+        {
+          "q": "Which core architectural principle defines Software-Defined Networking (SDN)?",
+          "options": [
+            "Combining Control and Data planes inside every hub",
+            "Separating the centralized Control Plane from the Data Plane",
+            "Eliminating all switches from enterprise LANs",
+            "Replacing Ethernet with RIPv1"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Control Plane (Controller)-কে Data Plane (Forwarding Switches) থেকে আলাদা করা==ই SDN-এর মূল নীতি।"
+        },
+        {
+          "q": "Which well-known Southbound API protocol allows an SDN Controller to program match-plus-action flow tables directly onto network switches?",
+          "options": [
+            "HTTP/1.1",
+            "OpenFlow",
+            "RIPv2",
+            "ARP"
+          ],
+          "ans": 1,
+          "tag": "BCC AP",
+          "exp": "==OpenFlow== হলো SDN-এর সর্বাধিক পরিচিত Southbound প্রোটোকল (Northbound-এ REST API)।"
+        },
+        {
+          "q": "How many bytes is the fixed UDP header?",
+          "options": [
+            "4 bytes",
+            "8 bytes",
+            "16 bytes",
+            "20 bytes"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "UDP হেডারে ৪টি ১৬-বিট ফিল্ড থাকে (`Src Port, Dst Port, Length, Checksum`) ⇒ `4 × 2` = ==8 bytes==।"
+        },
+        {
+          "q": "What is the maximum possible length of a TCP header including options?",
+          "options": [
+            "20 bytes",
+            "40 bytes",
+            "60 bytes",
+            "64 bytes"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "Data Offset (HLEN) ৪ বিট, সর্বোচ্চ মান `15` (4-byte word এককে) ⇒ `15 × 4` = ==60 bytes== (20 B fixed + সর্বোচ্চ 40 B options)।"
+        },
+        {
+          "q": "A TCP socket on a server is uniquely identified by which tuple?",
+          "options": [
+            "(Dest IP, Dest Port)",
+            "(Src IP, Dest Port)",
+            "(Src IP, Src Port, Dest IP, Dest Port)",
+            "(MAC Address, Dest Port)"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "UDP ২-টুপল `(Dest IP, Dest Port)` ব্যবহার করে, কিন্তু TCP অবশ্যই **4-টুপল** ==`(Src IP, Src Port, Dest IP, Dest Port)`== দিয়ে প্রতিটি ক্লায়েন্ট কানেকশন আলাদা রাখে।"
+        },
+        {
+          "q": "In a TCP 3-way handshake, Client sends SYN with seq = 4500. What will the Server send in its SYN-ACK if Server ISN is 9000?",
+          "options": [
+            "seq = 9000, ack = 4500",
+            "seq = 9000, ack = 4501",
+            "seq = 9001, ack = 4501",
+            "seq = 4501, ack = 9001"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "`SYN` কোনো ডেটা না থাকলেও 1টি ghost sequence number খরচ করে! তাই সার্ভারের `ack = 4500 + 1 = 4501` এবং নিজের `seq = 9000` ⇒ ==`seq = 9000, ack = 4501`==।"
+        },
+        {
+          "q": "Which TCP segment type consumes ZERO sequence numbers?",
+          "options": [
+            "SYN segment",
+            "FIN segment",
+            "Pure ACK segment (no payload)",
+            "1-byte PSH segment"
+          ],
+          "ans": 2,
+          "tag": "BTCL",
+          "exp": "`SYN` ও `FIN` প্রতিটি 1টি এবং ডেটা বাইট প্রতিটি 1টি seq number খরচ করে; কেবল **==Pure ACK segment (no payload)==** কোনো seq number খরচ করে না!"
+        },
+        {
+          "q": "How long does the active closer typically remain in the TIME_WAIT state after sending the final ACK?",
+          "options": [
+            "1 RTT",
+            "2 MSL",
+            "4 × DevRTT",
+            "30 seconds fixed"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "হারিয়ে যাওয়া শেষ ACK পুনরায় পাঠাতে এবং পুরোনো বিপথগামী প্যাকেট নেটওয়ার্ক থেকে বিলীন হতে দিতে `TIME_WAIT` স্থায়ী হয় **==`2 MSL`==** (2 × Maximum Segment Lifetime)।"
+        },
+        {
+          "q": "What is the standard TCP MSS over IPv4 and Ethernet (MTU = 1500 B) with no IP/TCP options?",
+          "options": [
+            "1500 bytes",
+            "1480 bytes",
+            "1460 bytes",
+            "1440 bytes"
+          ],
+          "ans": 2,
+          "tag": "BCC",
+          "exp": "`MSS = MTU − IPv4 Header − TCP Header = 1500 − 20 − 20` = ==1460 bytes==।"
+        },
+        {
+          "q": "A SYN Flood DoS attack exhausts which resource/state on the target server?",
+          "options": [
+            "DNS resolver cache",
+            "TIME_WAIT socket table",
+            "Half-open (SYN_RCVD) connection queue",
+            "UDP datagram buffer"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "আক্রমণকারী ৩য় `ACK` না পাঠানোয় সার্ভারের **==Half-open (`SYN_RCVD`) connection queue==** পূর্ণ হয়ে যায়। এর সেরা প্রতিরক্ষা **SYN Cookies**!"
+        },
+        {
+          "q": "According to RFC 6298 (Jacobson–Karels), if EstimatedRTT = 120 ms and DevRTT = 15 ms, what is the RTO?",
+          "options": [
+            "135 ms",
+            "150 ms",
+            "180 ms",
+            "240 ms"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`RTO = EstimatedRTT + 4 × DevRTT = 120 + 4 × 15 = 120 + 60` = ==180 ms==।"
+        },
+        {
+          "q": "Why does Karn’s Algorithm forbid measuring SampleRTT from retransmitted TCP segments?",
+          "options": [
+            "Retransmitted segments lack timestamps",
+            "It is ambiguous whether the ACK matches the original or the retransmitted copy",
+            "Retransmissions always travel over UDP",
+            "Their sequence numbers are reset to 0"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "একই সেগমেন্ট দুইবার পাঠানো হলে আসা ACK-টি প্রথমটার নাকি দ্বিতীয়টার তা বোঝা যায় না (**Retransmission Ambiguity**)! তাই ==It is ambiguous whether the ACK matches the original or the retransmitted copy==।"
+        },
+        {
+          "q": "How many duplicate ACKs (after the initial ACK) trigger TCP Fast Retransmit?",
+          "options": [
+            "1 duplicate ACK",
+            "2 duplicate ACKs",
+            "3 duplicate ACKs",
+            "4 duplicate ACKs"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "১টি মূল ACK-এর পর পরপর **==3 duplicate ACKs==** (মোট ৪টি একই ACK নম্বর) পেলেই Timeout-এর অপেক্ষা না করে দ্রুত রিট্রান্সমিট করা হয়।"
+        },
+        {
+          "q": "In TCP Reno, cwnd = 32 MSS when a TIMEOUT occurs. What are the new ssthresh and cwnd?",
+          "options": [
+            "ssthresh = 16, cwnd = 16",
+            "ssthresh = 16, cwnd = 1",
+            "ssthresh = 32, cwnd = 1",
+            "ssthresh = 8, cwnd = 1"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "**Timeout** হলে TCP Tahoe ও TCP Reno **উভয়েই** `ssthresh = cwnd/2 = 16 MSS` করে এবং ==`cwnd = 1 MSS`== করে Slow Start-এ ফিরে যায়!"
+        },
+        {
+          "q": "In TCP Reno (after exiting Fast Recovery), cwnd = 24 MSS when 3 Duplicate ACKs arrive. What are the new ssthresh and cwnd?",
+          "options": [
+            "ssthresh = 12, cwnd = 1",
+            "ssthresh = 12, cwnd = 12",
+            "ssthresh = 24, cwnd = 12",
+            "ssthresh = 6, cwnd = 6"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "3 Duplicate ACKs পেলে **TCP Reno** `cwnd = 1`-এ না নেমে `ssthresh = 24/2 = 12 MSS` এবং ==`cwnd = 12 MSS`== রাখে (Tahoe হলে `cwnd = 1` হতো)।"
+        },
+        {
+          "q": "During TCP Slow Start (cwnd < ssthresh), how does cwnd grow per RTT?",
+          "options": [
+            "Linearly (+1 MSS per RTT)",
+            "Exponentially (doubles ×2 per RTT)",
+            "Quadratically (cwnd²)",
+            "Remains constant"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Slow Start-এ প্রতিটি নতুন ACK-এ `cwnd += 1 MSS`, ফলে প্রতি RTT-তে **==Exponentially (doubles ×2 per RTT)==** বৃদ্ধি পায়!"
+        },
+        {
+          "q": "A link has Bandwidth = 10 Mbps and RTT = 40 ms. What is the Bandwidth-Delay Product (BDP) in bytes?",
+          "options": [
+            "40,000 bytes",
+            "50,000 bytes",
+            "400,000 bytes",
+            "500,000 bytes"
+          ],
+          "ans": 1,
+          "tag": "BTCL",
+          "exp": "`BDP = 10 × 10^6 × 0.04 = 400,000 bits` ⇒ বাইটে `400,000 / 8` = ==50,000 bytes==।"
+        },
+        {
+          "q": "What is the maximum TCP receive window size allowed when using the RFC 7323 Window Scale option (max shift s = 14)?",
+          "options": [
+            "65,535 B",
+            "1 MB",
+            "≈ 1 GiB (65,535 × 2¹⁴)",
+            "4 GiB"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "সর্বোচ্চ শিফট `s = 14` হলে `65,535 × 2^14 = 1,073,725,440 B` ≈ ==1 GiB==।"
+        },
+        {
+          "q": "Which statement about UDP Checksum is TRUE?",
+          "options": [
+            "It is optional in both IPv4 and IPv6",
+            "It is mandatory in both IPv4 and IPv6",
+            "It is optional in IPv4 but mandatory in IPv6",
+            "It covers only the 8-byte UDP header"
+          ],
+          "ans": 2,
+          "tag": "BCC",
+          "exp": "UDP চেকসাম Pseudo-Header + UDP Header + Data কভার করে; IPv4-এ ঐচ্ছিক হলেও ==IPv6-এ সম্পূর্ণ বাধ্যতামূলক==!"
+        },
+        {
+          "q": "What is the maximum range of Dynamic / Ephemeral port numbers assigned by IANA?",
+          "options": [
+            "0–1023",
+            "1024–49151",
+            "49152–65535",
+            "65536–131071"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "Well-Known `0–1023`, Registered `1024–49151`, এবং Dynamic / Ephemeral পোর্ট হলো ==`49152–65535`==।"
+        },
+        {
+          "q": "A server shows thousands of sockets stuck in CLOSE_WAIT state. What is the most likely root cause?",
+          "options": [
+            "SYN Flood attack",
+            "The local server application has not called close() on those sockets",
+            "Network router MTU mismatch",
+            "DNS timeout"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "রিমোট ক্লায়েন্ট `FIN` পাঠিয়েছে ও OS `ACK` দিয়েছে — এখন স্থানীয় অ্যাপ্লিকেশন `close()` কল না করলে সকেট ==`CLOSE_WAIT`==-এ আটকে থাকে (application socket leak)!।"
+        },
+        {
+          "q": "In TCP, if a receiver has free buffer space rwnd = 0, how does the sender avoid permanent deadlock if the later window-update ACK is lost?",
+          "options": [
+            "Closes connection immediately with RST",
+            "Sends periodic 1-byte Zero Window Probes (Persist Timer)",
+            "Switches automatically to UDP",
+            "Halves ssthresh and restarts Slow Start"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "ডেডলক এড়াতে প্রেরকের **Persist Timer** মেয়াদোত্তীর্ণ হলে মাঝে মাঝে `1-byte` প্রোব পাঠায় (**==Zero Window Probe==**) যাতে রিসিভারের বর্তমান `rwnd` জানা যায়!"
+        },
+        {
+          "q": "Which transport protocol and default port does HTTP/3 (QUIC) use?",
+          "options": [
+            "TCP 80",
+            "TCP 443",
+            "UDP 443",
+            "UDP 80"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "HTTP/3 TCP-এর Head-of-Line Blocking দূর করতে **QUIC** প্রোটোকলের মাধ্যমে ==`UDP 443`== ব্যবহার করে!"
+        },
+        {
+          "q": "Which DNS resource record maps an IP address back to a domain name (Reverse DNS lookup)?",
+          "options": [
+            "A",
+            "AAAA",
+            "CNAME",
+            "PTR"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "`A` (Name→IPv4), `AAAA` (Name→IPv6), `CNAME` (Alias), এবং **==`PTR`==** (IP→Domain Reverse DNS Lookup)।"
+        },
+        {
+          "q": "When does DNS use TCP port 53 instead of UDP port 53?",
+          "options": [
+            "For all queries worldwide",
+            "For Zone Transfers (AXFR) and responses exceeding 512 bytes (truncated)",
+            "Only for AAAA records",
+            "Only during DHCP lease renewal"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "সাধারণ DNS কোয়েরি `UDP 53`-এ চলে; কিন্তু **Zone Transfer (AXFR)** ও **512 B-এর বড় উত্তর** (TC=1 ফ্ল্যাগ সেট হলে) ==`TCP 53`== ব্যবহার করে!"
+        },
+        {
+          "q": "Which HTTP method is NOT idempotent?",
+          "options": [
+            "GET",
+            "PUT",
+            "DELETE",
+            "POST"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "`GET, PUT, DELETE` একাধিকবার কল করলেও সার্ভারের চূড়ান্ত অবস্থা একই থাকে (Idempotent), কিন্তু **==`POST`==** প্রতিবার নতুন রিসোর্স তৈরি করে!"
+        },
+        {
+          "q": "An authenticated bank user tries to access an admin-only endpoint and is denied. Which HTTP status code should the server return?",
+          "options": [
+            "401 Unauthorized",
+            "403 Forbidden",
+            "404 Not Found",
+            "502 Bad Gateway"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`401` মানে পরিচয় জানা নেই (লগইন বাকি), আর লগইন থাকা সত্ত্বেও **অনুমতি না থাকলে** ==`403 Forbidden`== রিটার্ন করে!"
+        },
+        {
+          "q": "Which email protocol synchronizes folders and read/unread flags across multiple devices by keeping messages on the server?",
+          "options": [
+            "SMTP",
+            "POP3",
+            "IMAP",
+            "MIME"
+          ],
+          "ans": 2,
+          "tag": "BTCL",
+          "exp": "POP3 মেইল ডাউনলোড করে ডিলিট করে দেয়; **==`IMAP` (Port 143 / IMAPS 993)==** সার্ভারেই মেইল রেখে সব ডিভাইসে ফোল্ডার ও স্ট্যাটাস সিঙ্ক করে।"
+        },
+        {
+          "q": "What are the standard TCP ports for FTP Control and FTP Data (Active mode)?",
+          "options": [
+            "20 (Control) and 21 (Data)",
+            "21 (Control) and 20 (Data)",
+            "22 (Control) and 23 (Data)",
+            "21 (Control) and 22 (Data)"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "FTP Out-of-Band প্রোটোকল: ==`Port 21` (Control)== এবং ==`Port 20` (Data)==!"
+        },
+        {
+          "q": "Why is Passive (PASV) FTP preferred over Active FTP when the client is behind a NAT/Firewall?",
+          "options": [
+            "Passive FTP encrypts all passwords automatically",
+            "In Passive mode, the client initiates both control and data connections outward",
+            "Passive mode uses UDP instead of TCP",
+            "Passive mode uses only Port 22"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Active মোডে সার্ভার বাইরে থেকে ক্লায়েন্টের পোর্টে কানেক্ট করে যা ফায়ারওয়াল ব্লক করে; কিন্তু **Passive মোডে ক্লায়েন্টই উভয় কানেকশন আউটওয়ার্ড শুরু করে**!"
+        },
+        {
+          "q": "Which SNMP port does an Agent use to send unsolicited asynchronous Trap alerts to the Manager?",
+          "options": [
+            "UDP 161",
+            "UDP 162",
+            "TCP 161",
+            "UDP 514"
+          ],
+          "ans": 1,
+          "tag": "BTCL",
+          "exp": "Manager → Agent পোলিং (`GET/SET`) = `UDP 161`; Agent → Manager জরুরি **Trap** অ্যালার্ট = ==`UDP 162`==!"
+        },
+        {
+          "q": "Which statement about standard JWT (JSON Web Token, JWS) is TRUE?",
+          "options": [
+            "Its payload is encrypted by default with AES-256",
+            "Its payload is Base64URL encoded (readable by anyone) and cryptographically signed",
+            "It requires a database lookup on every request",
+            "It cannot contain an expiration claim (exp)"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "সাধারণ JWT কেবল **==Base64URL এনকোডেড এবং সাইনড==** (`Header.Payload.Signature`) — এনক্রিপ্টেড নয়! তাই এতে পাসওয়ার্ড রাখা যাবে না।"
+        },
+        {
+          "q": "Which cookie attribute specifically prevents client-side JavaScript (e.g., XSS attacks) from reading the session cookie?",
+          "options": [
+            "Secure",
+            "HttpOnly",
+            "SameSite",
+            "Domain"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "`Secure` মানে শুধু HTTPS; `SameSite` CSRF আটকায়; এবং `document.cookie` (XSS) থেকে লুকাতে ==`HttpOnly`== ফ্ল্যাগ লাগে!"
+        },
+        {
+          "q": "What is the primary role of DMARC in email authentication?",
+          "options": [
+            "Encrypts email attachments with Base64",
+            "Defines receiver policy (none/quarantine/reject) and alignment based on SPF & DKIM",
+            "Replaces SMTP port 25 with port 110",
+            "Compresses email headers like HPACK"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "SPF অনুমোদিত IP জানায়, DKIM সিগনেচার যাচাই করে, আর **==DMARC==** তাদের ফলাফলে `none/quarantine/reject` নীতি ও ডোমেইন Alignment কার্যকর করে!"
+        },
+        {
+          "q": "In HTTP/2 over a single TCP connection, what major performance limitation still remains?",
+          "options": [
+            "No header compression",
+            "Transport-layer (TCP) Head-of-Line Blocking on packet loss",
+            "No support for HTTPS",
+            "Only 1 request allowed per minute"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "HTTP/2 অ্যাপ-লেয়ার HoL দূর করলেও একটি একক TCP স্ট্রিম চলায় একটি প্যাকেট হারালে সব স্ট্রিম আটকে যায় (**==TCP Head-of-Line Blocking==**) — যা HTTP/3 (QUIC) সমাধান করে!"
+        },
+        {
+          "q": "A webpage has 1 HTML file and 4 images. Ignoring DNS and transmission time, how many RTTs does Persistent HTTP WITHOUT pipelining take?",
+          "options": [
+            "3 RTT",
+            "5 RTT",
+            "6 RTT",
+            "10 RTT"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "TCP HS (`1`) + HTML (`1`) + ৪টি ইমেজ (`4`) = `2 + 4` = ==6 RTT==! (Pipelining থাকলে `3 RTT`, Non-persistent serial হলে `10 RTT`)।"
+        },
+        {
+          "q": "In a DNS MX record, two mail servers are listed: mail1 (priority 10) and mail2 (priority 20). Which server is tried first?",
+          "options": [
+            "mail2 (higher number)",
+            "mail1 (lower number)",
+            "Both simultaneously in round-robin",
+            "Whichever has the shorter domain name"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "DNS `MX` রেকর্ডে **কম priority সংখ্যা = উচ্চ অগ্রাধিকার!** তাই ==`mail1 (priority 10)`== আগে চেষ্টা করা হবে।"
+        },
+        {
+          "q": "How does GraphQL primarily solve the REST API problems of over-fetching and under-fetching?",
+          "options": [
+            "By replacing TCP with UDP",
+            "By allowing clients to specify the exact fields they need in a single query endpoint",
+            "By disabling JSON serialization",
+            "By encrypting all URLs automatically"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "GraphQL একটি `/graphql` এন্ডপয়েন্টে ক্লায়েন্টকে ==নিজের প্রয়োজনমতো ঠিক নির্দিষ্ট ফিল্ডগুলো== এক কোয়েরিতে আনতে দেয়!"
+        },
+        {
+          "q": "Which HTTP method does a browser automatically send during a CORS Preflight check?",
+          "options": [
+            "HEAD",
+            "OPTIONS",
+            "GET",
+            "TRACE"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "নন-সিম্পল ক্রস-অরিজিন রিকোয়েস্টের (`PUT`, `DELETE`, `Authorization` হেডার) আগে ব্রাউজার স্বয়ংক্রিয়ভাবে একটি ==`OPTIONS`== Preflight রিকোয়েস্ট পাঠায়!"
+        },
+        {
+          "q": "Which standard SMTP port is recommended for authenticated email submission from mail clients using STARTTLS?",
+          "options": [
+            "Port 25",
+            "Port 110",
+            "Port 587",
+            "Port 143"
+          ],
+          "ans": 2,
+          "tag": "BTCL",
+          "exp": "সার্ভার-টু-সার্ভার রিলে পোর্ট `25`; আধুনিক ক্লায়েন্ট অথেনটিকেটেড **Submission (STARTTLS)** পোর্ট হলো ==`Port 587`==।"
+        },
+        {
+          "q": "A 300 KB binary PDF is MIME Base64-encoded for email transfer. Approximately what size does the encoded attachment become?",
+          "options": [
+            "225 KB",
+            "300 KB",
+            "400 KB",
+            "600 KB"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "Base64 প্রতি ৩ বাইটকে ৪ অক্ষরে রূপান্তর করে (`× 4/3`) ⇒ `300 × 4/3` = ==400 KB== (+33.3% ওভারহেড)!"
+        },
+        {
+          "q": "Which component sits in FRONT of backend servers to handle TLS termination, caching, DDoS filtering, and load balancing?",
+          "options": [
+            "Forward Proxy",
+            "Reverse Proxy",
+            "Authoritative DNS",
+            "POP3 Server"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "ক্লায়েন্টের সামনে থাকে Forward Proxy; সার্ভারের সামনে বসে TLS termination, caching ও Load Balancing করে ==Reverse Proxy== (যেমন Nginx, HAProxy, Cloudflare)।"
+        },
+        {
+          "q": "What are the block size, effective key size, and number of rounds of standard DES?",
+          "options": [
+            "128-bit block, 128-bit key, 10 rounds",
+            "64-bit block, 56-bit key, 16 rounds",
+            "64-bit block, 64-bit key, 12 rounds",
+            "56-bit block, 64-bit key, 16 rounds"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "DES হলো Feistel সাইফার: **`64-bit` ব্লক**, **`56-bit` কার্যকর কী** (৮টি প্যারিটি বিট বাদ), এবং **`16` রাউন্ড** ⇒ ==64-bit block, 56-bit key, 16 rounds==!"
+        },
+        {
+          "q": "What are the block size and number of rounds of AES-256?",
+          "options": [
+            "256-bit block, 14 rounds",
+            "128-bit block, 10 rounds",
+            "128-bit block, 12 rounds",
+            "128-bit block, 14 rounds"
+          ],
+          "ans": 3,
+          "tag": "Combined Bank IT",
+          "exp": "AES-128, 192, 256 — সবকটির **ব্লক সাইজ সর্বদা `128-bit`**! কী অনুযায়ী রাউন্ড যথাক্রমে `10 / 12 / 14` ⇒ ==128-bit block, 14 rounds==।"
+        },
+        {
+          "q": "Why is AES-ECB mode considered insecure for encrypting structured data or images?",
+          "options": [
+            "It uses a 40-bit key",
+            "Identical plaintext blocks produce identical ciphertext blocks, leaking patterns",
+            "It requires an online CA server",
+            "It cannot encrypt multiples of 16 bytes"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "ECB-তে প্রতিটি ব্লক স্বাধীনভাবে একই কী দিয়ে এনক্রিপ্ট হয়, ফলে ==একই প্লেইনটেক্সট ব্লক একই সাইফারটেক্সট তৈরি করে প্যাটার্ন ফাঁস করে==!"
+        },
+        {
+          "q": "Which AES block cipher mode provides AEAD (both Confidentiality and Authentication/Integrity simultaneously) and is standard in TLS 1.3?",
+          "options": [
+            "ECB",
+            "CBC",
+            "OFB",
+            "GCM"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "**==GCM (Galois/Counter Mode)==** CTR এনক্রিপশন ও GHASH অথেনটিকেশন ট্যাগ মিলিয়ে AEAD নিরাপত্তা দেয় — TLS 1.3-এর প্রধান সাইফার মোড!"
+        },
+        {
+          "q": "In RSA, if p = 5 and q = 11, what is Euler’s totient φ(n)?",
+          "options": [
+            "55",
+            "40",
+            "44",
+            "50"
+          ],
+          "ans": 1,
+          "tag": "BTCL",
+          "exp": "`φ(n) = (p − 1)(q − 1) = (5 − 1)(11 − 1) = 4 × 10` = ==40==।"
+        },
+        {
+          "q": "In RSA with p = 7, q = 11, and public exponent e = 13, what is the private exponent d?",
+          "options": [
+            "7",
+            "17",
+            "37",
+            "43"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`φ(n) = 6 × 10 = 60`। দরকার `13d ≡ 1 (mod 60)`। পরীক্ষা: `13 × 37 = 481 = 8 × 60 + 1 ≡ 1 (mod 60)` ⇒ ==`d = 37`==!"
+        },
+        {
+          "q": "To create a Digital Signature providing Non-Repudiation, Alice hashes the message and encrypts (signs) the digest using:",
+          "options": [
+            "Bob’s Public Key",
+            "Bob’s Private Key",
+            "Alice’s Private Key",
+            "Alice’s Public Key"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "ডিজিটাল সিগনেচারে প্রেরক **==নিজের Private Key (Alice’s Private Key)==** দিয়ে হ্যাশ সাইন করে; সবাই Alice-এর Public Key দিয়ে যাচাই করে!"
+        },
+        {
+          "q": "How many symmetric keys are required for pairwise secure communication among 100 users?",
+          "options": [
+            "100",
+            "200",
+            "4,950",
+            "9,900"
+          ],
+          "ans": 2,
+          "tag": "BCC",
+          "exp": "সূত্র: `n(n − 1)/2 = 100 × 99 / 2` = ==4,950== keys! (Asymmetric হলে মাত্র `2 × 100 = 200` keys লাগতো!)"
+        },
+        {
+          "q": "What is the approximate computational complexity of finding a hash collision via the Birthday Attack on an n-bit cryptographic hash?",
+          "options": [
+            "O(n)",
+            "O(2^n)",
+            "O(2^(n/2))",
+            "O(n²)"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Birthday Paradox-এর কারণে `n`-বিট হ্যাশে কলিশন খুঁজতে `2^n` নয়, বরং ==`O(2^(n/2))`== ট্রায়াল যথেষ্ট! (SHA-256 → `2^128`।)"
+        },
+        {
+          "q": "Which major vulnerability affects plain (unauthenticated) Diffie–Hellman key exchange?",
+          "options": [
+            "SQL Injection",
+            "Man-in-the-Middle (MITM) Attack",
+            "Padding Oracle Attack",
+            "ECB Pattern Leakage"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "মৌলিক DH পাবলিক ভ্যালুর পরিচয় যাচাই (Authentication) করে না — তাই ==Man-in-the-Middle (MITM) Attack== ঝুঁকিপূর্ণ!"
+        },
+        {
+          "q": "Approximately what RSA key size offers equivalent security to a 256-bit ECC (Elliptic Curve Cryptography) key?",
+          "options": [
+            "256-bit RSA",
+            "1024-bit RSA",
+            "2048-bit RSA",
+            "3072-bit RSA"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE",
+          "exp": "ECDLP অনেক বেশি কঠিন হওয়ায় **`ECC 256-bit ≈ RSA 3072-bit`** (প্রায় `128-bit` সিমেট্রিক নিরাপত্তার সমতুল্য!)।"
+        },
+        {
+          "q": "Which statement about Meet-in-the-Middle attack on Double DES (2DES) is TRUE?",
+          "options": [
+            "2DES gives full 112-bit security",
+            "2DES is reduced to roughly 57-bit effective work, nearly as weak as single DES",
+            "2DES eliminates the need for IV",
+            "2DES uses 256-bit blocks"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Meet-in-the-Middle আক্রমণে মাঝখানের মান স্টোর করে ২DES মাত্র ==`O(2^57)`== অপারেশনে ভাঙে — তাই 3DES উদ্ভাবন করা হয়েছিল!"
+        },
+        {
+          "q": "Which security property does HMAC provide, and which one does it NOT provide?",
+          "options": [
+            "Provides Non-Repudiation, not Integrity",
+            "Provides Integrity & Authentication, NOT Non-Repudiation",
+            "Provides Confidentiality only",
+            "Provides neither Integrity nor Authentication"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "প্রেরক ও প্রাপক উভয়ের কাছেই একই শেয়ার্ড কী থাকায় HMAC ==Integrity ও Authentication দেয়, কিন্তু Non-Repudiation দেয় না!==।"
+        },
+        {
+          "q": "Which classical cipher is mathematically PROVEN to achieve Perfect Secrecy (unbreakable) when key rules are strictly followed?",
+          "options": [
+            "Playfair Cipher",
+            "Vigenère Cipher",
+            "One-Time Pad (Vernam)",
+            "Caesar Cipher"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "সত্যিকারের র‍্যান্ডম, সমান বা বড় দৈর্ঘ্যের এবং একবারই ব্যবহৃত কী হলে ==One-Time Pad (Vernam)== Shannon-এর Perfect Secrecy নিশ্চিত করে!"
+        },
+        {
+          "q": "Which algorithm is BEST suited for storing user passwords in a modern banking database?",
+          "options": [
+            "Unsalted MD5",
+            "Fast SHA-256",
+            "AES-ECB",
+            "Argon2id (or bcrypt) with a unique per-user salt"
+          ],
+          "ans": 3,
+          "tag": "BB AP",
+          "exp": "পাসওয়ার্ডে দ্রুত হ্যাশ (MD5/SHA-256) ব্রুট-ফোর্স করা সহজ; ইউনিক `Salt`সহ ধীর ও মেমোরি-হার্ড ==`Argon2id` (বা `bcrypt`)== সেরা!"
+        },
+        {
+          "q": "In AES round transformations, which operation is OMITTED in the final round?",
+          "options": [
+            "SubBytes",
+            "ShiftRows",
+            "MixColumns",
+            "AddRoundKey"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "ডিক্রিপশন সার্কিট প্রতিসাম্য বজায় রাখতে AES-এর শেষ রাউন্ডে ==`MixColumns`== বাদ দেওয়া হয়!"
+        },
+        {
+          "q": "Which cryptographic hash family uses the Sponge Construction and is immune to Merkle–Damgård Length Extension attacks?",
+          "options": [
+            "MD5",
+            "SHA-1",
+            "SHA-256",
+            "SHA-3 (Keccak)"
+          ],
+          "ans": 3,
+          "tag": "BTCL",
+          "exp": "MD5, SHA-1 ও SHA-256 Merkle–Damgård ভিত্তিক; **==`SHA-3 (Keccak)`==** Sponge Construction ব্যবহার করে বলে Length Extension থেকে মুক্ত!"
+        },
+        {
+          "q": "Which AES mode converts a block cipher into a parallelizable stream cipher requiring NO padding, provided the (Key, Nonce) pair is never reused?",
+          "options": [
+            "ECB",
+            "CBC",
+            "CTR",
+            "3DES-EDE"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "**==CTR (Counter Mode)==** `Nonce‖Counter` এনক্রিপ্ট করে XOR করে — উভয় দিকেই প্যারালাল ও প্যাডিং লাগে না!"
+        },
+        {
+          "q": "Why does TLS/HTTPS use Hybrid Encryption (ECDHE/RSA + AES-GCM) instead of encrypting the entire webpage directly with RSA?",
+          "options": [
+            "RSA cannot encrypt ASCII text",
+            "RSA is ~1000× slower and limited to small plaintext blocks",
+            "AES keys cannot be rotated",
+            "Browsers do not support RSA certificates"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "RSA জটিল মডুলার এক্সপোনেনসিয়েশনের কারণে ==প্রায় ১০০০× ধীর== ও ছোট ব্লকে সীমাবদ্ধ; তাই RSA/ECDHE শুধু সেশন কী বিনিময় করে, বাল্ক ডেটা চলে AES-GCM-এ!"
+        },
+        {
+          "q": "In Shannon’s cipher design principles, what does Diffusion (Avalanche Effect) achieve?",
+          "options": [
+            "Hides the relationship between key and ciphertext via S-boxes",
+            "Spreads the influence of a single plaintext bit across ~50% of ciphertext bits",
+            "Eliminates the need for keys",
+            "Compresses ciphertext to half size"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "Confusion = S-box (key-ciphertext সম্পর্ক আড়াল); **==Diffusion==** = প্লেইনটেক্সটের ১ বিট বদলালে সাইফারটেক্সটের ~50% বিট বদলে দেওয়া (Avalanche Effect)!"
+        },
+        {
+          "q": "Which of the following is NOT stored inside a server’s X.509 digital certificate?",
+          "options": [
+            "Server Public Key",
+            "Issuer (CA) Name & Signature",
+            "Server Private Key",
+            "Validity Period (NotBefore / NotAfter)"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "X.509 সার্টিফিকেটে Public Key, Subject/SAN, মেয়াদ এবং CA-এর স্বাক্ষর থাকে — কিন্তু ==Server Private Key== কখনোই সার্টিফিকেটে থাকে না, এটি কেবল সার্ভারে গোপন থাকে!"
+        },
+        {
+          "q": "Why does OCSP Stapling outperform standard CRL and live OCSP checking?",
+          "options": [
+            "It replaces AES with RC4",
+            "The web server caches a signed CA status response and sends it inside the TLS handshake (0 extra RTT)",
+            "It removes the need for a Root CA",
+            "It sends the server private key to clients"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==OCSP Stapling==-এ সার্ভার নিজেই CA-র স্বাক্ষরিত OCSP উত্তর ক্যাশ করে হ্যান্ডশেকে পাঠায় — ফলে CA লোড বাঁচে, ক্লায়েন্ট প্রাইভেসি থাকে এবং 0 অতিরিক্ত RTT লাগে।"
+        },
+        {
+          "q": "How many round-trips (RTTs) does a full TLS 1.3 handshake require after the TCP 3-way handshake completes?",
+          "options": [
+            "0 RTT",
+            "1 RTT",
+            "2 RTT",
+            "3 RTT"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "TLS 1.2-এ লাগে 2 RTT, কিন্তু TLS 1.3 (RFC 8446) `ClientHello`-তেই ECDHE KeyShare পাঠিয়ে ==1 RTT==-তে হ্যান্ডশেক সম্পন্ন করে!"
+        },
+        {
+          "q": "What security property guarantees that compromising a server’s long-term private key TODAY cannot decrypt TLS traffic recorded in the PAST?",
+          "options": [
+            "Non-repudiation",
+            "Perfect Forward Secrecy (PFS)",
+            "Availability",
+            "Steganography"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "==Perfect Forward Secrecy (PFS)== প্রতি সেশনে ক্ষণস্থায়ী (ephemeral) ECDHE কী তৈরি করে সেশন শেষে মুছে দেয় — তাই পুরনো ট্র্যাফিক ডিক্রিপ্ট করা যায় না!"
+        },
+        {
+          "q": "Which key exchange mechanism was completely REMOVED from TLS 1.3?",
+          "options": [
+            "ECDHE",
+            "DHE",
+            "Static RSA key transport",
+            "PSK with (EC)DHE"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "Static RSA key transport-এ Forward Secrecy (PFS) ছিল না বলে TLS 1.3 থেকে ==Static RSA== সম্পূর্ণ বাদ দেওয়া হয়েছে (পাশাপাশি RC4, DES, MD5, SHA-1 ও CBC)।"
+        },
+        {
+          "q": "Why should banks disable TLS 1.3 0-RTT (Early Data) on state-changing fund-transfer POST endpoints?",
+          "options": [
+            "It disables TLS encryption",
+            "0-RTT data is vulnerable to replay attacks",
+            "It only works over UDP port 53",
+            "It requires SHA-1 certificates"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "TLS 1.3-এর 0-RTT Early Data-তে ==replay attack== ঝুঁকি থাকে — তাই আর্থিক লেনদেনের মতো non-idempotent `POST` API-তে এটি বন্ধ রাখা হয়।"
+        },
+        {
+          "q": "Which statement accurately distinguishes IPsec AH (Protocol 51) from ESP (Protocol 50)?",
+          "options": [
+            "AH encrypts data; ESP does not",
+            "ESP provides encryption, authentication & integrity; AH provides authentication & integrity WITHOUT encryption",
+            "Both break NAT identically",
+            "AH is Layer 7; ESP is Layer 2"
+          ],
+          "ans": 1,
+          "tag": "BTCL",
+          "exp": "==ESP (Proto 50)== এনক্রিপশন + অখণ্ডতা + প্রমাণীকরণ দেয় ও NAT-T (UDP 4500) সমর্থন করে; AH (Proto 51) এনক্রিপশন দেয় না এবং NAT ভেঙে দেয়!"
+        },
+        {
+          "q": "In a Site-to-Site VPN connecting Dhaka head office and Chattogram branch routers, which IPsec mode hides the original internal private IP headers?",
+          "options": [
+            "Transport Mode",
+            "Tunnel Mode",
+            "Loopback Mode",
+            "Promiscuous Mode"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "==IPsec Tunnel Mode== মূল সম্পূর্ণ IP প্যাকেট (হেডারসহ) এনক্রিপ্ট করে সামনে একটি নতুন Outer IP Header বসায় — ফলে অভ্যন্তরীণ প্রাইভেট IP গোপন থাকে।"
+        },
+        {
+          "q": "Which modern VPN protocol uses ChaCha20-Poly1305 and Curve25519 with a tiny (~4,000-line) kernel-space codebase for very high speed?",
+          "options": [
+            "PPTP",
+            "L2TP without IPsec",
+            "WireGuard",
+            "Telnet"
+          ],
+          "ans": 2,
+          "tag": "BCC",
+          "exp": "==WireGuard== আধুনিক cryptography (`ChaCha20-Poly1305`, `Curve25519`) ও অতি ছোট কোডবেস ব্যবহার করে দ্রুত ও সহজে অডিটযোগ্য VPN তৈরি করে।"
+        },
+        {
+          "q": "In Kerberos v5, which KDC component validates the initial user login and issues the Ticket Granting Ticket (TGT)?",
+          "options": [
+            "TGS (Ticket Granting Server)",
+            "AS (Authentication Server)",
+            "CRL Responder",
+            "DNS Resolver"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "KDC-এর ==Authentication Server (AS)== প্রাথমিক পরিচয় যাচাই করে **TGT** ইস্যু করে; এরপর **TGS** সেই TGT দেখে নির্দিষ্ট সার্ভিসের Service Ticket দেয়।"
+        },
+        {
+          "q": "Why does Kerberos require strict NTP clock synchronization (typically within ±5 minutes) across clients and servers?",
+          "options": [
+            "To compress TCP headers",
+            "To validate timestamps and prevent replay attacks",
+            "To assign dynamic IPv4 addresses",
+            "To rotate Root CA certificates"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "Kerberos authenticator-এ থাকা **Timestamp** যাচাই করে ==replay attack== প্রতিরোধ করে — তাই ±5 মিনিটের বেশি ঘড়ির পার্থক্য হলে লগইন ব্যর্থ হয়।"
+        },
+        {
+          "q": "What is the fundamental difference between OAuth 2.0 and OpenID Connect (OIDC)?",
+          "options": [
+            "OAuth 2.0 is XML; OIDC is binary",
+            "OAuth 2.0 handles Authorization (Access Token); OIDC adds an Authentication layer (ID Token JWT)",
+            "OIDC replaces TLS",
+            "OAuth 2.0 is only for LAN printers"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==OAuth 2.0== অনুমোদনের (Authorization) প্রোটোকল; এর ওপরে প্রমাণীকরণ (Authentication) ও **JWT ID Token** যোগ করলেই তৈরি হয় **OpenID Connect (OIDC)**।"
+        },
+        {
+          "q": "Which OAuth 2.0 grant flow is mandatory best practice for modern mobile apps and browser SPAs?",
+          "options": [
+            "Implicit Flow",
+            "Resource Owner Password Credentials",
+            "Authorization Code Flow with PKCE",
+            "Basic Auth in URL query string"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "==Authorization Code Flow + PKCE== কোড ইন্টারসেপশন ঠেকায় বলে মোবাইল ও SPA-র জন্য বর্তমানে একমাত্র সুপারিশকৃত মানক।"
+        },
+        {
+          "q": "Which Web SSO standard conveys signed identity assertions primarily in XML format between an Identity Provider (IdP) and Service Provider (SP)?",
+          "options": [
+            "SAML 2.0",
+            "ICMPv6",
+            "SNMPv3",
+            "BGP-4"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "==SAML 2.0== এন্টারপ্রাইজ Web SSO-এর জন্য **signed XML assertion** ব্যবহার করে; বিপরীতে OIDC ব্যবহার করে JSON/JWT।"
+        },
+        {
+          "q": "Why must developers never place sensitive secrets such as passwords or account PINs inside a standard JWS-signed JWT payload?",
+          "options": [
+            "JWTs expire after 1 second",
+            "A standard signed JWT payload is only Base64URL-encoded, NOT encrypted",
+            "JWTs are restricted to 8 bytes",
+            "Browsers reject JSON objects"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "স্বাক্ষরিত JWT (JWS) কেবল অখণ্ডতা প্রমাণ করে — তার payload ==Base64URL-encoded==, এনক্রিপ্টেড নয়! তাই যে কেউ সহজেই decode করে পড়তে পারে।"
+        },
+        {
+          "q": "Which combination represents TRUE Multi-Factor Authentication (MFA)?",
+          "options": [
+            "Password + Security Question",
+            "Two different passwords",
+            "Password + TOTP Authenticator App Code",
+            "Username + Birth Date"
+          ],
+          "ans": 2,
+          "tag": "BTCL",
+          "exp": "সত্যিকারের MFA-তে দুটি ভিন্ন ফ্যাক্টর লাগে: ==Password (Something you know) + TOTP App (Something you have)==। একই ধরনের দুটি তথ্য MFA নয়!"
+        },
+        {
+          "q": "Which password hashing strategy provides the strongest modern defense against both rainbow tables and GPU brute-force attacks?",
+          "options": [
+            "Unsalted MD5",
+            "SHA-256 with a fixed global pepper only",
+            "Argon2id (or bcrypt) with a unique per-user random salt",
+            "Base64 encoding twice"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "প্রতিটি ব্যবহারকারীর আলাদা **random salt** (rainbow table আটকায়) এবং ধীর, memory-hard ==Argon2id / bcrypt== (GPU brute-force ধীর করে) হলো আধুনিক মানক।"
+        },
+        {
+          "q": "What is the entropy (in bits) of an 8-character password chosen uniformly from 64 possible characters?",
+          "options": [
+            "32 bits",
+            "48 bits",
+            "56 bits",
+            "64 bits"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "সূত্র: `H = L · log₂(N) = 8 × log₂(64) = 8 × 6 =` ==48 bits==।"
+        },
+        {
+          "q": "Why was the legacy Wi-Fi security protocol WEP trivially cracked within minutes?",
+          "options": [
+            "It used 256-bit AES keys",
+            "It relied on RC4 with a tiny reused 24-bit IV and weak CRC-32 check",
+            "It enforced Protected Management Frames",
+            "It required RADIUS certificates"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "WEP-এ ==24-bit IV== বারবার পুনরাবৃত্তি ঘটে এবং RC4 + CRC-32 মৌলিকভাবে দুর্বল বলে সহজেই কী পুনরুদ্ধার করা যায়!"
+        },
+        {
+          "q": "What key improvement does WPA3-Personal introduce over WPA2-PSK to defeat offline dictionary attacks?",
+          "options": [
+            "Replacing AES with RC4",
+            "Simultaneous Authentication of Equals (SAE / Dragonfly) + mandatory PMF",
+            "Removing all encryption keys",
+            "Reducing password length to 4 digits"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "WPA3-Personal-এ ==SAE (Dragonfly)== ব্যবহার করায় offline dictionary attack অসম্ভব হয় এবং Forward Secrecy ও **PMF (802.11w)** বাধ্যতামূলক থাকে!"
+        },
+        {
+          "q": "Which security property is primarily targeted by a passive eavesdropping attack?",
+          "options": [
+            "Availability",
+            "Confidentiality",
+            "Integrity",
+            "Non-repudiation"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Passive eavesdropping ডেটা পরিবর্তন বা সেবা বন্ধ করে না — কেবল গোপনে শোনে, তাই এটি সরাসরি ==Confidentiality== লঙ্ঘন করে (প্রতিরোধ: Encryption)।"
+        },
+        {
+          "q": "Which Layer 2 switch feature directly mitigates ARP spoofing on an enterprise LAN?",
+          "options": [
+            "Dynamic ARP Inspection (DAI)",
+            "RIPv2 split horizon",
+            "TCP Slow Start",
+            "DNSSEC"
+          ],
+          "ans": 0,
+          "tag": "Combined Bank IT",
+          "exp": "==DAI (Dynamic ARP Inspection)== DHCP Snooping বাইন্ডিং টেবিলের সাথে মিলিয়ে অবৈধ ARP প্যাকেট ড্রপ করে!"
+        },
+        {
+          "q": "How does DNSSEC protect users against DNS cache poisoning?",
+          "options": [
+            "By encrypting all HTTP bodies",
+            "By cryptographically signing DNS records so resolvers verify authenticity",
+            "By moving DNS to TCP port 443 permanently",
+            "By disabling all caching"
+          ],
+          "ans": 1,
+          "tag": "BTCL",
+          "exp": "==DNSSEC== DNS রেকর্ডে ডিজিটাল সিগনেচার যোগ করে, ফলে ভুয়া IP ম্যাপিং রিকার্সিভ রিজলভার ধরে ফেলে! (সতর্কতা: DNSSEC encryption দেয় না — encryption দেয় DoT/DoH!)"
+        },
+        {
+          "q": "What is the most effective transport-layer defense against SYN Flood backlog exhaustion?",
+          "options": [
+            "Increasing ARP cache size",
+            "Enabling SYN Cookies (stateless handshake validation)",
+            "Switching DNS to UDP",
+            "Disabling TLS 1.3"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==SYN Cookies== চূড়ান্ত ACK না পাওয়া পর্যন্ত কোনো half-open queue মেমোরি বরাদ্দ না করেই হ্যান্ডশেক যাচাই করে!"
+        },
+        {
+          "q": "Which internet infrastructure security mechanism validates Autonomous System (AS) ownership of IP prefixes to mitigate BGP hijacking?",
+          "options": [
+            "RPKI (Resource Public Key Infrastructure)",
+            "WEP",
+            "NAT-Traversal",
+            "Kerberos TGS"
+          ],
+          "ans": 0,
+          "tag": "BTCL",
+          "exp": "==RPKI== ও Route Origin Validation (ROV) নিশ্চিত করে যে কোনো AS কেবল তার অনুমোদিত IP prefix-ই BGP-তে প্রচার করছে!"
+        },
+        {
+          "q": "Which secure coding practice is the PRIMARY defense against SQL Injection?",
+          "options": [
+            "Base64-encoding SQL queries",
+            "Parameterized Queries (Prepared Statements)",
+            "Adding more RAM to the web server",
+            "Using GET instead of POST"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Parameterized Queries / Prepared Statements== কোড ও ব্যবহারকারীর ডেটাকে সম্পূর্ণ আলাদা রেখে ডেটাবেসে পাঠায় — তাই ইনপুট কখনোই SQL কমান্ড হিসেবে বিবেচিত হয় না!"
+        },
+        {
+          "q": "Which combination best defends a web application against Cross-Site Scripting (XSS)?",
+          "options": [
+            "MD5 password hashing and static ARP",
+            "Context-aware output encoding, Content Security Policy (CSP), and HttpOnly cookies",
+            "Disabling TLS certificates",
+            "Raising the TCP window size"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "XSS ঠেকানোর প্রধান ত্রিমূর্তি হলো ==Output Encoding + strict CSP + HttpOnly cookie==।"
+        },
+        {
+          "q": "Which cookie attribute and token control directly mitigate Cross-Site Request Forgery (CSRF)?",
+          "options": [
+            "SameSite attribute + Anti-CSRF Synchronizer Token",
+            "Disabled DNSSEC + open CORS wildcard",
+            "Plaintext session ID in URL",
+            "Disable TLS renegotiation only"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "==SameSite (Lax/Strict)== কুকি ক্রস-সাইট স্বয়ংক্রিয় প্রেরণ আটকায় এবং ==Anti-CSRF Token== নিশ্চিত করে অনুরোধটি বৈধ ফর্ম থেকেই এসেছে!"
+        },
+        {
+          "q": "A customer changes an invoice ID parameter in a banking API URL and sees another customer’s invoice. Which vulnerability class is this?",
+          "options": [
+            "SYN Flood",
+            "IDOR (Insecure Direct Object Reference / Broken Access Control)",
+            "BGP Hijacking",
+            "ARP Spoofing"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "সার্ভারে মালিকানা যাচাই (object-level authorization) না থাকায় অন্যের রেকর্ড দেখা যাওয়াই হলো ==IDOR / Broken Access Control==।"
+        },
+        {
+          "q": "What is the most effective defense against XXE (XML External Entity) vulnerabilities?",
+          "options": [
+            "Using larger XML files",
+            "Disabling DTDs and external entity resolution in the XML parser",
+            "Switching from HTTPS to HTTP",
+            "Storing passwords in cookies"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "XML parser-এ ==DTD ও external entities নিষ্ক্রিয়== করা (এবং সম্ভব হলে JSON ব্যবহার) হলো XXE-র চূড়ান্ত সমাধান।"
+        },
+        {
+          "q": "How does an SSRF (Server-Side Request Forgery) risk get mitigated in cloud applications?",
+          "options": [
+            "Allowing servers to fetch any user URL",
+            "Enforcing strict domain/IP allowlists, egress blocking, and IMDSv2 metadata tokens",
+            "Disabling firewalls inside VPCs",
+            "Using RC4 for internal traffic"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "==Strict allowlist + internal egress block + IMDSv2== ব্যবহার করে সার্ভারকে অননুমোদিত অভ্যন্তরীণ বা মেটাডেটা URL-এ রিকোয়েস্ট পাঠানো থেকে আটকানো হয়।"
+        },
+        {
+          "q": "What is the defining operational difference between an IDS and an IPS?",
+          "options": [
+            "IDS works only at Layer 1; IPS works at Layer 7",
+            "IDS passively monitors and alerts; IPS sits inline and actively blocks traffic",
+            "IPS cannot use signatures",
+            "IDS replaces encryption"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==IDS== ট্র্যাফিকের কপি দেখে কেবল Alert দেয়; আর ==IPS== ট্র্যাফিকের মূল পথে (inline) বসে ক্ষতিকর প্যাকেট ড্রপ করে!"
+        },
+        {
+          "q": "Why is a DMZ (Screened Subnet) placed between an external and an internal firewall in a bank network?",
+          "options": [
+            "To eliminate the need for passwords",
+            "To isolate public-facing servers (web/mail/DNS) so the internal core DB is never directly exposed",
+            "To speed up ARP broadcasts",
+            "To disable NAT"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==DMZ== পাবলিক-মুখী সার্ভারগুলোকে অভ্যন্তরীণ Core Banking নেটওয়ার্ক থেকে পৃথক রেখে স্তরভিত্তিক সুরক্ষা (Defense-in-Depth) দেয়!"
+        },
+        {
+          "q": "Why does a Stateful Inspection Firewall outperform a Stateless Packet Filter?",
+          "options": [
+            "It tracks active connection states so only valid return traffic is allowed",
+            "It encrypts hard drives automatically",
+            "It replaces the DNS protocol",
+            "It uses zero RAM"
+          ],
+          "ans": 0,
+          "tag": "BCC",
+          "exp": "==Stateful Firewall== সেশন টেবিলে চালু সংযোগের অবস্থা মনে রাখে বলে অনাকাঙ্ক্ষিত অ-সংশ্লিষ্ট ইনবাউন্ড প্যাকেট সহজেই ব্লক করতে পারে।"
+        },
+        {
+          "q": "What is the PRIMARY purpose of a WAF (Web Application Firewall) compared with a traditional L3/L4 firewall?",
+          "options": [
+            "Filtering Layer 2 MAC addresses",
+            "Inspecting Layer 7 HTTP/API payloads to mitigate OWASP web risks",
+            "Routing BGP prefixes between ISPs",
+            "Issuing X.509 Root certificates"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "সাধারণ L3/L4 ফায়ারওয়াল HTTPS/443-এর ভেতরের HTTP পেলোড দেখে না — ==WAF== Layer 7-এ SQLi/XSS/CSRF-ধরনের ওয়েব ঝুঁকি প্রতিহত করে!"
+        },
+        {
+          "q": "An asset is worth 5,000,000 BDT, Exposure Factor is 20%, and ARO is 0.5 per year. What is the Annualized Loss Expectancy (ALE)?",
+          "options": [
+            "250,000 BDT",
+            "500,000 BDT",
+            "1,000,000 BDT",
+            "2,500,000 BDT"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "`SLE = 5,000,000 × 0.20 = 1,000,000 BDT`; `ALE = SLE × ARO = 1,000,000 × 0.5 =` ==500,000 BDT/yr==।"
+        },
+        {
+          "q": "If ALE drops from 800,000 BDT to 200,000 BDT after deploying a control that costs 200,000 BDT/year, what is the ROSI?",
+          "options": [
+            "50%",
+            "100%",
+            "200%",
+            "300%"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "`ROSI = (800,000 − 200,000 − 200,000) / 200,000 × 100% = (400,000 / 200,000) × 100% =` ==200%==!"
+        },
+        {
+          "q": "What is the main principle of \"Segregation of Duties\" mandated by Bangladesh Bank ICT Security Guidelines?",
+          "options": [
+            "One admin should control code, deployment, and audit logs",
+            "No single individual should have end-to-end control over conflicting sensitive tasks (e.g., dev vs prod vs audit)",
+            "All branches must share one common admin password",
+            "Backups should never be tested"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Segregation of Duties== নিশ্চিত করে যে একই ব্যক্তি ডেভেলপমেন্ট, প্রোডাকশন ডেপ্লয়মেন্ট ও অডিট — সব নিয়ন্ত্রণ করতে পারবে না, ফলে অভ্যন্তরীণ জালিয়াতির ঝুঁকি কমে!"
+        },
+        {
+          "q": "What is the correct order of the five NIST Incident Response lifecycle phases after Preparation?",
+          "options": [
+            "Eradication → Detection → Containment → Lessons Learned",
+            "Detection & Analysis → Containment → Eradication & Recovery → Post-Incident Lessons Learned",
+            "Recovery → Detection → Eradication → Containment",
+            "Lessons Learned → Containment → Detection → Recovery"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "সঠিক ক্রম: Preparation → ==Detection & Analysis → Containment → Eradication & Recovery → Lessons Learned==।"
+        },
+        {
+          "q": "Why can an organization experience mostly FALSE POSITIVES from an IDS that boasts 99% accuracy?",
+          "options": [
+            "Because TLS disables ARP",
+            "Because of the Base-Rate Fallacy when actual attacks are very rare (e.g., 0.1% of traffic)",
+            "Because firewalls double all TCP ports",
+            "Because SHA-256 collides frequently"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "==Base-Rate Fallacy==: প্রকৃত আক্রমণ অত্যন্ত বিরল (`0.1%`) হলে বিপুল স্বাভাবিক ট্র্যাফিকের `1%` ভুল অ্যালার্টই আসল অ্যালার্টকে ছাপিয়ে যায় (~91% false positive)!"
+        },
+        {
+          "q": "Which of the following is NOT one of NIST’s five essential characteristics of Cloud Computing?",
+          "options": [
+            "On-demand self-service",
+            "Rapid elasticity",
+            "Dedicated single-tenant physical tape backup",
+            "Measured service"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "NIST-এর ৫টি বৈশিষ্ট্য: On-demand self-service, Broad network access, Resource pooling, Rapid elasticity ও Measured service — ==Dedicated physical tape backup== এর অন্তর্ভুক্ত নয়!"
+        },
+        {
+          "q": "Under the Cloud Shared Responsibility Model, in which model does the customer remain responsible for patching the guest Operating System?",
+          "options": [
+            "SaaS",
+            "PaaS",
+            "IaaS",
+            "FaaS (Serverless)"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==IaaS==-এ CSP কেবল হার্ডওয়্যার ও হাইপারভাইজার চালায় — Guest OS প্যাচিং, রানটাইম, অ্যাপ ও ডেটা সম্পূর্ণ গ্রাহকের দায়িত্ব!"
+        },
+        {
+          "q": "Which cloud model runs event-driven code functions automatically without managing servers and bills only for actual execution time?",
+          "options": [
+            "FaaS (Serverless)",
+            "Cold Site DR",
+            "Type-2 Hypervisor",
+            "Bare-Metal Colocation"
+          ],
+          "ans": 0,
+          "tag": "BCC",
+          "exp": "==FaaS / Serverless== (যেমন AWS Lambda) ইভেন্ট এলে কোড চালায়, idle থাকলে খরচ শূন্য!"
+        },
+        {
+          "q": "Which hypervisor type runs directly on bare-metal server hardware without an underlying host Operating System?",
+          "options": [
+            "Type-1 Hypervisor (e.g., ESXi, KVM)",
+            "Type-2 Hypervisor (e.g., VirtualBox)",
+            "Browser Sandbox",
+            "Docker CLI"
+          ],
+          "ans": 0,
+          "tag": "BB AP",
+          "exp": "==Type-1 (Bare-Metal) Hypervisor== সরাসরি হার্ডওয়্যারের ওপর চলে বলে প্রোডাকশন ডেটা সেন্টারে সর্বোচ্চ পারফরম্যান্স ও কম ওভারহেড দেয়।"
+        },
+        {
+          "q": "How do Linux containers (Docker) achieve lightweight startup and high density compared with traditional Virtual Machines?",
+          "options": [
+            "By emulating separate CPUs for every app",
+            "By sharing the host OS kernel while isolating processes via namespaces and cgroups",
+            "By eliminating RAM usage",
+            "By bundling a full Windows OS inside every image"
+          ],
+          "ans": 1,
+          "tag": "BUET CSE",
+          "exp": "কন্টেইনার হোস্টের ==Linux Kernel শেয়ার করে== এবং namespaces ও cgroups দিয়ে বিচ্ছিন্নতা নিশ্চিত করে — তাই Guest OS লাগে না!"
+        },
+        {
+          "q": "In Kubernetes, what is the smallest deployable scheduling unit?",
+          "options": [
+            "Cluster",
+            "Pod",
+            "Ingress",
+            "NodePool"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Kubernetes-এ ==Pod== হলো সবচেয়ে ছোট deployable একক (যাতে ১ বা একাধিক কন্টেইনার একই নেটওয়ার্ক IP ও স্টোরেজ শেয়ার করে)।"
+        },
+        {
+          "q": "Which Kubernetes object exposes HTTP/HTTPS routes externally by hostname/path and typically performs TLS termination?",
+          "options": [
+            "ConfigMap",
+            "Secret",
+            "Ingress",
+            "DaemonSet"
+          ],
+          "ans": 2,
+          "tag": "Combined Bank IT",
+          "exp": "==Ingress== Layer 7 HTTP/HTTPS রাউটিং (host/path ভিত্তিক) ও TLS termination পরিচালনা করে বিভিন্ন Service-এ ট্র্যাফিক পাঠায়।"
+        },
+        {
+          "q": "What is the core guiding principle of NIST SP 800-207 Zero Trust Architecture?",
+          "options": [
+            "Trust everyone inside the corporate VPN",
+            "Never Trust, Always Verify (continuous, identity-centric authorization)",
+            "Disable encryption on internal LANs",
+            "Place all databases in the DMZ"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "Zero Trust-এর মূল মন্ত্র হলো ==“Never Trust, Always Verify”== — নেটওয়ার্কের ভেতরে থাকলেও প্রতিটি অনুরোধ পরিচয় ও ঝুঁকি দেখে যাচাই করতে হয়!"
+        },
+        {
+          "q": "In Disaster Recovery, what does RPO (Recovery Point Objective) measure?",
+          "options": [
+            "Maximum acceptable downtime after a failure",
+            "Maximum acceptable age/amount of data loss measured backward in time",
+            "Total annual hardware warranty cost",
+            "Latency of a TLS handshake"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==RPO== হলো বিপর্যয়ে সর্বোচ্চ কত সময়ের ডেটা হারানো গ্রহণযোগ্য (backup frequency নির্ধারণ করে); আর **RTO** হলো সর্বোচ্চ ডাউনটাইম!"
+        },
+        {
+          "q": "Which DR site strategy keeps a fully mirrored live copy synchronized in real time for near-zero RPO and seconds-level RTO?",
+          "options": [
+            "Cold Site",
+            "Warm Site",
+            "Hot Site (Active-Active)",
+            "Local USB drive only"
+          ],
+          "ans": 2,
+          "tag": "BTCL",
+          "exp": "==Hot Site (Active-Active)== সবচেয়ে ব্যয়বহুল হলেও রিয়েল-টাইম সিঙ্ক থাকায় **near-zero RPO ও RTO** নিশ্চিত করে।"
+        },
+        {
+          "q": "In the modern 3-2-1-1-0 backup rule, what do the extra “1” and “0” stand for?",
+          "options": [
+            "1 password and 0 firewalls",
+            "1 immutable/air-gapped (offline) copy and 0 verified restore-test errors",
+            "1 local server and 0 encryption",
+            "1 tape per branch and 0 cloud links"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "আধুনিক 3-2-1-1-0 নিয়মে অতিরিক্ত **1** = ==immutable/offline কপি== (র‍্যানসমওয়্যার প্রতিরোধ!) এবং **0** = ==0 restore-test error==!"
+        },
+        {
+          "q": "Approximately how much total downtime per year is allowed under a 99.9% (\"Three Nines\") availability SLA (365-day year)?",
+          "options": [
+            "5.26 minutes",
+            "52.56 minutes",
+            "8.76 hours (525.6 minutes)",
+            "3.65 days"
+          ],
+          "ans": 2,
+          "tag": "BB AP",
+          "exp": "`0.001 × 525,600 min =` ==525.6 min = 8.76 hours/yr==! (মনে রাখো: 99.99% = 52.56 min, 99.999% = 5.26 min!)"
+        },
+        {
+          "q": "Approximately how much downtime per year corresponds to a 99.999% (\"Five Nines\") telecom/payment SLA?",
+          "options": [
+            "5.26 minutes",
+            "52.56 minutes",
+            "8.76 hours",
+            "43.2 minutes"
+          ],
+          "ans": 0,
+          "tag": "BTCL",
+          "exp": "`0.00001 × 525,600 min =` ==5.256 min/yr (≈ 315.4 s/yr)==!"
+        },
+        {
+          "q": "Three components each have availability 99% (0.99) and are connected in SERIES (all must work). What is the composite system availability?",
+          "options": [
+            "99.9999%",
+            "99.00%",
+            "97.03%",
+            "96.00%"
+          ],
+          "ans": 2,
+          "tag": "BUET CSE",
+          "exp": "সিরিজে গুণফল: `0.99 × 0.99 × 0.99 = 0.970299 ≈` ==97.03%== (একক উপাদানের চেয়েও কম!)"
+        },
+        {
+          "q": "Two independent database servers each have 99% (0.99) availability and run in PARALLEL redundancy. What is their combined availability?",
+          "options": [
+            "98.01%",
+            "99.00%",
+            "99.50%",
+            "99.99%"
+          ],
+          "ans": 3,
+          "tag": "BUET CSE",
+          "exp": "সমান্তরালে সূত্র: `1 − (1 − 0.99)² = 1 − (0.01)² = 1 − 0.0001 =` ==0.9999 = 99.99%==!"
+        },
+        {
+          "q": "If a server has MTBF = 990 hours and MTTR = 10 hours, what is its availability?",
+          "options": [
+            "90%",
+            "98%",
+            "99%",
+            "99.9%"
+          ],
+          "ans": 2,
+          "tag": "BCC",
+          "exp": "সূত্র: `A = MTBF / (MTBF + MTTR) = 990 / (990 + 10) = 990 / 1,000 =` ==0.99 = 99%==।"
+        },
+        {
+          "q": "Which DevSecOps testing technique analyzes application SOURCE CODE without executing the program?",
+          "options": [
+            "DAST (Dynamic Application Security Testing)",
+            "SAST (Static Application Security Testing)",
+            "Chaos Engineering",
+            "Canary Rollback"
+          ],
+          "ans": 1,
+          "tag": "Combined Bank IT",
+          "exp": "==SAST== কোড রান না করেই সোর্স কোড বিশ্লেষণ করে (white-box); বিপরীতে **DAST** চলমান অ্যাপে বাইরে থেকে পরীক্ষা করে (black-box)!"
+        },
+        {
+          "q": "In a Blue-Green deployment strategy, what is the primary operational benefit?",
+          "options": [
+            "Eliminates the need for backups",
+            "Enables near-zero-downtime switchover and instant rollback to the previous environment",
+            "Doubles password entropy automatically",
+            "Replaces load balancers"
+          ],
+          "ans": 1,
+          "tag": "BCC",
+          "exp": "==Blue-Green==-এ দুটি পূর্ণ পরিবেশ থাকায় নতুন সংস্করণে যাচাই শেষে ট্র্যাফিক ঘোরানো যায় এবং সমস্যা হলে তাৎক্ষণিক **rollback** করা যায়!"
+        },
+        {
+          "q": "Which Kubernetes component enforces Zero Trust east-west Pod-to-Pod traffic restrictions inside a cluster?",
+          "options": [
+            "NetworkPolicy (with CNI plugin)",
+            "Dockerfile ENV",
+            "DNS PTR record",
+            "Public README"
+          ],
+          "ans": 0,
+          "tag": "BUET CSE",
+          "exp": "Kubernetes ==NetworkPolicy== micro-segmentation তৈরি করে কোন Pod কার সাথে কথা বলতে পারবে তা নিয়ন্ত্রণ করে!"
+        },
+        {
+          "q": "A bank requires zero data loss risk from ransomware on backups. Which backup design property directly prevents attackers from encrypting stored backup copies?",
+          "options": [
+            "Storing backups on the same file share as production",
+            "Immutable / WORM and offline (air-gapped) backup copies",
+            "Using unencrypted FTP transfers",
+            "Disabling restore testing"
+          ],
+          "ans": 1,
+          "tag": "BB AP",
+          "exp": "==Immutable (WORM) ও offline/air-gapped== ব্যাকআপ পরিবর্তন বা মুছে ফেলা যায় না — তাই র‍্যানসমওয়্যার আক্রমণেও দ্রুত পুনরুদ্ধার নিশ্চিত থাকে!"
         }
       ]
     },
