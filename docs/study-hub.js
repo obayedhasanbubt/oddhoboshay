@@ -44,6 +44,7 @@
     omrSubmitted: false,
     omrTimerSec: 0,
     omrInterval: null,
+    omrConfidence: null,
     progress: loadProgress()
   };
 
@@ -103,7 +104,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v56', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v57', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -111,7 +112,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v56', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v57', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -122,7 +123,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v56`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v57`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -130,7 +131,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v56`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v57`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -783,8 +784,12 @@
           <div class="small" style="opacity:0.92;margin-top:8px;">💡 শেখার বাকি প্রশ্নগুলো স্বয়ংক্রিয়ভাবে আপনার <strong>Mistake-to-Mastery Bank</strong>-এ সংরক্ষিত হয়েছে!</div>
         </div>
         ${window.BCSCloud?.renderPostExamCoachHtml ? window.BCSCloud.renderPostExamCoachHtml(bank.name, right, wrong, skipped) : ''}
+        ${window.BCSCloud?.renderConfidenceInsightsHtml ? window.BCSCloud.renderConfidenceInsightsHtml(filteredQs, hub.omrAnswers, hub.omrConfidence, 'bankConfBox') : ''}
       `;
     }
+    const bankConfAnalysis = (hub.bankMode === 'omr' && hub.omrSubmitted && window.BCSCloud?.analyzeExamConfidence)
+      ? window.BCSCloud.analyzeExamConfidence(filteredQs, hub.omrAnswers, hub.omrConfidence)
+      : null;
 
     const showOmrSheet = hub.bankMode === 'omr' && !hub.omrSubmitted && hub.bankViewStyle === 'sheet';
     const omrSheetHtml = showOmrSheet ? `
@@ -884,8 +889,12 @@
             return `
               <div class="mcq-card" id="bank-q-${qIdx}">
                 <div class="card-meta-top">
-                  <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.tag)}</span>
-                  <div class="row-gap">
+                  <div class="row-gap" style="gap:6px;">
+                    <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.tag)}</span>
+                    ${hub.bankMode === 'omr' && hub.omrSubmitted && bankConfAnalysis?.uncertainByIdx?.[qIdx] ? `<span class="lucky-guess-badge" title="${esc(bankConfAnalysis.uncertainByIdx[qIdx])}">🎲 দ্বিধায় সঠিক</span>` : ''}
+                  </div>
+                  <div class="row-gap" style="gap:6px;">
+                    ${isOmrLive ? `<button type="button" class="doubt-flag-btn ${hub.omrConfidence?.flags?.[qIdx] ? 'is-flagged' : ''}" data-bdoubt="${qIdx}" title="ঐচ্ছিক: দ্বিধা বা আন্দাজ হলে মার্ক করুন">🤔 দ্বিধা</button>` : ''}
                     ${isOmrLive && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
                     ${showActionBar ? `<button class="report-btn-inline btn-report-bank-mcq" data-bridx="${qIdx}" title="Report issue">🚩</button>` : ''}
                   </div>
@@ -953,6 +962,7 @@
         hub.omrSubmitted = false;
         hub.omrStartTs = Date.now();
         hub.omrTimerSec = Math.max(300, Math.min(7200, filteredQs.length * 45));
+        hub.omrConfidence = window.BCSCloud?.createConfidenceTracker ? window.BCSCloud.createConfidenceTracker() : null;
         startOmrTimer(bank, filteredQs);
         renderJobSolution();
       };
@@ -982,6 +992,21 @@
     el.querySelector('#bankSearchInput').addEventListener('input', (e) => {
       hub.bankSearch = e.target.value;
       renderJobSolution();
+    });
+
+    el.querySelectorAll('[data-bdoubt]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!window.BCSCloud?.toggleConfidenceDoubt) return;
+        const on = window.BCSCloud.toggleConfidenceDoubt(hub.omrConfidence, Number(btn.dataset.bdoubt));
+        btn.classList.toggle('is-flagged', on);
+      });
+    });
+
+    el.querySelector('.btn-save-lucky-guesses[data-conf-target="bankConfBox"]')?.addEventListener('click', async (e) => {
+      if (!bankConfAnalysis?.luckyGuesses?.length || !window.BCSCloud?.saveLuckyGuessesToBank) return;
+      e.currentTarget.disabled = true;
+      await window.BCSCloud.saveLuckyGuessesToBank(bankConfAnalysis.luckyGuesses, bank.name);
+      e.currentTarget.textContent = '✓ Mistake Lab-এ সেভ হয়েছে!';
     });
 
     el.querySelectorAll('[data-bqi]').forEach(btn => {
@@ -1018,6 +1043,7 @@
           return;
         }
         if (hub.strictOmrLock && hub.omrAnswers[qIdx] !== undefined) return;
+        if (window.BCSCloud?.recordConfidenceAnswer) window.BCSCloud.recordConfidenceAnswer(hub.omrConfidence, qIdx, hub.omrAnswers[qIdx], oIdx);
         hub.omrAnswers[qIdx] = oIdx;
         renderJobSolution();
       });

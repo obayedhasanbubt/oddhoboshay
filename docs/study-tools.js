@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v56';
+  const ASSET_VER = '20261229v57';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -915,16 +915,26 @@
         quickNotes: Array.isArray(parsed.quickNotes) ? parsed.quickNotes : [],
         chapterNotes: parsed.chapterNotes && typeof parsed.chapterNotes === 'object' ? parsed.chapterNotes : {},
         highlights: parsed.highlights && typeof parsed.highlights === 'object' ? parsed.highlights : {},
-        mistakeMeta: parsed.mistakeMeta && typeof parsed.mistakeMeta === 'object' ? parsed.mistakeMeta : {}
+        mistakeMeta: parsed.mistakeMeta && typeof parsed.mistakeMeta === 'object' ? parsed.mistakeMeta : {},
+        streakFreeze: parsed.streakFreeze && typeof parsed.streakFreeze === 'object' ? parsed.streakFreeze : null
       };
     } catch {
-      return { quickNotes: [], chapterNotes: {}, highlights: {}, mistakeMeta: {} };
+      return { quickNotes: [], chapterNotes: {}, highlights: {}, mistakeMeta: {}, streakFreeze: null };
     }
   }
 
   let notesStore = loadNotesStore();
   let notesSearchQuery = '';
   let hlFilterStyle = 'all';
+
+  function getStreakFreezeStore() {
+    return (notesStore.streakFreeze && typeof notesStore.streakFreeze === 'object') ? notesStore.streakFreeze : null;
+  }
+
+  function setStreakFreezeStore(obj) {
+    notesStore.streakFreeze = (obj && typeof obj === 'object') ? obj : null;
+    saveNotesStore();
+  }
 
   function getMistakeMetaStore() {
     if (!notesStore.mistakeMeta || typeof notesStore.mistakeMeta !== 'object') {
@@ -1292,7 +1302,23 @@
           };
         }
       });
-      notesStore = { quickNotes: [...mergedQuickMap.values()], chapterNotes: mergedCh, highlights: mergedHl, mistakeMeta: mergedMeta };
+      let mergedFreeze = localN.streakFreeze || quick_notes.streakFreeze || null;
+      if (localN.streakFreeze && quick_notes.streakFreeze) {
+        const unionDays = [...new Set([...(quick_notes.streakFreeze.frozenDays || []), ...(localN.streakFreeze.frozenDays || [])])].sort().slice(-60);
+        const latestMonth = String(localN.streakFreeze.month || '') >= String(quick_notes.streakFreeze.month || '')
+          ? localN.streakFreeze.month
+          : quick_notes.streakFreeze.month;
+        let rem = 2;
+        if (localN.streakFreeze.month === latestMonth && quick_notes.streakFreeze.month === latestMonth) {
+          rem = Math.min(Number(localN.streakFreeze.remaining ?? 2), Number(quick_notes.streakFreeze.remaining ?? 2));
+        } else if (localN.streakFreeze.month === latestMonth) {
+          rem = Number(localN.streakFreeze.remaining ?? 2);
+        } else {
+          rem = Number(quick_notes.streakFreeze.remaining ?? 2);
+        }
+        mergedFreeze = { month: latestMonth, remaining: Math.max(0, rem), frozenDays: unionDays };
+      }
+      notesStore = { quickNotes: [...mergedQuickMap.values()], chapterNotes: mergedCh, highlights: mergedHl, mistakeMeta: mergedMeta, streakFreeze: mergedFreeze };
       try { localStorage.setItem(NOTES_KEY, JSON.stringify(notesStore)); } catch {}
       updateNotesBadge();
       window.StudyHighlighter?.refreshActiveContainer?.();
@@ -1379,6 +1405,8 @@
     setHighlightsStore,
     getMistakeMetaStore,
     setMistakeMetaStore,
+    getStreakFreezeStore,
+    setStreakFreezeStore,
     hydrateFromCloud,
     updateSidebarProgressBadge,
     updateNotesBadge,

@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v56';
+  const ASSET_VER = '20261229v57';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -105,7 +105,8 @@
       timerSec: 0,
       startTs: 0,
       interval: null,
-      lastAttemptId: null
+      lastAttemptId: null,
+      confidence: null
     },
     // Admin State
     adminTab: 'users', // 'users' | 'attempts' | 'notices' | 'reports'
@@ -127,7 +128,8 @@
       timerSec: 0,
       interval: null,
       startTs: 0,
-      summary: null
+      summary: null,
+      confidence: null
     },
     mistakeUi: {
       tab: 'active', // 'active' | 'mastered'
@@ -1449,6 +1451,301 @@
     return 'শুভ রাত্রি';
   }
 
+  // ==================== EDTECH DHAP-1: SRS, HEATMAP + STREAK FREEZE, HYBRID CONFIDENCE ====================
+  const SRS_INTERVALS = [0, 1, 3, 7, 21]; // Box 0..4 days (Anki-style)
+  const FREEZE_FALLBACK_KEY = 'oddhoboshay_streak_freeze_v1';
+
+  function getDhakaDateKey(offsetDays = 0) {
+    const d = new Date(Date.now() + offsetDays * 86400000);
+    return d.toLocaleDateString('en-CA', { timeZone: 'Asia/Dhaka' });
+  }
+
+  function dateKeyDiffDays(aKey, bKey) {
+    const a = Date.parse(`${aKey}T00:00:00Z`);
+    const b = Date.parse(`${bKey}T00:00:00Z`);
+    if (!Number.isFinite(a) || !Number.isFinite(b)) return 0;
+    return Math.round((a - b) / 86400000);
+  }
+
+  function getStreakFreezeState() {
+    const curMonth = getDhakaDateKey(0).slice(0, 7);
+    let raw = null;
+    if (window.StudyTools?.getStreakFreezeStore) {
+      raw = window.StudyTools.getStreakFreezeStore();
+    } else {
+      try { raw = JSON.parse(localStorage.getItem(FREEZE_FALLBACK_KEY) || 'null'); } catch {}
+    }
+    if (!raw || raw.month !== curMonth) {
+      const frozenDays = Array.isArray(raw?.frozenDays) ? raw.frozenDays.slice(-60) : [];
+      return { month: curMonth, remaining: 2, frozenDays };
+    }
+    return {
+      month: curMonth,
+      remaining: Math.max(0, Math.min(2, Number(raw.remaining ?? 2))),
+      frozenDays: Array.isArray(raw.frozenDays) ? raw.frozenDays.slice(-60) : []
+    };
+  }
+
+  function saveStreakFreezeState(obj) {
+    if (window.StudyTools?.setStreakFreezeStore) {
+      window.StudyTools.setStreakFreezeStore(obj);
+    } else {
+      try { localStorage.setItem(FREEZE_FALLBACK_KEY, JSON.stringify(obj)); } catch {}
+    }
+  }
+
+  function computeDueItems() {
+    const todayKey = getDhakaDateKey(0);
+    const meta = getMistakeMetaMap();
+    const out = [];
+    const seen = new Set();
+
+    (cloud.mistakes || []).forEach(m => {
+      const qHash = m.question_hash || hashQuestion(m.question_text);
+      const mm = meta[qHash] || {};
+      if (!mm.nextReviewAt || mm.nextReviewAt <= todayKey) {
+        out.push(m);
+        seen.add(m.id);
+      }
+    });
+
+    (cloud.masteredMistakes || []).forEach(m => {
+      if (seen.has(m.id)) return;
+      const qHash = m.question_hash || hashQuestion(m.question_text);
+      const mm = meta[qHash] || {};
+      const box = Number(mm.srsBox || 0);
+      if (mm.nextReviewAt && mm.nextReviewAt <= todayKey) {
+        out.push(m);
+      } else if (!mm.nextReviewAt && box < 4) {
+        const updKey = (m.updated_at || '').slice(0, 10) || todayKey;
+        const waitDays = SRS_INTERVALS[Math.min(4, Math.max(1, box || 1))];
+        if (dateKeyDiffDays(todayKey, updKey) >= waitDays) {
+          out.push(m);
+        }
+      }
+    });
+
+    return out;
+  }
+
+  function formatSrsBadgeHtml(metaEntry, todayKey) {
+    const box = Math.min(4, Math.max(0, Number(metaEntry?.srsBox || 0)));
+    const next = metaEntry?.nextReviewAt || '';
+    const boxLbl = box > 0 ? `<span class="srs-box-pill">Box ${box}/4 (${SRS_INTERVALS[box]}d)</span>` : '';
+    if (!next || next <= todayKey) {
+      return `${boxLbl}<span class="srs-due-pill">🔔 আজ রিভিশনের সময়</span>`;
+    }
+    const diff = dateKeyDiffDays(next, todayKey);
+    const txt = diff === 1 ? 'আগামীকাল রিভিশন' : `${diff} দিন পর রিভিশন`;
+    return `${boxLbl}<span class="srs-future-pill">📅 ${txt}</span>`;
+  }
+
+  function renderHeatmapCardHtml(attempts, profile) {
+    const todayKey = getDhakaDateKey(0);
+    const yesterdayKey = getDhakaDateKey(-1);
+    const freeze = getStreakFreezeState();
+    const frozenSet = new Set(freeze.frozenDays || []);
+
+    // Gather Pomodoro minutes by day
+    let pomoHist = {};
+    try {
+      const localP = JSON.parse(localStorage.getItem('oddhoboshay_pomodoro_v1') || '{}');
+      pomoHist = { ...(profile?.pomodoro_data?.history || {}), ...(localP?.history || {}) };
+    } catch {
+      pomoHist = profile?.pomodoro_data?.history || {};
+    }
+
+    const examByDay = {};
+    (attempts || []).forEach(a => {
+      if (!a.created_at) return;
+      const dKey = new Date(a.created_at).toLocaleDateString('en-CA', { timeZone: 'Asia/Dhaka' });
+      if (!examByDay[dKey]) examByDay[dKey] = { exams: 0, qs: 0 };
+      examByDay[dKey].exams++;
+      examByDay[dKey].qs += Number(a.total_questions || 0);
+    });
+
+    let activeDays = 0;
+    let total30Exams = 0;
+    let total30Min = 0;
+    const cells = [];
+
+    for (let off = -29; off <= 0; off++) {
+      const key = getDhakaDateKey(off);
+      const ex = examByDay[key] || { exams: 0, qs: 0 };
+      const pMin = Number(pomoHist[key]?.minutes || 0);
+      const isFrozen = frozenSet.has(key);
+      const isToday = off === 0;
+      const score = ex.exams * 25 + Math.min(60, ex.qs) + pMin;
+
+      let lvl = 0;
+      if (score >= 90) lvl = 4;
+      else if (score >= 55) lvl = 3;
+      else if (score >= 25) lvl = 2;
+      else if (score > 0) lvl = 1;
+
+      if (lvl > 0 || isFrozen) activeDays++;
+      total30Exams += ex.exams;
+      total30Min += pMin;
+
+      const tip = isFrozen
+        ? `📅 ${key} • 🧊 Streak Freeze সুরক্ষিত`
+        : `📅 ${key} • ${ex.exams} পরীক্ষা (${ex.qs} প্রশ্ন) • ${pMin} মি. পড়া`;
+      cells.push({ key, lvl, isFrozen, isToday, tip, dayNum: Number(key.slice(8, 10)) });
+    }
+
+    const yActive = Boolean((examByDay[yesterdayKey]?.exams || 0) > 0 || Number(pomoHist[yesterdayKey]?.minutes || 0) > 0);
+    const canFreezeYesterday = !yActive && !frozenSet.has(yesterdayKey) && freeze.remaining > 0;
+
+    return `
+      <section class="prof-section-card prof-heatmap-card">
+        <div class="prof-card-head" style="margin-bottom:10px;flex-wrap:wrap;gap:8px;">
+          <div>
+            <span class="prof-card-eyebrow">🔥 ৩০ দিনের স্টাডি হিটম্যাপ ও স্ট্রিক প্রোটেকশন</span>
+            <div class="small muted" style="margin-top:2px;">প্রতিদিন ছোট্ট একটু অগ্রগতিই আপনাকে ক্যাডার/জব জয়ের লক্ষ্যে এগিয়ে নেয়!</div>
+          </div>
+          <div class="row-gap" style="flex-wrap:wrap;gap:7px;">
+            <span class="bcs-tag">✅ ${activeDays}/৩০ দিন সক্রিয়</span>
+            <button type="button" class="hm-freeze-btn ${canFreezeYesterday ? 'is-ready' : ''}" id="btnUseStreakFreeze" ${canFreezeYesterday ? '' : 'disabled'}
+              title="${canFreezeYesterday ? 'গতকাল ব্যস্ত ছিলেন? ১ ক্লিকে স্ট্রিক বাঁচান!' : 'মাসে ২টি ফ্রি Streak Freeze — গতকাল ফাঁকা থাকলেই ব্যবহার করতে পারবেন!'}">
+              🧊 ${canFreezeYesterday ? `গতকাল Freeze করুন (${freeze.remaining}/২)` : `Streak Freeze: ${freeze.remaining}/২`}
+            </button>
+          </div>
+        </div>
+        <div class="hm-grid-30" role="grid" aria-label="Last 30 days study activity">
+          ${cells.map(c => `
+            <div class="hm-cell ${c.isFrozen ? 'is-frozen' : `lvl-${c.lvl}`} ${c.isToday ? 'is-today' : ''}" title="${esc(c.tip)}">
+              <span>${c.isFrozen ? '🧊' : c.dayNum}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="hm-footer">
+          <span class="small muted">গত ৩০ দিনে: <strong>${total30Exams}টি পরীক্ষা</strong> • <strong>${total30Min} মিনিট</strong> স্টাডি টাইমার</span>
+          <div class="hm-legend small muted">
+            <span>কম</span>
+            <i class="hm-dot lvl-0"></i>
+            <i class="hm-dot lvl-1"></i>
+            <i class="hm-dot lvl-2"></i>
+            <i class="hm-dot lvl-3"></i>
+            <i class="hm-dot lvl-4"></i>
+            <span>বেশি</span>
+            <i class="hm-dot is-frozen" title="Streak Freeze"></i>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  // Hybrid Smart Confidence Detector (UWorld-style: Silent Auto + Optional 1-Tap 🤔)
+  function createConfidenceTracker() {
+    return { flags: {}, changes: {}, lastTouchTs: Date.now(), durationsMs: {} };
+  }
+
+  function recordConfidenceAnswer(tracker, qIdx, prevChosen, newChosen) {
+    if (!tracker) return;
+    const now = Date.now();
+    const elapsed = Math.max(0, now - Number(tracker.lastTouchTs || now));
+    tracker.durationsMs[qIdx] = Number(tracker.durationsMs[qIdx] || 0) + elapsed;
+    tracker.lastTouchTs = now;
+    if (prevChosen !== undefined && prevChosen !== null && prevChosen !== newChosen) {
+      tracker.changes[qIdx] = Number(tracker.changes[qIdx] || 0) + 1;
+    }
+  }
+
+  function toggleConfidenceDoubt(tracker, qIdx) {
+    if (!tracker) return false;
+    tracker.flags[qIdx] = !tracker.flags[qIdx];
+    return Boolean(tracker.flags[qIdx]);
+  }
+
+  function analyzeExamConfidence(questions, answers, tracker) {
+    const tr = tracker || createConfidenceTracker();
+    let confidentRight = 0;
+    let wrongCount = 0;
+    const luckyGuesses = [];
+    const uncertainByIdx = {};
+
+    (questions || []).forEach((q, idx) => {
+      const chosen = answers[idx];
+      if (chosen === undefined || chosen === null) return;
+      const ansIdx = q.ans !== undefined ? q.ans : q.correct_ans;
+      const qText = String(q.q || q.question_text || '');
+      const manual = Boolean(tr.flags[idx]);
+      const changes = Number(tr.changes[idx] || 0);
+      const durMs = Number(tr.durationsMs[idx] || 0);
+      const autoRushed = durMs > 0 && durMs < 1800 && qText.length >= 65;
+      const autoLongWait = durMs > 60000;
+
+      let reason = '';
+      if (manual) reason = 'আপনি দ্বিধা মার্ক করেছেন';
+      else if (changes >= 2) reason = `${changes} বার উত্তর বদলেছেন`;
+      else if (autoRushed) reason = 'খুব দ্রুত উত্তর (আন্দাজ হতে পারে)';
+      else if (autoLongWait) reason = 'দীর্ঘ সময় ভেবে উত্তর';
+
+      if (chosen === ansIdx) {
+        if (reason) {
+          luckyGuesses.push({ q, idx, chosen, reason });
+          uncertainByIdx[idx] = reason;
+        } else {
+          confidentRight++;
+        }
+      } else {
+        wrongCount++;
+      }
+    });
+
+    return { confidentRight, luckyGuesses, wrongCount, uncertainByIdx };
+  }
+
+  function renderConfidenceInsightsHtml(questions, answers, tracker, containerId = 'confBox') {
+    const res = analyzeExamConfidence(questions, answers, tracker);
+    if (res.confidentRight + res.luckyGuesses.length + res.wrongCount === 0) return '';
+    return `
+      <div class="confidence-insight-box bn-text" id="${esc(containerId)}">
+        <div class="conf-head">
+          <strong>🧠 স্মার্ট কনফিডেন্স অ্যানালাইসিস (Hybrid Auto + 🤔 ট্যাগ)</strong>
+          <span class="small muted">আন্দাজে সঠিক হওয়া প্রশ্নগুলোও ধরে ফেলা হয়েছে!</span>
+        </div>
+        <div class="conf-pills-row">
+          <span class="conf-pill conf-ok">😎 নিশ্চিত সঠিক: <strong>${res.confidentRight}টি</strong></span>
+          <span class="conf-pill conf-lucky">🎲 দ্বিধা/আন্দাজে সঠিক: <strong>${res.luckyGuesses.length}টি</strong></span>
+          <span class="conf-pill conf-rev">📖 রিভিশনযোগ্য: <strong>${res.wrongCount}টি</strong></span>
+        </div>
+        ${res.luckyGuesses.length > 0 ? `
+          <div class="conf-lucky-cta">
+            <p class="small" style="margin:0;">
+              💡 এই <strong>${res.luckyGuesses.length}টি</strong> প্রশ্ন সঠিক হয়েছে ঠিকই, কিন্তু দ্বিধা বা তাড়াহুড়োর চিহ্ন ছিল — এগুলো <strong>Mistake-to-Mastery Lab</strong>-এ রেখে দিলে পরীক্ষার হলে আর ভুল হবে না!
+            </p>
+            <button type="button" class="btn btn-sm btn-primary btn-save-lucky-guesses" data-conf-target="${esc(containerId)}">
+              📌 দ্বিধা/আন্দাজে সঠিকগুলোও Mistake Lab-এ রাখুন (${res.luckyGuesses.length}টি)
+            </button>
+          </div>
+        ` : `<p class="small muted" style="margin:6px 0 0;">✨ অসাধারণ! আপনার সঠিক উত্তরগুলোতে কোনো দ্বিধা বা তাড়াহুড়োর চিহ্ন পাওয়া যায়নি।</p>`}
+      </div>
+    `;
+  }
+
+  async function saveLuckyGuessesToBank(luckyGuesses, fallbackLabel = 'Confidence Review') {
+    if (!cloud.user?.id) {
+      toast('Mistake Lab-এ সেভ করতে অনুগ্রহ করে লগইন করুন।');
+      return 0;
+    }
+    if (!Array.isArray(luckyGuesses) || !luckyGuesses.length) return 0;
+    const items = luckyGuesses.map(({ q, chosen }) => ({
+      q: {
+        q: q.q || q.question_text,
+        options: q.options || [],
+        ans: q.ans !== undefined ? q.ans : q.correct_ans,
+        exp: q.exp || q.explanation || '',
+        tag: q.tag || q.source_tag || fallbackLabel
+      },
+      chosen,
+      subj: q.subjectName || q.subject_name || fallbackLabel
+    }));
+    await upsertMistakes(items);
+    toast(`📌 ${items.length}টি দ্বিধা/আন্দাজের প্রশ্ন Mistake-to-Mastery Lab-এ যোগ হয়েছে!`);
+    return items.length;
+  }
+
   function renderProfileView() {
     const el = document.getElementById('profileContainer');
     if (!el) return;
@@ -1517,6 +1814,8 @@
     });
     const visibleAttempts = profileHistoryShowAll ? filteredAttempts : filteredAttempts.slice(0, 8);
     const sparkHtml = renderJourneySparkline(attempts);
+    const dueItems = computeDueItems();
+    const heatmapHtml = renderHeatmapCardHtml(attempts, p);
 
     el.innerHTML = `
       ${p.is_blocked ? `<div class="trap-card" style="margin-bottom:14px;">🚫 আপনার অ্যাকাউন্টটি অ্যাডমিন কর্তৃক সাময়িকভাবে স্থগিত করা হয়েছে।</div>` : ''}
@@ -1555,7 +1854,8 @@
 
           <div class="prof-quick-ribbon">
             <button class="prof-rib-btn prof-rib-primary" id="btnGoCustomExam">🎯 নতুন কাস্টম টেস্ট</button>
-            <button class="prof-rib-btn" id="btnGoMistakes">❌ Mistake Bank <span class="prof-rib-cnt">${cloud.mistakes.length}</span></button>
+            <button class="prof-rib-btn" id="btnGoMistakes">🎯 Mistake Lab <span class="prof-rib-cnt">${cloud.mistakes.length}</span></button>
+            ${dueItems.length > 0 ? `<button class="prof-rib-btn" id="btnGoDueReview">📅 আজকের রিভিশন <span class="prof-rib-cnt">${dueItems.length}</span></button>` : ''}
             <button class="prof-rib-btn" id="btnGoFlashcards">🃏 3D Flashcards</button>
             <button class="prof-rib-btn" id="btnGoLeaderboard">🏆 Leaderboard</button>
             ${p.role === 'admin' ? `<button class="prof-rib-btn prof-rib-admin" id="btnGoAdmin">👑 Admin Panel</button>` : ''}
@@ -1690,7 +1990,7 @@
             ` : `<p class="small muted" style="margin:0 0 8px;">প্রথম ১–২টি পরীক্ষা দিলেই আপনার ব্যক্তিগত দুর্বল বিষয় অনুযায়ী রুটিন তৈরি হবে।</p>`}
             <ol class="prof-routine-steps small">
               <li><strong>২০ মি.</strong> ${weakest[0] ? esc(weakest[0].name) + ' — বইয়ের উৎস ও মূল সূত্র রিভিশন' : 'Subject Care থেকে ১টি অধ্যায় সম্পন্ন করুন'}</li>
-              <li><strong>১০ মি.</strong> Mistake Bank থেকে ভুল প্রশ্ন রি-টেস্ট (${cloud.mistakes.length}টি বাকি)</li>
+              <li><strong>১০ মি.</strong> ${dueItems.length > 0 ? `আজকের ডিউ রিভিশন সম্পন্ন করুন (${dueItems.length}টি প্রশ্ন অপেক্ষা করছে)` : `Mistake Lab থেকে রিভিশন রি-টেস্ট (${cloud.mistakes.length}টি বাকি)`}</li>
               <li><strong>১০ মি.</strong> 3D Flashcards &amp; 60s Rapid Drill খেলুন</li>
             </ol>
 
@@ -1704,6 +2004,9 @@
             </div>
           </div>
         </section>
+
+        <!-- 3.5. 30-DAY STUDY HEATMAP & STREAK FREEZE -->
+        ${heatmapHtml}
 
         <!-- 4. SKILL & GROWTH ANALYZER (UPLIFTING EXECUTIVE BENTO) -->
         <section class="prof-section-card growth-analyzer-card">
@@ -1927,7 +2230,29 @@
     });
 
     el.querySelector('#btnGoCustomExam')?.addEventListener('click', () => switchToView('custom-exam'));
-    el.querySelector('#btnGoMistakes')?.addEventListener('click', () => switchToView('mistake-bank'));
+    el.querySelector('#btnGoMistakes')?.addEventListener('click', () => {
+      cloud.mistakeUi.tab = 'active';
+      switchToView('mistake-bank');
+    });
+    el.querySelector('#btnGoDueReview')?.addEventListener('click', () => {
+      cloud.mistakeUi.tab = 'due';
+      switchToView('mistake-bank');
+    });
+    el.querySelector('#btnUseStreakFreeze')?.addEventListener('click', () => {
+      const freeze = getStreakFreezeState();
+      const yKey = getDhakaDateKey(-1);
+      if (freeze.remaining <= 0) {
+        toast('এই মাসের ২টি Streak Freeze ইতিমধ্যে ব্যবহার হয়ে গেছে!');
+        return;
+      }
+      if (!freeze.frozenDays.includes(yKey)) {
+        freeze.frozenDays.push(yKey);
+        freeze.remaining = Math.max(0, freeze.remaining - 1);
+        saveStreakFreezeState(freeze);
+        toast(`🧊 Streak Freeze চালু! গতকাল (${yKey})-এর স্ট্রিক সুরক্ষিত রাখা হয়েছে (${freeze.remaining}/২ বাকি)।`);
+        renderProfileView();
+      }
+    });
     el.querySelector('#btnGoLeaderboard')?.addEventListener('click', () => switchToView('leaderboard'));
     el.querySelector('#btnGoFlashcards')?.addEventListener('click', () => switchToView('flashcards'));
     el.querySelector('#btnGoAdmin')?.addEventListener('click', () => switchToView('admin'));
@@ -2193,6 +2518,7 @@
     cloud.customExam.timerSec = Math.max(60, Math.round(timeMin * 60));
     cloud.customExam.startTs = Date.now();
     cloud.customExam.lastAttemptId = null;
+    cloud.customExam.confidence = createConfidenceTracker();
 
     cloud.customExam.interval = setInterval(() => {
       cloud.customExam.timerSec--;
@@ -2272,8 +2598,10 @@
             <p class="small" style="opacity:0.92;margin-top:8px;">💡 আপনার রেজাল্ট প্রোফাইলে এবং শেখার বাকি প্রশ্নগুলো ক্লাউড <strong>Mistake-to-Mastery Bank</strong>-এ স্বয়ংক্রিয়ভাবে সেভ হয়েছে!</p>
           </div>
           ${renderPostExamCoachHtml(ce.title, right, wrong, skipped)}
+          ${renderConfidenceInsightsHtml(ce.questions, ce.answers, ce.confidence, 'ceConfBox')}
         `;
       }
+      const ceConfAnalysis = ce.submitted ? analyzeExamConfidence(ce.questions, ce.answers, ce.confidence) : null;
 
       const showOmrSheet = !ce.submitted && ce.viewStyle === 'sheet';
       const omrSheetHtml = showOmrSheet ? `
@@ -2340,8 +2668,14 @@
                     <div class="row-gap">
                       <span class="bcs-tag">Q${idx + 1} • ${esc(q.subjectName || q.tag || 'Exam')}</span>
                       ${reveal ? diffBadgeHtml(q.difficulty) : ''}
+                      ${reveal && ceConfAnalysis?.uncertainByIdx?.[idx] ? `<span class="lucky-guess-badge" title="${esc(ceConfAnalysis.uncertainByIdx[idx])}">🎲 দ্বিধায় সঠিক</span>` : ''}
                     </div>
-                    ${reveal ? `<button class="report-btn-inline" data-rep-idx="${idx}" title="Report issue in this question">🚩 Report</button>` : (chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : '')}
+                    ${reveal
+                      ? `<button class="report-btn-inline" data-rep-idx="${idx}" title="Report issue in this question">🚩 Report</button>`
+                      : `<div class="row-gap" style="gap:6px;">
+                          <button type="button" class="doubt-flag-btn ${ce.confidence?.flags?.[idx] ? 'is-flagged' : ''}" data-cedoubt="${idx}" title="ঐচ্ছিক: দ্বিধা বা আন্দাজ হলে মার্ক করুন">🤔 দ্বিধা</button>
+                          ${chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                        </div>`}
                   </div>
                   <div class="mcq-question">${esc(q.q)}</div>
                   <div class="mcq-options">
@@ -2399,11 +2733,25 @@
       });
       el.querySelector('#btnSubmitCustomExam')?.addEventListener('click', submitCustomExam);
       el.querySelector('#btnSubmitCustomExamBottom')?.addEventListener('click', submitCustomExam);
+      el.querySelectorAll('[data-cedoubt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const on = toggleConfidenceDoubt(ce.confidence, Number(btn.dataset.cedoubt));
+          btn.classList.toggle('is-flagged', on);
+        });
+      });
+      el.querySelector('.btn-save-lucky-guesses[data-conf-target="ceConfBox"]')?.addEventListener('click', async (e) => {
+        if (!ceConfAnalysis?.luckyGuesses?.length) return;
+        e.currentTarget.disabled = true;
+        await saveLuckyGuessesToBank(ceConfAnalysis.luckyGuesses, ce.title);
+        e.currentTarget.textContent = '✓ Mistake Lab-এ সেভ হয়েছে!';
+      });
       el.querySelectorAll('[data-cqi]').forEach(btn => {
         btn.addEventListener('click', () => {
           const qi = Number(btn.dataset.cqi);
+          const newOi = Number(btn.dataset.coi);
           if (ce.strictOmrLock && ce.answers[qi] !== undefined) return;
-          ce.answers[qi] = Number(btn.dataset.coi);
+          recordConfidenceAnswer(ce.confidence, qi, ce.answers[qi], newOi);
+          ce.answers[qi] = newOi;
           renderCustomExamView();
         });
       });
@@ -2732,6 +3080,7 @@
     rt.timerSec = Math.max(180, Math.min(3600, picked.length * 45));
     rt.startTs = Date.now();
     rt.summary = null;
+    rt.confidence = createConfidenceTracker();
 
     rt.interval = setInterval(() => {
       rt.timerSec--;
@@ -2757,44 +3106,55 @@
     let masteredNow = 0, halfStep = 0, keptWrong = 0;
     const toMasterIds = [];
 
+    const todayKey = getDhakaDateKey(0);
+    const toUnmasterIds = [];
+
     rt.questions.forEach((m, idx) => {
       const ch = rt.answers[idx];
       const qHash = m.question_hash || hashQuestion(m.question_text);
-      const prev = meta[qHash] || { missCount: 1, streak: 0 };
+      const prev = meta[qHash] || { missCount: 1, streak: 0, srsBox: 0 };
 
       if (ch === undefined || ch === null) {
         skipped++;
         if (rt.mode === 'active') keptWrong++;
       } else if (ch === m.correct_ans) {
         right++;
-        if (rt.mode === 'active') {
+        const nextBox = Math.min(4, Number(prev.srsBox || 0) + 1);
+        const nextRev = getDhakaDateKey(SRS_INTERVALS[nextBox]);
+        if (rt.mode === 'active' || (rt.mode === 'due' && !m.mastered)) {
           const curStreak = Number(prev.streak || 0);
           if (!ui.strict2x || curStreak >= 1) {
             toMasterIds.push(m.id);
-            meta[qHash] = { ...prev, streak: 2, updatedAt: nowIso };
+            meta[qHash] = { ...prev, streak: 2, srsBox: nextBox, nextReviewAt: nextRev, updatedAt: nowIso };
             masteredNow++;
           } else {
-            meta[qHash] = { ...prev, streak: 1, updatedAt: nowIso };
+            meta[qHash] = { ...prev, streak: 1, srsBox: Math.max(1, nextBox), nextReviewAt: getDhakaDateKey(1), updatedAt: nowIso };
             halfStep++;
           }
+        } else {
+          // Mastered / due-mastered review: advance Anki interval (1d -> 3d -> 7d -> 21d)
+          meta[qHash] = { ...prev, srsBox: nextBox, nextReviewAt: nextRev, updatedAt: nowIso };
         }
       } else {
         wrong++;
-        if (rt.mode === 'active') {
-          meta[qHash] = {
-            ...prev,
-            missCount: Math.max(1, Number(prev.missCount || 1)) + 1,
-            streak: 0,
-            updatedAt: nowIso
-          };
-          keptWrong++;
+        meta[qHash] = {
+          ...prev,
+          missCount: Math.max(1, Number(prev.missCount || 1)) + 1,
+          streak: 0,
+          srsBox: 0,
+          nextReviewAt: todayKey,
+          updatedAt: nowIso
+        };
+        if (rt.mode === 'active' || rt.mode === 'due') keptWrong++;
+        if ((rt.mode === 'due' || rt.mode === 'mastered') && m.mastered) {
+          toUnmasterIds.push(m.id);
         }
       }
     });
 
     saveMistakeMetaMap(meta);
 
-    if (rt.mode === 'active' && toMasterIds.length > 0) {
+    if (toMasterIds.length > 0) {
       try {
         const idList = toMasterIds.map(encodeURIComponent).join(',');
         await sbFetch(`/rest/v1/mistake_bank?id=in.(${idList})`, {
@@ -2810,6 +3170,22 @@
       } catch (err) {
         console.warn('Auto-mastery batch PATCH skipped:', err.message);
       }
+    }
+
+    if (toUnmasterIds.length > 0) {
+      try {
+        const idList = toUnmasterIds.map(encodeURIComponent).join(',');
+        await sbFetch(`/rest/v1/mistake_bank?id=in.(${idList})`, {
+          method: 'PATCH',
+          headers: { 'Prefer': 'return=minimal' },
+          body: JSON.stringify({ mastered: false, updated_at: nowIso })
+        });
+        const uSet = new Set(toUnmasterIds);
+        const pulled = cloud.masteredMistakes.filter(x => uSet.has(x.id)).map(x => ({ ...x, mastered: false, updated_at: nowIso }));
+        cloud.masteredMistakes = cloud.masteredMistakes.filter(x => !uSet.has(x.id));
+        cloud.mistakes = [...pulled, ...cloud.mistakes];
+        updateAuthUI();
+      } catch {}
     }
 
     const negCut = wrong * Number(rt.negMark || 0);
@@ -2920,9 +3296,11 @@
                 : '💡 এই রিভিশনের রেজাল্টও আপনার <strong>Exam Journey</strong>-তে সেভ হয়েছে।'}
             </p>
           </div>
-          ${renderPostExamCoachHtml(rt.mode === 'mastered' ? 'Mastered Vault Revision' : 'Mistake Recovery Exam', s.right, s.wrong, s.skipped)}
+          ${renderPostExamCoachHtml(rt.mode === 'mastered' ? 'Mastered Vault Revision' : rt.mode === 'due' ? 'Today Spaced Revision' : 'Mistake Recovery Exam', s.right, s.wrong, s.skipped)}
+          ${renderConfidenceInsightsHtml(rt.questions, rt.answers, rt.confidence, 'mbConfBox')}
         `;
       }
+      const mbConfAnalysis = rt.submitted ? analyzeExamConfidence(rt.questions, rt.answers, rt.confidence) : null;
 
       const omrSheetHtml = showOmrSheet ? `
         <aside class="omr-sheet-panel" aria-label="BPSC OMR Bubble Sheet">
@@ -2985,8 +3363,16 @@
               return `
                 <div class="mcq-card" id="mb-q-${idx}">
                   <div class="card-meta-top">
-                    <span class="bcs-tag">Q${idx + 1} • ${esc(m.subject_name || m.source_tag || 'Exam')}</span>
-                    ${isLive && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                    <div class="row-gap" style="gap:6px;">
+                      <span class="bcs-tag">Q${idx + 1} • ${esc(m.subject_name || m.source_tag || 'Exam')}</span>
+                      ${reveal && mbConfAnalysis?.uncertainByIdx?.[idx] ? `<span class="lucky-guess-badge" title="${esc(mbConfAnalysis.uncertainByIdx[idx])}">🎲 দ্বিধায় সঠিক</span>` : ''}
+                    </div>
+                    ${isLive
+                      ? `<div class="row-gap" style="gap:6px;">
+                          <button type="button" class="doubt-flag-btn ${rt.confidence?.flags?.[idx] ? 'is-flagged' : ''}" data-mbdoubt="${idx}" title="ঐচ্ছিক: দ্বিধা বা আন্দাজ হলে মার্ক করুন">🤔 দ্বিধা</button>
+                          ${chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                        </div>`
+                      : ''}
                   </div>
                   <div class="mcq-question">${esc(m.question_text)}</div>
                   <div class="mcq-options">
@@ -3038,11 +3424,25 @@
       });
       el.querySelector('#btnSubmitRetest')?.addEventListener('click', submitMistakeExam);
       el.querySelector('#btnSubmitRetestBottom')?.addEventListener('click', submitMistakeExam);
+      el.querySelectorAll('[data-mbdoubt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const on = toggleConfidenceDoubt(rt.confidence, Number(btn.dataset.mbdoubt));
+          btn.classList.toggle('is-flagged', on);
+        });
+      });
+      el.querySelector('.btn-save-lucky-guesses[data-conf-target="mbConfBox"]')?.addEventListener('click', async (e) => {
+        if (!mbConfAnalysis?.luckyGuesses?.length) return;
+        e.currentTarget.disabled = true;
+        await saveLuckyGuessesToBank(mbConfAnalysis.luckyGuesses, 'Mistake Recovery');
+        e.currentTarget.textContent = '✓ রিভিশন লিস্টে রাখা হয়েছে!';
+      });
       el.querySelectorAll('[data-rqi]').forEach(btn => {
         btn.addEventListener('click', () => {
           const qi = Number(btn.dataset.rqi);
+          const newOi = Number(btn.dataset.roi);
           if (rt.strictOmrLock && rt.answers[qi] !== undefined) return;
-          rt.answers[qi] = Number(btn.dataset.roi);
+          recordConfidenceAnswer(rt.confidence, qi, rt.answers[qi], newOi);
+          rt.answers[qi] = newOi;
           renderCloudMistakeBank();
         });
       });
@@ -3050,9 +3450,12 @@
       return;
     }
 
-    // ==================== MISTAKE-TO-MASTERY HUB (ACTIVE + MASTERED VAULT) ====================
+    // ==================== MISTAKE-TO-MASTERY HUB (ACTIVE + DUE SRS + MASTERED VAULT) ====================
+    const dueList = computeDueItems();
+    const todayKey = getDhakaDateKey(0);
     const isMasteredTab = ui.tab === 'mastered';
-    const tabSourceList = isMasteredTab ? masteredList : activeList;
+    const isDueTab = ui.tab === 'due';
+    const tabSourceList = isMasteredTab ? masteredList : (isDueTab ? dueList : activeList);
     const totalTracked = activeList.length + masteredList.length;
     const masteryPct = totalTracked > 0 ? Math.round((masteredList.length / totalTracked) * 100) : 0;
 
@@ -3091,10 +3494,11 @@
         ` : ''}
       </div>
 
-      <!-- ACTIVE vs MASTERED VAULT TABS -->
+      <!-- ACTIVE vs DUE SRS vs MASTERED VAULT TABS -->
       <div class="chip-group" style="margin-bottom:14px;">
-        <button type="button" class="chip ${!isMasteredTab ? 'active' : ''}" data-mtab="active">🎯 রিভিশনযোগ্য ভুল (${activeList.length})</button>
-        <button type="button" class="chip ${isMasteredTab ? 'active' : ''}" data-mtab="mastered">🏆 জয় করা প্রশ্ন — Mastered Vault (${masteredList.length})</button>
+        <button type="button" class="chip ${ui.tab === 'active' ? 'active' : ''}" data-mtab="active">🎯 রিভিশনযোগ্য ভুল (${activeList.length})</button>
+        <button type="button" class="chip ${isDueTab ? 'active' : ''}" data-mtab="due">📅 আজকের ডিউ রিভিশন (${dueList.length})</button>
+        <button type="button" class="chip ${isMasteredTab ? 'active' : ''}" data-mtab="mastered">🏆 জয় করা প্রশ্ন (${masteredList.length})</button>
       </div>
 
       <!-- MISTAKE RECOVERY EXAM LAUNCHER -->
@@ -3172,6 +3576,7 @@
                 ${!isMasteredTab && Number(mm.missCount || 1) >= 2 ? `<span class="mistake-repeat-pill">🔁 আবার রিভিশন (${mm.missCount}×)</span>` : ''}
                 ${!isMasteredTab && Number(mm.streak || 0) === 1 ? `<span class="mistake-streak-pill">⭐ ১/২ ধাপ পার</span>` : ''}
                 ${isMasteredTab ? `<span class="mistake-conquered-pill">🏆 পরীক্ষায় জয় করা হয়েছে</span>` : `<span class="mistake-auto-hint">🎯 পরীক্ষায় ঠিক করলেই অটো-ক্লিয়ার</span>`}
+                ${formatSrsBadgeHtml(mm, todayKey)}
               </div>
               ${isMasteredTab ? `<button type="button" class="btn btn-sm btn-outline btn-restore-mistake" data-mid="${esc(m.id)}">↩️ রিভিশনে ফিরান</button>` : ''}
             </div>
@@ -3699,6 +4104,12 @@
     renderMcqActionBar,
     bindMcqActionBar,
     renderPostExamCoachHtml,
+    createConfidenceTracker,
+    recordConfidenceAnswer,
+    toggleConfidenceDoubt,
+    analyzeExamConfidence,
+    renderConfidenceInsightsHtml,
+    saveLuckyGuessesToBank,
     reportQuestion,
     renderCloudMistakeBank,
     openExamReviewModal,
