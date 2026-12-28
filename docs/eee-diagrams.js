@@ -1170,6 +1170,383 @@
         <line x1="340" y1="48" x2="495" y2="48" class="svg-wire" stroke-width="2.2"/>
         <text x="422" y="40" class="svg-lbl" text-anchor="middle">Zone 3 (Remote Backup, t₃)</text>
       </svg>`
+    },
+
+    // ==================== ELECTRONICS & POWER ELECTRONICS VECTOR SVG DIAGRAMS ====================
+    'fig-el-diode-vi-rect': {
+      caption: 'Fig. E1.1: PN Diode V–I Characteristic (Si 0.7 V / Ge 0.3 V / Zener −V_Z) & Full-Wave Bridge Rectifier (PIV = V_m, f_out = 2f)',
+      svg: `<svg viewBox="0 0 560 180" class="eee-svg" role="img" aria-label="PN Diode VI Curve and Full-Wave Bridge Rectifier">
+        <!-- Left: Diode V-I Curve -->
+        <text x="130" y="18" class="svg-fig-sub" text-anchor="middle">PN Diode V–I Characteristic</text>
+        <line x1="28" y1="108" x2="245" y2="108" class="svg-wire"/>
+        <line x1="138" y1="28" x2="138" y2="162" class="svg-wire"/>
+        <text x="242" y="102" class="svg-lbl" text-anchor="end">V_D</text>
+        <text x="144" y="34" class="svg-lbl">I_D</text>
+        <!-- Forward Si curve -->
+        <path d="M 138 108 L 178 106 Q 194 102 204 34" class="svg-wire-accent" stroke-width="2.4" fill="none"/>
+        <!-- Forward Ge curve -->
+        <path d="M 138 108 L 158 106 Q 170 102 178 38" class="svg-wire-red" stroke-width="1.8" stroke-dasharray="4 3" fill="none"/>
+        <!-- Reverse + Zener breakdown -->
+        <path d="M 138 108 L 62 112 L 58 158" class="svg-wire-accent" stroke-width="2.2" fill="none"/>
+        <text x="206" y="48" class="svg-lbl-accent">Si (0.7 V)</text>
+        <text x="172" y="32" class="svg-lbl-red" text-anchor="middle">Ge (0.3 V)</text>
+        <text x="58" y="102" class="svg-lbl-red" text-anchor="middle">−V_Z</text>
+        <text x="98" y="128" class="svg-lbl-muted" text-anchor="middle">I_s (leakage)</text>
+
+        <line x1="274" y1="16" x2="274" y2="166" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: Bridge Rectifier -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">Full-Wave Bridge Rectifier</text>
+        <polygon points="392,36 332,92 392,148 452,92" class="svg-wire" fill="none"/>
+        <!-- 4 diode markers -->
+        <circle cx="362" cy="64" r="6" class="svg-comp"/><text x="350" y="54" class="svg-lbl-accent" text-anchor="end">D₁</text>
+        <circle cx="422" cy="64" r="6" class="svg-comp"/><text x="434" y="54" class="svg-lbl-accent">D₂</text>
+        <circle cx="362" cy="120" r="6" class="svg-comp"/><text x="350" y="134" class="svg-lbl">D₄</text>
+        <circle cx="422" cy="120" r="6" class="svg-comp"/><text x="434" y="134" class="svg-lbl">D₃</text>
+        <!-- AC input -->
+        <circle cx="298" cy="92" r="14" class="svg-comp"/>
+        <path d="M 290 92 q 4 -7 8 0 t 8 0" class="svg-wire-accent" fill="none"/>
+        <line x1="312" y1="92" x2="332" y2="92" class="svg-wire"/>
+        <!-- Load R_L -->
+        <line x1="452" y1="92" x2="498" y2="92" class="svg-wire"/>
+        <line x1="392" y1="36" x2="518" y2="36" class="svg-wire"/>
+        <line x1="392" y1="148" x2="518" y2="148" class="svg-wire"/>
+        ${vRes(518, 66, 'R_L', true)}
+        <line x1="518" y1="36" x2="518" y2="66" class="svg-wire"/>
+        <line x1="518" y1="116" x2="518" y2="148" class="svg-wire"/>
+        <text x="418" y="170" class="svg-lbl-muted" text-anchor="middle">V_dc = 2V_m/π | η_max = 81.2% | γ = 0.482</text>
+      </svg>`
+    },
+
+    'fig-el-zener-reg': {
+      caption: 'Fig. E1.2: Zener Shunt Voltage Regulator (I_s = I_z + I_L, R_s = (V_in − V_z) / (I_z + I_L), P_z,max = V_z × I_z,max)',
+      svg: `<svg viewBox="0 0 470 165" class="eee-svg" role="img" aria-label="Zener Diode Voltage Regulator Circuit">
+        <polyline points="55,134 55,44 125,44" class="svg-wire" fill="none"/>
+        ${vSource(55, 89, 'V_in')}
+        ${hRes(125, 44, 'R_s', true)}
+        <line x1="175" y1="44" x2="365" y2="44" class="svg-wire"/>
+        <text x="218" y="34" class="svg-lbl-accent" text-anchor="middle">I_s →</text>
+        ${nodeDot(268, 44, 'V_z', 0, -11)}
+        <!-- Zener branch -->
+        <line x1="268" y1="44" x2="268" y2="74" class="svg-wire"/>
+        <polygon points="256,102 280,102 268,78" class="svg-fill-accent"/>
+        <polyline points="252,82 256,76 280,76 284,70" class="svg-wire-thick" fill="none"/>
+        <line x1="268" y1="102" x2="268" y2="134" class="svg-wire"/>
+        <text x="246" y="96" class="svg-lbl-accent" text-anchor="end">I_z↓</text>
+        <!-- Load branch -->
+        <line x1="365" y1="44" x2="365" y2="64" class="svg-wire"/>
+        ${vRes(365, 64, 'R_L', true)}
+        <line x1="365" y1="114" x2="365" y2="134" class="svg-wire"/>
+        <text x="348" y="57" class="svg-lbl-red" text-anchor="end">I_L↓</text>
+        <line x1="55" y1="134" x2="365" y2="134" class="svg-wire"/>
+        <text x="415" y="93" class="svg-lbl-accent">+ V_o = V_z −</text>
+        <text x="235" y="156" class="svg-lbl-muted" text-anchor="middle">Check: V_th = V_in · R_L / (R_s + R_L) ≥ V_z for ON state</text>
+      </svg>`
+    },
+
+    'fig-el-bjt-bias': {
+      caption: 'Fig. E2.1: BJT Voltage-Divider Bias (R₁, R₂, R_C, R_E) & DC Load Line Showing Q-Point (I_CQ, V_CEQ)',
+      svg: `<svg viewBox="0 0 550 185" class="eee-svg" role="img" aria-label="BJT Voltage Divider Bias and DC Load Line">
+        <!-- Left: Voltage-Divider Bias -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">Voltage-Divider Bias (Best Stability)</text>
+        <line x1="58" y1="32" x2="188" y2="32" class="svg-wire-thick"/>
+        <text x="122" y="27" class="svg-lbl-accent" text-anchor="middle">+V_CC</text>
+        <!-- R1, R2 -->
+        <line x1="78" y1="32" x2="78" y2="42" class="svg-wire"/>
+        ${vRes(78, 42, 'R₁', false)}
+        <line x1="78" y1="92" x2="78" y2="108" class="svg-wire"/>
+        ${nodeDot(78, 100, 'B', -11, 4)}
+        ${vRes(78, 108, 'R₂', false)}
+        <line x1="78" y1="158" x2="78" y2="168" class="svg-wire"/>
+        <!-- Base to Transistor -->
+        <line x1="78" y1="100" x2="152" y2="100" class="svg-wire"/>
+        <circle cx="168" cy="100" r="18" class="svg-comp"/>
+        <line x1="158" y1="88" x2="158" y2="112" class="svg-wire-thick"/>
+        <line x1="158" y1="94" x2="178" y2="82" class="svg-wire"/>
+        <line x1="158" y1="106" x2="178" y2="118" class="svg-wire"/>
+        <!-- RC & RE -->
+        <line x1="178" y1="32" x2="178" y2="40" class="svg-wire"/>
+        ${vRes(178, 40, 'R_C', true)}
+        <line x1="178" y1="90" x2="178" y2="82" class="svg-wire"/>
+        <line x1="178" y1="118" x2="178" y2="122" class="svg-wire"/>
+        ${vRes(178, 122, 'R_E', true)}
+        <line x1="58" y1="168" x2="198" y2="168" class="svg-wire-thick"/>
+        <text x="128" y="180" class="svg-lbl-muted" text-anchor="middle">GND</text>
+
+        <line x1="274" y1="16" x2="274" y2="170" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: DC Load Line -->
+        <text x="415" y="18" class="svg-fig-sub" text-anchor="middle">DC Load Line &amp; Q-Point</text>
+        <line x1="316" y1="148" x2="516" y2="148" class="svg-wire"/>
+        <line x1="316" y1="148" x2="316" y2="30" class="svg-wire"/>
+        <text x="518" y="152" class="svg-lbl">V_CE</text>
+        <text x="310" y="32" class="svg-lbl" text-anchor="end">I_C</text>
+        <!-- Load line -->
+        <line x1="316" y1="42" x2="494" y2="148" class="svg-wire-red" stroke-width="2.4"/>
+        <!-- Q-point -->
+        <circle cx="405" cy="95" r="5" class="svg-fill-accent"/>
+        <line x1="405" y1="95" x2="405" y2="148" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <line x1="316" y1="95" x2="405" y2="95" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <text x="416" y="88" class="svg-lbl-accent">Q (V_CEQ, I_CQ)</text>
+        <text x="322" y="40" class="svg-lbl-red">I_C,sat = V_CC/(R_C+R_E)</text>
+        <text x="494" y="164" class="svg-lbl-red" text-anchor="middle">V_CC</text>
+        <text x="405" y="164" class="svg-lbl-accent" text-anchor="middle">V_CC/2</text>
+      </svg>`
+    },
+
+    'fig-el-mosfet-amp': {
+      caption: 'Fig. E3.1: N-Channel Enhancement MOSFET Common-Source Amp & I_D–V_DS Curves (Triode V_DS < V_OV vs. Saturation V_DS ≥ V_OV)',
+      svg: `<svg viewBox="0 0 545 180" class="eee-svg" role="img" aria-label="MOSFET Common Source Amp and Output Curves">
+        <!-- Left: CS Amplifier -->
+        <text x="122" y="18" class="svg-fig-sub" text-anchor="middle">Common-Source (CS) Amp</text>
+        <line x1="62" y1="30" x2="188" y2="30" class="svg-wire-thick"/>
+        <text x="148" y="25" class="svg-lbl-accent" text-anchor="middle">+V_DD</text>
+        <line x1="148" y1="30" x2="148" y2="36" class="svg-wire"/>
+        ${vRes(148, 36, 'R_D', true)}
+        <line x1="148" y1="86" x2="148" y2="94" class="svg-wire"/>
+        <text x="172" y="96" class="svg-lbl-accent">v_out</text>
+        <circle cx="164" cy="92" r="3" class="svg-term"/>
+        <!-- MOSFET symbol -->
+        <line x1="112" y1="92" x2="112" y2="122" class="svg-wire-thick"/>
+        <line x1="120" y1="90" x2="120" y2="124" class="svg-wire" stroke-dasharray="6 3"/>
+        <line x1="120" y1="94" x2="148" y2="94" class="svg-wire"/>
+        <line x1="120" y1="120" x2="148" y2="120" class="svg-wire"/>
+        <line x1="68" y1="114" x2="112" y2="114" class="svg-wire"/>
+        <text x="64" y="118" class="svg-lbl-accent" text-anchor="end">v_in</text>
+        <line x1="148" y1="120" x2="148" y2="156" class="svg-wire"/>
+        <line x1="128" y1="156" x2="168" y2="156" class="svg-wire-thick"/>
+        <text x="148" y="170" class="svg-lbl-muted" text-anchor="middle">A_v = −g_m (R_D ∥ r_o)</text>
+
+        <line x1="258" y1="16" x2="258" y2="166" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: I_D vs V_DS Curves -->
+        <text x="405" y="18" class="svg-fig-sub" text-anchor="middle">I_D – V_DS Characteristic</text>
+        <line x1="305" y1="148" x2="508" y2="148" class="svg-wire"/>
+        <line x1="305" y1="148" x2="305" y2="30" class="svg-wire"/>
+        <text x="512" y="152" class="svg-lbl">V_DS</text>
+        <text x="299" y="34" class="svg-lbl" text-anchor="end">I_D</text>
+        <!-- Pinch-off locus parabola -->
+        <path d="M 305 148 Q 355 110 398 36" class="svg-wire-red" stroke-dasharray="4 3" fill="none"/>
+        <!-- Family curves -->
+        <path d="M 305 148 Q 332 76 382 62 L 495 56" class="svg-wire-accent" stroke-width="2.2" fill="none"/>
+        <path d="M 305 148 Q 326 106 360 98 L 495 94" class="svg-wire-accent" stroke-width="2" fill="none"/>
+        <path d="M 305 148 Q 320 128 340 125 L 495 123" class="svg-wire" stroke-width="1.8" fill="none"/>
+        <text x="334" y="60" class="svg-lbl-red" text-anchor="middle">Triode</text>
+        <text x="442" y="48" class="svg-lbl-accent" text-anchor="middle">Saturation (Pinch-off)</text>
+        <text x="405" y="166" class="svg-lbl-muted" text-anchor="middle">I_D = k_n (V_GS − V_t)² (Saturation)</text>
+      </svg>`
+    },
+
+    'fig-el-opamp-configs': {
+      caption: 'Fig. E4.1: Ideal Op-Amp Inverting Amplifier (A_v = −R_f / R₁) & Non-Inverting Amplifier (A_v = 1 + R_f / R₁)',
+      svg: `<svg viewBox="0 0 560 175" class="eee-svg" role="img" aria-label="Inverting and Non-Inverting Op-Amp Configurations">
+        <!-- Left: Inverting -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">Inverting Op-Amp</text>
+        <polygon points="122,64 122,124 196,94" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="130" y="84" class="svg-lbl-accent">−</text>
+        <text x="130" y="114" class="svg-lbl">+</text>
+        ${hRes(40, 80, 'R₁', false)}
+        <line x1="90" y1="80" x2="122" y2="80" class="svg-wire"/>
+        <text x="34" y="84" class="svg-lbl-accent" text-anchor="end">V_in</text>
+        <!-- Feedback Rf -->
+        <polyline points="104,80 104,40 132,40" class="svg-wire" fill="none"/>
+        ${nodeDot(104, 80, '')}
+        ${hRes(132, 40, 'R_f', true)}
+        <polyline points="182,40 218,40 218,94 196,94" class="svg-wire" fill="none"/>
+        <line x1="218" y1="94" x2="238" y2="94" class="svg-wire"/>
+        <text x="242" y="98" class="svg-lbl-red">V_o</text>
+        <!-- + to ground -->
+        <polyline points="122,110 104,110 104,132" class="svg-wire" fill="none"/>
+        <line x1="94" y1="132" x2="114" y2="132" class="svg-wire-thick"/>
+        <text x="135" y="162" class="svg-lbl-accent" text-anchor="middle">A_v = −R_f / R₁ | R_in = R₁</text>
+
+        <line x1="280" y1="16" x2="280" y2="166" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: Non-Inverting -->
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">Non-Inverting Op-Amp</text>
+        <polygon points="404,64 404,124 478,94" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="412" y="84" class="svg-lbl-accent">−</text>
+        <text x="412" y="114" class="svg-lbl">+</text>
+        <!-- Vin to + -->
+        <line x1="330" y1="110" x2="404" y2="110" class="svg-wire"/>
+        <text x="324" y="114" class="svg-lbl-accent" text-anchor="end">V_in</text>
+        <!-- R1 to GND & Rf feedback -->
+        <polyline points="404,80 382,80 382,40 412,40" class="svg-wire" fill="none"/>
+        ${nodeDot(382, 80, '')}
+        ${hRes(412, 40, 'R_f', true)}
+        <polyline points="462,40 498,40 498,94 478,94" class="svg-wire" fill="none"/>
+        <line x1="498" y1="94" x2="518" y2="94" class="svg-wire"/>
+        <text x="522" y="98" class="svg-lbl-red">V_o</text>
+        <polyline points="382,80 330,80" class="svg-wire" fill="none"/>
+        ${hRes(304, 80, 'R₁', true)}
+        <line x1="304" y1="80" x2="304" y2="132" class="svg-wire"/>
+        <line x1="294" y1="132" x2="314" y2="132" class="svg-wire-thick"/>
+        <text x="422" y="162" class="svg-lbl-accent" text-anchor="middle">A_v = 1 + R_f / R₁ | R_in ≈ ∞</text>
+      </svg>`
+    },
+
+    'fig-el-feedback-osc': {
+      caption: 'Fig. E5.1: Closed-Loop Negative Feedback (A_f = A / (1 + Aβ)) & Barkhausen Oscillation Criterion (|Aβ| = 1, ∠Aβ = 0° / 360°)',
+      svg: `<svg viewBox="0 0 500 165" class="eee-svg" role="img" aria-label="Negative Feedback Loop Block Diagram">
+        <!-- Input to summing node -->
+        <line x1="38" y1="54" x2="96" y2="54" class="svg-wire"/>
+        <text x="34" y="58" class="svg-lbl-accent" text-anchor="end">X_i</text>
+        <circle cx="112" cy="54" r="15" class="svg-comp"/>
+        <text x="112" y="59" class="svg-lbl-accent" text-anchor="middle">Σ</text>
+        <text x="90" y="46" class="svg-lbl">+</text>
+        <text x="122" y="76" class="svg-lbl-red">±</text>
+
+        <!-- Forward Block A -->
+        <line x1="127" y1="54" x2="195" y2="54" class="svg-wire"/>
+        <text x="160" y="44" class="svg-lbl-muted" text-anchor="middle">X_e</text>
+        <rect x="195" y="32" width="120" height="44" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="255" y="59" class="svg-lbl-accent" text-anchor="middle" font-size="14">Forward Gain A</text>
+        <line x1="315" y1="54" x2="430" y2="54" class="svg-wire"/>
+        ${nodeDot(378, 54, '')}
+        <text x="438" y="58" class="svg-lbl-red">X_o</text>
+
+        <!-- Feedback Block β -->
+        <polyline points="378,54 378,120 315,120" class="svg-wire-accent" fill="none"/>
+        <rect x="195" y="98" width="120" height="44" rx="8" class="svg-comp" stroke-width="2"/>
+        <text x="255" y="125" class="svg-lbl-red" text-anchor="middle" font-size="14">Feedback β</text>
+        <polyline points="195,120 112,120 112,69" class="svg-wire-accent" fill="none"/>
+        <text x="150" y="112" class="svg-lbl-accent" text-anchor="middle">X_f = β X_o</text>
+
+        <text x="250" y="158" class="svg-lbl-muted" text-anchor="middle">Neg Feedback: A_f = A/(1+Aβ), BW↑ by (1+Aβ) | Oscillator: 1 − Aβ = 0 ⇒ |Aβ| = 1, ∠Aβ = 0°</text>
+      </svg>`
+    },
+
+    'fig-el-digital-ff': {
+      caption: 'Fig. E6.1: Universal NAND Gate Synthesis (NOT, AND, OR) & Positive Edge-Triggered JK Flip-Flop Symbol',
+      svg: `<svg viewBox="0 0 545 160" class="eee-svg" role="img" aria-label="Universal NAND Gate and JK Flip-Flop">
+        <!-- Left: NAND basics -->
+        <text x="142" y="18" class="svg-fig-sub" text-anchor="middle">Minimum NAND Gates Needed</text>
+        <rect x="30" y="34" width="224" height="28" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="142" y="52" class="svg-lbl-accent" text-anchor="middle">NOT = 1 NAND | AND = 2 NAND</text>
+        <rect x="30" y="72" width="224" height="28" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="142" y="90" class="svg-lbl-accent" text-anchor="middle">OR = 3 NAND | NOR = 4 NAND</text>
+        <rect x="30" y="110" width="224" height="28" rx="6" class="svg-comp" stroke-width="1.5"/>
+        <text x="142" y="128" class="svg-lbl-red" text-anchor="middle">XOR = 4 NAND (5 NOR)</text>
+
+        <line x1="280" y1="16" x2="280" y2="150" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: Edge-Triggered JK Flip-Flop -->
+        <text x="415" y="18" class="svg-fig-sub" text-anchor="middle">Edge-Triggered JK Flip-Flop</text>
+        <rect x="362" y="34" width="106" height="96" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <!-- Inputs J, CLK, K -->
+        <line x1="322" y1="54" x2="362" y2="54" class="svg-wire"/>
+        <text x="316" y="58" class="svg-lbl-accent" text-anchor="end">J</text>
+        <line x1="322" y1="82" x2="362" y2="82" class="svg-wire-red"/>
+        <polygon points="362,75 374,82 362,89" class="svg-wire-red" fill="none"/>
+        <text x="316" y="86" class="svg-lbl-red" text-anchor="end">CLK</text>
+        <line x1="322" y1="110" x2="362" y2="110" class="svg-wire"/>
+        <text x="316" y="114" class="svg-lbl-accent" text-anchor="end">K</text>
+        <!-- Outputs Q, Q' -->
+        <line x1="468" y1="54" x2="508" y2="54" class="svg-wire"/>
+        <text x="514" y="58" class="svg-lbl-accent">Q</text>
+        <line x1="468" y1="110" x2="508" y2="110" class="svg-wire"/>
+        <text x="514" y="114" class="svg-lbl">Q′</text>
+        <text x="415" y="86" class="svg-lbl-accent" text-anchor="middle">JK FF</text>
+        <text x="415" y="148" class="svg-lbl-muted" text-anchor="middle">Q(n+1) = JQ′ + K′Q | J=K=1 ⇒ Toggle</text>
+      </svg>`
+    },
+
+    'fig-pe-scr-vi': {
+      caption: 'Fig. PE8.1: SCR / Thyristor V–I Characteristic (V_BO, Latching I_L > Holding I_H) & Two-Transistor (PNP–NPN) Regenerative Model',
+      svg: `<svg viewBox="0 0 550 180" class="eee-svg" role="img" aria-label="SCR VI Characteristic and Two Transistor Model">
+        <!-- Left: SCR V-I Curve -->
+        <text x="145" y="18" class="svg-fig-sub" text-anchor="middle">SCR V–I Characteristic</text>
+        <line x1="32" y1="118" x2="262" y2="118" class="svg-wire"/>
+        <line x1="116" y1="28" x2="116" y2="162" class="svg-wire"/>
+        <text x="260" y="112" class="svg-lbl" text-anchor="end">V_AK</text>
+        <text x="122" y="34" class="svg-lbl">I_A</text>
+        <!-- Forward Blocking + Trigger Snap + On-state -->
+        <path d="M 116 118 L 222 110 C 234 106, 224 92, 134 96 L 146 34" class="svg-wire-accent" stroke-width="2.4" fill="none"/>
+        <!-- Reverse Blocking -->
+        <path d="M 116 118 L 52 124 L 46 158" class="svg-wire-red" stroke-width="2.2" fill="none"/>
+        <text x="228" y="132" class="svg-lbl-accent" text-anchor="middle">V_BO</text>
+        <text x="164" y="88" class="svg-lbl-red">I_L &gt; I_H</text>
+        <text x="158" y="48" class="svg-lbl-accent">ON State</text>
+        <text x="52" y="112" class="svg-lbl-red" text-anchor="middle">−V_BR</text>
+
+        <line x1="286" y1="16" x2="286" y2="166" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: 2-Transistor Analogy -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">2-Transistor Model (p-n-p-n)</text>
+        <rect x="355" y="42" width="126" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="418" y="62" class="svg-lbl-accent" text-anchor="middle">Q₁ (PNP: α₁)</text>
+        <rect x="355" y="96" width="126" height="32" rx="6" class="svg-comp" stroke-width="1.8"/>
+        <text x="418" y="116" class="svg-lbl-red" text-anchor="middle">Q₂ (NPN: α₂)</text>
+        <!-- Regenerative loop -->
+        <line x1="418" y1="24" x2="418" y2="42" class="svg-wire"/>
+        <text x="426" y="34" class="svg-lbl-accent">Anode (A)</text>
+        <line x1="418" y1="74" x2="418" y2="96" class="svg-wire-accent"/>
+        <line x1="418" y1="128" x2="418" y2="146" class="svg-wire"/>
+        <text x="426" y="144" class="svg-lbl">Cathode (K)</text>
+        <line x1="316" y1="112" x2="355" y2="112" class="svg-wire-red"/>
+        <text x="312" y="116" class="svg-lbl-red" text-anchor="end">Gate</text>
+        <text x="418" y="166" class="svg-lbl-muted" text-anchor="middle">I_A = I_G α₂ / (1 − (α₁ + α₂)) → ON when α₁+α₂ → 1</text>
+      </svg>`
+    },
+
+    'fig-pe-controlled-rect': {
+      caption: 'Fig. PE9.1: 1-Phase Full-Bridge Controlled Rectifier Output Waveform (Firing Angle α: V_o = (2V_m / π) cos α Continuous)',
+      svg: `<svg viewBox="0 0 510 175" class="eee-svg" role="img" aria-label="Single Phase Controlled Rectifier Waveform">
+        <line x1="38" y1="106" x2="482" y2="106" class="svg-wire"/>
+        <line x1="48" y1="24" x2="48" y2="152" class="svg-wire"/>
+        <text x="488" y="110" class="svg-lbl">ωt</text>
+        <text x="42" y="28" class="svg-lbl" text-anchor="end">v_o</text>
+        <!-- Reference full-wave dashed -->
+        <path d="M 48 106 Q 100 18 152 106 Q 204 18 256 106 Q 308 18 360 106 Q 412 18 464 106" class="svg-grid-line" stroke-dasharray="4 3" fill="none"/>
+        <!-- Controlled output with firing angle alpha (continuous R-L load dip) -->
+        <path d="M 78 106 L 78 52 Q 112 24 152 106 L 166 132 L 182 106 L 182 52 Q 216 24 256 106 L 270 132 L 286 106 L 286 52 Q 320 24 360 106 L 374 132 L 390 106 L 390 52 Q 424 24 464 106" class="svg-wire-accent" stroke-width="2.5" fill="none"/>
+        <line x1="78" y1="106" x2="78" y2="146" class="svg-wire-red" stroke-dasharray="3 2"/>
+        <text x="64" y="146" class="svg-lbl-red" text-anchor="middle">α</text>
+        <text x="152" y="146" class="svg-lbl" text-anchor="middle">π</text>
+        <text x="182" y="146" class="svg-lbl-red" text-anchor="middle">π+α</text>
+        <text x="256" y="146" class="svg-lbl" text-anchor="middle">2π</text>
+        <text x="260" y="166" class="svg-lbl-muted" text-anchor="middle">α &lt; 90°: Rectifier (V_o &gt; 0) | α &gt; 90°: Line-Commutated Inverter (V_o &lt; 0)</text>
+      </svg>`
+    },
+
+    'fig-pe-chopper-inv': {
+      caption: 'Fig. PE10.1: Step-Down Buck DC–DC Chopper (V_o = D·V_s) & 1-Phase Full-Bridge Inverter (V_o1,rms = 4V_s / (π√2))',
+      svg: `<svg viewBox="0 0 560 170" class="eee-svg" role="img" aria-label="Buck Chopper and Full Bridge Inverter">
+        <!-- Left: Buck Chopper -->
+        <text x="132" y="18" class="svg-fig-sub" text-anchor="middle">Buck Chopper (V_o = D·V_s)</text>
+        <polyline points="42,134 42,46 84,46" class="svg-wire" fill="none"/>
+        ${vSource(42, 90, 'V_s')}
+        <!-- Switch S -->
+        <rect x="84" y="34" width="38" height="24" rx="5" class="svg-comp"/>
+        <text x="103" y="50" class="svg-lbl-accent" text-anchor="middle">SW</text>
+        <line x1="122" y1="46" x2="152" y2="46" class="svg-wire"/>
+        ${nodeDot(144, 46, '')}
+        <!-- Freewheeling Diode -->
+        <line x1="144" y1="46" x2="144" y2="82" class="svg-wire"/>
+        <polygon points="134,104 154,104 144,82" class="svg-fill-accent"/>
+        <line x1="134" y1="82" x2="154" y2="82" class="svg-wire-thick"/>
+        <line x1="144" y1="104" x2="144" y2="134" class="svg-wire"/>
+        <!-- Inductor L -->
+        ${hInd(152, 46, 'L')}
+        <polyline points="204,46 236,46 236,68" class="svg-wire" fill="none"/>
+        ${vRes(236, 68, 'R', true)}
+        <polyline points="236,118 236,134 42,134" class="svg-wire" fill="none"/>
+        <text x="132" y="158" class="svg-lbl-muted" text-anchor="middle">D = T_on / T | Boost: V_o = V_s / (1−D)</text>
+
+        <line x1="286" y1="16" x2="286" y2="162" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: 1-Ph Full-Bridge Inverter Output -->
+        <text x="424" y="18" class="svg-fig-sub" text-anchor="middle">Full-Bridge Inverter Output</text>
+        <line x1="312" y1="90" x2="538" y2="90" class="svg-wire"/>
+        <line x1="322" y1="32" x2="322" y2="148" class="svg-wire"/>
+        <!-- Square wave +V_s / -V_s -->
+        <polyline points="322,90 322,46 412,46 412,134 502,134 502,46 530,46" class="svg-wire-accent" stroke-width="2.4" fill="none"/>
+        <!-- Fundamental sine wave dashed -->
+        <path d="M 322 90 Q 367 16 412 90 Q 457 164 502 90" class="svg-wire-red" stroke-dasharray="4 3" stroke-width="1.9" fill="none"/>
+        <text x="316" y="49" class="svg-lbl-accent" text-anchor="end">+V_s</text>
+        <text x="316" y="137" class="svg-lbl-accent" text-anchor="end">−V_s</text>
+        <text x="424" y="158" class="svg-lbl-muted" text-anchor="middle">V_o1,rms = 0.90 V_s | THD = 48.3%</text>
+      </svg>`
     }
   };
 
