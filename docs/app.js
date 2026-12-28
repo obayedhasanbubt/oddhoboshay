@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v59', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v59', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v59', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v59', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v59', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v60', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v60', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v60', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v60', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v60', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -941,6 +941,7 @@ function renderVocabBank() {
   });
 
   if (filtered.length === 0) {
+    state.lastRenderedVocab = [];
     if (state.vocabSearchQuery.trim().length >= 2 && window.BCSLiveDict?.renderLiveVocabInGrid) {
       window.BCSLiveDict.renderLiveVocabInGrid(state.vocabSearchQuery.trim(), grid);
     } else {
@@ -948,6 +949,7 @@ function renderVocabBank() {
     }
     return;
   }
+  state.lastRenderedVocab = filtered;
 
   grid.innerHTML = filtered.map((v, idx) => {
     const isSaved = savedSet.has(v.word.toLowerCase());
@@ -1503,6 +1505,24 @@ $$('#vocabModeTabs .chip').forEach(chip => {
   });
 });
 $('#vocabSearchInput').addEventListener('input', (e) => { state.vocabSearchQuery = e.target.value.trim(); renderVocabBank(); });
+$('#btnVocabAudioPlay')?.addEventListener('click', () => {
+  const list = (state.lastRenderedVocab || []).slice(0, 60);
+  if (!list.length || !window.AudioRevision?.startQueue) {
+    showToast('শোনার জন্য কোনো শব্দ পাওয়া যায়নি।');
+    return;
+  }
+  window.AudioRevision.startQueue({
+    title: 'BCS Word Master Audio',
+    items: list.map(v => ({
+      label: v.word,
+      segments: [
+        { text: v.word, lang: 'en', display: `🔤 ${v.word}${v.uccharon ? ' (' + v.uccharon + ')' : ''}`, pauseAfterMs: 650 },
+        { text: v.bn || v.en || '', lang: /[\u0980-\u09FF]/.test(v.bn || '') ? 'bn' : 'en', display: `🇧🇩 ${v.bn || v.en || ''}`, pauseAfterMs: 550 },
+        ...((v.synonyms && v.synonyms.length) ? [{ text: 'Synonyms: ' + v.synonyms.slice(0, 3).join(', '), lang: 'en', display: `Syn: ${v.synonyms.slice(0, 3).join(', ')}`, pauseAfterMs: 900 }] : [])
+      ]
+    }))
+  });
+});
 
 // Spelling search & quiz triggers
 $('#spellingSearchInput').addEventListener('input', (e) => { state.spellingSearchQuery = e.target.value.trim(); renderSpellingGrid(); });

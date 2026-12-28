@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v59';
+  const ASSET_VER = '20261229v60';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -549,6 +549,7 @@
                   <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                     <strong style="font-size:15.5px;color:var(--navy);">${esc(r.meta.icon)} ${esc(r.meta.name)}</strong>
                     <span class="bcs-tag">${r.done}/${r.total} অধ্যায় (${r.pct}%)</span>
+                    ${getSubjectMastery(r.meta.id, r.done, r.total, r.meta.name).html}
                   </div>
                   <div class="progress-bar-track" style="margin-top:8px;max-width:460px;">
                     <div class="progress-bar-fill" style="width:${r.pct}%"></div>
@@ -617,6 +618,40 @@
         renderSyllabusTracker();
       });
     });
+  }
+
+  function getSubjectMastery(subjId, doneChapters, totalChapters, subjName = '') {
+    const tot = Math.max(1, Number(totalChapters || 10));
+    const done = Math.max(0, Number(doneChapters || 0));
+    const chPct = Math.min(100, (done / tot) * 100);
+    const examInfo = window.BCSCloud?.getSubjectAccuracyFor?.(subjName || subjId, subjId) || null;
+    let score = Math.round(chPct);
+    if (examInfo && examInfo.attempted > 0) {
+      score = Math.min(100, Math.round(chPct * 0.55 + Number(examInfo.acc || 0) * 0.45));
+      if (score < 12) score = 12;
+    }
+
+    let tier;
+    if (score >= 85) {
+      tier = { key: 'ready', steps: 4, icon: '🏆', label: 'Exam Ready' };
+    } else if (score >= 60) {
+      tier = { key: 'mastered', steps: 3, icon: '🏅', label: 'Mastered' };
+    } else if (score >= 30) {
+      tier = { key: 'proficient', steps: 2, icon: '⚡', label: 'Proficient' };
+    } else if (score > 0 || done > 0) {
+      tier = { key: 'familiar', steps: 1, icon: '📘', label: 'Familiar' };
+    } else {
+      tier = { key: 'new', steps: 0, icon: '🌱', label: 'শুরু করুন' };
+    }
+
+    const segs = [1, 2, 3, 4].map(n => `<i class="ml-seg ${n <= tier.steps ? `is-on tier-${tier.key}` : ''}"></i>`).join('');
+    const html = `
+      <span class="mastery-ladder-wrap" title="Skill Mastery Score: ${score}%${examInfo ? ` (Exam Accuracy: ${examInfo.acc}%)` : ''}">
+        <span class="ml-steps">${segs}</span>
+        <span class="ml-pill tier-${tier.key}">${tier.icon} ${tier.label}</span>
+      </span>
+    `;
+    return { ...tier, score, html };
   }
 
   // ==================== 6. POMODORO STUDY TIMER & DAILY GOAL ====================
@@ -1407,6 +1442,7 @@
     setMistakeMetaStore,
     getStreakFreezeStore,
     setStreakFreezeStore,
+    getSubjectMastery,
     hydrateFromCloud,
     updateSidebarProgressBadge,
     updateNotesBadge,

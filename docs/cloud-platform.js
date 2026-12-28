@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v59';
+  const ASSET_VER = '20261229v60';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -79,6 +79,7 @@
     mistakes: [],
     masteredMistakes: [],
     leaderboard: [],
+    leaderboardTab: 'weekly', // 'weekly' | 'alltime'
     leaderboardCat: 'all',
     authMode: 'login', // 'login' | 'signup' | 'forgot'
     pendingAfterAuth: null,
@@ -1021,6 +1022,34 @@
       return sn.includes(clean) || clean.includes(sn.split('(')[0].trim());
     });
     return partial?.id || null;
+  }
+
+  function getSubjectAccuracyFor(subjName, subjId) {
+    const stats = computeWeakSubjects();
+    if (!stats.length) return null;
+    const cleanName = String(subjName || '').toLowerCase().split('(')[0].trim();
+    const match = stats.find(s => {
+      const sn = String(s.name || '').toLowerCase().split('(')[0].trim();
+      return (cleanName && (sn === cleanName || sn.includes(cleanName) || cleanName.includes(sn)))
+        || (subjId && resolveSubjectIdByName(s.name) === subjId);
+    });
+    if (!match) return null;
+    const attempted = Number(match.right || 0) + Number(match.wrong || 0);
+    return attempted > 0 ? { acc: Number(match.pct || 0), attempted } : null;
+  }
+
+  function getWeeklyResetCountdown() {
+    const now = new Date();
+    const dhakaNow = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Dhaka' }));
+    const day = dhakaNow.getDay(); // 0=Sun..6=Sat
+    const daysLeft = (7 - day) % 7;
+    const endOfWeek = new Date(dhakaNow);
+    endOfWeek.setDate(dhakaNow.getDate() + daysLeft);
+    endOfWeek.setHours(23, 59, 59, 999);
+    const diffMs = Math.max(0, endOfWeek - dhakaNow);
+    const d = Math.floor(diffMs / 86400000);
+    const h = Math.floor((diffMs % 86400000) / 3600000);
+    return d > 0 ? `${d} দিন ${h} ঘণ্টা` : `${h} ঘণ্টা`;
   }
 
   function renderPostExamCoachHtml(examTitle, right, wrong, skipped) {
@@ -3068,11 +3097,12 @@
       return;
     }
 
-    el.innerHTML = `<div class="empty-state">🏆 Loading Live Leaderboard...</div>`;
+    el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>🏆 মেধা তালিকা ও সাপ্তাহিক লিগ প্রস্তুত হচ্ছে...</span></div>`;
+    const isWeekly = cloud.leaderboardTab === 'weekly';
     try {
       const rows = await sbFetch('/rest/v1/rpc/get_leaderboard', {
         method: 'POST',
-        body: JSON.stringify({ p_category: cloud.leaderboardCat, p_limit: 30 })
+        body: JSON.stringify({ p_category: isWeekly ? 'all' : cloud.leaderboardCat, p_limit: isWeekly ? 100 : 30 })
       });
       cloud.leaderboard = Array.isArray(rows) ? rows : [];
     } catch (err) {
@@ -3095,63 +3125,174 @@
     const list = cloud.leaderboard;
     const medals = ['🥇', '🥈', '🥉'];
 
-    el.innerHTML = `
-      <div class="hero-banner bn-text" style="margin-bottom:18px;">
-        <h2>🏆 Live Merit List &amp; Leaderboard</h2>
-        <p>সর্বোচ্চ নেট স্কোর ও অ্যাকুরেসির ভিত্তিতে ক্যাটাগরিভিত্তিক মেধা তালিকা। (সবার ইমেইল ও মোবাইল ১০০% গোপন থাকে!)</p>
+    const tabBarHtml = `
+      <div class="chip-group" style="margin-bottom:16px;">
+        <button type="button" class="chip ${isWeekly ? 'active' : ''}" data-lbtab="weekly">🏅 সাপ্তাহিক ২০ জনের লিগ</button>
+        <button type="button" class="chip ${!isWeekly ? 'active' : ''}" data-lbtab="alltime">🌐 সার্বিক মেধা তালিকা</button>
       </div>
+    `;
 
-      <div class="chip-group" style="margin-bottom:18px;">
-        ${cats.map(c => `<button class="chip ${cloud.leaderboardCat === c.id ? 'active' : ''}" data-lbcat="${esc(c.id)}">${esc(c.label)}</button>`).join('')}
-      </div>
+    let bodyHtml = '';
+    if (isWeekly) {
+      const myName = String(cloud.profile?.full_name || 'আপনি').trim();
+      const myShort = getShortDisplayName(myName).toLowerCase();
+      const ranked = list.map(r => {
+        const leaguePts = Number(r.exams_taken || 0) * 20 + Number(r.total_correct || 0) * 2 + Number(r.study_streak || 0) * 15;
+        return { ...r, leaguePts };
+      });
+      const myAttemptCount = (cloud.attempts || []).length;
+      const myRight = (cloud.attempts || []).reduce((s, a) => s + Number(a.correct_count || 0), 0);
+      const myStreak = Number(cloud.profile?.study_streak || 0);
+      const myPts = myAttemptCount * 20 + myRight * 2 + myStreak * 15;
 
-      ${list.length === 0 ? `<div class="empty-state">এই ক্যাটাগরিতে এখনো কেউ পরীক্ষা দেয়নি — প্রথম পরীক্ষা দিয়ে ১ম স্থান দখল করুন! 🚀</div>` : `
-        <div class="podium-3-grid">
-          ${list.slice(0, 3).map((r, i) => `
-            <div class="podium-card rank-${i + 1}">
-              <div class="podium-medal">${medals[i]}</div>
-              <div class="podium-name">${esc(r.display_name)}</div>
-              <div class="small muted">${esc(r.target_exam)}</div>
-              <div class="podium-score">${r.best_score} pts</div>
-              <div class="small">Accuracy: <strong>${r.avg_accuracy}%</strong> • Exams: <strong>${r.exams_taken}</strong> • 🔥${r.study_streak || 0}</div>
+      let myIdxInAll = ranked.findIndex(r => String(r.display_name || '').toLowerCase() === myName.toLowerCase() || String(r.display_name || '').toLowerCase().includes(myShort));
+      if (myIdxInAll === -1) {
+        ranked.push({
+          display_name: myName,
+          target_exam: cloud.profile?.target_exam || 'BCS Cadre',
+          exams_taken: myAttemptCount,
+          total_correct: myRight,
+          best_score: 0,
+          avg_accuracy: 0,
+          study_streak: myStreak,
+          leaguePts: myPts,
+          _isMe: true
+        });
+      } else {
+        ranked[myIdxInAll]._isMe = true;
+      }
+      ranked.sort((a, b) => b.leaguePts - a.leaguePts || Number(b.avg_accuracy || 0) - Number(a.avg_accuracy || 0));
+      const myGlobalIdx = ranked.findIndex(r => r._isMe);
+      const cohortNum = Math.floor(Math.max(0, myGlobalIdx) / 20);
+      const cohort = ranked.slice(cohortNum * 20, cohortNum * 20 + 20);
+      const myCohortRank = cohort.findIndex(r => r._isMe) + 1;
+      const fifthPts = cohort[4]?.leaguePts ?? 0;
+      const myEntry = cohort.find(r => r._isMe) || ranked[myGlobalIdx] || { leaguePts: 0 };
+      const ptsToTop5 = Math.max(0, fifthPts - Number(myEntry.leaguePts || 0) + 1);
+
+      const leagueTier = cohortNum === 0
+        ? { icon: '💎', name: 'ডায়মন্ড ক্যাডার লিগ' }
+        : cohortNum === 1
+          ? { icon: '🥇', name: 'গোল্ড লিগ' }
+          : cohortNum === 2
+            ? { icon: '🥈', name: 'সিলভার লিগ' }
+            : { icon: '🥉', name: 'ব্রোঞ্জ লিগ' };
+
+      bodyHtml = `
+        <div class="league-banner-card bn-text">
+          <div class="league-banner-top">
+            <div>
+              <span class="growth-banner-pill">${leagueTier.icon} ${leagueTier.name} • গ্রুপ #${cohortNum + 1}</span>
+              <h3 style="margin:6px 0 3px;color:#fff;">২০ জনের চাপমুক্ত ফ্রেন্ডলি লিগ</h3>
+              <p class="small" style="margin:0;opacity:0.94;">
+                ${myCohortRank > 0 && myCohortRank <= 5
+                  ? `🎉 অভিনন্দন! আপনি এখন <strong>টপ-৫ প্রোমোশন জোনে</strong> আছেন (গ্রুপ র‍্যাংক #${myCohortRank})!`
+                  : `🚀 আর মাত্র <strong>${ptsToTop5} লিগ পয়েন্ট</strong> পেলেই আপনি টপ-৫ প্রোমোশন জোনে উঠবেন! (১টি পরীক্ষা = +২০ পয়েন্ট)`}
+              </p>
             </div>
-          `).join('')}
-        </div>
-
-        <div class="card-panel" style="margin-top:16px;">
-          <div class="table-scroll">
-            <table class="blueprint-table" style="margin:0;">
-              <thead>
-                <tr>
-                  <th>Rank</th>
-                  <th>Candidate Name</th>
-                  <th>Target Track</th>
-                  <th>Exams</th>
-                  <th>Total Right</th>
-                  <th>Best Score</th>
-                  <th>Avg Accuracy</th>
-                  <th>Streak</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${list.map((r, i) => `
-                  <tr>
-                    <td><strong>${i < 3 ? medals[i] : '#' + (i + 1)}</strong></td>
-                    <td><strong>${esc(r.display_name)}</strong></td>
-                    <td class="small">${esc(r.target_exam)}</td>
-                    <td>${r.exams_taken}</td>
-                    <td>✅ ${r.total_correct}</td>
-                    <td><strong>${r.best_score}</strong></td>
-                    <td><strong>${r.avg_accuracy}%</strong></td>
-                    <td>🔥 ${r.study_streak || 0}</td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
+            <div class="mistake-hero-stat">
+              <span>⏳ সপ্তাহ শেষ হতে</span>
+              <strong>${getWeeklyResetCountdown()}</strong>
+            </div>
+          </div>
+          <div class="small" style="opacity:0.86;margin-top:8px;">
+            💡 লিগ পয়েন্ট = (প্রতি পরীক্ষা × ২০) + (সঠিক উত্তর × ২) + (স্ট্রিক দিন × ১৫) • সবার ইমেইল ও মোবাইল ১০০% গোপন!
           </div>
         </div>
-      `}
+
+        <div class="card-panel bn-text">
+          <div class="league-list">
+            ${cohort.map((r, i) => {
+              const rank = i + 1;
+              const isTop5 = rank <= 5;
+              return `
+                <div class="league-row ${isTop5 ? 'is-top5' : ''} ${r._isMe ? 'is-me' : ''}">
+                  <div class="lr-rank">${rank <= 3 ? medals[rank - 1] : '#' + rank}</div>
+                  <div class="lr-info">
+                    <strong>${esc(r.display_name)} ${r._isMe ? '<span class="bcs-tag" style="margin-left:4px;">👤 আপনি</span>' : ''}</strong>
+                    <div class="small muted">${esc(r.target_exam || 'BCS & Govt')} • ${r.exams_taken || 0} পরীক্ষা • 🔥${r.study_streak || 0}</div>
+                  </div>
+                  <div class="lr-score">
+                    <strong>${r.leaguePts} pts</strong>
+                    <span class="small muted">${r.avg_accuracy || 0}% acc</span>
+                  </div>
+                </div>
+                ${rank === 5 && cohort.length > 5 ? `<div class="league-promo-divider">▲ টপ-৫ প্রোমোশন জোন ▲</div>` : ''}
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    } else {
+      bodyHtml = `
+        <div class="chip-group" style="margin-bottom:18px;">
+          ${cats.map(c => `<button class="chip ${cloud.leaderboardCat === c.id ? 'active' : ''}" data-lbcat="${esc(c.id)}">${esc(c.label)}</button>`).join('')}
+        </div>
+
+        ${list.length === 0 ? `<div class="empty-state">এই ক্যাটাগরিতে এখনো কেউ পরীক্ষা দেয়নি — প্রথম পরীক্ষা দিয়ে ১ম স্থান দখল করুন! 🚀</div>` : `
+          <div class="podium-3-grid">
+            ${list.slice(0, 3).map((r, i) => `
+              <div class="podium-card rank-${i + 1}">
+                <div class="podium-medal">${medals[i]}</div>
+                <div class="podium-name">${esc(r.display_name)}</div>
+                <div class="small muted">${esc(r.target_exam)}</div>
+                <div class="podium-score">${r.best_score} pts</div>
+                <div class="small">Accuracy: <strong>${r.avg_accuracy}%</strong> • Exams: <strong>${r.exams_taken}</strong> • 🔥${r.study_streak || 0}</div>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="card-panel" style="margin-top:16px;">
+            <div class="table-scroll">
+              <table class="blueprint-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th>Rank</th>
+                    <th>Candidate Name</th>
+                    <th>Target Track</th>
+                    <th>Exams</th>
+                    <th>Total Right</th>
+                    <th>Best Score</th>
+                    <th>Avg Accuracy</th>
+                    <th>Streak</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${list.map((r, i) => `
+                    <tr>
+                      <td><strong>${i < 3 ? medals[i] : '#' + (i + 1)}</strong></td>
+                      <td><strong>${esc(r.display_name)}</strong></td>
+                      <td class="small">${esc(r.target_exam)}</td>
+                      <td>${r.exams_taken}</td>
+                      <td>✅ ${r.total_correct}</td>
+                      <td><strong>${r.best_score}</strong></td>
+                      <td><strong>${r.avg_accuracy}%</strong></td>
+                      <td>🔥 ${r.study_streak || 0}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `}
+      `;
+    }
+
+    el.innerHTML = `
+      <div class="hero-banner bn-text" style="margin-bottom:16px;">
+        <h2>🏆 Live Merit List &amp; Friendly Weekly League</h2>
+        <p>ছোট ২০ জনের গ্রুপে চাপমুক্ত প্রতিযোগিতা অথবা ক্যাটাগরিভিত্তিক সার্বিক মেধা তালিকা! (সবার ইমেইল ও মোবাইল ১০০% গোপন থাকে!)</p>
+      </div>
+      ${tabBarHtml}
+      ${bodyHtml}
     `;
+
+    el.querySelectorAll('[data-lbtab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        cloud.leaderboardTab = btn.dataset.lbtab;
+        renderLeaderboardView();
+      });
+    });
 
     el.querySelectorAll('[data-lbcat]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -3661,9 +3802,12 @@
             <button type="button" class="btn btn-primary" id="btnStartMistakeRetest">
               ${isMasteredTab ? '🔁 জয় করা প্রশ্ন রিভিশন টেস্ট শুরু করুন →' : `🎯 Mistake Recovery Exam শুরু করুন (${ui.examCount === 0 ? filteredList.length : Math.min(ui.examCount, filteredList.length)} Q) →`}
             </button>
-            <div class="chip-group" style="margin:0;">
-              <button type="button" class="chip ${!isSelf ? 'active' : ''}" data-mmode="read">📖 Read Mode (উত্তর খোলা)</button>
-              <button type="button" class="chip ${isSelf ? 'active' : ''}" data-mmode="self">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
+            <div class="row-gap" style="flex-wrap:wrap;gap:7px;">
+              <button type="button" class="btn btn-sm btn-outline" id="btnMbAudioPlay" title="ভুল প্রশ্ন ও ব্যাখ্যা অডিও পডকাস্টের মতো শুনুন">🎧 অডিও শুনুন</button>
+              <div class="chip-group" style="margin:0;">
+                <button type="button" class="chip ${!isSelf ? 'active' : ''}" data-mmode="read">📖 Read Mode (উত্তর খোলা)</button>
+                <button type="button" class="chip ${isSelf ? 'active' : ''}" data-mmode="self">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
+              </div>
             </div>
           </div>
         </div>
@@ -3755,6 +3899,25 @@
 
     el.querySelector('#btnStartMistakeRetest')?.addEventListener('click', () => {
       startMistakeExam({ sourceTab: ui.tab, pool: filteredList });
+    });
+
+    el.querySelector('#btnMbAudioPlay')?.addEventListener('click', () => {
+      if (!filteredList.length || !window.AudioRevision?.startQueue) return;
+      const lettersBn = ['ক', 'খ', 'গ', 'ঘ'];
+      window.AudioRevision.startQueue({
+        title: isMasteredTab ? 'Mastered Vault Audio' : isDueTab ? 'Today Revision Audio' : 'Mistake Lab Audio',
+        items: filteredList.slice(0, 50).map(m => {
+          const ansText = (Array.isArray(m.options) && m.options[m.correct_ans]) ? m.options[m.correct_ans] : '';
+          return {
+            label: m.question_text,
+            segments: [
+              { text: m.question_text, display: `❓ ${String(m.question_text || '').slice(0, 120)}`, pauseAfterMs: 1300 },
+              { text: `সঠিক উত্তর: ${ansText}`, display: `✅ (${lettersBn[m.correct_ans] || 'A'}) ${ansText}`, pauseAfterMs: 650 },
+              ...(m.explanation ? [{ text: m.explanation, display: `💡 ${String(m.explanation).slice(0, 140)}`, pauseAfterMs: 900 }] : [])
+            ]
+          };
+        })
+      });
     });
 
     el.querySelectorAll('[data-mbself-id]').forEach(btn => {
@@ -4231,6 +4394,7 @@
     saveLuckyGuessesToBank,
     openExamSubmitConfirm,
     closeExamSubmitConfirm,
+    getSubjectAccuracyFor,
     reportQuestion,
     renderCloudMistakeBank,
     openExamReviewModal,

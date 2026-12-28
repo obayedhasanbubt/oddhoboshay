@@ -3,7 +3,7 @@
 
 (function () {
   const FC_KEY = 'oddhoboshay_flashcards_v1';
-  const ASSET_VER = '20261229v59';
+  const ASSET_VER = '20261229v60';
 
   const DECKS = [
     { id: 'constitution', label: '⚖️ সংবিধানের অনুচ্ছেদ', desc: 'গুরুত্বপূর্ণ অনুচ্ছেদ ও মূল বিষয়বস্তু' },
@@ -371,6 +371,7 @@
           <button type="button" class="chip ${state.mode === 'sprint' ? 'active' : ''}" id="btnFcModeSprint">⚡ 60s Rapid-Fire Drill</button>
         </div>
         <div class="row-gap small muted">
+          <button type="button" class="btn btn-sm btn-outline" id="btnFcAudioPlay" title="চোখ বন্ধ করে অডিও রিভিশন শুনুন">🎧 অডিও শুনুন</button>
           <span>মাস্টার্ড: <strong>${masteredInDeck}/${state.cards.length} (${pct}%)</strong></span>
           <span>•</span>
           <span>সেরা স্প্রিন্ট: <strong>${state.progress.bestSprint} pts</strong></span>
@@ -396,6 +397,22 @@
     el.querySelector('#btnFcModeSprint')?.addEventListener('click', () => {
       state.mode = 'sprint';
       draw();
+    });
+    el.querySelector('#btnFcAudioPlay')?.addEventListener('click', () => {
+      if (!state.cards.length || !window.AudioRevision?.startQueue) return;
+      const deckLabel = DECKS.find(d => d.id === state.deckId)?.label || 'Flashcards Audio';
+      const slice = state.cards.slice(0, 60);
+      window.AudioRevision.startQueue({
+        title: deckLabel,
+        startIndex: Math.min(state.idx, slice.length - 1),
+        items: slice.map(c => ({
+          label: c.front,
+          segments: [
+            { text: String(c.front || '').replace(/\[\[.*?\]\]/g, ''), display: `❓ ${String(c.front || '').slice(0, 120)}`, pauseAfterMs: 1300 },
+            { text: String(c.back || '').replace(/\[\[.*?\]\]/g, ''), display: `✅ ${String(c.back || '').slice(0, 140)}`, pauseAfterMs: 900 }
+          ]
+        }))
+      });
     });
 
     if (state.mode === 'cards' && state.cards.length) bindCardStage(el);

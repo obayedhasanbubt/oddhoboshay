@@ -104,7 +104,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v59', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v60', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -112,7 +112,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v59', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v60', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -123,7 +123,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v59`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v60`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -131,7 +131,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v59`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v60`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -235,6 +235,7 @@
               <div class="track-title bn-text">${esc(s.icon)} ${esc(s.name)}</div>
               <div class="small muted bn-text">📚 ${esc(s.textbook)}</div>
               <div class="tag-row">${s.exams.map(ex => `<span class="bcs-tag">${esc(ex)}</span>`).join('')}</div>
+              ${window.StudyTools?.getSubjectMastery ? `<div class="subj-ladder-row">${window.StudyTools.getSubjectMastery(s.id, masteredCount, estTotal, s.name).html}</div>` : ''}
               ${masteredCount > 0 ? `
                 <div class="subj-progress-mini">
                   <div class="subj-progress-meta"><span>সম্পন্ন: ${masteredCount}/${estTotal} অধ্যায়</span><span>${pct}%</span></div>
@@ -307,7 +308,10 @@
       ` : ''}
 
       <div class="hero-banner" style="padding:20px 24px;margin-bottom:16px;">
-        <h2 style="font-size:22px;">${esc(subjMeta.icon)} ${esc(subjData.name)}</h2>
+        <div class="row-gap" style="justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:4px;">
+          <h2 style="font-size:22px;margin:0;">${esc(subjMeta.icon)} ${esc(subjData.name)}</h2>
+          ${window.StudyTools?.getSubjectMastery ? `<div class="hero-ladder-badge">${window.StudyTools.getSubjectMastery(subjMeta.id, doneTopics, totalTopics, subjData.name).html}</div>` : ''}
+        </div>
         <p style="font-size:13.5px;margin-top:4px;">📚 Textbooks: ${esc(subjData.textbookRef)}<br/>🎯 Exam Weight: ${esc(subjData.examWeight)}</p>
       </div>
 
