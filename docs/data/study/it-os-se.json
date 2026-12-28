@@ -165,7 +165,7 @@
         {
           "title": "Round Robin (Quantum = 2 ms) with Non-Zero Arrival Times",
           "problem": "Compute Completion Time (CT), Turnaround Time (TAT), Waiting Time (WT), Avg TAT, and Avg WT using Round Robin (Time Quantum q = 2 ms) for:\n  P1: AT = 0, BT = 5 ms\n  P2: AT = 1, BT = 3 ms\n  P3: AT = 2, BT = 1 ms",
-          "steps": "Trace Ready Queue & Gantt Chart:\n  - t = 0: Queue = [P1]. Run P1 (0→2), rem P1 = 3.\n           During 0..2, P2 arrives (t=1), P3 arrives (t=2). P1 re-enqueues → [P2, P3, P1].\n  - t = 2: Run P2 (2→4), rem P2 = 1. P2 re-enqueues → [P3, P1, P2].\n  - t = 4: Run P3 (4→5), rem P3 = 0 → P3 DONE (CT = 5)! Queue: [P1, P2].\n  - t = 5: Run P1 (5→7), rem P1 = 1. P1 re-enqueues → [P2, P1].\n  - t = 7: Run P2 (7→8), rem P2 = 0 → P2 DONE (CT = 8)! Queue: [P1].\n  - t = 8: Run P1 (8→9), rem P1 = 0 → P1 DONE (CT = 9)!\n\nGantt Chart:\n  | 0 -- P1 -- 2 | 2 -- P2 -- 4 | 4 - P3 - 5 | 5 -- P1 -- 7 | 7 - P2 - 8 | 8 - P1 - 9 |\n\nMetrics Table:\n  Process | AT | BT | CT | TAT (CT-AT) | WT (TAT-BT)\n  --------|----|----|----|-------------|------------\n  P1      | 0  | 5  | 9  | 9 - 0 = 9   | 9 - 5 = 4\n  P2      | 1  | 3  | 8  | 8 - 1 = 7   | 7 - 3 = 4\n  P3      | 2  | 1  | 5  | 5 - 2 = 3   | 3 - 1 = 2\n\nAverage TAT = (9 + 7 + 3) / 3 = 19 / 3 = 6.33 ms\nAverage WT  = (4 + 4 + 2) / 3 = 10 / 3 = 3.33 ms"
+          "steps": "Trace Ready Queue & Gantt Chart:\n  - t = 0: Queue = [P1]. Run P1 (0→2), rem P1 = 3.\n           During 0..2, P2 arrives (t=1), P3 arrives (t=2). P1 re-enqueues → [P2, P3, P1].\n  - t = 2: Run P2 (2→4), rem P2 = 1. P2 re-enqueues → [P3, P1, P2].\n  - t = 4: Run P3 (4→5), rem P3 = 0 → P3 DONE (CT = 5)! Queue: [P1, P2].\n  - t = 5: Run P1 (5→7), rem P1 = 1. P1 re-enqueues → [P2, P1].\n  - t = 7: Run P2 (7→8), rem P2 = 0 → P2 DONE (CT = 8)! Queue: [P1].\n  - t = 8: Run P1 (8→9), rem P1 = 0 → P1 DONE (CT = 9)!\n\nGantt Chart:\n  | 0 -- P1 -- 2 | 2 -- P2 -- 4 | 4 - P3 - 5 | 5 -- P1 -- 7 | 7 - P2 - 8 | 8 - P1 - 9 |\n\nMetrics Table:\n  Process | AT | BT | CT | TAT (CT-AT) | WT (TAT-BT)\n  --------|----|----|----|-------------|------------\n  P1      | 0  | 5  | 9  | 9 - 0 = 9   | 9 - 5 = 4\n  P2      | 1  | 3  | 8  | 8 - 1 = 7   | 7 - 3 = 4\n  P3      | 2  | 1  | 5  | 5 - 2 = 3   | 3 - 1 = 2\n\nAverage TAT = [[9 + 7 + 3|3]] = [[19|3]] = 6.33 ms\nAverage WT  = [[4 + 4 + 2|3]] = [[10|3]] = 3.33 ms"
         },
         {
           "title": "FIFO vs LRU Page Fault Calculation (3 Frames)",
@@ -331,7 +331,7 @@
         {
           "title": "BUET / BB AP Written — SJF & FCFS Gantt Chart + Average Waiting Time",
           "question": "Three processes arrive at t = 0 with burst times: P1 = 6 ms, P2 = 2 ms, P3 = 4 ms. Calculate Average Waiting Time under (a) FCFS and (b) SJF.",
-          "solution": "(a) FCFS Order: P1 → P2 → P3\nGantt Chart: | 0 -- P1 -- 6 | 6 -- P2 -- 8 | 8 -- P3 -- 12 |\n\nWaiting Times (since Arrival Time = 0 for all):\n  WT(P1) = 0 ms\n  WT(P2) = 6 ms\n  WT(P3) = 8 ms\n  Average WT (FCFS) = (0 + 6 + 8) / 3 = 14 / 3 = 4.67 ms\n\n(b) SJF Order (Shortest Burst First): P2 (2) → P3 (4) → P1 (6)\nGantt Chart: | 0 -- P2 -- 2 | 2 -- P3 -- 6 | 6 -- P1 -- 12 |\n\nWaiting Times:\n  WT(P2) = 0 ms\n  WT(P3) = 2 ms\n  WT(P1) = 6 ms\n  Average WT (SJF) = (0 + 2 + 6) / 3 = 8 / 3 = 2.67 ms\n\nConclusion: SJF reduces average waiting time from 4.67 ms to 2.67 ms!"
+          "solution": "(a) FCFS Order: P1 → P2 → P3\nGantt Chart: | 0 -- P1 -- 6 | 6 -- P2 -- 8 | 8 -- P3 -- 12 |\n\nWaiting Times (since Arrival Time = 0 for all):\n  WT(P1) = 0 ms\n  WT(P2) = 6 ms\n  WT(P3) = 8 ms\n  Average WT (FCFS) = [[0 + 6 + 8|3]] = [[14|3]] = 4.67 ms\n\n(b) SJF Order (Shortest Burst First): P2 (2) → P3 (4) → P1 (6)\nGantt Chart: | 0 -- P2 -- 2 | 2 -- P3 -- 6 | 6 -- P1 -- 12 |\n\nWaiting Times:\n  WT(P2) = 0 ms\n  WT(P3) = 2 ms\n  WT(P1) = 6 ms\n  Average WT (SJF) = [[0 + 2 + 6|3]] = [[8|3]] = 2.67 ms\n\nConclusion: SJF reduces average waiting time from 4.67 ms to 2.67 ms!"
         },
         {
           "title": "BUET CSE Classic Written — Banker's Algorithm Safe Sequence Verification",
@@ -503,7 +503,7 @@
         },
         {
           "name": "REST HTTP Status Families",
-          "eq": "2xx Success (200/201/204) | 3xx Redirect (301/302)\n4xx Client Error (400/401/403/404) | 5xx Server Error (500/502/503)"
+          "eq": "2xx Success (200/201/204) | 3xx Redirect ([[301|302]])\n4xx Client Error (400/401/403/404) | 5xx Server Error (500/502/503)"
         },
         {
           "name": "BVA Test Case Formula (Single Variable)",

@@ -1110,7 +1110,7 @@
                 return `<div class="${cls}" style="cursor:default;"><strong>${letters[oi]}.</strong> ${esc(opt)} ${oi === d.ans ? '✓' : d.chosen === oi ? '✗' : ''}</div>`;
               }).join('')}
             </div>
-            ${d.exp ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${esc(d.exp)}</div>` : ''}
+            ${d.exp ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(d.exp, { compact: true }) : esc(d.exp)}</div>` : ''}
           </div>
         `).join('')}
       `;
@@ -1126,11 +1126,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261228v35', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261228v36', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261228v35', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261228v36', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1154,7 +1154,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261228v35`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261228v36`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];
@@ -1331,7 +1331,7 @@
                   </button>`;
                 }).join('')}
               </div>
-              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${esc(q.exp)}</div>` : ''}
+              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
             </div>
           `;
         }).join('')}
@@ -1730,7 +1730,7 @@
                   </button>`;
                 }).join('')}
               </div>
-              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${esc(m.explanation)}</div>` : ''}
+              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>` : ''}
             </div>
           `;
         }).join('')}
@@ -1790,7 +1790,7 @@
               return `<div class="${cls}" style="cursor:default;"><strong>${letters[oi]}.</strong> ${esc(opt)} ${oi === m.correct_ans ? '✓' : m.chosen_ans === oi ? '✗ (আপনার উত্তর)' : ''}</div>`;
             }).join('')}
           </div>
-          <div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${esc(m.explanation)}</div>
+          <div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.explanation, { compact: true }) : esc(m.explanation)}</div>
         </div>
       `).join('')}
     `;

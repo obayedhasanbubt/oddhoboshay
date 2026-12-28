@@ -182,7 +182,7 @@
         },
         {
           "name": "Well-Known Ports",
-          "eq": "FTP: 20/21 | SSH: 22 | Telnet: 23 | SMTP: 25 | DNS: 53\nDHCP: 67/68 | HTTP: 80 | POP3: 110 | IMAP: 143 | HTTPS: 443"
+          "eq": "FTP: [[20|21]] | SSH: 22 | Telnet: 23 | SMTP: 25 | DNS: 53\nDHCP: [[67|68]] | HTTP: 80 | POP3: 110 | IMAP: 143 | HTTPS: 443"
         },
         {
           "name": "TCP Handshake & DHCP DORA",
@@ -264,7 +264,7 @@
           ],
           "ans": 1,
           "examTag": "BUET CSE / BB AP",
-          "exp": "Step 1: /26 → h = 32 - 26 = 6 → Block size = 2⁶ = 64.\nStep 2: Subnets are .0, .64, .128, .192.\nStep 3: 75 falls between 64 and 127.\nAnswer: Network Address = 192.168.10.64."
+          "exp": "Step 1: /26 → h = 32 - 26 = 6 → Block size = 2⁶ = 64.\nStep 2: Subnets are .0, .64, .128, .192.\nStep 3: 75 falls between 64 and 127.\nAnswer: Network Address = ==192.168.10.64==."
         },
         {
           "q": "Which protocol maps a known IPv4 address to its corresponding 48-bit MAC address within a LAN?",
@@ -531,7 +531,7 @@
         },
         {
           "name": "Symmetric Key Count for n Users",
-          "eq": "Symmetric needs n(n - 1) / 2 shared secret keys\nAsymmetric needs only 2n keys (n key pairs)!"
+          "eq": "Symmetric needs n[[n - 1|2]] shared secret keys\nAsymmetric needs only 2n keys (n key pairs)!"
         },
         {
           "name": "Secure Password Storage Rule",

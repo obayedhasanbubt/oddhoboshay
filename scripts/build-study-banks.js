@@ -19,7 +19,7 @@ const EXTRA_BANK_QUESTIONS = {
     { q: "In a 3-phase balanced Star (Y) connected load, if phase voltage V_p = 230 V, what is the line-to-line voltage V_L?", options: ["230 V", "325 V", "400 V (≈398.4 V)", "460 V"], ans: 2, tag: "DESCO / NESCO / BCS Tech", exp: "For Balanced Wye (Y):\n  V_L = √3 × V_p\n      = 1.732 × 230\n      = 398.4 V ≈ 400 V (Standard Bangladesh 3-phase LV distribution!)" },
     { q: "The efficiency of a transformer is maximum when:", "options": ["Core loss = 0", "Copper loss = 0", "Variable copper loss = Constant iron (core) loss", "Power factor = 0.5"], ans: 2, tag: "BCS Tech / BUET", exp: "Condition for max efficiency (dη/dI = 0):\n  Copper Loss (I² R_eq) = Iron/Core Loss (P_i)." },
     { q: "Which circuit breaker interrupting medium is most widely used in 132 kV, 230 kV, and 400 kV PGCB substations in Bangladesh?", options: ["Air Break CB", "SF6 (Sulfur Hexafluoride) CB", "Bulk Oil CB", "MCB"], ans: 1, tag: "PGCB / BPDB", exp: "SF6 gas has exceptional dielectric strength and arc-quenching capability, making SF6 Circuit Breakers standard for EHV (132–400 kV) substations." },
-    { q: "If a 50 Hz alternator has 2 poles, at what synchronous speed must its steam turbine rotor run?", options: ["1500 RPM", "3000 RPM", "1000 RPM", "750 RPM"], ans: 1, tag: "BPDB / NWPGCL", exp: "Formula:\n  N_s = (120 × f) / P\n\nHere f = 50 Hz, P = 2:\n  N_s = (120 × 50) / 2\n      = 3000 RPM" },
+    { q: "If a 50 Hz alternator has 2 poles, at what synchronous speed must its steam turbine rotor run?", options: ["1500 RPM", "3000 RPM", "1000 RPM", "750 RPM"], ans: 1, tag: "BPDB / NWPGCL", exp: "Formula:\n  N_s = [[120 × f|P]]\n\nGiven Data:\n  f = 50 Hz, P = 2\n\nStep 1:\n  N_s = [[120 × 50|2]]\n      = ==3000 RPM==" },
     { q: "What is the decimal equivalent of the binary number `(101101)₂`?", options: ["43", "45", "47", "53"], ans: 1, tag: "BUET / BCS ICT", exp: "Weighted sum:\n  1×2⁵ + 0×2⁴ + 1×2³ + 1×2² + 0×2¹ + 1×2⁰\n  = 32 + 0 + 8 + 4 + 0 + 1\n  = 45" },
     { q: "In an op-amp integrator circuit, the feedback element connected between output and inverting input is a:", options: ["Resistor", "Capacitor", "Inductor", "Zener Diode"], ans: 1, tag: "BUET / BTCL", exp: "Op-Amp Integrator: Input has R, Feedback has C → V_out = -(1/RC) ∫ V_in dt.\nOp-Amp Differentiator: Input has C, Feedback has R." },
     { q: "A transmission line has ABCD parameters where A = D = 0.9∠2° and B = 100∠80° Ω. Which fundamental identity MUST hold for any passive reciprocal 2-port transmission line?", options: ["AD + BC = 1", "AD - BC = 1", "A + D = 1", "AB - CD = 0"], ans: 1, tag: "PGCB / BUET AE", exp: "For every passive linear reciprocal network (including short, medium, and long transmission lines): AD - BC = 1." }
@@ -37,14 +37,14 @@ const EXTRA_BANK_QUESTIONS = {
     { q: "মানবদেহে ক্রোমোজোমের সংখ্যা কত জোড়া?", options: ["২২ জোড়া", "২৩ জোড়া (৪৬টি)", "২৪ জোড়া", "৪৬ জোড়া"], ans: 1, tag: "BCS General Science", exp: "মানবদেহে ২৩ জোড়া বা ৪৬টি ক্রোমোজোম থাকে (২২ জোড়া অটোজোম + ১ জোড়া সেক্স ক্রোমোজোম XX/XY)।" }
   ],
   'bb-combined-bank': [
-    { q: "If selling an item for Tk. 720 results in a 10% loss, at what price must it be sold to gain a 20% profit?", options: ["Tk. 840", "Tk. 900", "Tk. 960", "Tk. 1000"], ans: 2, tag: "BB AD / Combined SO", exp: "Step 1 (Find Cost Price CP):\n  90% of CP = 720\n  CP = 720 / 0.90 = Tk. 800\n\nStep 2 (Selling Price for 20% Profit):\n  SP = 800 × 1.20\n     = Tk. 960" },
+    { q: "If selling an item for Tk. 720 results in a 10% loss, at what price must it be sold to gain a 20% profit?", options: ["Tk. 840", "Tk. 900", "Tk. 960", "Tk. 1000"], ans: 2, tag: "BB AD / Combined SO", exp: "Step 1 (Find Cost Price CP):\n  90% of CP = 720\n  CP = [[720|0.90]] = Tk. 800\n\nStep 2 (Selling Price for 20% Profit):\n  SP = 800 × 1.20\nAnswer: ==Tk. 960==" },
     { q: "The average of 5 consecutive odd numbers is 25. What is the LARGEST of these five numbers?", options: ["27", "29", "31", "33"], ans: 1, tag: "BB AD / IBA Math", exp: "For consecutive odd numbers, the average IS the middle (3rd) number:\n  Numbers: 21, 23, [25], 27, 29\n  Largest number = 29." },
     { q: "Which institution is known as the `Lender of Last Resort` for commercial banks in Bangladesh?", options: ["Sonali Bank", "Bangladesh Bank", "BSEC", "Ministry of Finance"], ans: 1, tag: "Combined Bank SO / Officer", exp: "Bangladesh Bank (the Central Bank) serves as the Lender of Last Resort during commercial bank liquidity crises." },
-    { q: "A sum of Tk. 10,000 is invested at 10% compound interest per annum. What will be the compound interest after 2 years?", options: ["Tk. 2,000", "Tk. 2,100", "Tk. 2,200", "Tk. 12,100"], ans: 1, tag: "BB AD / Private Bank", exp: "Step 1 (Amount A):\n  A = P × (1 + r/100)²\n    = 10,000 × (1.1)²\n    = 10,000 × 1.21 = Tk. 12,100\n\nStep 2 (Compound Interest):\n  CI = 12,100 - 10,000\n     = Tk. 2,100" },
+    { q: "A sum of Tk. 10,000 is invested at 10% compound interest per annum. What will be the compound interest after 2 years?", options: ["Tk. 2,000", "Tk. 2,100", "Tk. 2,200", "Tk. 12,100"], ans: 1, tag: "BB AD / Private Bank", exp: "Step 1 (Amount A):\n  A = P × (1 + [[r|100]])²\n    = 10,000 × (1.1)²\n    = 10,000 × 1.21 = Tk. 12,100\n\nStep 2 (Compound Interest):\n  CI = 12,100 − 10,000\nAnswer: ==Tk. 2,100==" },
     { q: "In banking terminology, `NPL` stands for:", options: ["Net Profit Liability", "Non-Performing Loan", "National Payment Ledger", "New Policy Limit"], ans: 1, tag: "BB AD / BIBM", exp: "Non-Performing Loan (NPL) refers to a loan in default or close to default due to missed principal/interest payments." },
     { q: "Choose the correct idiom meaning: `To bite the bullet` means:", options: ["To start a war", "To face a difficult or painful situation bravely", "To waste money", "To speak secretly"], ans: 1, tag: "BB AD / Bank English", exp: "'Bite the bullet' = endure an unavoidable, difficult situation with courage." },
     { q: "In Bangladesh, which authority regulates the capital market (Dhaka Stock Exchange & Chattogram Stock Exchange)?", options: ["Bangladesh Bank", "BSEC (Bangladesh Securities and Exchange Commission)", "NBR", "IDRA"], ans: 1, tag: "Combined Bank / BB", exp: "BSEC regulates the stock market; Bangladesh Bank regulates banks/NBFIs; IDRA regulates insurance; MRA regulates microfinance." },
-    { q: "A rectangle has a perimeter of 44 cm and length 14 cm. What is its area?", options: ["112 sq cm", "126 sq cm", "140 sq cm", "98 sq cm"], ans: 0, tag: "Combined Bank Math", exp: "Step 1 (Find Breadth b):\n  2(L + b) = 44\n  14 + b = 22\n  b = 8 cm\n\nStep 2 (Area = L × b):\n  Area = 14 × 8\n       = 112 sq cm" }
+    { q: "A rectangle has a perimeter of 44 cm and length 14 cm. What is its area?", options: ["112 sq cm", "126 sq cm", "140 sq cm", "98 sq cm"], ans: 0, tag: "Combined Bank Math", exp: "Step 1 (Find Breadth b):\n  2(L + b) = 44\n  14 + b = 22\n  b = 8 cm\n\nStep 2 (Area = L × b):\n  Area = 14 × 8\nAnswer: ==112 sq cm==" }
   ],
   'nsi-iba-petrobangla': [
     { q: "Which international organization is known as the global police cooperation body (`INTERPOL`), and where is its headquarters?", options: ["Geneva, Switzerland", "Lyon, France", "Vienna, Austria", "The Hague, Netherlands"], ans: 1, tag: "NSI AD / FO GK", exp: "INTERPOL (International Criminal Police Organization) has its headquarters in Lyon, France." },
@@ -52,7 +52,7 @@ const EXTRA_BANK_QUESTIONS = {
     { q: "What is the largest gas field in Bangladesh by proven reserves (operated under Petrobangla)?", options: ["Sylhet Gas Field", "Titas Gas Field (Brahmanbaria)", "Bibiyana / Titas (Titas has largest original reserve; Bibiyana highest daily output)", "Bakhrabad"], ans: 2, tag: "Petrobangla Combined", exp: "Key Petrobangla Distinction:\n• Largest original gas reserve = Titas Gas Field (Brahmanbaria)\n• Highest daily gas production = Bibiyana Gas Field (Habiganj)" },
     { q: "IBA Vocabulary: Which word is closest in meaning to `METICULOUS`?", options: ["Careless", "Extremely thorough and careful", "Hasty", "Ambiguous"], ans: 1, tag: "IBA / NSI AD", exp: "Meticulous = showing extreme care and precision about every small detail (Synonyms: scrupulous, thorough, fastidious)." },
     { q: "Which country is separated from India by the `McMahon Line`?", options: ["Pakistan", "China", "Myanmar", "Nepal"], ans: 1, tag: "NSI / BCS Geopolitics", exp: "Key Border Lines:\n• Radcliffe Line = India–Pakistan & India–Bangladesh (1947)\n• McMahon Line = India–China\n• Durand Line = Pakistan–Afghanistan" },
-    { q: "If 30% of a number is 45, what is 80% of that same number?", options: ["90", "105", "120", "150"], ans: 2, tag: "NSI FO / Petrobangla Math", exp: "Step 1 (Find the number x):\n  0.30 × x = 45\n  x = 45 / 0.30 = 150\n\nStep 2 (80% of 150):\n  = 0.80 × 150\n  = 120" }
+    { q: "If 30% of a number is 45, what is 80% of that same number?", options: ["90", "105", "120", "150"], ans: 2, tag: "NSI FO / Petrobangla Math", exp: "Step 1 (Find the number x):\n  0.30 × x = 45\n  x = [[45|0.30]] = 150\n\nStep 2 (80% of 150):\n  = 0.80 × 150\nAnswer: ==120==" }
   ],
   'it-bank-govt-bank': [
     { q: "Which SQL keyword eliminates duplicate rows from a SELECT query result?", options: ["UNIQUE", "DISTINCT", "GROUP", "FILTER"], ans: 1, tag: "BB AP / Combined Bank IT", exp: "`SELECT DISTINCT dept_id FROM Employee;` removes duplicate rows from the output." },
@@ -68,7 +68,7 @@ const EXTRA_BANK_QUESTIONS = {
     { q: "MS PowerPoint-এ বর্তমান স্লাইড থেকে Slide Show শুরু করার শর্টকাট কোনটি?", options: ["F5", "Shift + F5", "Ctrl + F5", "Alt + F5"], ans: 1, tag: "Computer Operator / 13th–16th", exp: "F5 = প্রথম স্লাইড থেকে Slide Show শুরু; Shift + F5 = বর্তমান (Current) স্লাইড থেকে Slide Show শুরু!" },
     { q: "Choose the correct passive form of: `Open the door.`", options: ["The door is opened.", "Let the door be opened.", "Let the door opened.", "You should open the door."], ans: 1, tag: "9th–20th / BCS", exp: "Imperative sentence passive structure: Let + Object + be + V3 → Let the door be opened." },
     { q: "পৃথিবীর বৃহত্তম মহাসাগর কোনটি?", options: ["আটলান্টিক মহাসাগর", "ভারত মহাসাগর", "প্রশান্ত মহাসাগর", "আর্কটিক মহাসাগর"], ans: 2, tag: "14th–20th Grade", exp: "প্রশান্ত মহাসাগর (Pacific Ocean) পৃথিবীর বৃহত্তম ও গভীরতম মহাসাগর (মারিয়ানা ট্রেঞ্চ এখানেই অবস্থিত)।" },
-    { q: "কোনো সংখ্যার ৪০% এর সাথে ৪২ যোগ করলে ফলাফল হয় ওই সংখ্যাটি। সংখ্যাটি কত?", options: ["৬০", "৭০", "৮০", "৯০"], ans: 1, tag: "11th–17th / Non-Cadre Math", exp: "ধরি, সংখ্যাটি = x\n\nপ্রশ্নমতে:\n  0.40x + 42 = x\n  বা, x - 0.40x = 42\n  বা, 0.60x = 42\n  বা, x = 42 / 0.60\n  বা, x = 70\n\nউত্তর: ৭০" }
+    { q: "কোনো সংখ্যার ৪০% এর সাথে ৪২ যোগ করলে ফলাফল হয় ওই সংখ্যাটি। সংখ্যাটি কত?", options: ["৬০", "৭০", "৮০", "৯০"], ans: 1, tag: "11th–17th / Non-Cadre Math", exp: "ধরি, সংখ্যাটি = x\n\nপ্রশ্নমতে:\n  0.40x + 42 = x\n  বা, x − 0.40x = 42\n  বা, 0.60x = 42\n  বা, x = [[42|0.60]]\n  বা, x = 70\n\nউত্তর: ==৭০==" }
   ]
 };
 
@@ -116,19 +116,29 @@ function main() {
   }
 
   let totalBankMcqs = 0;
+  let refreshedExps = 0;
   for (const bank of jb.banks) {
-    const seen = new Set(bank.questions.map(q => q.q.trim().toLowerCase().slice(0, 75)));
+    const seenMap = new Map();
+    for (const q of bank.questions) {
+      seenMap.set(q.q.trim().toLowerCase().slice(0, 75), q);
+    }
 
-    // Add curated extra questions first
+    // Add curated extra questions first (or refresh exp if upgraded)
     for (const q of (EXTRA_BANK_QUESTIONS[bank.id] || [])) {
       const k = q.q.trim().toLowerCase().slice(0, 75);
-      if (!seen.has(k)) {
-        seen.add(k);
+      if (!seenMap.has(k)) {
+        seenMap.set(k, q);
         bank.questions.push(q);
+      } else {
+        const existing = seenMap.get(k);
+        if (existing.exp !== q.exp && q.exp) {
+          existing.exp = q.exp;
+          refreshedExps++;
+        }
       }
     }
 
-    // Cross-index relevant verified MCQs from Subject Care modules
+    // Cross-index relevant verified MCQs from Subject Care modules (and refresh upgraded explanations)
     for (const file of (SUBJECT_TO_BANK_MAP[bank.id] || [])) {
       const mod = subjectCache[file];
       if (!mod) continue;
@@ -137,15 +147,22 @@ function main() {
           // For Bank English Medium bank, keep strictly English questions!
           if (bank.id === 'bb-combined-bank' && /[\u0980-\u09FF]/.test(m.q)) continue;
           const k = m.q.trim().toLowerCase().slice(0, 75);
-          if (!seen.has(k)) {
-            seen.add(k);
-            bank.questions.push({
+          if (!seenMap.has(k)) {
+            const obj = {
               q: m.q,
               options: m.options,
               ans: m.ans,
               tag: m.examTag || mod.name,
               exp: m.exp
-            });
+            };
+            seenMap.set(k, obj);
+            bank.questions.push(obj);
+          } else {
+            const existing = seenMap.get(k);
+            if (existing.exp !== m.exp && m.exp) {
+              existing.exp = m.exp;
+              refreshedExps++;
+            }
           }
         }
       }
@@ -162,7 +179,7 @@ function main() {
   }
 
   fs.writeFileSync(jbPath, JSON.stringify(jb, null, 2), 'utf8');
-  console.log(`\n=== ALL VERIFIED OK ===`);
+  console.log(`\n=== ALL VERIFIED OK === (Refreshed ${refreshedExps} bank explanations)`);
   console.log(`Live Subjects: ${catalog.subjects.length} | Deep Topics: ${totalTopics} | Written Solved: ${totalWritten}`);
   console.log(`Topic MCQs: ${totalSubjectMcqs} | Job Solution Bank MCQs: ${totalBankMcqs} | Dictionary Words: ${Object.keys(BUILTIN_DICTIONARY).length}`);
 }

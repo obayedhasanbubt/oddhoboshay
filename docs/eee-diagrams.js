@@ -2370,6 +2370,355 @@
         <text x="420" y="170" class="svg-lbl-accent" text-anchor="middle">Causal &amp; Stable ⇔ All poles in ∣z∣ &lt; 1</text>
         <text x="420" y="183" class="svg-lbl-muted" text-anchor="middle">Laplace: All poles in LHP (Re(s) &lt; 0)</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // GENERAL MATH & BANK MATH VECTOR DIAGRAMS (10 SVGs — Total 73 Diagrams)
+    // =========================================================================
+    'fig-math-real-tree': {
+      caption: 'Fig. GM1.1: বাস্তব সংখ্যার শ্রেণিবিন্যাস (Real Number Tree ℝ = Rational ℚ ∪ Irrational)',
+      svg: `<svg viewBox="0 0 560 195" class="eee-svg" role="img" aria-label="Real Number Tree Classification">
+        <rect x="190" y="10" width="180" height="32" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="280" y="30" class="svg-fig-sub" text-anchor="middle">বাস্তব সংখ্যা (Real, ℝ)</text>
+        <line x1="280" y1="42" x2="280" y2="56" class="svg-wire"/>
+        <line x1="160" y1="56" x2="430" y2="56" class="svg-wire"/>
+        <line x1="160" y1="56" x2="160" y2="70" class="svg-wire"/>
+        <line x1="430" y1="56" x2="430" y2="70" class="svg-wire"/>
+
+        <rect x="52" y="70" width="216" height="34" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="160" y="85" class="svg-lbl-accent" text-anchor="middle">মূলদ সংখ্যা (Rational, ℚ = p/q)</text>
+        <text x="160" y="98" class="svg-lbl-muted" text-anchor="middle">সসীম, আবৃত দশমিক, ২২/৭</text>
+
+        <rect x="316" y="70" width="224" height="34" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="428" y="85" class="svg-lbl-red" text-anchor="middle">অমূলদ সংখ্যা (Irrational)</text>
+        <text x="428" y="98" class="svg-lbl-muted" text-anchor="middle">√২, √৩, √৫, π, e (অসীম অনাবৃত)</text>
+
+        <line x1="160" y1="104" x2="160" y2="118" class="svg-wire"/>
+        <line x1="78" y1="118" x2="246" y2="118" class="svg-wire"/>
+        <line x1="78" y1="118" x2="78" y2="132" class="svg-wire"/>
+        <line x1="246" y1="118" x2="246" y2="132" class="svg-wire"/>
+
+        <rect x="14" y="132" width="128" height="48" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="78" y="149" class="svg-lbl-accent" text-anchor="middle">পূর্ণসংখ্যা (ℤ)</text>
+        <text x="78" y="162" class="svg-lbl-muted" text-anchor="middle">..., −2, −1, 0, 1, 2, ...</text>
+        <text x="78" y="174" class="svg-lbl-muted" text-anchor="middle">স্বাভাবিক ℕ: 1, 2, 3...</text>
+
+        <rect x="166" y="132" width="160" height="48" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="246" y="149" class="svg-lbl-accent" text-anchor="middle">ভগ্নাংশ ও আবৃত দশমিক</text>
+        <text x="246" y="162" class="svg-lbl-muted" text-anchor="middle">প্রকৃত, অপ্রকৃত, মিশ্র</text>
+        <text x="246" y="174" class="svg-lbl-muted" text-anchor="middle">0.3̇ = 1/3,  0.23̇ = 7/30</text>
+
+        <rect x="344" y="132" width="198" height="48" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="443" y="149" class="svg-lbl-red" text-anchor="middle">মৌলিক সংখ্যা (1–100 = 25টি)</text>
+        <text x="443" y="162" class="svg-lbl" text-anchor="middle">44-22-322-321</text>
+        <text x="443" y="174" class="svg-lbl-muted" text-anchor="middle">1 মৌলিক নয়; 2 একমাত্র জোড়</text>
+      </svg>`
+    },
+
+    'fig-math-profit-discount': {
+      caption: 'Fig. GM3.1: CP → MP → SP Golden Chain (SP = CP(1 + P%) = MP(1 − D%), CP / MP = (100 − D%) / (100 + P%))',
+      svg: `<svg viewBox="0 0 560 175" class="eee-svg" role="img" aria-label="Cost Price Marked Price Selling Price Golden Chain">
+        <!-- CP Box -->
+        <rect x="26" y="42" width="132" height="58" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="92" y="66" class="svg-fig-sub" text-anchor="middle">CP (ক্রয়মূল্য)</text>
+        <text x="92" y="84" class="svg-lbl-muted" text-anchor="middle">Cost Price = 100%</text>
+
+        <!-- MP Box -->
+        <rect x="214" y="42" width="132" height="58" rx="8" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <text x="280" y="66" class="svg-lbl-red" text-anchor="middle">MP (ধার্যমূল্য)</text>
+        <text x="280" y="84" class="svg-lbl-muted" text-anchor="middle">Marked / List Price</text>
+
+        <!-- SP Box -->
+        <rect x="402" y="42" width="132" height="58" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="468" y="66" class="svg-fig-sub" text-anchor="middle">SP (বিক্রয়মূল্য)</text>
+        <text x="468" y="84" class="svg-lbl-muted" text-anchor="middle">Selling Price</text>
+
+        <!-- Arrows -->
+        <line x1="158" y1="71" x2="206" y2="71" class="svg-wire-accent" stroke-width="2.2"/>
+        <polygon points="206,66 214,71 206,76" fill="var(--primary)"/>
+        <text x="186" y="61" class="svg-lbl-accent" text-anchor="middle">+Markup%</text>
+
+        <line x1="346" y1="71" x2="394" y2="71" stroke="var(--red)" stroke-width="2.2"/>
+        <polygon points="394,66 402,71 394,76" fill="var(--red)"/>
+        <text x="374" y="61" class="svg-lbl-red" text-anchor="middle">−Discount%</text>
+
+        <!-- Curved Profit arc below -->
+        <path d="M 92 100 Q 280 144 468 100" fill="none" stroke="var(--primary)" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="280" y="128" class="svg-lbl-accent" text-anchor="middle">Profit / Loss% ALWAYS on CP: SP = CP × (100 ± P%) / 100</text>
+
+        <!-- Golden Ratio strip -->
+        <rect x="52" y="142" width="456" height="24" rx="5" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="280" y="158" class="svg-lbl" text-anchor="middle">Golden Shortcut:  CP / MP = (100 − D%) / (100 + P%)   |   ±x% Equal SP ⇒ Loss (x²/100)%</text>
+      </svg>`
+    },
+
+    'fig-math-si-ci': {
+      caption: 'Fig. GM4.1: সরল মুনাফা (Simple Interest — Linear) বনাম চক্রবৃদ্ধি মুনাফা (Compound Interest — Exponential) ও ২ বছরের পার্থক্য',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Simple Interest vs Compound Interest Curve">
+        <!-- Axes -->
+        <line x1="56" y1="146" x2="332" y2="146" class="svg-wire" stroke-width="1.8"/>
+        <line x1="56" y1="24" x2="56" y2="146" class="svg-wire" stroke-width="1.8"/>
+        <text x="338" y="150" class="svg-lbl-muted">Time (n)</text>
+        <text x="48" y="28" class="svg-lbl-muted" text-anchor="end">Amount</text>
+        <text x="48" y="118" class="svg-lbl-accent" text-anchor="end">P</text>
+
+        <!-- SI Linear Line -->
+        <line x1="56" y1="114" x2="310" y2="66" stroke="var(--primary)" stroke-width="2.4" stroke-dasharray="6 3"/>
+        <text x="278" y="88" class="svg-lbl-accent">SI (সরল)</text>
+
+        <!-- CI Exponential Curve -->
+        <path d="M 56 114 Q 185 96 310 26" fill="none" stroke="var(--red)" stroke-width="2.6"/>
+        <text x="242" y="34" class="svg-lbl-red">CI (চক্রবৃদ্ধি)</text>
+
+        <!-- Year 1 equal dot -->
+        <circle cx="118" cy="102" r="3.8" fill="var(--primary)"/>
+        <text x="118" y="160" class="svg-lbl-muted" text-anchor="middle">1 yr</text>
+        <text x="186" y="160" class="svg-lbl-muted" text-anchor="middle">2 yr</text>
+        <text x="254" y="160" class="svg-lbl-muted" text-anchor="middle">3 yr</text>
+        <line x1="186" y1="146" x2="186" y2="80" class="svg-wire" stroke-dasharray="2 2" opacity="0.6"/>
+        <text x="186" y="74" class="svg-lbl-red" text-anchor="middle">CI−SI</text>
+
+        <!-- Formula cards on right -->
+        <rect x="352" y="24" width="190" height="44" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="447" y="42" class="svg-lbl-accent" text-anchor="middle">1st Year: CI = SI</text>
+        <text x="447" y="58" class="svg-lbl-muted" text-anchor="middle">SI = P·r·n / 100</text>
+
+        <rect x="352" y="76" width="190" height="44" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="447" y="94" class="svg-lbl-red" text-anchor="middle">2-Yr Diff: CI − SI</text>
+        <text x="447" y="110" class="svg-lbl" text-anchor="middle">= P × (r / 100)²</text>
+
+        <rect x="352" y="128" width="190" height="44" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="447" y="146" class="svg-lbl-accent" text-anchor="middle">3-Yr Diff: CI − SI</text>
+        <text x="447" y="162" class="svg-lbl" text-anchor="middle">= P(r/100)²(3 + r/100)</text>
+      </svg>`
+    },
+
+    'fig-math-algebra-id': {
+      caption: 'Fig. GM5.1: (a + b)² = a² + 2ab + b² জ্যামিতিক প্রমাণ ও বীজগাণিতিক মান নির্ণয়ের কোর শর্টকাট',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Geometric Proof of (a + b) squared">
+        <!-- Big square broken into a^2, ab, ab, b^2 -->
+        <rect x="44" y="26" width="90" height="90" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="89" y="76" class="svg-fig-sub" text-anchor="middle">a²</text>
+        <rect x="134" y="26" width="46" height="90" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="157" y="76" class="svg-lbl-red" text-anchor="middle">ab</text>
+        <rect x="44" y="116" width="90" height="46" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="89" y="144" class="svg-lbl-red" text-anchor="middle">ab</text>
+        <rect x="134" y="116" width="46" height="46" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="157" y="144" class="svg-lbl-accent" text-anchor="middle">b²</text>
+
+        <!-- Dimension labels -->
+        <text x="89" y="18" class="svg-lbl-muted" text-anchor="middle">a</text>
+        <text x="157" y="18" class="svg-lbl-muted" text-anchor="middle">b</text>
+        <text x="32" y="76" class="svg-lbl-muted" text-anchor="end">a</text>
+        <text x="32" y="144" class="svg-lbl-muted" text-anchor="end">b</text>
+        <text x="112" y="178" class="svg-lbl-accent" text-anchor="middle">(a + b)² = a² + 2ab + b²</text>
+
+        <!-- Right side value-finding cheat map -->
+        <rect x="220" y="22" width="318" height="148" rx="8" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="379" y="44" class="svg-fig-sub" text-anchor="middle">মান নির্ণয় দ্রুত শর্টকাট (x + 1/x = k)</text>
+        <text x="238" y="70" class="svg-lbl">• x² + 1/x²  =  k² − 2</text>
+        <text x="238" y="92" class="svg-lbl-accent">• x³ + 1/x³  =  k³ − 3k</text>
+        <text x="238" y="114" class="svg-lbl-red">• x − 1/x   =  ±√(k² − 4)</text>
+        <text x="238" y="136" class="svg-lbl">• x⁴ + 1/x⁴  =  (k² − 2)² − 2</text>
+        <text x="238" y="158" class="svg-lbl-muted">• x⁵ + 1/x⁵  =  (x²+1/x²)(x³+1/x³) − (x+1/x)</text>
+      </svg>`
+    },
+
+    'fig-math-number-line': {
+      caption: 'Fig. GM6.1: অসমতার সংখ্যারেখা (Open ○ vs Closed ●) ও দ্বিঘাত সমীকরণের নিশ্চায়ক (D = b² − 4ac)',
+      svg: `<svg viewBox="0 0 560 175" class="eee-svg" role="img" aria-label="Inequality Number Line and Quadratic Discriminant">
+        <text x="145" y="20" class="svg-fig-sub" text-anchor="middle">(a) অসমতা ও সংখ্যারেখা</text>
+        <!-- Line 1: open circle x > 2 -->
+        <line x1="28" y1="58" x2="262" y2="58" class="svg-wire"/>
+        <line x1="150" y1="58" x2="258" y2="58" stroke="var(--primary)" stroke-width="3.2"/>
+        <circle cx="150" cy="58" r="5.5" fill="var(--bg, #fff)" stroke="var(--primary)" stroke-width="2.4"/>
+        <text x="150" y="78" class="svg-lbl-muted" text-anchor="middle">2</text>
+        <text x="145" y="42" class="svg-lbl-accent" text-anchor="middle">x &gt; 2   →   (2, ∞)  [খোলা ○]</text>
+
+        <!-- Line 2: closed interval -1 <= x <= 3 -->
+        <line x1="28" y1="118" x2="262" y2="118" class="svg-wire"/>
+        <line x1="92" y1="118" x2="208" y2="118" stroke="var(--red)" stroke-width="3.2"/>
+        <circle cx="92" cy="118" r="5.5" fill="var(--red)"/>
+        <circle cx="208" cy="118" r="5.5" fill="var(--red)"/>
+        <text x="92" y="138" class="svg-lbl-muted" text-anchor="middle">−1</text>
+        <text x="208" y="138" class="svg-lbl-muted" text-anchor="middle">3</text>
+        <text x="145" y="102" class="svg-lbl-red" text-anchor="middle">−1 ≤ x ≤ 3   →   [−1, 3]  [বদ্ধ ●]</text>
+        <text x="145" y="160" class="svg-lbl-muted" text-anchor="middle">ঋণাত্মক সংখ্যা দিয়ে গুণ/ভাগে চিহ্ন উল্টে যায়!</text>
+
+        <line x1="282" y1="14" x2="282" y2="165" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="420" y="20" class="svg-fig-sub" text-anchor="middle">(b) দ্বিঘাত সমীকরণ: ax² + bx + c = 0</text>
+        <rect x="298" y="34" width="242" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="419" y="54" class="svg-lbl-accent" text-anchor="middle">নিশ্চায়ক D = b² − 4ac</text>
+        <rect x="298" y="74" width="242" height="24" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="419" y="90" class="svg-lbl" text-anchor="middle">D &gt; 0 ⇒ বাস্তব ও অসমান দুটি মূল</text>
+        <rect x="298" y="104" width="242" height="24" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.2"/>
+        <text x="419" y="120" class="svg-lbl-red" text-anchor="middle">D = 0 ⇒ বাস্তব ও সমান (−b / 2a)</text>
+        <rect x="298" y="134" width="242" height="24" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="419" y="150" class="svg-lbl-muted" text-anchor="middle">D &lt; 0 ⇒ অবাস্তব / জটিল মূল</text>
+      </svg>`
+    },
+
+    'fig-math-log-exp': {
+      caption: 'Fig. GM7.1: সূচকীয় ফাংশন (y = aˣ) বনাম লগারিদম ফাংশন (y = logₐx) এবং সমান্তর-গুণোত্তর ধারা',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Exponential and Logarithm Graphs">
+        <!-- Axes -->
+        <line x1="36" y1="126" x2="264" y2="126" class="svg-wire" stroke-width="1.6"/>
+        <line x1="126" y1="20" x2="126" y2="168" class="svg-wire" stroke-width="1.6"/>
+        <!-- y=x mirror -->
+        <line x1="60" y1="168" x2="240" y2="20" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+        <!-- y = a^x -->
+        <path d="M 42 123 Q 112 120 144 96 T 192 24" fill="none" stroke="var(--red)" stroke-width="2.4"/>
+        <text x="206" y="34" class="svg-lbl-red">y = aˣ</text>
+        <circle cx="126" cy="108" r="3" fill="var(--red)"/>
+        <text x="108" y="106" class="svg-lbl-muted" text-anchor="end">(0,1)</text>
+        <!-- y = log_a(x) -->
+        <path d="M 134 166 Q 140 128 168 106 T 256 76" fill="none" stroke="var(--primary)" stroke-width="2.4"/>
+        <text x="228" y="68" class="svg-lbl-accent">y = logₐx</text>
+        <circle cx="144" cy="126" r="3" fill="var(--primary)"/>
+        <text x="158" y="140" class="svg-lbl-muted">(1,0)</text>
+
+        <!-- Right side formulas -->
+        <rect x="292" y="22" width="248" height="148" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="416" y="42" class="svg-fig-sub" text-anchor="middle">লগারিদম ও ধারা মাস্টার চার্ট</text>
+        <text x="310" y="66" class="svg-lbl">• logₐ(MN) = logₐM + logₐN</text>
+        <text x="310" y="86" class="svg-lbl">• logₐ(M/N) = logₐM − logₐN</text>
+        <text x="310" y="106" class="svg-lbl-accent">• logₐ1 = 0,  logₐa = 1</text>
+        <text x="310" y="128" class="svg-lbl-red">• AP n-তম পদ: a + (n − 1)d</text>
+        <text x="310" y="148" class="svg-lbl">• GP n-তম পদ: a·rⁿ⁻¹,  S∞ = a/(1−r)</text>
+      </svg>`
+    },
+
+    'fig-math-geometry-circle': {
+      caption: 'Fig. GM8.1: পিথাগোরাস সমকোণী ত্রিভুজ (a² + b² = c²), বৃত্তের কেন্দ্রস্থ ও বৃত্তস্থ কোণ (2θ ও θ) এবং স্পর্শক ⊥ ব্যাসার্ধ',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Pythagoras Theorem and Circle Theorems">
+        <!-- Left: Right Triangle -->
+        <text x="130" y="18" class="svg-fig-sub" text-anchor="middle">(a) পিথাগোরাস (Right Triangle)</text>
+        <polygon points="48,144 208,144 48,46" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2.2"/>
+        <rect x="48" y="130" width="14" height="14" fill="none" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="36" y="96" class="svg-lbl-accent" text-anchor="end">a</text>
+        <text x="128" y="160" class="svg-lbl-accent" text-anchor="middle">b</text>
+        <text x="142" y="88" class="svg-lbl-red">c (অতিভুজ)</text>
+        <text x="130" y="176" class="svg-lbl" text-anchor="middle">c² = a² + b²  |  (3,4,5), (5,12,13)</text>
+
+        <line x1="268" y1="14" x2="268" y2="176" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Circle Angle Theorem -->
+        <text x="414" y="18" class="svg-fig-sub" text-anchor="middle">(b) কেন্দ্রস্থ কোণ = ২ × বৃত্তস্থ কোণ</text>
+        <circle cx="414" cy="96" r="56" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="414" cy="96" r="3" fill="var(--red)"/>
+        <text x="424" y="94" class="svg-lbl-red">O</text>
+        <!-- Chord AB on bottom -->
+        <circle cx="372" cy="133" r="3" fill="var(--primary)"/>
+        <circle cx="456" cy="133" r="3" fill="var(--primary)"/>
+        <text x="360" y="146" class="svg-lbl-muted">A</text>
+        <text x="462" y="146" class="svg-lbl-muted">B</text>
+        <!-- Top point C -->
+        <circle cx="414" cy="40" r="3" fill="var(--primary)"/>
+        <text x="414" y="34" class="svg-lbl-muted" text-anchor="middle">C (θ)</text>
+        <!-- Inscribed angle lines -->
+        <line x1="372" y1="133" x2="414" y2="40" class="svg-wire" stroke="var(--primary)" stroke-width="1.6"/>
+        <line x1="456" y1="133" x2="414" y2="40" class="svg-wire" stroke="var(--primary)" stroke-width="1.6"/>
+        <!-- Central angle lines -->
+        <line x1="372" y1="133" x2="414" y2="96" stroke="var(--red)" stroke-width="2"/>
+        <line x1="456" y1="133" x2="414" y2="96" stroke="var(--red)" stroke-width="2"/>
+        <text x="414" y="122" class="svg-lbl-red" text-anchor="middle">2θ</text>
+        <text x="414" y="172" class="svg-lbl-accent" text-anchor="middle">∠AOB = 2∠ACB  |  অর্ধবৃত্তস্থ কোণ = 90°</text>
+      </svg>`
+    },
+
+    'fig-math-mensuration-2d3d': {
+      caption: 'Fig. GM9.1: পরিমিতি 2D ও 3D ঘনবস্তু (বেলন πr²h, কোণক ⅓πr²h, গোলক ⁴⁄₃πr³ ও রম্বস ½d₁d₂)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="2D and 3D Mensuration Formulas">
+        <!-- Cylinder -->
+        <rect x="30" y="28" width="122" height="132" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <ellipse cx="91" cy="52" rx="34" ry="9" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <line x1="57" y1="52" x2="57" y2="104" class="svg-wire" stroke="var(--primary)" stroke-width="1.8"/>
+        <line x1="125" y1="52" x2="125" y2="104" class="svg-wire" stroke="var(--primary)" stroke-width="1.8"/>
+        <ellipse cx="91" cy="104" rx="34" ry="9" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="91" y="130" class="svg-lbl-accent" text-anchor="middle">বেলন (Cylinder)</text>
+        <text x="91" y="146" class="svg-lbl" text-anchor="middle">V = πr²h</text>
+
+        <!-- Cone -->
+        <rect x="166" y="28" width="122" height="132" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <polygon points="227,42 195,104 259,104" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <ellipse cx="227" cy="104" rx="32" ry="8" fill="none" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="227" y="130" class="svg-lbl-red" text-anchor="middle">কোণক (Cone)</text>
+        <text x="227" y="146" class="svg-lbl" text-anchor="middle">V = (1/3)πr²h</text>
+
+        <!-- Sphere -->
+        <rect x="302" y="28" width="122" height="132" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <circle cx="363" cy="76" r="32" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <ellipse cx="363" cy="76" rx="32" ry="9" fill="none" stroke="var(--primary)" stroke-dasharray="3 2"/>
+        <text x="363" y="130" class="svg-lbl-accent" text-anchor="middle">গোলক (Sphere)</text>
+        <text x="363" y="146" class="svg-lbl" text-anchor="middle">V = (4/3)πr³</text>
+
+        <!-- Rhombus / Trapezium -->
+        <rect x="438" y="28" width="102" height="132" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <polygon points="489,44 522,76 489,108 456,76" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <line x1="456" y1="76" x2="522" y2="76" class="svg-wire" stroke-dasharray="3 2"/>
+        <line x1="489" y1="44" x2="489" y2="108" class="svg-wire" stroke-dasharray="3 2"/>
+        <text x="489" y="130" class="svg-lbl-red" text-anchor="middle">রম্বস (2D)</text>
+        <text x="489" y="146" class="svg-lbl" text-anchor="middle">A = ½·d₁·d₂</text>
+      </svg>`
+    },
+
+    'fig-math-venn-prob': {
+      caption: 'Fig. GM10.1: ২-সেট ভেনচিত্র n(A∪B) = n(A) + n(B) − n(A∩B) এবং বিন্যাস (ⁿPᵣ) বনাম সমাবেশ (ⁿCᵣ)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Venn Diagram and Permutation vs Combination">
+        <!-- Universal set box -->
+        <rect x="26" y="26" width="236" height="128" rx="8" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="40" y="42" class="svg-lbl-muted">U</text>
+        <circle cx="118" cy="90" r="44" fill="var(--primary)" opacity="0.16" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="170" cy="90" r="44" fill="var(--red)" opacity="0.16" stroke="var(--red)" stroke-width="2"/>
+        <text x="96" y="94" class="svg-lbl-accent" text-anchor="middle">A</text>
+        <text x="192" y="94" class="svg-lbl-red" text-anchor="middle">B</text>
+        <text x="144" y="94" class="svg-lbl" text-anchor="middle">A∩B</text>
+        <text x="144" y="172" class="svg-lbl-accent" text-anchor="middle">n(A∪B) = n(A) + n(B) − n(A∩B)</text>
+
+        <!-- Right side Perm/Comb/Prob -->
+        <rect x="292" y="26" width="244" height="128" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="414" y="48" class="svg-fig-sub" text-anchor="middle">বিন্যাস, সমাবেশ ও সম্ভাব্যতা</text>
+        <text x="310" y="74" class="svg-lbl-accent">• বিন্যাস (ক্রম গুরুত্বপূর্ণ): ⁿPᵣ = n! / (n − r)!</text>
+        <text x="310" y="98" class="svg-lbl-red">• সমাবেশ (বাছাই): ⁿCᵣ = n! / [r!(n − r)!]</text>
+        <text x="310" y="122" class="svg-lbl">• সম্পর্ক: ⁿPᵣ = r! × ⁿCᵣ</text>
+        <text x="310" y="144" class="svg-lbl-muted">• P(E) = অনুকূল ফলাফল / মোট সম্ভাব্য ফলাফল</text>
+      </svg>`
+    },
+
+    'fig-math-alligation-work': {
+      caption: 'Fig. BM2.1: Rule of Alligation Cross Diagram & Upstream/Downstream Boat Speed Vector',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Rule of Alligation and Boat Current Speed">
+        <!-- Left: Alligation Cross -->
+        <text x="140" y="20" class="svg-fig-sub" text-anchor="middle">(a) Rule of Alligation (Mixture)</text>
+        <rect x="44" y="34" width="66" height="28" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="77" y="52" class="svg-lbl-accent" text-anchor="middle">Cheap (C)</text>
+        <rect x="170" y="34" width="66" height="28" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="203" y="52" class="svg-lbl-red" text-anchor="middle">Dear (D)</text>
+
+        <line x1="88" y1="62" x2="188" y2="122" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="192" y1="62" x2="92" y2="122" stroke="var(--red)" stroke-width="1.8"/>
+        <circle cx="140" cy="92" r="20" class="svg-comp" stroke="var(--primary)" stroke-width="2"/>
+        <text x="140" y="96" class="svg-fig-sub" text-anchor="middle">M</text>
+
+        <rect x="44" y="122" width="66" height="26" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="1.5"/>
+        <text x="77" y="139" class="svg-lbl-red" text-anchor="middle">D − M</text>
+        <rect x="170" y="122" width="66" height="26" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="203" y="139" class="svg-lbl-accent" text-anchor="middle">M − C</text>
+        <text x="140" y="170" class="svg-lbl" text-anchor="middle">Qty(C) : Qty(D) = (D − M) : (M − C)</text>
+
+        <line x1="278" y1="14" x2="278" y2="176" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Boat & Stream -->
+        <text x="418" y="20" class="svg-fig-sub" text-anchor="middle">(b) Boat, Stream &amp; Train Speed</text>
+        <rect x="304" y="36" width="232" height="36" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="420" y="58" class="svg-lbl-accent" text-anchor="middle">Downstream (অনুকূল):  D = B + S  →</text>
+        <rect x="304" y="80" width="232" height="36" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.5"/>
+        <text x="420" y="102" class="svg-lbl-red" text-anchor="middle">Upstream (প্রতিকূল):  U = B − S  ←</text>
+        <rect x="304" y="124" width="232" height="44" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.3"/>
+        <text x="420" y="142" class="svg-lbl" text-anchor="middle">Boat B = (D + U) / 2   |   Stream S = (D − U) / 2</text>
+        <text x="420" y="158" class="svg-lbl-muted" text-anchor="middle">Avg Speed (equal dist) = 2xy / (x + y)</text>
+      </svg>`
     }
   };
 

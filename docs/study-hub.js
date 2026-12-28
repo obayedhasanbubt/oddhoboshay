@@ -96,7 +96,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261228v35', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261228v36', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -104,7 +104,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261228v35', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261228v36', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -112,7 +112,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261228v35`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261228v36`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -699,7 +699,7 @@
                   </button>`;
                 }).join('')}
               </div>
-              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Explanation:</strong> ${esc(q.exp)}</div>` : ''}
+              ${reveal ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
             </div>
           `;
         }).join('')}
@@ -846,7 +846,7 @@
               </div>
             `).join('')}
           </div>
-          <div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${esc(m.exp)}</div>
+          <div class="mcq-exp"><strong>ব্যাখ্যা:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.exp, { compact: true }) : esc(m.exp)}</div>
         </div>
       `).join('')}
     `;

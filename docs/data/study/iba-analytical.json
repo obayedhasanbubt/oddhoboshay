@@ -161,17 +161,17 @@
         {
           "title": "Data Sufficiency Yes/No Trap (Definite 'NO' Is Sufficient!)",
           "problem": "Data Sufficiency: Is integer n > 10?\n(1) n < 8\n(2) n is an even integer",
-          "steps": "Step 1 (Check Statement 1 ALONE):\n  Given: n < 8.\n  Ask: Is n > 10?\n  Answer: DEFINITELY NO! (No integer less than 8 can ever be greater than 10.)\n  Since the answer is a 100% consistent 'NO', Statement (1) ALONE IS SUFFICIENT!\n\nStep 2 (Check Statement 2 ALONE — forget Statement 1!):\n  Given: n is even.\n  If n = 4 → NO (not > 10). If n = 12 → YES (> 10).\n  Since it can be Yes or No, Statement (2) ALONE is NOT sufficient.\n\nConclusion:\n  Statement (1) ALONE is sufficient, but (2) alone is not → Answer: (A)."
+          "steps": "Step 1 (Check Statement 1 ALONE):\n  Given: n < 8.\n  Ask: Is n > 10?\n  Answer: ==DEFINITELY NO! (No integer less than 8 can ever be greater than 10.)==\n  Since the answer is a 100% consistent 'NO', Statement (1) ALONE IS SUFFICIENT!\n\nStep 2 (Check Statement 2 ALONE — forget Statement 1!):\n  Given: n is even.\n  If n = 4 → NO (not > 10). If n = 12 → YES (> 10).\n  Since it can be Yes or No, Statement (2) ALONE is NOT sufficient.\n\nConclusion:\n  Statement (1) ALONE is sufficient, but (2) alone is not → Answer: (A)."
         },
         {
           "title": "GRE / IBA Linear Scheduling Puzzle Step-by-Step",
           "problem": "Six candidates P, Q, R, S, T, U are interviewed sequentially in slots 1 to 6.\n• R is interviewed immediately before S: [RS]\n• P is interviewed earlier than Q: P ... Q\n• T is in slot 1 or slot 6.\n• U is in slot 4.\nIf T is in slot 1 and Q is in slot 6, which slots MUST R and S occupy?",
-          "steps": "Step 1 (Draw 6 slots and place FIXED items):\n  Slots: [1] [2] [3] [4] [5] [6]\n  Given: [1] = T, [4] = U, [6] = Q\n  Board: [T] [ _ ] [ _ ] [U] [ _ ] [Q]\n\nStep 2 (Place the [RS] consecutive block):\n  Open slots are: 2, 3, and 5.\n  [RS] requires TWO adjacent empty slots!\n  The ONLY two adjacent empty slots are [2] and [3]!\n  Therefore: [2] = R, [3] = S.\n\nStep 3 (Place remaining candidate P):\n  Only slot [5] remains → [5] = P.\n  Check rule P ... Q: Slot 5 is before Slot 6 → VALID!\n\nAnswer: R must be in slot 2 and S must be in slot 3."
+          "steps": "Step 1 (Draw 6 slots and place FIXED items):\n  Slots: [1] [2] [3] [4] [5] [6]\n  Given: [1] = T, [4] = U, [6] = Q\n  Board: [T] [ _ ] [ _ ] [U] [ _ ] [Q]\n\nStep 2 (Place the [RS] consecutive block):\n  Open slots are: 2, 3, and 5.\n  [RS] requires TWO adjacent empty slots!\n  The ONLY two adjacent empty slots are [2] and [3]!\n  Therefore: [2] = R, [3] = S.\n\nStep 3 (Place remaining candidate P):\n  Only slot [5] remains → [5] = P.\n  Check rule P ... Q: Slot 5 is before Slot 6 → VALID!\n\nAnswer: ==R must be in slot 2 and S must be in slot 3==."
         },
         {
           "title": "Syllogism Counter-Example Check",
           "problem": "Statements:\n1. All bankers are graduates.\n2. Some graduates are engineers.\nConclusions:\nI. Some bankers are engineers.\nII. Some graduates are bankers.\nWhich conclusion(s) MUST logically follow?",
-          "steps": "Step 1 (Visualize Venn Diagram):\n  Statement 1: Circle [Bankers] is completely INSIDE Circle [Graduates].\n  Statement 2: Circle [Engineers] overlaps Circle [Graduates], but does NOT have to touch Circle [Bankers]!\n\nStep 2 (Test Conclusion I: 'Some bankers are engineers'):\n  Can we draw Engineers touching Graduates OUTSIDE Bankers? YES!\n  So Conclusion I is NOT guaranteed → INVALID.\n\nStep 3 (Test Conclusion II: 'Some graduates are bankers'):\n  Since ALL bankers are inside Graduates, at least those graduates who are bankers MUST exist → ALWAYS TRUE!\n\nAnswer: Only Conclusion II follows."
+          "steps": "Step 1 (Visualize Venn Diagram):\n  Statement 1: Circle [Bankers] is completely INSIDE Circle [Graduates].\n  Statement 2: Circle [Engineers] overlaps Circle [Graduates], but does NOT have to touch Circle [Bankers]!\n\nStep 2 (Test Conclusion I: 'Some bankers are engineers'):\n  Can we draw Engineers touching Graduates OUTSIDE Bankers? YES!\n  So Conclusion I is NOT guaranteed → INVALID.\n\nStep 3 (Test Conclusion II: 'Some graduates are bankers'):\n  Since ALL bankers are inside Graduates, at least those graduates who are bankers MUST exist → ALWAYS TRUE!\n\nAnswer: ==Only Conclusion II follows==."
         }
       ],
       "setterTraps": [
@@ -217,7 +217,7 @@
           ],
           "ans": 3,
           "examTag": "NSI AD / IBA / Bank",
-          "exp": "Row of 5 slots: [1] [2] [3] [4] [5]\nStep 1: C is in middle → [3] = C\nStep 2: A & B at ends → [1] & [5] are A/B\nStep 3: D immediate left of C → [2] = D\nStep 4: Only slot [4] (immediate right of C) remains for E!\nAnswer: E."
+          "exp": "Row of 5 slots: [1] [2] [3] [4] [5]\nStep 1: C is in middle → [3] = C\nStep 2: A & B at ends → [1] & [5] are A/B\nStep 3: D immediate left of C → [2] = D\nStep 4: Only slot [4] (immediate right of C) remains for E!\nAnswer: ==E==."
         },
         {
           "q": "Syllogism:\nStatements: (1) All managers are leaders. (2) No leader is lazy.\nWhich conclusion MUST follow?",
@@ -325,7 +325,7 @@
           ],
           "ans": 1,
           "examTag": "IBA / NSI AD / Combined Bank",
-          "exp": "Facing Center (Clockwise = Left, Counter-Clockwise = Right):\n  Place P at South (facing North). Opposite R is at North (facing South).\n  Immediate right of P (facing North) = East → Q sits at East.\n  Now look from R (at North, facing South): R's immediate LEFT is East!\n  Who sits at East? Q!\nAnswer: Q."
+          "exp": "Facing Center (Clockwise = Left, Counter-Clockwise = Right):\n  Place P at South (facing North). Opposite R is at North (facing South).\n  Immediate right of P (facing North) = East → Q sits at East.\n  Now look from R (at North, facing South): R's immediate LEFT is East!\n  Who sits at East? Q!\nAnswer: ==Q==."
         }
       ],
       "written": [
