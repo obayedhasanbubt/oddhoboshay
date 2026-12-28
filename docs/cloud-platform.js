@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v57';
+  const ASSET_VER = '20261229v58';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -2532,7 +2532,109 @@
     renderCustomExamView();
   }
 
+  function closeExamSubmitConfirm() {
+    document.getElementById('examSubmitConfirmModal')?.classList.add('hidden');
+  }
+
+  function openExamSubmitConfirm({ title = 'Model Test', total = 0, answers = {}, doubtFlags = {}, qIdPrefix = 'ce-q-', onConfirm = null }) {
+    const cleanTotal = Math.max(0, Number(total || 0));
+    const unansweredIndices = [];
+    const doubtIndices = [];
+    let answered = 0;
+
+    for (let i = 0; i < cleanTotal; i++) {
+      const ch = answers?.[i];
+      if (ch === undefined || ch === null) unansweredIndices.push(i);
+      else answered++;
+      if (doubtFlags?.[i]) doubtIndices.push(i);
+    }
+
+    const skipped = unansweredIndices.length;
+    const allDone = skipped === 0;
+
+    let modal = document.getElementById('examSubmitConfirmModal');
+    if (!modal) {
+      modal = document.createElement('div');
+      modal.id = 'examSubmitConfirmModal';
+      modal.className = 'modal-backdrop hidden';
+      modal.style.zIndex = '1300';
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeExamSubmitConfirm();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeExamSubmitConfirm();
+      });
+      document.body.appendChild(modal);
+    }
+
+    const shownSkips = unansweredIndices.slice(0, 24);
+    const extraSkips = Math.max(0, unansweredIndices.length - shownSkips.length);
+
+    modal.innerHTML = `
+      <div class="submit-confirm-card bn-text" role="dialog" aria-modal="true" aria-label="Exam Submit Confirmation">
+        <div class="sc-head">
+          <span class="sc-status-pill ${allDone ? 'is-all-done' : 'is-partial'}">
+            ${allDone ? `✅ ${cleanTotal}টির মধ্যে ${cleanTotal}টিই দাগানো হয়েছে!` : `📋 ${cleanTotal}টির মধ্যে ${answered}টি দাগানো হয়েছে (${skipped}টি বাকি)`}
+          </span>
+          <button type="button" class="close-btn" id="btnScCloseX" aria-label="Close">✕</button>
+        </div>
+
+        <h3 class="sc-title">${allDone ? 'খাতা জমা দেওয়ার জন্য প্রস্তুত!' : 'আপনি কি বাকি প্রশ্নগুলো না দাগিয়েই Submit করতে চান?'}</h3>
+        <p class="sc-sub muted">
+          ${allDone
+            ? `<strong>${esc(title)}</strong> — সবগুলো প্রশ্নের উত্তর দেওয়া সম্পন্ন হয়েছে। এখনই জমা দিয়ে রেজাল্ট ও ব্যাখ্যা দেখবেন?`
+            : `<strong>${esc(title)}</strong> — নিচে যে প্রশ্নগুলো বাদ পড়েছে সেগুলোতে ক্লিক করে সরাসরি ফিরে গিয়ে উত্তর দিতে পারেন।`}
+        </p>
+
+        <div class="sc-stats-row">
+          <div class="sc-stat-tile"><span>মোট প্রশ্ন</span><strong>${cleanTotal}</strong></div>
+          <div class="sc-stat-tile is-ok"><span>✅ দাগানো</span><strong>${answered}</strong></div>
+          <div class="sc-stat-tile ${skipped > 0 ? 'is-skip' : 'is-zero'}"><span>⏭ বাকি / স্কিপ</span><strong>${skipped}</strong></div>
+          ${doubtIndices.length > 0 ? `<div class="sc-stat-tile is-doubt"><span>🤔 দ্বিধা মার্ক</span><strong>${doubtIndices.length}</strong></div>` : ''}
+        </div>
+
+        ${skipped > 0 ? `
+          <div class="sc-skip-box">
+            <div class="small" style="font-weight:700;color:var(--navy);margin-bottom:6px;">⏭ বাদ পড়া প্রশ্ন (ক্লিক করে সরাসরি যান):</div>
+            <div class="sc-skip-pills">
+              ${shownSkips.map(i => `<button type="button" class="sc-skip-chip" data-sc-jump="${esc(qIdPrefix + i)}">Q${i + 1}</button>`).join('')}
+              ${extraSkips > 0 ? `<span class="small muted" style="align-self:center;">+${extraSkips}টি আরও</span>` : ''}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="sc-actions">
+          <button type="button" class="btn btn-outline" id="btnScBackReview">← ফিরে গিয়ে দেখে নিই</button>
+          <button type="button" class="btn btn-primary" id="btnScConfirmSubmit">✓ নিশ্চিত, এখনই Submit করুন →</button>
+        </div>
+      </div>
+    `;
+
+    modal.classList.remove('hidden');
+
+    modal.querySelector('#btnScCloseX')?.addEventListener('click', closeExamSubmitConfirm);
+    modal.querySelector('#btnScBackReview')?.addEventListener('click', closeExamSubmitConfirm);
+    modal.querySelector('#btnScConfirmSubmit')?.addEventListener('click', () => {
+      closeExamSubmitConfirm();
+      if (typeof onConfirm === 'function') onConfirm();
+    });
+    modal.querySelectorAll('[data-sc-jump]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetEl = document.getElementById(btn.dataset.scJump);
+        closeExamSubmitConfirm();
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          targetEl.classList.remove('sc-jump-pulse');
+          void targetEl.offsetWidth;
+          targetEl.classList.add('sc-jump-pulse');
+          setTimeout(() => targetEl.classList.remove('sc-jump-pulse'), 2100);
+        }
+      });
+    });
+  }
+
   async function submitCustomExam() {
+    closeExamSubmitConfirm();
     if (cloud.customExam.submitted) return;
     stopCustomTimer();
     cloud.customExam.submitted = true;
@@ -2731,8 +2833,16 @@
           document.getElementById(btn.dataset.scrollQ)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
         });
       });
-      el.querySelector('#btnSubmitCustomExam')?.addEventListener('click', submitCustomExam);
-      el.querySelector('#btnSubmitCustomExamBottom')?.addEventListener('click', submitCustomExam);
+      const promptCeSubmit = () => openExamSubmitConfirm({
+        title: ce.title,
+        total: ce.questions.length,
+        answers: ce.answers,
+        doubtFlags: ce.confidence?.flags,
+        qIdPrefix: 'ce-q-',
+        onConfirm: submitCustomExam
+      });
+      el.querySelector('#btnSubmitCustomExam')?.addEventListener('click', promptCeSubmit);
+      el.querySelector('#btnSubmitCustomExamBottom')?.addEventListener('click', promptCeSubmit);
       el.querySelectorAll('[data-cedoubt]').forEach(btn => {
         btn.addEventListener('click', () => {
           const on = toggleConfidenceDoubt(ce.confidence, Number(btn.dataset.cedoubt));
@@ -3094,6 +3204,7 @@
   }
 
   async function submitMistakeExam() {
+    closeExamSubmitConfirm();
     const rt = cloud.mistakeRetest;
     const ui = cloud.mistakeUi;
     if (rt.submitted) return;
@@ -3422,8 +3533,16 @@
           document.getElementById(btn.dataset.scrollQ)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
         });
       });
-      el.querySelector('#btnSubmitRetest')?.addEventListener('click', submitMistakeExam);
-      el.querySelector('#btnSubmitRetestBottom')?.addEventListener('click', submitMistakeExam);
+      const promptMbSubmit = () => openExamSubmitConfirm({
+        title: rt.mode === 'mastered' ? 'Mastered Vault Revision' : (rt.mode === 'due' ? 'Today Spaced Revision' : 'Mistake Recovery Exam'),
+        total: rt.questions.length,
+        answers: rt.answers,
+        doubtFlags: rt.confidence?.flags,
+        qIdPrefix: 'mb-q-',
+        onConfirm: submitMistakeExam
+      });
+      el.querySelector('#btnSubmitRetest')?.addEventListener('click', promptMbSubmit);
+      el.querySelector('#btnSubmitRetestBottom')?.addEventListener('click', promptMbSubmit);
       el.querySelectorAll('[data-mbdoubt]').forEach(btn => {
         btn.addEventListener('click', () => {
           const on = toggleConfidenceDoubt(rt.confidence, Number(btn.dataset.mbdoubt));
@@ -4110,6 +4229,8 @@
     analyzeExamConfidence,
     renderConfidenceInsightsHtml,
     saveLuckyGuessesToBank,
+    openExamSubmitConfirm,
+    closeExamSubmitConfirm,
     reportQuestion,
     renderCloudMistakeBank,
     openExamReviewModal,
