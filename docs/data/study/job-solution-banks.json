@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "banks": [
     {
       "id": "eee-power-tech",
@@ -6979,6 +6979,2394 @@
           "ans": 2,
           "tag": "BUET AE & BCS Technical EEE",
           "exp": "Given Data: R_m = 3 Ω, X_m = 4 Ω, R_a = 4 Ω, X_a = 3 Ω\nFormula (Exact 90° Shift): X_c = X_a + [[R_a R_m|X_m]]\nX_c = 3 + [[4 × 3|4]] = 3 + 3 = ==6.0 Ω==."
+        },
+        {
+          "q": "Which type of power plant has the highest overall thermal efficiency in Bangladesh’s national power grid?",
+          "options": [
+            "Subcritical Coal Thermal Plant",
+            "Nuclear VVER-1200 Plant",
+            "Combined Cycle Gas Turbine (CCGT) Plant",
+            "Open-Cycle Gas Turbine (OCGT) Plant"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / NWPGCL AE",
+          "exp": "Concept:\nCombined Cycle Gas Turbine (CCGT) গ্যাস টারবাইনের (Brayton) নিষ্কাশিত তাপে HRSG দিয়ে স্টিম টারবাইন (Rankine) চালায়, ফলে এর সামগ্রিক দক্ষতা ==55%–60%== যা অন্যান্য সব থার্মাল প্ল্যান্টের চেয়ে বেশি।"
+        },
+        {
+          "q": "The Diversity Factor of an electrical power system is ALWAYS:",
+          "options": [
+            "Less than 1",
+            "Equal to 1",
+            "Greater than 1",
+            "Equal to Load Factor"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / DESCO AE",
+          "exp": "Formula:\nDF = [[Σ Individual Max Demands|Coincident Maximum Demand]]\nসব গ্রাহকের সর্বোচ্চ চাহিদা একই মুহূর্তে ঘটে না বলে লব সর্বদা হরের চেয়ে বড় হয় ⇒ DF ==Greater than 1==।"
+        },
+        {
+          "q": "The area under a daily chronological load curve represents:",
+          "options": [
+            "Average load in kW",
+            "Maximum demand in kW",
+            "Total electrical energy generated in kWh during the day",
+            "Plant capacity factor"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE / BREB AE",
+          "exp": "Concept:\nলোড কার্ভে Y-অক্ষে ক্ষমতা (kW) ও X-অক্ষে সময় (hours) থাকায় ক্ষেত্রফল = ∫ P(t) dt = ==Total Energy in kWh==।"
+        },
+        {
+          "q": "A power station has a maximum demand of 80 MW, a load factor of 60%, and a plant capacity factor of 48%. What is the Reserve Capacity of the plant?",
+          "options": [
+            "12 MW",
+            "20 MW",
+            "25 MW",
+            "32 MW"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Given: MD = 80 MW, LF = 0.60, PCF = 0.48\nStep 1: Average Load = MD × LF = 80 × 0.60 = 48 MW\nStep 2: Plant Capacity = [[Average Load|PCF]] = [[48|0.48]] = 100 MW\nStep 3: Reserve Capacity = 100 − 80 = ==20 MW=="
+        },
+        {
+          "q": "When the maximum demand on a power plant equals its installed capacity (zero reserve capacity), then:",
+          "options": [
+            "Load Factor > Plant Capacity Factor",
+            "Load Factor = Plant Capacity Factor",
+            "Plant Use Factor = 0",
+            "Diversity Factor = 1"
+          ],
+          "ans": 1,
+          "tag": "EGCB AE / APSCL AE",
+          "exp": "Formula:\nPCF = LF × [[Max Demand|Installed Capacity]]\nযদি Max Demand = Installed Capacity হয়, তবে অনুপাতটি 1 হয় ⇒ ==PCF = LF==।"
+        },
+        {
+          "q": "Which of the following power plants is most suitable for strict Base Load operation?",
+          "options": [
+            "Open-Cycle Gas Turbine",
+            "Diesel Engine Plant",
+            "Nuclear Power Plant",
+            "Pumped-Storage Hydro Plant"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / BPDB AE",
+          "exp": "Concept:\nNuclear প্ল্যান্টের ক্যাপিটাল কস্ট সর্বোচ্চ কিন্তু ফুয়েল কস্ট সর্বনিম্ন এবং স্টার্ট-আপ অত্যন্ত ধীর; তাই এটি সর্বদা ==Base Load== প্ল্যান্ট হিসেবে চালানো হয়।"
+        },
+        {
+          "q": "The installed capacity of the Rooppur Nuclear Power Plant (2 units of VVER-1200) in Bangladesh is:",
+          "options": [
+            "1200 MW",
+            "1320 MW",
+            "2000 MW",
+            "2400 MW"
+          ],
+          "ans": 3,
+          "tag": "PGCB AE / BPDB AE",
+          "exp": "Fact:\nরূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে রাশিয়ার Gen-III+ VVER-1200 রিঅ্যাক্টরের 2টি ইউনিট রয়েছে: 2 × 1200 MW = ==2400 MW==।"
+        },
+        {
+          "q": "A hydroelectric plant has a net head of 50 m, water discharge of 100 m³/s, and overall efficiency of 80%. The electric power generated is:",
+          "options": [
+            "39.24 MW",
+            "49.05 MW",
+            "392.4 MW",
+            "4.905 MW"
+          ],
+          "ans": 0,
+          "tag": "BUET AE / BPDB AE",
+          "exp": "Formula:\nP = 9.81 Q H η kW\nStep 1: P = 9.81 × 100 × 50 × 0.80 = 39,240 kW = ==39.24 MW=="
+        },
+        {
+          "q": "For economic load dispatch of n thermal generators neglecting transmission losses, the condition for minimum total fuel cost is:",
+          "options": [
+            "Equal average fuel costs of all units",
+            "Equal power output of all units",
+            "Equal incremental fuel costs (dC_i/dP_i = λ) of all units",
+            "Equal fixed costs of all units"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Concept:\nLagrange multiplier পদ্ধতিতে মোট খরচ সর্বনিম্ন করার শর্ত হলো সব সক্রিয় ইউনিটের প্রান্তিক জ্বালানি খরচ সমান হওয়া: ==[[dC_1|dP_1]] = [[dC_2|dP_2]] = ... = λ==।"
+        },
+        {
+          "q": "If the incremental transmission loss of plant i is ∂P_L/∂P_i = 0.20, what is its Penalty Factor L_i?",
+          "options": [
+            "0.80",
+            "1.20",
+            "1.25",
+            "5.00"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / BUET AE",
+          "exp": "Formula:\nL_i = [[1|1 − ∂P_L/∂P_i]]\nStep 1: L_i = [[1|1 − 0.20]] = [[1|0.80]] = ==1.25=="
+        },
+        {
+          "q": "Two generating units have incremental costs IC_1 = 0.1 P_1 + 20 and IC_2 = 0.2 P_2 + 10 (Tk/MWh). For a total load of 200 MW (lossless), what is the optimal generation of Unit 1?",
+          "options": [
+            "100 MW",
+            "120 MW",
+            "133.33 MW",
+            "150 MW"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE / NWPGCL AE",
+          "exp": "Step 1 (Set IC_1 = IC_2 with P_2 = 200 − P_1):\n0.1 P_1 + 20 = 0.2 (200 − P_1) + 10\n0.1 P_1 + 20 = 40 − 0.2 P_1 + 10\n0.3 P_1 = 30 ⇒ P_1 = [[30|0.3]] = ==100 MW=="
+        },
+        {
+          "q": "A higher Load Factor of a generating station results in:",
+          "options": [
+            "Higher cost per kWh generated",
+            "Lower cost per kWh generated",
+            "Higher maximum demand for the same energy",
+            "Lower plant capacity factor"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE / DPDC AE",
+          "exp": "Formula:\nCost/kWh = [[a|8760 × LF]] + b\nLF বাড়লে স্থির খরচ বেশি সংখ্যক ইউনিটের ওপর ভাগ হয়ে যায়, ফলে প্রতি kWh উৎপাদন ব্যয় ==কমে যায় (Lower cost per kWh)==।"
+        },
+        {
+          "q": "A substation has a connected load of 100 kW and a maximum demand of 60 kW. Its Demand Factor is:",
+          "options": [
+            "1.67",
+            "0.60",
+            "0.40",
+            "60% of Load Factor"
+          ],
+          "ans": 1,
+          "tag": "NESCO AE / WZPDCL AE",
+          "exp": "Formula:\nDemand Factor = [[Maximum Demand|Connected Load]] = [[60|100]] = ==0.60=="
+        },
+        {
+          "q": "Which statement correctly distinguishes a Load Duration Curve (LDC) from a Chronological Load Curve?",
+          "options": [
+            "LDC has a larger area than the chronological curve",
+            "LDC plots loads in descending order of magnitude regardless of chronological time",
+            "LDC shows the exact hour of day when peak demand occurs",
+            "LDC is always a straight horizontal line"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / BPDB AE",
+          "exp": "Concept:\nLoad Duration Curve লোডগুলোকে ==বড় থেকে ছোট ক্রমে (Descending Order)== সাজায় এবং উভয় কার্ভের নিচের ক্ষেত্রফল (= মোট kWh) সম্পূর্ণ সমান থাকে।"
+        },
+        {
+          "q": "The relation between Plant Capacity Factor (PCF) and Plant Use Factor (PUF) is ALWAYS:",
+          "options": [
+            "PUF ≤ PCF",
+            "PUF ≥ PCF",
+            "PUF × PCF = 1",
+            "PUF = PCF / LF"
+          ],
+          "ans": 1,
+          "tag": "APSCL AE / EGCB AE",
+          "exp": "Concept:\nPCF = [[Output|Cap × Total Hours]] এবং PUF = [[Output|Cap × Operating Hours]]।\nযেহেতু Operating Hours ≤ Total Hours, তাই সর্বদা ==PUF ≥ PCF==।"
+        },
+        {
+          "q": "In a Two-Part (Hopkinson) electricity tariff C = a·kW + b·kWh, the term (a × kW) covers:",
+          "options": [
+            "Fuel and lubricating oil cost",
+            "Interest, depreciation, and fixed capital cost of plant",
+            "Consumer meter reading cost only",
+            "Reactive power penalty only"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE / BREB AE",
+          "exp": "Concept:\nম্যাক্সিমাম ডিমান্ডের (kW) ওপর নির্ভরশীল অংশটি প্ল্যান্ট ও সাবস্টেশনের ==Fixed Capital Cost (সুদ, ডেপ্রিসিয়েশন ও স্থির ব্যয়)== বহন করে, আর b·kWh জ্বালানি খরচ বহন করে।"
+        },
+        {
+          "q": "An equipment costs Tk 1,200,000, has a salvage value of Tk 200,000, and a useful life of 10 years. The annual depreciation by the Straight-Line method is:",
+          "options": [
+            "Tk 120,000",
+            "Tk 100,000",
+            "Tk 140,000",
+            "Tk 80,000"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE / NESCO AE",
+          "exp": "Formula:\nD_SL = [[P − S|n]]\nStep 1: D_SL = [[1,200,000 − 200,000|10]] = [[1,000,000|10]] = ==Tk 100,000=="
+        },
+        {
+          "q": "Compared to the Straight-Line method, the annual depreciation deposit in the Sinking Fund method is:",
+          "options": [
+            "Always higher",
+            "Always equal",
+            "Always lower because of compound interest earned",
+            "Zero in the first year"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / BPDB AE",
+          "exp": "Concept:\nSinking Fund পদ্ধতিতে প্রতি বছর জমা রাখা অর্থ চক্রবৃদ্ধি হারে সুদ অর্জন করে, তাই n বছর পর একই (P − S) তহবিল গড়তে বার্ষিক কিস্তি Straight-Line পদ্ধতির চেয়ে ==কম হয় (Always lower)==।"
+        },
+        {
+          "q": "If a consumer has a maximum demand of 100 kW and consumes 438,000 kWh in a year (8760 hours), the annual Load Factor is:",
+          "options": [
+            "40%",
+            "50%",
+            "60%",
+            "75%"
+          ],
+          "ans": 1,
+          "tag": "WZPDCL AE / BREB AE",
+          "exp": "Formula:\nLF = [[Annual kWh|MD × 8760]] × 100%\nStep 1: LF = [[438,000|100 × 8760]] × 100% = [[438,000|876,000]] × 100% = ==50%=="
+        },
+        {
+          "q": "Why is an Ultra-Supercritical (USC) coal power plant (like Payra 1320 MW) more efficient than a conventional subcritical coal plant?",
+          "options": [
+            "It uses nuclear fission instead of coal",
+            "It operates at steam pressure and temperature well above the critical point of water, raising Rankine cycle thermal efficiency",
+            "It eliminates the condenser completely",
+            "It operates without a boiler"
+          ],
+          "ans": 1,
+          "tag": "NWPGCL AE / BPDB AE",
+          "exp": "Concept:\nপানির ক্রিটিক্যাল পয়েন্টের (221.2 bar, 374°C) ওপরে (> 250 bar, ~600°C) স্টিম তৈরি করলে Rankine সাইকেলের গড় তাপ শোষণ তাপমাত্রা বাড়ে, ফলে দক্ষতা 32% থেকে বেড়ে ==40%–42%== হয়।"
+        },
+        {
+          "q": "The internal inductance per unit length of a solid cylindrical non-magnetic conductor carrying uniform current is:",
+          "options": [
+            "Proportional to radius r",
+            "Inversely proportional to radius r",
+            "Independent of radius r and equal to 0.5 × 10⁻⁷ H/m",
+            "Zero at 50 Hz"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Formula:\nL_int = [[μ_0|8π]] = [[4π × 10⁻⁷|8π]] = ==0.5 × 10⁻⁷ H/m==\nএতে ব্যাসার্ধ r নেই, তাই এটি ব্যাসার্ধের ওপর সম্পূর্ণ নিরপেক্ষ।"
+        },
+        {
+          "q": "What is the Geometric Mean Radius (GMR) r′ of a solid round conductor of radius r?",
+          "options": [
+            "0.500 r",
+            "0.707 r",
+            "0.7788 r",
+            "0.866 r"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE / DESCO AE",
+          "exp": "Formula:\nr′ = e^(−1/4) r = ==0.7788 r== (কারণ অভ্যন্তরীণ ইন্ডাকট্যান্সের [[1|4]] পদটি ln(e^(1/4)) আকারে লগের ভেতরে ঢুকে যায়)।"
+        },
+        {
+          "q": "In calculating the capacitance of an overhead transmission line, the conductor radius used in the denominator ln(D/r) is:",
+          "options": [
+            "GMR r′ = 0.7788 r",
+            "Actual outer radius r",
+            "Half of the radius (r/2)",
+            "2r (diameter)"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / BUET AE",
+          "exp": "Concept:\nপরিবাহীর ভেতরে কোনো তড়িৎ ক্ষেত্র থাকে না — সব চার্জ বাইরের পৃষ্ঠে থাকে। তাই ক্যাপাসিট্যান্সের সূত্রে সর্বদা ==Actual outer radius r== বসে (কখনো 0.7788 r নয়)।"
+        },
+        {
+          "q": "The Skin Effect in an HVDC transmission line is:",
+          "options": [
+            "Maximum at the center",
+            "Double that of 50 Hz AC",
+            "Zero",
+            "Proportional to line voltage"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / DPDC AE",
+          "exp": "Formula:\nδ = [[1|√(π f μ σ)]]\nDC-তে f = 0 ⇒ δ = ∞ ⇒ কারেন্ট পুরো প্রস্থচ্ছেদে সমানভাবে প্রবাহিত হয় ⇒ Skin Effect = ==Zero==।"
+        },
+        {
+          "q": "If the supply frequency of a transmission line increases by 4 times, the skin depth δ becomes:",
+          "options": [
+            "4 times",
+            "2 times",
+            "Half (1/2)",
+            "One-fourth (1/4)"
+          ],
+          "ans": 2,
+          "tag": "BUET AE / NESCO AE",
+          "exp": "Formula:\nδ ∝ [[1|√f]]\nStep 1: f নতুন = 4f ⇒ δ_new = [[δ|√4]] = ==[[δ|2]] (Half)==।"
+        },
+        {
+          "q": "Why is a galvanized steel core placed at the center of an ACSR conductor?",
+          "options": [
+            "To carry the bulk of AC load current",
+            "To provide high mechanical tensile strength while outer aluminum carries current",
+            "To increase capacitance of the line",
+            "To reduce conductor weight"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / BREB AE",
+          "exp": "Concept:\nঅ্যালুমিনিয়ামের যান্ত্রিক টান সহ্যক্ষমতা কম; তাই কেন্দ্রে স্টিল কোর ==Mechanical Tensile Strength== জোগায়, আর Skin Effect ও উচ্চ পরিবাহিতার কারণে বাইরের অ্যালুমিনিয়াম AC কারেন্ট বহন করে।"
+        },
+        {
+          "q": "A 3-phase transmission line has horizontal flat spacing of 3 m, 3 m, and 6 m between phases. What is the equivalent equilateral spacing D_eq after transposition?",
+          "options": [
+            "3.00 m",
+            "3.78 m",
+            "4.00 m",
+            "4.24 m"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Formula:\nD_eq = ∛(D_12 D_23 D_31)\nStep 1: D_eq = ∛(3 × 3 × 6) = ∛54 = 3 × ∛2 = 3 × 1.2599 = ==3.78 m=="
+        },
+        {
+          "q": "The primary purpose of transposing a 3-phase unsymmetrically spaced overhead transmission line is to:",
+          "options": [
+            "Reduce corona loss to zero",
+            "Equalize the average inductance and capacitance per phase and reduce interference with adjacent communication lines",
+            "Increase the surge impedance of the line",
+            "Eliminate skin effect"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE / WZPDCL AE",
+          "exp": "Concept:\nTransposition-এর ফলে প্রতিটি ফেজ সমানভাবে ৩টি অবস্থানে থাকে, ফলে ৩ ফেজের গড় ইন্ডাকট্যান্স ও ক্যাপাসিট্যান্স ==সমান (Balanced)== হয় এবং কমিউনিকেশন লাইনে ইন্ডাক্টিভ ইন্টারফেয়ারেন্স কমে।"
+        },
+        {
+          "q": "A 2-conductor bundle has sub-conductor spacing d = 40 cm and each sub-conductor has GMR r′ = 1 cm. What is the bundle GMR (GMR_b)?",
+          "options": [
+            "20.5 cm",
+            "6.32 cm",
+            "4.00 cm",
+            "2.00 cm"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / BUET AE",
+          "exp": "Formula:\nGMR_b = √(r′ d)\nStep 1: GMR_b = √(1 × 40) = √40 = ==6.325 cm=="
+        },
+        {
+          "q": "Replacing a single conductor per phase with bundled conductors on a 400 kV transmission line causes:",
+          "options": [
+            "Inductance to increase and Capacitance to decrease",
+            "Inductance to decrease, Capacitance to increase, and Corona loss to decrease",
+            "Both Inductance and Capacitance to decrease",
+            "Surge Impedance Z_c to increase"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Concept:\nBundling-এ GMR ও কার্যকর ব্যাসার্ধ অনেক বেড়ে যায় ⇒ ==L কমে, C বাড়ে==, Z_c = √(L/C) কমে (SIL বাড়ে) এবং পৃষ্ঠের ইলেকট্রিক ফিল্ড কমে যাওয়ায় ==Corona Loss কমে==!"
+        },
+        {
+          "q": "For a single-phase 2-wire transmission line, the relation between line-to-neutral capacitance C_n and line-to-line capacitance C_ab is:",
+          "options": [
+            "C_n = C_ab",
+            "C_n = 0.5 C_ab",
+            "C_n = 2 C_ab",
+            "C_n = √3 C_ab"
+          ],
+          "ans": 2,
+          "tag": "DESCO AE / DPDC AE",
+          "exp": "Concept:\nদুটি তারের মাঝে নিউট্রাল বিন্দুতে দুটি সমান C_n সিরিজে যুক্ত থাকে ⇒ C_ab = [[C_n|2]] ⇒ ==C_n = 2 C_ab==।"
+        },
+        {
+          "q": "When the effect of earth is taken into account (Method of Images), the capacitance of an overhead transmission line:",
+          "options": [
+            "Decreases slightly",
+            "Increases slightly",
+            "Remains strictly unchanged",
+            "Becomes double"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / BPDB AE",
+          "exp": "Concept:\nভূমির নিচে বিপরীত চার্জের Image Conductor-এর কারণে লগারিদমের হর কমে যায়, ফলে ওভারহেড লাইনের ক্যাপাসিট্যান্স ==সামান্য বৃদ্ধি পায় (Increases slightly)==।"
+        },
+        {
+          "q": "If the distance D between conductors of an overhead transmission line is increased while keeping radius constant, then:",
+          "options": [
+            "Both L and C increase",
+            "L increases and C decreases",
+            "L decreases and C increases",
+            "Both L and C decrease"
+          ],
+          "ans": 1,
+          "tag": "EGCB AE / NWPGCL AE",
+          "exp": "Formulas:\nL ∝ ln([[D|r′]]) এবং C ∝ [[1|ln(D/r)]]\nতাই D বাড়লে ln(D/r) বাড়ে ⇒ ==L বাড়ে এবং C কমে==।"
+        },
+        {
+          "q": "The charging reactive power (Q_c) generated by a 3-phase transmission line operating at line voltage V_L and angular frequency ω is:",
+          "options": [
+            "ω C_n V_L",
+            "ω C_n V_L²",
+            "3 ω C_n V_L²",
+            "ω C_n V_L² / 3"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / APSCL AE",
+          "exp": "Derivation:\nQ_c = 3 V_ph I_c = 3 V_ph (ω C_n V_ph) = 3 ω C_n ([[V_L|√3]])^2 = ==ω C_n V_L²== (VAR)।"
+        },
+        {
+          "q": "What is the GMR formula for a 4-subconductor square bundle with adjacent sub-conductor spacing d and individual GMR r′?",
+          "options": [
+            "√(r′ d)",
+            "∛(r′ d²)",
+            "1.09 (r′ d³)^(1/4)",
+            "(r′ d³)^(1/4)"
+          ],
+          "ans": 2,
+          "tag": "BUET AE / PGCB AE",
+          "exp": "Derivation:\nবর্গের কর্ণ = √2 d। তাই GMR_4 = (r′ × d × d × √2 d)^(1/4) = (√2)^(1/4) (r′ d³)^(1/4) = ==1.09 (r′ d³)^(1/4)==।"
+        },
+        {
+          "q": "A single-phase 2-wire line has D = 1 m and r′ = 0.01 m. Its total loop inductance per km is:",
+          "options": [
+            "0.921 mH/km",
+            "1.842 mH/km",
+            "0.461 mH/km",
+            "2.763 mH/km"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE / BREB AE",
+          "exp": "Formula:\nL_loop = 0.4 ln([[D|r′]]) mH/km\nStep 1: L_loop = 0.4 × ln([[1|0.01]]) = 0.4 × ln(100) = 0.4 × 4.6052 = ==1.842 mH/km=="
+        },
+        {
+          "q": "Proximity Effect in parallel current-carrying conductors is most pronounced in:",
+          "options": [
+            "High-voltage overhead lines with wide spacing",
+            "Underground cables with closely spaced conductors",
+            "DC battery busbars",
+            "Single isolated overhead wire"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE / NESCO AE",
+          "exp": "Concept:\nProximity Effect পরিবাহীগুলোর মধ্যবর্তী দূরত্বের ব্যস্তানুপাতিক; তাই অত্যন্ত কাছাকাছি থাকা ==Underground Cables==-এ এটি সর্বাধিক প্রভাব ফেলে।"
+        },
+        {
+          "q": "Ignoring internal flux linkage, the product (L × C) per unit length of any air-insulated overhead transmission line equals:",
+          "options": [
+            "√(μ_0 / ε_0)",
+            "μ_0 ε_0 (= 1/c²)",
+            "2π μ_0 ε_0",
+            "Dependent on conductor spacing D"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / BUET AE",
+          "exp": "Proof:\nL_ext × C_n = ([[μ_0|2π]] ln([[D|r]])) × ([[2π ε_0|ln(D/r)]]) = ==μ_0 ε_0 = [[1|c^2]]== (ln(D/r) কেটে যায়!)।"
+        },
+        {
+          "q": "At 50 Hz power frequency, the effective AC resistance of a typical large ACSR overhead conductor compared to its DC resistance is approximately:",
+          "options": [
+            "0.95 times R_DC",
+            "1.02 to 1.05 times R_DC",
+            "1.50 to 2.00 times R_DC",
+            "Strictly equal to R_DC"
+          ],
+          "ans": 1,
+          "tag": "WZPDCL AE / BPDB AE",
+          "exp": "Fact:\n50 Hz-এ স্কিন ও প্রক্সিমিটি ইফেক্টের সম্মিলিত প্রভাবে বড় ACSR কন্ডাক্টরের R_AC সাধারণত ==1.02 থেকে 1.05 গুণ R_DC== হয়।"
+        },
+        {
+          "q": "In a 3-phase transposed line, the line-to-neutral capacitance C_n is 0.01 μF/km for a 100 km, 132 kV, 50 Hz line. What is the approximate charging current per phase?",
+          "options": [
+            "12.0 A",
+            "23.9 A",
+            "41.5 A",
+            "76.2 A"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / BCS Tech EEE",
+          "exp": "Given: C_tot = 0.01 × 100 = 1.0 μF, V_ph = [[132,000|√3]] = 76,210 V, f = 50 Hz\nStep 1: I_c = 2πf C_tot V_ph = 314.16 × 1×10⁻⁶ × 76,210 = ==23.94 A=="
+        },
+        {
+          "q": "In a short transmission line, the ABCD parameters A, B, C, and D are respectively:",
+          "options": [
+            "1, Z, Y, 1",
+            "1, Z, 0, 1",
+            "0, Z, 1, 0",
+            "1, 0, Z, 1"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / BPDB AE",
+          "exp": "Short Line (Y = 0):\nV_S = V_R + Z I_R এবং I_S = I_R\n∴ A = ==1==, B = ==Z==, C = ==0==, D = ==1==।"
+        },
+        {
+          "q": "For a symmetrical and reciprocal two-port transmission network, which pair of relations ALWAYS holds?",
+          "options": [
+            "A = B and AD + BC = 1",
+            "A = D and AD − BC = 1",
+            "B = C and AD − BC = 0",
+            "A = D and AB − CD = 1"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / DESCO AE",
+          "exp": "Fundamental Identities:\n• Symmetry ⇒ ==A = D==\n• Reciprocity ⇒ ==AD − BC = 1=="
+        },
+        {
+          "q": "For a Nominal-π medium transmission line model, the generalized circuit constants B and C are:",
+          "options": [
+            "B = Z(1 + YZ/4), C = Y",
+            "B = Z, C = Y(1 + YZ/4)",
+            "B = Z/2, C = Y/2",
+            "B = Z, C = Y"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Nominal-π Model:\nA = D = 1 + [[YZ|2]]\n==B = Z== এবং ==C = Y(1 + [[YZ|4]])=="
+        },
+        {
+          "q": "What are the SI units of generalized transmission line constants A, B, C, and D respectively?",
+          "options": [
+            "Dimensionless, Ω, S, Dimensionless",
+            "Ω, Dimensionless, Dimensionless, S",
+            "Dimensionless, S, Ω, Dimensionless",
+            "V, Ω, A, Dimensionless"
+          ],
+          "ans": 0,
+          "tag": "DPDC AE / NESCO AE",
+          "exp": "Units:\nA = [[V_S|V_R]] (==Dimensionless==), B = [[V_S|I_R]] (==Ω==), C = [[I_S|V_R]] (==S বা mho==), D = [[I_S|I_R]] (==Dimensionless==)।"
+        },
+        {
+          "q": "Zero voltage regulation of a short transmission line occurs at a:",
+          "options": [
+            "Lagging PF with tan φ_R = X/R",
+            "Unity power factor",
+            "Leading PF with tan φ_R = R/X",
+            "Leading PF with tan φ_R = X/R"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / BUET AE",
+          "exp": "Condition:\nLeading PF-এ VR ≈ [[I_R(R cos φ_R − X sin φ_R)|V_R]] = 0\n⇒ R cos φ_R = X sin φ_R ⇒ ==tan φ_R = [[R|X]]== (Leading PF)।"
+        },
+        {
+          "q": "Maximum positive voltage regulation of a short transmission line occurs when the load power factor is:",
+          "options": [
+            "Leading with tan φ_R = R/X",
+            "Lagging with tan φ_R = X/R",
+            "Unity (cos φ_R = 1)",
+            "Zero lagging (sin φ_R = 1)"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / WZPDCL AE",
+          "exp": "Condition:\n[[d(VR)|dφ_R]] = 0 ⇒ −R sin φ_R + X cos φ_R = 0\n⇒ ==tan φ_R = [[X|R]]== (Lagging PF)।"
+        },
+        {
+          "q": "The Ferranti Effect in a long transmission line is observed when the line is operating under:",
+          "options": [
+            "Full rated lagging load",
+            "Short-circuit fault condition",
+            "No-load or very light load",
+            "Surge Impedance Loading (SIL)"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / BPDB AE",
+          "exp": "Concept:\n==No-load বা খুব হালকা লোডে== লাইনের লিডিং চার্জিং কারেন্ট সিরিজ ইন্ডাকট্যান্সে ভোল্টেজ বৃদ্ধি ঘটায় (V_R > V_S) — একে Ferranti Effect বলে।"
+        },
+        {
+          "q": "In a lossless long transmission line at no-load, the Ferranti voltage rise ΔV is approximately proportional to:",
+          "options": [
+            "Line length l",
+            "Square of line length l²",
+            "Square root of line length √l",
+            "Inverse of line length 1/l"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / BUET AE",
+          "exp": "Formula:\nΔV ≈ [[ω^2 L C l^2|2]] V_S = [[ω^2 l^2|2 v^2]] V_S\n∴ ΔV ∝ ==l²== (দৈর্ঘ্যের বর্গের সমানুপাতিক)।"
+        },
+        {
+          "q": "Which device is installed at the receiving end of a 400 kV transmission line to mitigate the Ferranti Effect during off-peak hours?",
+          "options": [
+            "Series Capacitor",
+            "Shunt Capacitor",
+            "Shunt Reactor (Inductor)",
+            "Series Reactor"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / BCS Tech EEE",
+          "exp": "Mitigation:\nঅফ-পিকে লাইনের অতিরিক্ত চার্জিং MVAR শোষণ করে ভোল্টেজ স্বাভাবিক রাখতে ==Shunt Reactor (Inductor)== ব্যবহৃত হয়।"
+        },
+        {
+          "q": "The typical Surge Impedance (Z_c) of an overhead transmission line and an underground cable are approximately:",
+          "options": [
+            "40 Ω and 400 Ω",
+            "400 Ω and 40 Ω",
+            "50 Ω and 50 Ω",
+            "1000 Ω and 100 Ω"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / DESCO AE",
+          "exp": "Formula: Z_c = √([[L|C]])\nওভারহেড লাইনে L বেশি ও C কম ⇒ Z_c ≈ ==400 Ω==।\nআন্ডারগ্রাউন্ড কেবলে L কম ও C অনেক বেশি ⇒ Z_c ≈ ==40 Ω==।"
+        },
+        {
+          "q": "A 400 kV lossless transmission line has a surge impedance of 320 Ω. What is its Surge Impedance Loading (SIL)?",
+          "options": [
+            "250 MW",
+            "400 MW",
+            "500 MW",
+            "640 MW"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / BUET AE",
+          "exp": "Given: V_L = 400 kV, Z_c = 320 Ω\nFormula: SIL = [[V_L^2|Z_c]] = [[400^2|320]] = [[160,000|320]] = ==500 MW=="
+        },
+        {
+          "q": "When a lossless transmission line is loaded exactly at its Surge Impedance Loading (SIL), the voltage profile along the line is:",
+          "options": [
+            "Rising towards receiving end",
+            "Dropping sharply towards receiving end",
+            "Completely flat (|V_S| = |V_R|)",
+            "Sinusoidally collapsing to zero"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Concept:\nSIL-এ লাইনের উৎপন্ন Q_c = শোষিত Q_L ⇒ নেট Q = 0 ⇒ পুরো লাইনে ==Flat Voltage Profile (|V_S| = |V_R|)== বজায় থাকে।"
+        },
+        {
+          "q": "If the operating voltage of a transmission line is doubled while Z_c remains constant, its Surge Impedance Loading (SIL) increases by a factor of:",
+          "options": [
+            "2",
+            "√2",
+            "4",
+            "8"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE / NESCO AE",
+          "exp": "Formula:\nSIL = [[V_L^2|Z_c]] ∝ V_L²\nV_L দ্বিগুণ করলে SIL = 2² = ==4 গুণ== বাড়ে।"
+        },
+        {
+          "q": "For a 50 Hz lossless overhead transmission line (v = 3 × 10⁸ m/s), what is the full wavelength λ?",
+          "options": [
+            "3,000 km",
+            "5,000 km",
+            "6,000 km",
+            "10,000 km"
+          ],
+          "ans": 2,
+          "tag": "BUET AE / PGCB AE",
+          "exp": "Formula:\nλ = [[v|f]] = [[3 × 10^8 m/s|50 Hz]] = 6 × 10⁶ m = ==6,000 km== (60 Hz-এ 5,000 km)।"
+        },
+        {
+          "q": "Adding 50% series capacitor compensation to a lossless transmission line increases its steady-state maximum power transfer limit P_max by:",
+          "options": [
+            "50%",
+            "66.7%",
+            "100% (Doubles P_max)",
+            "200%"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / BCS Tech EEE",
+          "exp": "Formula:\nP_max,new = [[P_max|1 − k]] = [[P_max|1 − 0.5]] = 2 P_max\n⇒ বৃদ্ধি = ==100% (Doubles P_max)==!"
+        },
+        {
+          "q": "A major operational risk associated with high series capacitor compensation in long EHV transmission lines connected to steam turbine generators is:",
+          "options": [
+            "Ferranti Effect",
+            "Sub-Synchronous Resonance (SSR)",
+            "Skin Effect",
+            "Corona discharge"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / BUET AE",
+          "exp": "Fact:\nসিরিজ ক্যাপাসিটর ও লাইনের ইন্ডাকট্যান্সের বৈদ্যুতিক রেজোন্যান্স (< 50 Hz) টারবাইন শ্যাফটের টরশনাল কম্পাঙ্কের সাথে মিলে ==Sub-Synchronous Resonance (SSR)== ঘটিয়ে শ্যাফট ভেঙে ফেলতে পারে।"
+        },
+        {
+          "q": "For two identical transmission lines (each having parameters A, B, C, D) connected in PARALLEL, the equivalent parameter B_eq is:",
+          "options": [
+            "2B",
+            "B",
+            "B / 2",
+            "B²"
+          ],
+          "ans": 2,
+          "tag": "BUET AE / DPDC AE",
+          "exp": "Parallel Identical Lines:\nA_eq = A, D_eq = D, C_eq = 2C এবং ==B_eq = [[B|2]]== (কারণ প্যারালালে সিরিজ ইম্পিড্যান্স অর্ধেক হয়)।"
+        },
+        {
+          "q": "The approximate economic breakeven distance for overhead HVDC transmission compared to HVAC is:",
+          "options": [
+            "50 – 100 km",
+            "150 – 250 km",
+            "600 – 800 km",
+            "2,500 – 3,000 km"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Fact:\nওভারহেড লাইনে HVDC-র Breakeven Distance ==600–800 km== (আর সাবমেরিন কেবলে মাত্র 40–50 km)।"
+        },
+        {
+          "q": "Which type of HVDC link is installed at the 1,000 MW Bheramara (Bangladesh) – Baharampur (India) interconnection?",
+          "options": [
+            "Monopolar Submarine HVDC",
+            "Back-to-Back HVDC Station",
+            "Long-distance ±800 kV UHVDC Overhead Line",
+            "Homopolar HVDC Link"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / BCS Tech EEE",
+          "exp": "Bangladesh Grid Fact:\nভেড়ামারায় **2 × 500 MW = 1,000 MW** ক্ষমতার ==Back-to-Back HVDC Station== রয়েছে, যা দুটি অসিনক্রোনাস জাতীয় গ্রিডকে নিরাপদে যুক্ত করে।"
+        },
+        {
+          "q": "Which of the following is NOT an advantage of HVDC over HVAC transmission?",
+          "options": [
+            "Zero skin effect and zero charging current",
+            "Ability to interconnect two asynchronous AC grids",
+            "Easy and inexpensive voltage step-up/step-down using simple transformers",
+            "No angular stability distance limit"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE / BREB AE",
+          "exp": "Concept:\nডিসিতে প্রচলিত ট্রান্সফরমার কাজ করে না; ভোল্টেজ পরিবর্তনের জন্য ব্যয়বহুল কনভার্টার স্টেশন লাগে। তাই ==Easy voltage step-up/down== HVDC-র সুবিধা নয়, বরং প্রধান সীমাবদ্ধতা।"
+        },
+        {
+          "q": "The dielectric breakdown strength of air at NTP (25°C, 76 cm Hg) is:",
+          "options": [
+            "30 kV/cm rms (21.21 kV/cm peak)",
+            "30 kV/cm peak (21.21 kV/cm rms)",
+            "15 kV/cm peak (10.6 kV/cm rms)",
+            "50 kV/cm peak (35.35 kV/cm rms)"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / BPDB AE",
+          "exp": "Standard Constant:\nNTP-তে বাতাসের ব্রেকডাউন স্ট্রেন্থ g_0 = ==30 kV/cm (peak) = [[30|√2]] = 21.21 kV/cm (rms)==।"
+        },
+        {
+          "q": "If the ambient temperature increases or the altitude of a transmission line increases (lower pressure b), the corona power loss:",
+          "options": [
+            "Decreases",
+            "Remains constant",
+            "Increases",
+            "Becomes zero"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / DESCO AE",
+          "exp": "Formula:\nδ = [[3.92 b|273 + t]]\nt বাড়লে বা b কমলে δ কমে ⇒ V_d কমে ⇒ (V − V_d)² বাড়ে ⇒ Corona Loss ==Increases==।"
+        },
+        {
+          "q": "According to Peek’s formula, corona power loss in a transmission line is proportional to:",
+          "options": [
+            "f (V − V_d)",
+            "(f + 25) (V − V_d)²",
+            "(f − 25) (V − V_d)²",
+            "f² (V − V_d)"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Peek’s Formula:\nP_c = [[242.2|δ]] (f + 25) √([[r|D]]) (V − V_d)² × 10⁻⁵\n∴ P_c ∝ ==(f + 25)(V − V_d)²=="
+        },
+        {
+          "q": "Compared to a 50 Hz AC transmission line of the same peak voltage, the corona power loss in an HVDC line is approximately:",
+          "options": [
+            "Equal",
+            "Double",
+            "One-third (1/3)",
+            "Three times"
+          ],
+          "ans": 2,
+          "tag": "BUET AE / PGCB AE",
+          "exp": "Ratio:\n[[P_DC|P_AC]] = [[0 + 25|50 + 25]] = [[25|75]] = ==[[1|3]] (One-third)==।"
+        },
+        {
+          "q": "Which of the following is the most effective method to reduce corona loss on 230 kV and 400 kV EHV transmission lines?",
+          "options": [
+            "Reducing conductor spacing",
+            "Using thinner solid copper conductors",
+            "Using Bundled Conductors to increase effective radius",
+            "Operating at higher frequency"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / BPDB AE",
+          "exp": "Mitigation:\n==Bundled Conductors== ব্যবহার করলে কার্যকর ব্যাসার্ধ অনেক বেড়ে যায় ⇒ পৃষ্ঠের ইলেকট্রিক ফিল্ড কমে ⇒ V_d বাড়ে ⇒ করোনা লস মারাত্মকভাবে কমে।"
+        },
+        {
+          "q": "If the span length L of an overhead transmission line between equal supports is doubled while tension T and weight w remain unchanged, the sag S becomes:",
+          "options": [
+            "Half",
+            "Double",
+            "4 times",
+            "8 times"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / WZPDCL AE",
+          "exp": "Formula:\nS = [[w L^2|8 T]] ∝ L²\nL দ্বিগুণ করলে S = 2² = ==4 times== হয়।"
+        },
+        {
+          "q": "A transmission line has a span of 200 m between level supports, conductor weight w = 1 kg/m, and working tension T = 2,000 kg. What is the sag S?",
+          "options": [
+            "1.25 m",
+            "2.50 m",
+            "5.00 m",
+            "10.0 m"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE / DPDC AE",
+          "exp": "Given: L = 200 m, w = 1 kg/m, T = 2,000 kg\nStep 1: S = [[w L^2|8 T]] = [[1 × 200^2|8 × 2,000]] = [[40,000|16,000]] = ==2.50 m=="
+        },
+        {
+          "q": "When an overhead conductor carries ice weight w_i (vertical) and experiences wind force w_w (horizontal), the total resultant weight per unit length w_t is:",
+          "options": [
+            "w + w_i + w_w",
+            "√(w² + w_i² + w_w²)",
+            "√((w + w_i)² + w_w²)",
+            "√((w + w_w)² + w_i²)"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / NESCO AE",
+          "exp": "Vector Addition:\nউল্লম্ব বল = (w + w_i) এবং অনুভূমিক বল = w_w (90° কোণে)\n∴ w_t = ==√((w + w_i)² + w_w²)==।"
+        },
+        {
+          "q": "Stockbridge dampers are installed near the suspension clamps of overhead transmission lines to suppress:",
+          "options": [
+            "Corona discharge",
+            "Ferranti overvoltage",
+            "Aeolian vibrations caused by light winds",
+            "Switching surges"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / BREB AE",
+          "exp": "Fact:\nমৃদু বাতাসে তারের উচ্চ-কম্পাঙ্ক কম্পন (==Aeolian vibrations==) দমন করে কন্ডাক্টর ফ্যাটিগ ঠেকাতে Stockbridge dampers ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Pin-type insulators are generally NOT economical or practical for transmission voltages above:",
+          "options": [
+            "11 kV",
+            "33 kV",
+            "132 kV",
+            "230 kV"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE / BREB AE",
+          "exp": "Fact:\n==33 kV==-এর ওপরে পিন ইনসুলেটর অত্যন্ত ভারী, ভঙ্গুর ও ব্যয়বহুল হয়ে যায়; তাই 33 kV-এর ওপরে Suspension Insulator ব্যবহৃত হয়।"
+        },
+        {
+          "q": "In a string of suspension insulators supporting an overhead conductor, the maximum voltage drop ALWAYS occurs across the unit:",
+          "options": [
+            "Nearest to the tower cross-arm",
+            "In the exact middle of the string",
+            "Nearest to the line conductor (bottom unit)",
+            "Equally across all units"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / PGCB AE",
+          "exp": "Concept:\nশান্ট ক্যাপাসিট্যান্স C_1-এর কারেন্ট যোগ হতে থাকায় নিচের ডিস্কে সর্বোচ্চ কারেন্ট যায় ⇒ ==Nearest to the line conductor (bottom unit)==-এ সর্বোচ্চ ভোল্টেজ ড্রপ হয়।"
+        },
+        {
+          "q": "If a string of suspension insulators is used on an HVDC transmission line (steady-state DC), the string efficiency is theoretically:",
+          "options": [
+            "50%",
+            "75%",
+            "86.7%",
+            "100%"
+          ],
+          "ans": 3,
+          "tag": "BUET AE / PGCB AE",
+          "exp": "Concept:\nDC-তে ক্যাপাসিটিভ শান্ট কারেন্ট শূন্য (f = 0 ⇒ X_C = ∞); সব ডিস্কে সমান ভোল্টেজ বণ্টিত হয় ⇒ String Efficiency = ==100%==!"
+        },
+        {
+          "q": "A 2-disc suspension insulator string has shunt-to-self capacitance ratio K = C_1 / C = 0.2. What is its String Efficiency?",
+          "options": [
+            "75.0%",
+            "83.3%",
+            "91.7%",
+            "100%"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / DPDC AE",
+          "exp": "Given: n = 2, K = 0.2\nStep 1: V_2 = V_1(1 + K) = 1.2 V_1  |  V = V_1 + V_2 = 2.2 V_1\nStep 2: η = [[V|2 V_2]] × 100% = [[2.2 V_1|2 × 1.2 V_1]] × 100% = [[2.2|2.4]] × 100% = ==91.67%=="
+        },
+        {
+          "q": "How does a Guard Ring (Grading Ring) improve the string efficiency of a suspension insulator string?",
+          "options": [
+            "By increasing the resistance of the porcelain discs",
+            "By creating capacitance to the line conductor that cancels the pin-to-earth shunt charging currents",
+            "By short-circuiting the bottom disc",
+            "By reducing the tower height"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE / DESCO AE",
+          "exp": "Mechanism:\nগার্ড রিং পিন ও লাইন কন্ডাক্টরের মধ্যে ক্যাপাসিট্যান্স তৈরি করে, যার চার্জিং কারেন্ট ==পিন-টু-আর্থ শান্ট কারেন্টকে বাতিল করে দেয়== ⇒ প্রতিটি ডিস্কে সমান ভোল্টেজ পড়ে।"
+        },
+        {
+          "q": "In an underground cable, the correct order of layers from the conductor outwards is:",
+          "options": [
+            "Conductor → Bedding → Insulation → Sheath → Armouring → Serving",
+            "Conductor → Insulation → Metallic Sheath → Bedding → Armouring → Serving",
+            "Conductor → Insulation → Armouring → Bedding → Metallic Sheath → Serving",
+            "Conductor → Metallic Sheath → Insulation → Bedding → Serving → Armouring"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE / DPDC AE",
+          "exp": "Mnemonic (C-I-M-B-A-S):\n==Conductor → Insulation → Metallic Sheath → Bedding → Armouring → Serving==।"
+        },
+        {
+          "q": "In a single-core underground cable of conductor radius r and inner sheath radius R, the maximum electric stress g_max occurs at:",
+          "options": [
+            "The inner surface of the lead sheath (x = R)",
+            "Midway between conductor and sheath",
+            "The surface of the conductor (x = r)",
+            "Uniformly throughout the insulation"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE / DESCO AE",
+          "exp": "Formula:\ng_x = [[V|x ln(R / r)]] ∝ [[1|x]]\nx সর্বনিম্ন হলে g_x সর্বোচ্চ ⇒ ==Surface of the conductor (x = r)==-এ g_max ঘটে।"
+        },
+        {
+          "q": "For a single-core underground cable of fixed sheath radius R and voltage V, the maximum electric stress is minimized when the ratio R / r equals:",
+          "options": [
+            "1.414 (√2)",
+            "2.000",
+            "2.718 (e)",
+            "3.142 (π)"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / DPDC AE",
+          "exp": "Optimum Condition:\n[[d(g_max)|dr]] = 0 ⇒ ln([[R|r]]) = 1 ⇒ ==[[R|r]] = e = 2.718==।"
+        },
+        {
+          "q": "If the length of an underground cable is doubled, its total insulation resistance R_i becomes:",
+          "options": [
+            "Double",
+            "Four times",
+            "Half",
+            "Unchanged"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE / NESCO AE",
+          "exp": "Formula:\nR_i = [[ρ|2π l]] ln([[R|r]]) ∝ [[1|l]]\nদৈর্ঘ্য দ্বিগুণ হলে লিকেজ পাথ প্যারালালে দ্বিগুণ হয় ⇒ R_i ==Half (অর্ধেক)== হয়!"
+        },
+        {
+          "q": "In Capacitance Grading of an underground cable using three concentric dielectric layers (ε_1 inner, ε_2 middle, ε_3 outer), the permittivities must satisfy:",
+          "options": [
+            "ε_1 < ε_2 < ε_3",
+            "ε_1 > ε_2 > ε_3",
+            "ε_1 = ε_2 = ε_3",
+            "ε_1 = ε_3 > ε_2"
+          ],
+          "ans": 1,
+          "tag": "BUET AE / DPDC AE",
+          "exp": "Condition:\nসমান g_max পেতে ε_1 r = ε_2 r_1 = ε_3 r_2।\nযেহেতু r < r_1 < r_2, তাই অবশ্যই ==ε_1 > ε_2 > ε_3== হতে হবে।"
+        },
+        {
+          "q": "For a 3-core belted underground cable with core-to-sheath capacitance C_s and core-to-core capacitance C_c, the equivalent star capacitance per phase C_N is:",
+          "options": [
+            "C_s + C_c",
+            "C_s + 2 C_c",
+            "C_s + 3 C_c",
+            "3 C_s + C_c"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE / DPDC AE",
+          "exp": "Delta-to-Star Conversion:\nডেল্টায় থাকা ৩টি C_c-কে স্টারে রূপান্তর করলে প্রতি ফেজে 3 C_c হয় এবং তা C_s-এর সাথে প্যারালালে থাকে ⇒ ==C_N = C_s + 3 C_c==।"
+        },
+        {
+          "q": "একটি 132 kV, 100 MVA থ্রি-ফেজ সিস্টেমের বেস ইম্পিড্যান্স (Z_base) কত?",
+          "options": [
+            "132.00 Ω",
+            "174.24 Ω",
+            "100.56 Ω",
+            "301.79 Ω"
+          ],
+          "ans": 1,
+          "tag": "PGCB & BCS Tech EEE",
+          "exp": "Given Data: kV_base = 132 kV, MVA_base = 100 MVA\nFormula: Z_base = [[(kV_base)²|MVA_base]]\nStep 1: Z_base = [[132²|100]] = [[17424|100]] = 174.24 Ω\nAnswer: ==174.24 Ω==।"
+        },
+        {
+          "q": "একটি 20 MVA, 11 kV জেনারেটরের রিঅ্যাক্ট্যান্স 0.15 p.u.। 100 MVA, 11 kV নতুন বেসে এর পার-ইউনিট রিঅ্যাক্ট্যান্স কত হবে?",
+          "options": [
+            "0.03 p.u.",
+            "0.30 p.u.",
+            "0.75 p.u.",
+            "1.50 p.u."
+          ],
+          "ans": 2,
+          "tag": "BUET & BPDB AE",
+          "exp": "Given Data: X_old = 0.15 p.u., MVA_old = 20, MVA_new = 100, kV_old = kV_new = 11 kV\nFormula: X_new = X_old × ([[kV_old|kV_new]])² × [[MVA_new|MVA_old]]\nStep 1: X_new = 0.15 × 1² × [[100|20]] = 0.15 × 5 = 0.75 p.u.\nAnswer: ==0.75 p.u.==।"
+        },
+        {
+          "q": "একটি ট্রান্সফরমারের রিঅ্যাক্ট্যান্স 25 MVA, 11 kV বেসে 0.10 p.u.। 50 MVA, 22 kV নতুন বেসে এর পার-ইউনিট রিঅ্যাক্ট্যান্স কত হবে?",
+          "options": [
+            "0.05 p.u.",
+            "0.10 p.u.",
+            "0.20 p.u.",
+            "0.80 p.u."
+          ],
+          "ans": 0,
+          "tag": "PGCB & DESCO AE",
+          "exp": "Given Data: X_old = 0.10 p.u., MVA_old = 25, kV_old = 11, MVA_new = 50, kV_new = 22\nFormula: X_new = X_old × ([[kV_old|kV_new]])² × [[MVA_new|MVA_old]]\nStep 1: X_new = 0.10 × ([[11|22]])² × [[50|25]] = 0.10 × [[1|4]] × 2 = 0.05 p.u.\nAnswer: ==0.05 p.u.==।"
+        },
+        {
+          "q": "যদি ভোল্টেজ বেস ট্রান্সফরমারের রেটেড টার্নস রেশিও অনুযায়ী নির্বাচন করা হয়, তবে HV ও LV পাশ থেকে পরিমাপকৃত ট্রান্সফরমারের পার-ইউনিট ইম্পিড্যান্সের সম্পর্ক কী?",
+          "options": [
+            "HV পাশে a² গুণ বেশি",
+            "LV পাশে a² গুণ বেশি",
+            "উভয় পাশে হুবহু সমান",
+            "√3 গুণ ভিন্ন"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE Written",
+          "exp": "Concept:\n• Z_eq,HV = a² Z_eq,LV এবং Z_base,HV = a² Z_base,LV\n• Z_pu,HV = [[a² Z_eq,LV|a² Z_base,LV]] = Z_pu,LV\nAnswer: ==উভয় পাশে হুবহু সমান==।"
+        },
+        {
+          "q": "একটি 50 MVA, 230 kV থ্রি-ফেজ গ্রিডের বেস কারেন্ট (I_base) কত?",
+          "options": [
+            "125.51 A",
+            "217.39 A",
+            "376.53 A",
+            "62.76 A"
+          ],
+          "ans": 0,
+          "tag": "PGCB & NWPGCL AE",
+          "exp": "Given Data: S_base = 50 MVA = 50 × 10⁶ VA, V_base = 230 kV = 230 × 10³ V\nFormula: I_base = [[S_base|√3 V_base]]\nStep 1: I_base = [[50 × 10³|1.73205 × 230]] = [[50000|398.372]] = 125.51 A\nAnswer: ==125.51 A==।"
+        },
+        {
+          "q": "একটি 100 MVA, 11 kV বেস সিস্টেমে 0.242 Ω ওহমিক রিঅ্যাক্ট্যান্সের পার-ইউনিট মান কত?",
+          "options": [
+            "0.10 p.u.",
+            "0.20 p.u.",
+            "0.242 p.u.",
+            "0.40 p.u."
+          ],
+          "ans": 1,
+          "tag": "DPDC & BREB AE",
+          "exp": "Given Data: Z_Ω = 0.242 Ω, kV_base = 11 kV, MVA_base = 100 MVA\nFormula: Z_base = [[kV²|MVA]],  Z_pu = [[Z_Ω|Z_base]]\nStep 1: Z_base = [[11²|100]] = 1.21 Ω\nStep 2: Z_pu = [[0.242|1.21]] = 0.20 p.u.\nAnswer: ==0.20 p.u.==।"
+        },
+        {
+          "q": "একটি n-বাস নেটওয়ার্কের বাস অ্যাডমিট্যান্স ম্যাট্রিক্স (Y_bus)-এর অফ-ডায়াগোনাল উপাদান Y_ij (i ≠ j) কী নির্দেশ করে?",
+          "options": [
+            "বাস i-এ যুক্ত সব অ্যাডমিট্যান্সের যোগফল",
+            "বাস i ও j-এর মধ্যকার সংযোগকারী অ্যাডমিট্যান্সের ধনাত্মক মান (+y_ij)",
+            "বাস i ও j-এর মধ্যকার সংযোগকারী অ্যাডমিট্যান্সের ঋণাত্মক মান (−y_ij)",
+            "বাস i-এর থেভেনিন ইম্পিড্যান্স"
+          ],
+          "ans": 2,
+          "tag": "BUET & EGCB AE",
+          "exp": "Direct Inspection Rule:\n• ডায়াগোনাল উপাদান: Y_ii = Σ y_ij (বাস i-এ যুক্ত সব অ্যাডমিট্যান্সের যোগফল)\n• অফ-ডায়াগোনাল উপাদান: Y_ij = −y_ij\nAnswer: ==বাস i ও j-এর মধ্যকার সংযোগকারী অ্যাডমিট্যান্সের ঋণাত্মক মান (−y_ij)==।"
+        },
+        {
+          "q": "যদি বাস ১ ও বাস ২-এর মধ্যকার ট্রান্সমিশন লাইনের ইম্পিড্যান্স z_12 = j0.25 p.u. হয়, তবে Y_bus ম্যাট্রিক্সে Y_12-এর মান কত হবে?",
+          "options": [
+            "−j4.0 p.u.",
+            "+j4.0 p.u.",
+            "−j0.25 p.u.",
+            "+j0.25 p.u."
+          ],
+          "ans": 1,
+          "tag": "PGCB & NESCO AE",
+          "exp": "Given Data: z_12 = j0.25 p.u.\nStep 1: প্রিমিটিভ অ্যাডমিট্যান্স y_12 = [[1|j0.25]] = −j4.0 p.u.\nStep 2: অফ-ডায়াগোনাল Y_12 = −y_12 = −(−j4.0) = +j4.0 p.u.\nAnswer: ==+j4.0 p.u.==।"
+        },
+        {
+          "q": "একটি ২০-বাস পাওয়ার সিস্টেমে ৩০টি ট্রান্সমিশন লাইন আছে। Y_bus ম্যাট্রিক্সের স্পার্সিটি (শূন্য উপাদানের শতকরা হার) কত?",
+          "options": [
+            "60%",
+            "75%",
+            "80%",
+            "85%"
+          ],
+          "ans": 2,
+          "tag": "BUET & BCS Tech EEE",
+          "exp": "Given Data: N = 20, L = 30\nFormula: Sparsity = [[N² − (N + 2L)|N²]] × 100%\nStep 1: মোট উপাদান = 20² = 400; অশূন্য উপাদান = 20 + 2(30) = 80\nStep 2: শূন্য উপাদান = 400 − 80 = 320 ⇒ Sparsity = [[320|400]] × 100% = 80%\nAnswer: ==80%==।"
+        },
+        {
+          "q": "লোড ফ্লো বিশ্লেষণে Y_bus এবং শর্ট-সার্কিট ফল্ট বিশ্লেষণে Z_bus ব্যবহৃত হওয়ার প্রধান কারণ কী?",
+          "options": [
+            "Y_bus ঘন (Dense) এবং Z_bus স্পার্স (Sparse)",
+            "Y_bus অত্যন্ত স্পার্স ও সহজে গঠনযোগ্য, আর Z_bus-এর কর্ণ উপাদান সরাসরি থেভেনিন ইম্পিড্যান্স দেয়",
+            "Z_bus কখনো প্রতিসম নয়",
+            "Y_bus-এ কোনো শূন্য উপাদান থাকে না"
+          ],
+          "ans": 1,
+          "tag": "APSCL & BPDB AE",
+          "exp": "Concept:\n• Y_bus হলো অত্যন্ত স্পার্স (৮৫–৯৭% শূন্য) এবং ইন্সপেকশন দিয়ে সহজে তৈরি হয় → লোড ফ্লো-তে আদর্শ।\n• Z_bus = Y_bus⁻¹ ঘন (Dense) ম্যাট্রিক্স যার কর্ণ উপাদান Z_kk = Z_th → শর্ট-সার্কিট কারেন্ট I_f = [[V_f|Z_kk]] সরাসরি নির্ণয় করা যায়।\nAnswer: ==Y_bus অত্যন্ত স্পার্স ও সহজে গঠনযোগ্য, আর Z_bus-এর কর্ণ উপাদান সরাসরি থেভেনিন ইম্পিড্যান্স দেয়==।"
+        },
+        {
+          "q": "লোড ফ্লো বিশ্লেষণে স্ল্যাক বাসে (Slack / Swing Bus) কোন দুটি রাশি আগে থেকে নির্দিষ্ট (Specified) থাকে?",
+          "options": [
+            "P এবং Q",
+            "P এবং |V|",
+            "|V| এবং δ",
+            "Q এবং δ"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech & PGCB AE",
+          "exp": "Bus Classification:\n• Slack Bus: |V| এবং δ (= 0°) নির্দিষ্ট; P ও Q অজানা (সিস্টেম লস ব্যালান্স করে)।\nAnswer: ==|V| এবং δ==।"
+        },
+        {
+          "q": "লোড ফ্লো বিশ্লেষণে একটি ভোল্টেজ-কন্ট্রোল্ড বা জেনারেটর বাসে (PV Bus) কোন দুটি রাশি নির্ণয় করতে হয় (অজানা)?",
+          "options": [
+            "P এবং |V|",
+            "Q এবং δ",
+            "|V| এবং δ",
+            "P এবং Q"
+          ],
+          "ans": 1,
+          "tag": "DESCO & DPDC AE",
+          "exp": "Bus Classification:\n• PV Bus: P ও |V| নির্দিষ্ট (জানা); তাই বাকি ২টি রাশি Q এবং δ অজানা।\nAnswer: ==Q এবং δ==।"
+        },
+        {
+          "q": "লোড ফ্লো বিশ্লেষণে একটি স্ল্যাক বাস রাখা অপরিহার্য কেন?",
+          "options": [
+            "গ্রিডের ফ্রিকোয়েন্সি ৬০ Hz করার জন্য",
+            "সমাধানের আগে ট্রান্সমিশন লস অজানা থাকায় পাওয়ার ব্যালান্স নিশ্চিত করতে এবং ফেজ রেফারেন্স দিতে",
+            "সব বাসের ভোল্টেজ শূন্য করার জন্য",
+            "রিঅ্যাক্ট্যান্স বাতিল করার জন্য"
+          ],
+          "ans": 1,
+          "tag": "PGCB & NWPGCL AE",
+          "exp": "Concept:\n• লোড ফ্লো সমাধানের পূর্বে লাইনের I²R লস জানা থাকে না। স্ল্যাক বাস অজানা P_loss ও Q_loss বহন করে ΣP_G = ΣP_D + P_loss ব্যালান্স রাখে এবং δ = 0° রেফারেন্স দেয়।\nAnswer: ==সমাধানের আগে ট্রান্সমিশন লস অজানা থাকায় পাওয়ার ব্যালান্স নিশ্চিত করতে এবং ফেজ রেফারেন্স দিতে==।"
+        },
+        {
+          "q": "লোড ফ্লো ইটারেশন চলাকালে যদি কোনো PV বাসের প্রতিঘাতি ক্ষমতা (Q) তার সর্বোচ্চ সীমা Q_max অতিক্রম করে, তবে বাসটি কোন বাসে রূপান্তরিত হয়?",
+          "options": [
+            "Slack বাসে",
+            "PQ (লোড) বাসে",
+            "ওপেন-সার্কিট বাসে",
+            "গ্রাউন্ডেড বাসে"
+          ],
+          "ans": 1,
+          "tag": "BUET & WZPDCL AE",
+          "exp": "Concept:\n• Q > Q_max হলে Q = Q_max স্থির করে (Clamp) ভোল্টেজ |V| মুক্ত করা হয়। এখন P ও Q নির্দিষ্ট ⇒ বাসটি PQ বাসে রূপান্তরিত হয়!\nAnswer: ==PQ (লোড) বাসে==।"
+        },
+        {
+          "q": "একটি ১০-বাস পাওয়ার সিস্টেমে ১টি স্ল্যাক বাস, ৩টি PV বাস এবং ৬টি PQ বাস আছে। নিউটন-র‍্যাফসন লোড ফ্লো-এর জ্যাকোবিয়ান ম্যাট্রিক্সের মাত্রা কত হবে?",
+          "options": [
+            "18 × 18",
+            "15 × 15",
+            "12 × 12",
+            "10 × 10"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE & PGCB AE",
+          "exp": "Given Data: N = 10, m (PV বাস) = 3\nFormula: Jacobian Size = (2N − 2 − m) × (2N − 2 − m)\nStep 1: 2(10) − 2 − 3 = 20 − 5 = 15\nAnswer: ==15 × 15==।"
+        },
+        {
+          "q": "একটি ५०-বাস (50-Bus) পাওয়ার সিস্টেমে ১০টি PV বাস ও ১টি স্ল্যাক বাস থাকলে নিউটন-র‍্যাফসন জ্যাকোবিয়ানের J_4 (∂Q/∂|V|) সাব-ম্যাট্রিক্সের মাত্রা কত?",
+          "options": [
+            "49 × 49",
+            "39 × 39",
+            "88 × 88",
+            "49 × 39"
+          ],
+          "ans": 1,
+          "tag": "BUET & BPDB AE",
+          "exp": "Given Data: N = 50, m = 10 ⇒ PQ বাস = N − 1 − m = 50 − 1 − 10 = 39\nFormula: J_4 = [[∂Q|∂|V|]] এর মাত্রা = (PQ বাস) × (PQ বাস) = (N − 1 − m) × (N − 1 − m)\nStep 1: 39 × 39\nAnswer: ==39 × 39==।"
+        },
+        {
+          "q": "গাউস-সিডেল (GS) লোড ফ্লো পদ্ধতিতে কনভার্জেন্স দ্রুততর করতে অ্যাক্সেলারেশন ফ্যাক্টর (α)-এর আদর্শ মান সাধারণত কত নেওয়া হয়?",
+          "options": [
+            "0.2 থেকে 0.5",
+            "1.4 থেকে 1.6",
+            "2.5 থেকে 3.0",
+            "5.0 থেকে 10.0"
+          ],
+          "ans": 1,
+          "tag": "BREB & EGCB AE",
+          "exp": "Concept:\n• GS পদ্ধতিতে V_acc = V^(k) + α(V^(k+1) − V^(k))। α = 1.4 থেকে 1.6 (প্রায় 1.6) দ্রুততম কনভার্জেন্স দেয়; α ≥ 2 হলে সমাধান অস্থিতিশীল হয়ে ডাইভার্জ করে!\nAnswer: ==1.4 থেকে 1.6==।"
+        },
+        {
+          "q": "নিউটন-র‍্যাফসন (NR) লোড ফ্লো পদ্ধতির সবচেয়ে বড় গাণিতিক সুবিধা কী?",
+          "options": [
+            "কোনো ম্যাট্রিক্স ইনভার্সন লাগে না",
+            "এর দ্বিঘাত (Quadratic) কনভার্জেন্স আছে এবং ইটারেশন সংখ্যা বাস সংখ্যার (N) ওপর নির্ভরশীল নয়",
+            "এটি কেবল ছোট সিস্টেমে কাজ করে",
+            "এর মেমোরি চাহিদা গাউস-সিডেলের চেয়ে কম"
+          ],
+          "ans": 1,
+          "tag": "PGCB & APSCL AE",
+          "exp": "Concept:\n• NR-এর কনভার্জেন্স দ্বিঘাত (Quadratic) — ফলে ১০ বাস হোক বা ২০০০ বাস, মাত্র ৩–৫ ইটারেশনেই কনভার্জ করে (N-নিরপেক্ষ)।\nAnswer: ==এর দ্বিঘাত (Quadratic) কনভার্জেন্স আছে এবং ইটারেশন সংখ্যা বাস সংখ্যার (N) ওপর নির্ভরশীল নয়==।"
+        },
+        {
+          "q": "ফাস্ট ডিকাপল্ড লোড ফ্লো (FDLF) পদ্ধতিতে জ্যাকোবিয়ান ম্যাট্রিক্সের কোন দুটি সাব-ম্যাট্রিক্সকে শূন্য ধরা হয়?",
+          "options": [
+            "J_1 এবং J_4",
+            "J_2 এবং J_3",
+            "J_1 এবং J_2",
+            "J_3 এবং J_4"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech & BUET AE",
+          "exp": "Concept:\n• উচ্চ-ভোল্টেজ লাইনে X ≫ R হওয়ায় P–|V| এবং Q–δ ক্রস-কাপলিং অত্যন্ত দুর্বল ⇒ J_2 = [[∂P|∂|V|]] ≈ 0 এবং J_3 = [[∂Q|∂δ]] ≈ 0 ধরা হয়!\nAnswer: ==J_2 এবং J_3==।"
+        },
+        {
+          "q": "একটি হাই-ভোল্টেজ ট্রান্সমিশন লাইনের (X ≫ R) ক্ষেত্রে কোন ভৌত সম্পর্কটি সবচেয়ে শক্তিশালীভাবে ডিকাপল্ড থাকে?",
+          "options": [
+            "সক্রিয় ক্ষমতা P ↔ ভোল্টেজ মান |V| এবং প্রতিঘাতি ক্ষমতা Q ↔ ফেজ কোণ δ",
+            "সক্রিয় ক্ষমতা P ↔ ফেজ কোণ δ এবং প্রতিঘাতি ক্ষমতা Q ↔ ভোল্টেজ মান |V|",
+            "P এবং Q উভয়ই কেবল R-এর ওপর নির্ভরশীল",
+            "P এবং Q-এর সাথে ভোল্টেজের কোনো সম্পর্ক নেই"
+          ],
+          "ans": 1,
+          "tag": "PGCB & DESCO AE",
+          "exp": "Power Transfer Physics:\n• P ≈ [[V_1 V_2|X]] sin δ (প্রধানত কোণ δ-নির্ভর)\n• Q ≈ [[V_1(V_1 − V_2)|X]] (প্রধানত ভোল্টেজ মান |V|-নির্ভর)\nAnswer: ==সক্রিয় ক্ষমতা P ↔ ফেজ কোণ δ এবং প্রতিঘাতি ক্ষমতা Q ↔ ভোল্টেজ মান |V|==।"
+        },
+        {
+          "q": "একটি 100 MVA বেস সিস্টেমে ফল্ট বিন্দুতে সমতুল্য থেভেনিন রিঅ্যাক্ট্যান্স X_th = 0.25 p.u. হলে ওই বিন্দুতে শর্ট-সার্কিট ফল্ট MVA কত?",
+          "options": [
+            "25 MVA",
+            "250 MVA",
+            "400 MVA",
+            "500 MVA"
+          ],
+          "ans": 2,
+          "tag": "PGCB & BCS Tech EEE",
+          "exp": "Given Data: MVA_base = 100 MVA, X_th,pu = 0.25 p.u.\nFormula: MVA_sc = [[MVA_base|X_th,pu]]\nStep 1: MVA_sc = [[100|0.25]] = 400 MVA\nAnswer: ==400 MVA==।"
+        },
+        {
+          "q": "একটি 50 MVA, 11 kV জেনারেটরের সাব-ট্রানজিয়েন্ট রিঅ্যাক্ট্যান্স 20%। এর টার্মিনালে সুষম ৩-ফেজ শর্ট-সার্কিট হলে ফল্ট MVA কত হবে?",
+          "options": [
+            "100 MVA",
+            "200 MVA",
+            "250 MVA",
+            "500 MVA"
+          ],
+          "ans": 2,
+          "tag": "BPDB & BUET AE",
+          "exp": "Given Data: MVA_base = 50 MVA, X″ = 20% = 0.20 p.u.\nFormula: MVA_sc = [[MVA_base|X″]]\nStep 1: MVA_sc = [[50|0.20]] = 250 MVA\nAnswer: ==250 MVA==।"
+        },
+        {
+          "q": "সিঙ্ক্রোনাস জেনারেটরের তিনটি রিঅ্যাক্ট্যান্স (X_d″, X_d′ এবং X_d)-এর সঠিক ক্রম কোনটি?",
+          "options": [
+            "X_d < X_d′ < X_d″",
+            "X_d″ < X_d′ < X_d",
+            "X_d′ < X_d″ < X_d",
+            "X_d″ = X_d′ = X_d"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech & NWPGCL AE",
+          "exp": "Concept:\n• শুরুতে ড্যাম্পার + ফিল্ড ফ্লাক্স আটকায় ⇒ X_d″ সর্বনিম্ন; এরপর কেবল ফিল্ড ⇒ X_d′ মাঝারি; শেষে পূর্ণ আর্মেচার রিঅ্যাকশন ⇒ X_d সর্বোচ্চ।\n• ∴ X_d″ < X_d′ < X_d\nAnswer: ==X_d″ < X_d′ < X_d==।"
+        },
+        {
+          "q": "একটি সার্কিট ব্রেকারের সুষম ব্রেকিং কারেন্ট (I_sym,rms) 20 kA হলে এর রেটেড পিক মেকিং কারেন্ট (Making Current) কত?",
+          "options": [
+            "20.0 kA",
+            "28.3 kA",
+            "36.0 kA",
+            "51.0 kA"
+          ],
+          "ans": 3,
+          "tag": "PGCB & DESCO AE",
+          "exp": "Given Data: I_sym,rms = 20 kA\nFormula: I_making = 2.55 × I_sym,rms (= 1.8 × √2 × I_sym,rms)\nStep 1: I_making = 2.55 × 20 = 51.0 kA (Peak)\nAnswer: ==51.0 kA==।"
+        },
+        {
+          "q": "একটি 33 kV, 3-ফেজ সাবস্টেশনে শর্ট-সার্কিট ক্ষমতা 500 MVA হলে সুষম শর্ট-সার্কিট কারেন্ট কত?",
+          "options": [
+            "4.37 kA",
+            "8.75 kA",
+            "15.15 kA",
+            "26.24 kA"
+          ],
+          "ans": 1,
+          "tag": "DPDC & BREB AE",
+          "exp": "Given Data: MVA_sc = 500 MVA, V_L = 33 kV\nFormula: I_f = [[MVA_sc|√3 × kV_L]]\nStep 1: I_f = [[500|1.73205 × 33]] = [[500|57.1577]] = 8.748 kA ≈ 8.75 kA\nAnswer: ==8.75 kA==।"
+        },
+        {
+          "q": "ভোল্টেজ ওয়েভফর্মের কোন মুহূর্তে ৩-ফেজ শর্ট-সার্কিট ঘটলে ডিসি অফসেট (DC Offset) কারেন্ট সর্বোচ্চ হয়?",
+          "options": [
+            "ভোল্টেজ যখন সর্বোচ্চ (Peak) মানে থাকে",
+            "ভোল্টেজ যখন শূন্য অতিক্রম করে (Zero Crossing)",
+            "ভোল্টেজ যখন ৪৫° কোণে থাকে",
+            "ডিসি অফসেট ভোল্টেজ কোণের ওপর নির্ভর করে না"
+          ],
+          "ans": 1,
+          "tag": "BUET & EGCB AE",
+          "exp": "Physics:\n• শর্ট-সার্কিট পথ অত্যন্ত ইনডাক্টিভ (φ ≈ 90°) ⇒ স্টেডি এসি কারেন্ট ভোল্টেজ থেকে ৯০° পেছনে থাকে। ভোল্টেজ শূন্যে (t = 0) থাকলে এসি কারেন্টের মান −I_m হয়; শূন্য কারেন্ট শর্ত পূরণে সমান ও বিপরীত সর্বোচ্চ DC অফসেট (+I_m = √2 I_sym) সৃষ্টি হয়!\nAnswer: ==ভোল্টেজ যখন শূন্য অতিক্রম করে (Zero Crossing)==।"
+        },
+        {
+          "q": "কারেন্ট-লিমিটিং রিঅ্যাক্টর কেন সাধারণত এয়ার-কোর (Air-Core) হিসেবে নির্মাণ করা হয়?",
+          "options": [
+            "ওজন বাড়ানোর জন্য",
+            "উচ্চ শর্ট-সার্কিট কারেন্টে চৌম্বকীয় স্যাচুরেশন এড়িয়ে রিঅ্যাক্ট্যান্স ধ্রুবক রাখার জন্য",
+            "রেজিস্ট্যান্স অনেক বেশি রাখার জন্য",
+            "কোর লস বাড়ানোর জন্য"
+          ],
+          "ans": 1,
+          "tag": "PGCB & APSCL AE",
+          "exp": "Concept:\n• আয়রন-কোর থাকলে তীব্র শর্ট-সার্কিট কারেন্টে কোর স্যাচুরেটেড হয়ে ইন্ডাক্ট্যান্স কমে যাবে এবং ফল্ট কারেন্ট সীমিত করতে ব্যর্থ হবে। এয়ার-কোরে B–H লেখচিত্র রৈখিক থাকায় L সর্বদা ধ্রুবক থাকে!\nAnswer: ==উচ্চ শর্ট-সার্কিট কারেন্টে চৌম্বকীয় স্যাচুরেশন এড়িয়ে রিঅ্যাক্ট্যান্স ধ্রুবক রাখার জন্য==।"
+        },
+        {
+          "q": "কোন বাস-বার রিঅ্যাক্টর বিন্যাসে নতুন জেনারেটর সেকশন যোগ করলেও শর্ট-সার্কিট কারেন্ট একটি নির্দিষ্ট সীমার বেশি বাড়ে না?",
+          "options": [
+            "জেনারেটর রিঅ্যাক্টর",
+            "ফিডার রিঅ্যাক্টর",
+            "টাই-বার সিস্টেম (Tie-Bar System)",
+            "কোনো রিঅ্যাক্টর ছাড়া সলিড বাস"
+          ],
+          "ans": 2,
+          "tag": "BPDB & NWPGCL AE",
+          "exp": "Concept:\n• টাই-বার সিস্টেমে প্রতিটি সেকশন একটি রিঅ্যাক্টর হয়ে কমন টাই-বারে যুক্ত থাকে, তাই সেকশন সংখ্যা বাড়লেও ফল্টের ওপর কার্যকর রিঅ্যাক্ট্যান্স সীমার নিচে নামে না।\nAnswer: ==টাই-বার সিস্টেম (Tie-Bar System)==।"
+        },
+        {
+          "q": "দুটি শাখা প্যারালালে একটি বাসে যুক্ত আছে যাদের একক ফল্ট MVA যথাক্রমে 300 MVA এবং 200 MVA। ওই বাসে সম্মিলিত ৩-ফেজ ফল্ট MVA কত?",
+          "options": [
+            "120 MVA",
+            "250 MVA",
+            "500 MVA",
+            "600 MVA"
+          ],
+          "ans": 2,
+          "tag": "NESCO & WZPDCL AE",
+          "exp": "MVA Method Shortcut:\n• প্যারালাল শাখায় ফল্ট MVA সরাসরি যোগ হয়: MVA_total = MVA_1 + MVA_2\nStep 1: MVA_total = 300 + 200 = 500 MVA\nAnswer: ==500 MVA==।"
+        },
+        {
+          "q": "একটি সিস্টেমের ফল্ট লেভেল 1000 MVA-কে একটি 250 MVA ট্রান্সফরমারের (অর্থাৎ ট্রান্সফরমারের নিজস্ব ফল্ট MVA = 250 MVA) মাধ্যমে সিরিজে নিলে লোড পাশে সম্মিলিত ফল্ট MVA কত হবে?",
+          "options": [
+            "1250 MVA",
+            "750 MVA",
+            "200 MVA",
+            "500 MVA"
+          ],
+          "ans": 2,
+          "tag": "PGCB & BUET AE",
+          "exp": "MVA Method (Series):\n• সিরিজে থাকলে: MVA_eq = [[MVA_1 × MVA_2|MVA_1 + MVA_2]]\nStep 1: MVA_eq = [[1000 × 250|1000 + 250]] = [[250000|1250]] = 200 MVA\nAnswer: ==200 MVA==।"
+        },
+        {
+          "q": "ফর্টেস্কিউয়ের অপারেটর a = 1∠120° হলে (1 + a + a²) এবং (a − a²)-এর মান যথাক্রমে কত?",
+          "options": [
+            "1 এবং j√3",
+            "0 এবং j√3",
+            "0 এবং −j√3",
+            "3 এবং 0"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE Written",
+          "exp": "Identities:\n• a = −0.5 + j0.866, a² = −0.5 − j0.866\n• 1 + a + a² = 1 − 0.5 + j0.866 − 0.5 − j0.866 = 0\n• a − a² = (−0.5 + j0.866) − (−0.5 − j0.866) = +j1.732 = +j√3\nAnswer: ==0 এবং j√3==।"
+        },
+        {
+          "q": "একটি ৩-ফেজ ৪-তার সিস্টেমে নিউট্রাল কারেন্ট I_n = 18∠30° A প্রবাহিত হলে প্রতিটি ফেজের জিরো-সিকুয়েন্স কারেন্ট (I_a0) কত?",
+          "options": [
+            "54∠30° A",
+            "18∠30° A",
+            "6∠30° A",
+            "0 A"
+          ],
+          "ans": 2,
+          "tag": "DESCO & DPDC AE",
+          "exp": "Given Data: I_n = 18∠30° A\nFormula: I_n = 3 I_a0 ⇒ I_a0 = [[I_n|3]]\nStep 1: I_a0 = [[18∠30°|3]] = 6∠30° A\nAnswer: ==6∠30° A==।"
+        },
+        {
+          "q": "একটি সুষম ৩-ফেজ লোড (Balanced 3-Phase Load) যখন সুষম সাপ্লাইয়ে চলে, তখন এর কোন সিকুয়েন্স উপাংশগুলো শূন্য হয়?",
+          "options": [
+            "কেবল পজিটিভ সিকুয়েন্স",
+            "নেগেটিভ এবং জিরো সিকুয়েন্স উভয়ই",
+            "কেবল জিরো সিকুয়েন্স",
+            "কোনোটিই শূন্য নয়"
+          ],
+          "ans": 1,
+          "tag": "BREB & BPDB AE",
+          "exp": "Concept:\n• সুষম a–b–c সিস্টেমে কেবল পজিটিভ সিকুয়েন্স থাকে; নেগেটিভ (I_a2 = 0) ও জিরো (I_a0 = 0) সিকুয়েন্স শূন্য হয়!\nAnswer: ==নেগেটিভ এবং জিরো সিকুয়েন্স উভয়ই==।"
+        },
+        {
+          "q": "যদি একটি থ্রি-ফেজ সিস্টেমের তিনটি লাইন কারেন্ট I_a = 15∠0° A, I_b = 0 A এবং I_c = 0 A হয়, তবে I_a0, I_a1 এবং I_a2-এর মান কত?",
+          "options": [
+            "I_a0 = 15 A, I_a1 = 0, I_a2 = 0",
+            "I_a0 = I_a1 = I_a2 = 5∠0° A",
+            "I_a0 = 0, I_a1 = 7.5 A, I_a2 = 7.5 A",
+            "I_a0 = I_a1 = I_a2 = 15∠0° A"
+          ],
+          "ans": 1,
+          "tag": "BUET & PGCB AE",
+          "exp": "Given Data: I_a = 15∠0° A, I_b = I_c = 0 A\nFormula: I_a0 = I_a1 = I_a2 = [[1|3]] I_a\nStep 1: I_a0 = I_a1 = I_a2 = [[15∠0°|3]] = 5∠0° A\nAnswer: ==I_a0 = I_a1 = I_a2 = 5∠0° A==।"
+        },
+        {
+          "q": "একটি জেনারেটরের নিউট্রাল Z_n = j0.05 p.u. রিঅ্যাক্টরের মাধ্যমে গ্রাউন্ড করা আছে এবং জেনারেটরের নিজস্ব জিরো-সিকুয়েন্স রিঅ্যাক্ট্যান্স Z_0 = j0.08 p.u.। জিরো-সিকুয়েন্স নেটওয়ার্কে জেনারেটরের মোট কার্যকর রিঅ্যাক্ট্যান্স কত?",
+          "options": [
+            "j0.13 p.u.",
+            "j0.18 p.u.",
+            "j0.23 p.u.",
+            "j0.29 p.u."
+          ],
+          "ans": 2,
+          "tag": "BCS Tech & EGCB AE",
+          "exp": "Given Data: Z_0 = j0.08 p.u., Z_n = j0.05 p.u.\nFormula: Z_g0,eff = Z_0 + 3 Z_n\nStep 1: Z_g0,eff = j0.08 + 3(j0.05) = j0.08 + j0.15 = j0.23 p.u.\nAnswer: ==j0.23 p.u.==।"
+        },
+        {
+          "q": "কোন সিকুয়েন্স নেটওয়ার্কে সিঙ্ক্রোনাস জেনারেটরের অভ্যন্তরীণ আবিষ্ট ভোল্টেজ সোর্স (E_a) বিদ্যমান থাকে?",
+          "options": [
+            "তিনটি সিকুয়েন্স নেটওয়ার্কেই",
+            "কেবল পজিটিভ সিকুয়েন্স নেটওয়ার্কে",
+            "পজিটিভ ও নেগেটিভ সিকুয়েন্সে",
+            "কেবল জিরো সিকুয়েন্স নেটওয়ার্কে"
+          ],
+          "ans": 1,
+          "tag": "APSCL & NWPGCL AE",
+          "exp": "Concept:\n• জেনারেটর কেবল সুষম পজিটিভ-সিকুয়েন্স (a–b–c) ভোল্টেজ উৎপন্ন করে; তাই E_a কেবল পজিটিভ সিকুয়েন্স নেটওয়ার্কে থাকে।\nAnswer: ==কেবল পজিটিভ সিকুয়েন্স নেটওয়ার্কে==।"
+        },
+        {
+          "q": "একটি ওভারহেড থ্রি-ফেজ ট্রান্সমিশন লাইনের সিকুয়েন্স ইম্পিড্যান্সগুলোর মধ্যে সঠিক সম্পর্ক কোনটি?",
+          "options": [
+            "Z_1 = Z_2 = Z_0",
+            "Z_1 = Z_2 এবং Z_0 ≈ 2.5 থেকে 3.5 Z_1",
+            "Z_0 < Z_2 < Z_1",
+            "Z_1 > Z_2 > Z_0"
+          ],
+          "ans": 1,
+          "tag": "PGCB & BCS Tech EEE",
+          "exp": "Concept:\n• ট্রান্সমিশন লাইন স্থির যন্ত্র ⇒ Z_1 = Z_2। কিন্তু জিরো-সিকুয়েন্স কারেন্ট আর্থ রিটার্ন পথে প্রবাহিত হওয়ায় মিউচুয়াল ফ্লাক্স বাড়ে এবং Z_0 ≈ 2.5–3.5 Z_1 হয়!\nAnswer: ==Z_1 = Z_2 এবং Z_0 ≈ 2.5 থেকে 3.5 Z_1==।"
+        },
+        {
+          "q": "নিচের কোন থ্রি-ফেজ ট্রান্সফরমার সংযোগটিতে প্রাইমারি ও সেকেন্ডারি উভয় পাশের লাইন থেকেই জিরো-সিকুয়েন্স কারেন্ট অবাধে পারাপার করতে পারে?",
+          "options": [
+            "Δ – Δ",
+            "Y_g – Δ",
+            "Y_g – Y_g",
+            "Y – Y (আনগ্রাউন্ডেড)"
+          ],
+          "ans": 2,
+          "tag": "DESCO & PGCB AE",
+          "exp": "Zero-Sequence Switch Rule:\n• Y_g–Y_g সংযোগে উভয় পাশে সিরিজ সুইচ CLOSED থাকায় জিরো-সিকুয়েন্স কারেন্ট প্রাইমারি থেকে সেকেন্ডারিতে অবাধে প্রবাহিত হয়!\nAnswer: ==Y_g – Y_g==।"
+        },
+        {
+          "q": "একটি Y_g–Δ ট্রান্সফরমারের জিরো-সিকুয়েন্স সমতুল্য সার্কিটে কোন পাশটি লাইন থেকে ওপেন (ব্লকড) এবং রেফারেন্স বাসে শর্ট (গ্রাউন্ডেড) থাকে?",
+          "options": [
+            "Y_g পাশটি",
+            "Δ (ডেল্টা) পাশটি",
+            "উভয় পাশই",
+            "কোনো পাশই নয়"
+          ],
+          "ans": 1,
+          "tag": "BUET & DPDC AE",
+          "exp": "Zero-Sequence Switch Rule:\n• ডেল্টা (Δ) পাশে সিরিজ সুইচ OPEN (লাইনে জিরো-সিকুয়েন্স যেতে পারে না) এবং শান্ট সুইচ CLOSED (রেফারেন্স বাসে শর্ট — ভেতরে সার্কুলেটিং পথ দেয়)!\nAnswer: ==Δ (ডেল্টা) পাশটি==।"
+        },
+        {
+          "q": "একটি সিনক্রোনাস জেনারেটরে নেগেটিভ-সিকুয়েন্স কারেন্ট (I_a2) প্রবাহিত হলে রোটরে কত কম্পাঙ্কের (Frequency) এডি কারেন্ট ও উত্তাপ সৃষ্টি হয় (৫০ Hz সিস্টেমে)?",
+          "options": [
+            "0 Hz (DC)",
+            "50 Hz",
+            "100 Hz (2f)",
+            "150 Hz (3f)"
+          ],
+          "ans": 2,
+          "tag": "BPDB & BUET AE",
+          "exp": "Physics:\n• পজিটিভ RMF রোটরের সাথে একই দিকে N_s গতিতে ঘোরে (আপেক্ষিক গতি 0)।\n• নেগেটিভ RMF বিপরীত দিকে −N_s গতিতে ঘোরে ⇒ রোটরের সাপেক্ষে আপেক্ষিক গতি = N_s − (−N_s) = 2 N_s ⇒ আবিষ্ট কম্পাঙ্ক = 2f = 2 × 50 = 100 Hz!\nAnswer: ==100 Hz (2f)==।"
+        },
+        {
+          "q": "পাওয়ার সিস্টেমে সবচেয়ে বেশি (প্রায় ৭০–৮০%) এবং সবচেয়ে কম (প্রায় ৫%) কোন দুটি শর্ট-সার্কিট ফল্ট ঘটে?",
+          "options": [
+            "সবচেয়ে বেশি 3-Ph এবং সবচেয়ে কম SLG",
+            "সবচেয়ে বেশি SLG এবং সবচেয়ে কম 3-Ph",
+            "সবচেয়ে বেশি LL এবং সবচেয়ে কম DLG",
+            "সবচেয়ে বেশি DLG এবং সবচেয়ে কম LL"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech & PGCB AE",
+          "exp": "Fault Statistics:\n• SLG = 70–80% (সর্বাধিক), LL = 15%, DLG = 10%, 3-Ph = 5% (সর্বনিম্ন)।\nAnswer: ==সবচেয়ে বেশি SLG এবং সবচেয়ে কম 3-Ph==।"
+        },
+        {
+          "q": "একটি সিঙ্গেল লাইন-টু-গ্রাউন্ড (SLG) ফল্ট বিশ্লেষণে পজিটিভ, নেগেটিভ এবং জিরো সিকুয়েন্স নেটওয়ার্কগুলো কীভাবে যুক্ত থাকে?",
+          "options": [
+            "তিনটিই প্যারালালে (Parallel)",
+            "তিনটিই সিরিজে (Series)",
+            "কেবল পজিটিভ ও নেগেটিভ প্যারালালে",
+            "কেবল পজিটিভ ও জিরো সিরিজে"
+          ],
+          "ans": 1,
+          "tag": "BUET & BPDB AE",
+          "exp": "Boundary Conditions (SLG):\n• I_b = I_c = 0 ⇒ I_a1 = I_a2 = I_a0 = [[I_a|3]]\n• তিনটি সিকুয়েন্স কারেন্ট সমান ⇒ তিনটি নেটওয়ার্ক সিরিজে (Series) যুক্ত!\nAnswer: ==তিনটিই সিরিজে (Series)==।"
+        },
+        {
+          "q": "কোন অসুষম ফল্টটিতে জিরো-সিকুয়েন্স কারেন্ট সর্বদা শূন্য (I_a0 = 0) হয় এবং নিউট্রাল গ্রাউন্ডিং ইম্পিড্যান্সের কোনো প্রভাব থাকে না?",
+          "options": [
+            "সিঙ্গেল লাইন-টু-গ্রাউন্ড (SLG) ফল্ট",
+            "লাইন-টু-লাইন (LL) ফল্ট",
+            "ডাবল লাইন-টু-গ্রাউন্ড (DLG) ফল্ট",
+            "সবগুলোতেই জিরো-সিকুয়েন্স থাকে"
+          ],
+          "ans": 1,
+          "tag": "DESCO & DPDC AE",
+          "exp": "LL Fault Condition:\n• I_a = 0, I_b = −I_c ⇒ I_a0 = [[1|3]] (0 + I_b − I_b) = 0!\n• গ্রাউন্ড জড়িত না থাকায় জিরো-সিকুয়েন্স নেটওয়ার্ক অনুপস্থিত।\nAnswer: ==লাইন-টু-লাইন (LL) ফল্ট==।"
+        },
+        {
+          "q": "একটি ডাবল লাইন-টু-গ্রাউন্ড (DLG) ফল্টে তিনটি সিকুয়েন্স নেটওয়ার্ক কীভাবে যুক্ত থাকে?",
+          "options": [
+            "তিনটিই সিরিজে",
+            "পজিটিভ ও নেগেটিভ সিরিজে, জিরো ওপেন",
+            "তিনটিই প্যারালালে (Parallel)",
+            "শুধু পজিটিভ ও জিরো প্যারালালে"
+          ],
+          "ans": 2,
+          "tag": "PGCB & NWPGCL AE",
+          "exp": "DLG Fault Condition:\n• বল্টেড DLG-তে V_b = V_c = 0 ⇒ V_a1 = V_a2 = V_a0 এবং I_a1 + I_a2 + I_a0 = 0 ⇒ তিনটি সিকুয়েন্স নেটওয়ার্ক প্যারালালে (Parallel) যুক্ত!\nAnswer: ==তিনটিই প্যারালালে (Parallel)==।"
+        },
+        {
+          "q": "একটি সলিডলি গ্রাউন্ডেড জেনারেটরের টার্মিনালে (যেখানে X_1 = X_2) কোন শর্তে বল্টেড SLG ফল্ট কারেন্ট ৩-ফেজ ফল্ট কারেন্টের চেয়ে বেশি হয়?",
+          "options": [
+            "X_0 > X_1",
+            "X_0 < X_1",
+            "X_0 = 2 X_1",
+            "X_0 = ∞"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE Written",
+          "exp": "Derivation:\n• |I_f,SLG| = [[3 E_a|2 X_1 + X_0]] > [[E_a|X_1]] = |I_f,3φ|\n• ⇒ 3 X_1 > 2 X_1 + X_0 ⇒ X_0 < X_1!\nAnswer: ==X_0 < X_1==।"
+        },
+        {
+          "q": "একটি জেনারেটরের X_1 = 0.20 p.u., X_2 = 0.20 p.u. এবং X_0 = 0.10 p.u. (E_a = 1.0 p.u.)। বল্টেড SLG ফল্ট ঘটলে মোট ফল্ট কারেন্ট |I_f,SLG| কত p.u. হবে?",
+          "options": [
+            "2.00 p.u.",
+            "4.00 p.u.",
+            "6.00 p.u.",
+            "5.00 p.u."
+          ],
+          "ans": 2,
+          "tag": "BUET & PGCB AE",
+          "exp": "Given Data: E_a = 1.0, X_1 = 0.20, X_2 = 0.20, X_0 = 0.10 p.u.\nFormula: |I_f,SLG| = [[3 E_a|X_1 + X_2 + X_0]]\nStep 1: |I_f,SLG| = [[3 × 1.0|0.20 + 0.20 + 0.10]] = [[3.0|0.50]] = 6.00 p.u.\nAnswer: ==6.00 p.u.==।"
+        },
+        {
+          "q": "যদি কোনো সিস্টেমে Z_1 = Z_2 হয় এবং বল্টেড ফল্ট (Z_f = 0) ঘটে, তবে লাইন-টু-লাইন (LL) ফল্ট কারেন্ট ৩-ফেজ ফল্ট কারেন্টের কত গুণ?",
+          "options": [
+            "0.500 গুণ",
+            "0.707 গুণ",
+            "0.866 গুণ (√3/2)",
+            "1.732 গুণ (√3)"
+          ],
+          "ans": 2,
+          "tag": "BREB & DESCO AE",
+          "exp": "Formula:\n• |I_f,LL| = [[√3 E_a|Z_1 + Z_2]] = [[√3 E_a|2 Z_1]] = [[√3|2]] |I_f,3φ| = 0.866 |I_f,3φ|\nAnswer: ==0.866 গুণ (√3/2)==।"
+        },
+        {
+          "q": "একটি বাসে বল্টেড ৩-ফেজ ফল্ট কারেন্ট 10 kA এবং বাসটিতে Z_1 = Z_2 হলে ওই বাসে বল্টেড লাইন-টু-লাইন (LL) ফল্ট কারেন্ট কত হবে?",
+          "options": [
+            "5.00 kA",
+            "7.07 kA",
+            "8.66 kA",
+            "17.32 kA"
+          ],
+          "ans": 2,
+          "tag": "DPDC & NESCO AE",
+          "exp": "Given Data: |I_f,3φ| = 10 kA, Z_1 = Z_2\nFormula: |I_f,LL| = 0.866 × |I_f,3φ|\nStep 1: |I_f,LL| = 0.866 × 10 = 8.66 kA\nAnswer: ==8.66 kA==।"
+        },
+        {
+          "q": "একটি জেনারেটরের X_1 = 0.25 p.u., X_2 = 0.25 p.u. এবং X_0 = 0.04 p.u.। এর নিউট্রালে কত p.u. রিঅ্যাক্ট্যান্স (X_n) যুক্ত করলে SLG ফল্ট কারেন্ট ৩-ফেজ ফল্ট কারেন্টের সমান হবে?",
+          "options": [
+            "0.04 p.u.",
+            "0.07 p.u.",
+            "0.14 p.u.",
+            "0.21 p.u."
+          ],
+          "ans": 1,
+          "tag": "BUET & APSCL AE",
+          "exp": "Given Data: X_1 = X_2 = 0.25 p.u., X_0 = 0.04 p.u.\nFormula: X_n = [[X_1 − X_0|3]]\nStep 1: X_n = [[0.25 − 0.04|3]] = [[0.21|3]] = 0.07 p.u.\nAnswer: ==0.07 p.u.==।"
+        },
+        {
+          "q": "যদি একটি SLG ফল্টে ফল্ট ইম্পিড্যান্স Z_f = j0.10 p.u. থাকে, তবে সিকুয়েন্স সার্কিটে মোট কত ইম্পিড্যান্স সিরিজে যুক্ত হবে?",
+          "options": [
+            "j0.10 p.u.",
+            "j0.20 p.u.",
+            "j0.30 p.u. (3 Z_f)",
+            "j0.033 p.u."
+          ],
+          "ans": 2,
+          "tag": "PGCB & EGCB AE",
+          "exp": "Formula:\n• V_a = Z_f I_a = Z_f (3 I_a1) = (3 Z_f) I_a1\n• Step 1: 3 Z_f = 3 × j0.10 = j0.30 p.u.\nAnswer: ==j0.30 p.u. (3 Z_f)==।"
+        },
+        {
+          "q": "একটি জেনারেটরের Z_1 = j0.30 p.u., Z_2 = j0.20 p.u., Z_0 = j0.10 p.u. এবং E_a = 1.0 p.u.। বল্টেড লাইন-টু-লাইন (LL) ফল্ট ঘটলে |I_f,LL| কত p.u.?",
+          "options": [
+            "2.00 p.u.",
+            "3.464 p.u.",
+            "5.00 p.u.",
+            "1.732 p.u."
+          ],
+          "ans": 1,
+          "tag": "BPDB & WZPDCL AE",
+          "exp": "Given Data: Z_1 = j0.30, Z_2 = j0.20, E_a = 1.0 p.u. (Z_0 লাগে না!)\nFormula: |I_f,LL| = [[√3 E_a|X_1 + X_2]]\nStep 1: |I_f,LL| = [[1.73205 × 1.0|0.30 + 0.20]] = [[1.73205|0.50]] = 3.464 p.u.\nAnswer: ==3.464 p.u.==।"
+        },
+        {
+          "q": "একটি আনগ্রাউন্ডেড (Isolated Neutral) জেনারেটরের টার্মিনালে SLG ফল্ট ঘটলে (শান্ট ক্যাপাসিট্যান্স উপেক্ষা করে) ফল্ট কারেন্ট কত হবে?",
+          "options": [
+            "৩-ফেজ ফল্টের সমান",
+            "শূন্য (0)",
+            "অসীম (∞)",
+            "৩-ফেজ ফল্টের ৮৬.৬%"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech & BREB AE",
+          "exp": "Formula:\n• আনগ্রাউন্ডেড ⇒ Z_n = ∞ ⇒ Z_0 = ∞\n• I_f,SLG = [[3 E_a|Z_1 + Z_2 + ∞]] = 0\nAnswer: ==শূন্য (0)==।"
+        },
+        {
+          "q": "একটি আনগ্রাউন্ডেড থ্রি-ফেজ সিস্টেমে (ফেজ ভোল্টেজ V_ph এবং লাইন ভোল্টেজ V_L) একটি ফেজে SLG ফল্ট ঘটলে বাকি দুটি সুস্থ ফেজের ফেজ-টু-গ্রাউন্ড ভোল্টেজ বেড়ে কত হয়?",
+          "options": [
+            "V_ph-ই থাকে",
+            "√2 V_ph হয়",
+            "√3 V_ph (অর্থাৎ পূর্ণ লাইন ভোল্টেজ V_L) হয়",
+            "2 V_ph হয়"
+          ],
+          "ans": 2,
+          "tag": "PGCB & DESCO AE",
+          "exp": "Concept:\n• আনগ্রাউন্ডেড সিস্টেমে একটি ফেজ মাটিতে শর্ট হলে মাটির বিভব ওই ফেজের সমান হয় ⇒ সুস্থ দুই ফেজের গ্রাউন্ডের সাপেক্ষে ভোল্টেজ V_ph থেকে √3 গুণ বেড়ে V_L (= √3 V_ph, ৭৩.২% বেশি!) হয়ে যায়!\nAnswer: ==√3 V_ph (অর্থাৎ পূর্ণ লাইন ভোল্টেজ V_L) হয়==।"
+        },
+        {
+          "q": "আনগ্রাউন্ডেড পাওয়ার সিস্টেমে SLG ফল্টের সময় সৃষ্ট “আর্কিং গ্রাউন্ড” (Arcing Ground) ঘটনাটির মূল কারণ কী?",
+          "options": [
+            "অতিরিক্ত রেজিস্টিভ লস",
+            "লাইনের ক্যাপাসিটিভ আর্থ-ফল্ট কারেন্টের পুনঃপুনঃ আর্ক নির্বাপণ ও পুনঃজ্বলন",
+            "ট্রান্সফরমারের কোর স্যাচুরেশন",
+            "জেনারেটরের ওভারস্পিড"
+          ],
+          "ans": 1,
+          "tag": "BUET & NWPGCL AE",
+          "exp": "Concept:\n• আনগ্রাউন্ডেড সিস্টেমে লাইন-টু-আর্থ ক্যাপাসিট্যান্সের কারেন্ট I_f,cap = 3ωCV_ph প্রতি অর্ধ-সাইকেলে নিভে ও আবার জ্বলে উঠে ৫–৬ গুণ হাই-ফ্রিকোয়েন্সি ওভারভোল্টেজ সৃষ্টি করে — একেই আর্কিং গ্রাউন্ড বলে।\nAnswer: ==লাইনের ক্যাপাসিটিভ আর্থ-ফল্ট কারেন্টের পুনঃপুনঃ আর্ক নির্বাপণ ও পুনঃজ্বলন==।"
+        },
+        {
+          "q": "ইফেক্টিভলি বা সলিডলি গ্রাউন্ডেড (Effectively Grounded) সিস্টেমের স্ট্যান্ডার্ড শর্ত কোনটি?",
+          "options": [
+            "X_0 / X_1 ≤ 3 এবং R_0 / X_1 ≤ 1",
+            "X_0 / X_1 ≥ 10 এবং R_0 / X_1 ≥ 5",
+            "X_0 = ∞ এবং R_0 = 0",
+            "X_0 / X_1 = 0 এবং R_0 / X_1 = 10"
+          ],
+          "ans": 0,
+          "tag": "PGCB & BCS Tech EEE",
+          "exp": "IEEE / IEC Definition:\n• সলিডলি/ইফেক্টিভলি গ্রাউন্ডেড সিস্টেমের শর্ত: [[X_0|X_1]] ≤ 3 এবং [[R_0|X_1]] ≤ 1 (যাতে SLG ফল্টে সুস্থ ফেজ ভোল্টেজ ≤ 0.8 V_L থাকে)।\nAnswer: ==X_0 / X_1 ≤ 3 এবং R_0 / X_1 ≤ 1==।"
+        },
+        {
+          "q": "বাংলাদেশের PGCB 132 kV, 230 kV এবং 400 kV উচ্চ-ভোল্টেজ ট্রান্সমিশন গ্রিডে কোন ধরনের নিউট্রাল গ্রাউন্ডিং ব্যবহৃত হয়?",
+          "options": [
+            "আনগ্রাউন্ডেড (Isolated)",
+            "সলিড / ইফেক্টিভ গ্রাউন্ডিং (Solid Grounding)",
+            "হাই-রেজিস্ট্যান্স গ্রাউন্ডিং",
+            "কোনো গ্রাউন্ডিং নেই"
+          ],
+          "ans": 1,
+          "tag": "PGCB & APSCL AE",
+          "exp": "Practice:\n• > 33 kV উচ্চ-ভোল্টেজ গ্রিডে (132/230/400 kV) ইনসুলেশন খরচ কমাতে এবং আর্কিং গ্রাউন্ড দূর করতে সর্বদা সলিড/ইফেক্টিভ গ্রাউন্ডিং ব্যবহৃত হয়!\nAnswer: ==সলিড / ইফেক্টিভ গ্রাউন্ডিং (Solid Grounding)==।"
+        },
+        {
+          "q": "পিটারসেন কয়েল (Petersen Coil বা Arc Suppression Coil)-এর রেজোন্যান্স ইন্ডাক্ট্যান্সের সঠিক সূত্র কোনটি (যেখানে C = প্রতি ফেজ লাইন-টু-গ্রাউন্ড ক্যাপাসিট্যান্স)?",
+          "options": [
+            "L = 1 / (ω² C)",
+            "L = 1 / (3 ω² C)",
+            "L = 3 / (ω² C)",
+            "L = 1 / (√3 ω² C)"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech & BUET AE",
+          "exp": "Resonance Condition:\n• I_L = I_f,cap ⇒ [[V_ph|ω L]] = 3 ω C V_ph ⇒ L = [[1|3 ω² C]]\nAnswer: ==L = 1 / (3 ω² C)==।"
+        },
+        {
+          "q": "একটি ৫০ Hz, ৩-ফেজ ট্রান্সমিশন লাইনের প্রতি ফেজ লাইন-টু-গ্রাউন্ড ক্যাপাসিট্যান্স C = 2.0 μF হলে আর্ক সাপ্রেশনের জন্য প্রয়োজনীয় পিটারসেন কয়েলের ইন্ডাক্ট্যান্স (L) কত?",
+          "options": [
+            "0.84 H",
+            "1.69 H",
+            "3.38 H",
+            "5.07 H"
+          ],
+          "ans": 1,
+          "tag": "PGCB & BPDB AE",
+          "exp": "Given Data: f = 50 Hz ⇒ ω = 314.159 rad/s (ω² = 98696.04), C = 2.0 × 10⁻⁶ F\nFormula: L = [[1|3 ω² C]]\nStep 1: L = [[1|3 × 98696.04 × 2 × 10⁻⁶]] = [[1|0.592176]] = 1.6887 H ≈ 1.69 H\nAnswer: ==1.69 H==।"
+        },
+        {
+          "q": "একটি 33 kV, 50 Hz লাইনের জন্য পিটারসেন কয়েলের রিঅ্যাক্ট্যান্স X_L = 530.52 Ω হলে কয়েলটির কারেন্ট (I_L) এবং kVA রেটিং যথাক্রমে কত?",
+          "options": [
+            "35.91 A এবং 684.2 kVA",
+            "62.20 A এবং 2052.7 kVA",
+            "19.05 A এবং 363.0 kVA",
+            "71.83 A এবং 2370.4 kVA"
+          ],
+          "ans": 0,
+          "tag": "DESCO & BREB AE",
+          "exp": "Given Data: V_L = 33 kV ⇒ V_ph = [[33000|√3]] = 19052.56 V, X_L = 530.52 Ω\nFormula: I_L = [[V_ph|X_L]],  kVA_coil = [[V_ph I_L|1000]]\nStep 1: I_L = [[19052.56|530.52]] = 35.91 A\nStep 2: kVA_coil = [[19052.56 × 35.913|1000]] = 684.2 kVA\nAnswer: ==35.91 A এবং 684.2 kVA==।"
+        },
+        {
+          "q": "যদি একটি সিস্টেমে জিরো-সিকুয়েন্স ইম্পিড্যান্স অসীম (Z_0 = ∞) হয়, তবে ডাবল লাইন-টু-গ্রাউন্ড (DLG) ফল্ট কোন ফল্টে রূপান্তরিত হয়?",
+          "options": [
+            "৩-ফেজ ফল্টে",
+            "SLG ফল্টে",
+            "লাইন-টু-লাইন (LL) ফল্টে",
+            "কোনো ফল্ট প্রবাহিত হয় না"
+          ],
+          "ans": 2,
+          "tag": "BUET & EGCB AE",
+          "exp": "Concept:\n• DLG-তে Z_1-এর সাথে [Z_2 ∥ (Z_0 + 3Z_f)] যুক্ত থাকে। Z_0 = ∞ হলে জিরো শাখা ওপেন হয় ⇒ I_a0 = 0 এবং কেবল Z_1 + Z_2 থাকে — যা হুবহু LL ফল্ট!\nAnswer: ==লাইন-টু-লাইন (LL) ফল্টে==।"
+        },
+        {
+          "q": "The steady-state stability limit of a lossless transmission link connecting E and V through total reactance X is reached at power angle δ equal to:",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "ans": 3,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "Power-Angle Equation: P_e = [[E V|X]] sin δ\nMaximum power P_max = [[E V|X]] occurs when sin δ = 1 ⇒ δ = ==90°==."
+        },
+        {
+          "q": "For a lossless link with P_max = 2.0 pu operating at δ = 60°, what is the synchronizing power coefficient P_s (in pu/rad)?",
+          "options": [
+            "0.50 pu/rad",
+            "1.00 pu/rad",
+            "1.732 pu/rad",
+            "2.00 pu/rad"
+          ],
+          "ans": 1,
+          "tag": "BUET AE & BPDB Written-MCQ",
+          "exp": "Formula: P_s = [[dP|dδ]] = P_max cos δ\nP_s = 2.0 × cos(60°) = 2.0 × 0.5 = ==1.00 pu/rad==."
+        },
+        {
+          "q": "The unit of inertia constant H of a synchronous generator is:",
+          "options": [
+            "MW/MVA",
+            "MJ/MVA (or seconds)",
+            "rad/s²",
+            "MJ·s/elec-deg"
+          ],
+          "ans": 1,
+          "tag": "PGCB / NWPGCL / APSCL AE",
+          "exp": "Formula: H = [[Stored Kinetic Energy (MJ)|Rated MVA (G)]]\nUnit = [[MJ|MVA]] = [[MW·s|MVA]] = ==seconds (MJ/MVA)==."
+        },
+        {
+          "q": "A 100 MVA, 50 Hz synchronous generator has an inertia constant H = 4.5 MJ/MVA. What is the kinetic energy stored in its rotor at synchronous speed?",
+          "options": [
+            "45 MJ",
+            "225 MJ",
+            "450 MJ",
+            "900 MJ"
+          ],
+          "ans": 2,
+          "tag": "BPDB / DESCO AE",
+          "exp": "Formula: KE = G × H\nKE = 100 MVA × 4.5 MJ/MVA = ==450 MJ==."
+        },
+        {
+          "q": "For the 100 MVA, 50 Hz generator with H = 4.5 MJ/MVA, what is its angular momentum constant M in MJ·s/elec-deg?",
+          "options": [
+            "0.025 MJ·s/elec-deg",
+            "0.050 MJ·s/elec-deg",
+            "0.100 MJ·s/elec-deg",
+            "0.450 MJ·s/elec-deg"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "Formula: M = [[G H|180 f]]\nM = [[100 × 4.5|180 × 50]] = [[450|9000]] = ==0.050 MJ·s/elec-deg==."
+        },
+        {
+          "q": "A 50 MVA generator has H = 6.0 s on its own base. What is its inertia constant on a 100 MVA common system base?",
+          "options": [
+            "1.5 s",
+            "3.0 s",
+            "6.0 s",
+            "12.0 s"
+          ],
+          "ans": 1,
+          "tag": "BUET AE & EGCB AE",
+          "exp": "Formula: H_new = H_old × [[G_old|G_new]]\nH_new = 6.0 × [[50|100]] = ==3.0 s==."
+        },
+        {
+          "q": "Two finite synchronous machines with inertia constants H_1 = 6 s and H_2 = 3 s (on a common base) swing relative to each other. The equivalent inertia constant H_eq for their relative swing equation is:",
+          "options": [
+            "2.0 s",
+            "4.5 s",
+            "9.0 s",
+            "18.0 s"
+          ],
+          "ans": 0,
+          "tag": "BCS Technical EEE",
+          "exp": "Formula (Two-machine relative swing): H_eq = [[H_1 H_2|H_1 + H_2]]\nH_eq = [[6 × 3|6 + 3]] = [[18|9]] = ==2.0 s==."
+        },
+        {
+          "q": "In the swing equation M (d²δ/dt²) = P_m − P_e, if a 50 Hz generator has M = 0.05 MJ·s/elec-deg, P_m = 60 MW, and P_e drops to 20 MW during a fault, the initial electrical rotor acceleration is:",
+          "options": [
+            "400 elec-deg/s²",
+            "800 elec-deg/s²",
+            "1200 elec-deg/s²",
+            "1600 elec-deg/s²"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BPDB AE",
+          "exp": "Given Data: P_a = P_m − P_e = 60 − 20 = 40 MW,  M = 0.05 MJ·s/elec-deg\nFormula: α = [[P_a|M]] = [[40|0.05]] = ==800 elec-deg/s^2==."
+        },
+        {
+          "q": "If a 4-pole synchronous generator experiences an electrical acceleration of 720 elec-deg/s², its mechanical acceleration in RPM/s is:",
+          "options": [
+            "30 RPM/s",
+            "60 RPM/s",
+            "120 RPM/s",
+            "360 RPM/s"
+          ],
+          "ans": 1,
+          "tag": "BUET AE",
+          "exp": "Pole pairs = [[P|2]] = 2 ⇒ α_mech = [[720|2]] = 360 mech-deg/s^2 = 1 rev/s^2.\nIn RPM/s: 1 rev/s^2 × 60 = ==60 RPM/s== (Shortcut: [[α_elec|3 P]] = [[720|12]] = 60)."
+        },
+        {
+          "q": "The Equal Area Criterion of transient stability is directly applicable to:",
+          "options": [
+            "Any 100-bus multi-machine grid directly",
+            "A single-machine infinite-bus (SMIB) or two-machine system",
+            "Purely resistive DC distribution feeders",
+            "Steady-state load flow convergence only"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & DPDC AE",
+          "exp": "Equal Area Criterion:\nApplies directly to ==Single-Machine Infinite-Bus (SMIB)== and equivalent ==Two-Machine systems== without solving the differential swing equation."
+        },
+        {
+          "q": "According to the Equal Area Criterion, a synchronous generator remains transiently stable after a disturbance if and only if:",
+          "options": [
+            "Accelerating area A_1 is strictly greater than available decelerating area A_2",
+            "Available decelerating area A_2 is greater than or equal to accelerating area A_1",
+            "The rotor angle δ immediately jumps to 180°",
+            "The mechanical input power P_m drops to zero instantly"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BREB AE",
+          "exp": "Stability Condition:\nAll excess kinetic energy gained during acceleration (A_1) must be absorbed during deceleration (A_2), hence ==A_2(available) ≥ A_1==."
+        },
+        {
+          "q": "A synchronous generator initially at no-load (δ_0 = 0°) is suddenly loaded with mechanical power P_m. According to the Equal Area Criterion, what is the maximum sudden load (as a fraction of P_max) it can accept without losing synchronism?",
+          "options": [
+            "0.500 P_max",
+            "0.725 P_max",
+            "0.866 P_max",
+            "1.000 P_max"
+          ],
+          "ans": 1,
+          "tag": "BUET AE & BCS Technical EEE",
+          "exp": "Sudden Load from δ_0 = 0°:\nSetting A_1 = A_2 up to δ_max = π − δ_1 yields P_m (π − δ_1) = P_max (1 + cos δ_1), solved at δ_1 = 46.4° ⇒ P_m = P_max sin(46.4°) = ==0.725 P_max==."
+        },
+        {
+          "q": "If a generator operates at initial load angle δ_0 = 30° before a sustained disturbance with unchanged post-fault P_max, the maximum rotor angle δ_max beyond which synchronism is lost is:",
+          "options": [
+            "90°",
+            "120°",
+            "150°",
+            "180°"
+          ],
+          "ans": 2,
+          "tag": "PGCB / NESCO AE",
+          "exp": "Maximum Swing Limit:\nδ_max = 180° − δ_0 = 180° − 30° = ==150°== (since sin 150° = sin 30° and P_e < P_m past 150°)."
+        },
+        {
+          "q": "Which of the following is the MOST effective and widely used method to improve the transient stability of an EHV power grid?",
+          "options": [
+            "Increasing the transmission line series reactance X",
+            "Using high-speed circuit breakers and fast protective relays to minimize fault clearing time",
+            "Reducing the transmission voltage level by half",
+            "Removing damper windings from all alternators"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "Transient Stability Enhancement:\n==High-speed CBs (2–3 cycles) and fast relays== minimize clearing time t_c, drastically reducing accelerating area A_1."
+        },
+        {
+          "q": "Why does Single-Pole Auto-Reclosing improve transient stability more than Three-Pole Auto-Reclosing during a single-line-to-ground (SLG) fault?",
+          "options": [
+            "It doubles the fault current intentionally",
+            "It keeps the two healthy phases connected, allowing continuous power transfer during the dead-time",
+            "It eliminates the need for circuit breakers completely",
+            "It disconnects the generator from the turbine"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BPDB AE",
+          "exp": "Single-Pole Auto-Reclosing:\nOpening only the faulted phase keeps ==two healthy phases transferring synchronizing power== during the arc de-ionization dead-time, minimizing rotor acceleration A_1."
+        },
+        {
+          "q": "In Automatic Generation Control (AGC), active power (P) is primarily coupled to _____ while reactive power (Q) is primarily coupled to _____:",
+          "options": [
+            "Voltage magnitude; Frequency",
+            "Frequency / Rotor angle; Voltage magnitude",
+            "Resistance; Inductance",
+            "Excitation current; Steam valve"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & WZPDCL AE",
+          "exp": "Power System Decoupling (X ≫ R):\nActive power P is coupled to ==Frequency / Angle (ALFC loop)==, whereas reactive power Q is coupled to ==Voltage magnitude (AVR loop)==."
+        },
+        {
+          "q": "Two 50 Hz generators of equal rating (100 MW each) operate in parallel with governor droops of 4% (Unit A) and 6% (Unit B). If total load increases by 50 MW, how much additional load does Unit A pick up?",
+          "options": [
+            "20 MW",
+            "25 MW",
+            "30 MW",
+            "35 MW"
+          ],
+          "ans": 2,
+          "tag": "BUET AE & BPDB AE",
+          "exp": "Formula (Equal ratings): [[ΔP_A|ΔP_B]] = [[R_B|R_A]] = [[6|4]] = [[3|2]]\nΔP_A = 50 × [[3|3 + 2]] = 50 × [[3|5]] = ==30 MW== (Unit B takes 20 MW)."
+        },
+        {
+          "q": "A 200 MW, 50 Hz generator has a 5% speed governor droop. What is its speed regulation slope R in Hz/MW?",
+          "options": [
+            "0.005 Hz/MW",
+            "0.010 Hz/MW",
+            "0.0125 Hz/MW",
+            "0.025 Hz/MW"
+          ],
+          "ans": 2,
+          "tag": "PGCB / APSCL AE",
+          "exp": "Formula: R(Hz/MW) = [[R(pu) × f_0|P_rated]]\nR = [[0.05 × 50|200]] = [[2.5|200]] = ==0.0125 Hz/MW==."
+        },
+        {
+          "q": "What is the purpose of adding a Secondary Integral Controller to the primary ALFC speed-governor loop?",
+          "options": [
+            "To increase the steady-state frequency error",
+            "To eliminate steady-state frequency error (Δf_ss = 0) and restore tie-line power to scheduled value",
+            "To disable the AVR during faults",
+            "To make the governor droop equal to 50%"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & NWPGCL AE",
+          "exp": "Secondary AGC Integral Control:\nIntegrating ACE = ΔP_tie + B Δf continuously resets the speed changer until ==Δf_ss = 0 and ΔP_tie = 0==."
+        },
+        {
+          "q": "The Area Control Error (ACE) used in two-area tie-line bias AGC control is defined as:",
+          "options": [
+            "ACE = ΔP_tie − B Δf",
+            "ACE = ΔP_tie + B Δf",
+            "ACE = ΔV + R ΔQ",
+            "ACE = P_m − P_e"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BUET AE",
+          "exp": "Tie-Line Bias Control:\n==ACE = ΔP_tie + B Δf== (where bias B ≈ β = [[1|R]] + D ensures each area absorbs its own load change)."
+        },
+        {
+          "q": "In large 132 kV / 230 kV / 400 kV PGCB switchyards with long cable runs from CTs to the control room, the preferred CT secondary current rating is:",
+          "options": [
+            "1 A",
+            "5 A",
+            "10 A",
+            "110 A"
+          ],
+          "ans": 0,
+          "tag": "PGCB / BPDB AE",
+          "exp": "1 A vs 5 A CT Secondary:\nLead burden loss is P = I^2 R_lead. Choosing ==1 A== instead of 5 A reduces lead burden by a factor of ==25 times==!"
+        },
+        {
+          "q": "An IDMT relay rated 5 A has a plug setting of 150% and is connected to a 400/5 A CT. What is the Plug Setting Multiplier (PSM) for a primary fault current of 6000 A?",
+          "options": [
+            "5",
+            "8",
+            "10",
+            "15"
+          ],
+          "ans": 2,
+          "tag": "BUET AE & DESCO AE",
+          "exp": "Given Data: CTR = [[400|5]] = 80,  I_f,pri = 6000 A,  %PS = 150%\nI_f,sec = [[6000|80]] = 75 A\nI_pickup = 5 × 1.50 = 7.5 A\nPSM = [[75|7.5]] = ==10==."
+        },
+        {
+          "q": "If an IDMT overcurrent relay has an operating time of 3.0 seconds at TMS = 1.0 for a given PSM, what will be its actual operating time when TMS is set to 0.3?",
+          "options": [
+            "0.3 s",
+            "0.9 s",
+            "1.0 s",
+            "10.0 s"
+          ],
+          "ans": 1,
+          "tag": "DPDC / NESCO / BREB AE",
+          "exp": "Formula: t_op = t_chart × TMS\nt_op = 3.0 × 0.3 = ==0.9 s==."
+        },
+        {
+          "q": "Which IEC 60255 overcurrent relay characteristic provides the BEST coordination with HRC fuses and high magnetizing/capacitor inrush currents?",
+          "options": [
+            "Definite Time",
+            "Standard Inverse (SI)",
+            "Very Inverse (VI)",
+            "Extremely Inverse (EI)"
+          ],
+          "ans": 3,
+          "tag": "BCS Technical EEE & WZPDCL AE",
+          "exp": "IEC Extremely Inverse (EI) Curve:\nt = [[80 × TMS|PSM^2 − 1]] closely follows the ==I²t thermal melting curve of HRC fuses== and rides through momentary inrush."
+        },
+        {
+          "q": "What does the accuracy class designation \"5P20\" on a protection CT signify?",
+          "options": [
+            "5% error at 20 A secondary current",
+            "Composite error ≤ 5% up to 20 times rated primary current",
+            "20% error at 5 times rated current",
+            "5 VA burden with 20 kV insulation"
+          ],
+          "ans": 1,
+          "tag": "PGCB / EGCB AE",
+          "exp": "CT Protection Class 5P20:\n5 = max ==5% composite error==, P = Protection class, 20 = Accuracy Limit Factor (ALF) of ==20× rated primary current==."
+        },
+        {
+          "q": "For Merz-Price differential protection of a Star–Delta (Y–Δ) power transformer, how must the CTs on the Star and Delta sides be connected?",
+          "options": [
+            "Both sides in Star (Y–Y)",
+            "Both sides in Delta (Δ–Δ)",
+            "Delta on the Star side, and Star on the Delta side",
+            "Open-delta on both sides"
+          ],
+          "ans": 2,
+          "tag": "BCS Technical EEE & PGCB/BPDB AE",
+          "exp": "Y–Δ Transformer CT Rule:\nConnect CTs in ==Delta (Δ) on the Star (Y) winding side== and ==Star (Y) on the Delta (Δ) winding side== to compensate the 30° phase shift and block zero-sequence current."
+        },
+        {
+          "q": "Which harmonic component is used in a transformer differential relay to restrain mal-operation during magnetizing inrush?",
+          "options": [
+            "2nd harmonic (100 Hz)",
+            "3rd harmonic (150 Hz)",
+            "5th harmonic (250 Hz)",
+            "7th harmonic (350 Hz)"
+          ],
+          "ans": 0,
+          "tag": "BUET AE & BCS Technical EEE",
+          "exp": "Magnetizing Inrush Restraint:\nTransformer inrush current is rich in ==2nd harmonic (100 Hz)== (15%–60% of fundamental), which is absent in genuine internal faults. (Note: 5th harmonic detects over-fluxing!)"
+        },
+        {
+          "q": "A percentage differential relay has a bias slope of 25%. If CT secondary currents during an external fault are I_1 = 16 A and I_2 = 12 A, will the relay operate?",
+          "options": [
+            "Yes, because I_op = 4 A exceeds threshold 3.5 A",
+            "No, because I_op = 4 A is less than 14 A",
+            "No, because I_op = 2 A is less than 3.5 A",
+            "Yes, because any non-zero difference always trips"
+          ],
+          "ans": 0,
+          "tag": "PGCB / NWPGCL AE",
+          "exp": "I_op = |16 − 12| = 4.0 A\nI_res = [[16 + 12|2]] = 14.0 A\nThreshold = 0.25 × 14.0 = 3.5 A\nSince ==4.0 A > 3.5 A==, the relay ==OPERATES (Trips)==!"
+        },
+        {
+          "q": "Why is a restraining coil added to a Merz-Price differential relay?",
+          "options": [
+            "To make the relay slower during internal faults",
+            "To prevent mal-operation on external through faults caused by CT saturation and tap-changer mismatch",
+            "To measure the power factor of the transformer",
+            "To supply DC tripping power to the circuit breaker"
+          ],
+          "ans": 1,
+          "tag": "BPDB / APSCL AE",
+          "exp": "Percentage Bias Restraining Coil:\nRaises the operating threshold proportionally to average through-current (K × [[I_1 + I_2|2]]), preventing false tripping from ==CT saturation spill current on external faults==."
+        },
+        {
+          "q": "Which distance relay has an R–X characteristic represented by a straight line parallel to the R-axis and is preferred for SHORT transmission lines?",
+          "options": [
+            "Impedance relay",
+            "Reactance relay",
+            "Mho (Admittance) relay",
+            "Differential relay"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "Reactance Relay:\nMeasures only X < X_set (==horizontal straight line on R–X plane==), making it ==immune to fault arc resistance== — ideal for ==short transmission lines==."
+        },
+        {
+          "q": "Which distance relay is inherently directional, represented by a circle passing through the origin on the R–X plane, and BEST suited for LONG EHV transmission lines?",
+          "options": [
+            "Impedance relay",
+            "Reactance relay",
+            "Mho (Admittance) relay",
+            "IDMT overcurrent relay"
+          ],
+          "ans": 2,
+          "tag": "BCS Technical EEE & PGCB / BUET AE",
+          "exp": "Mho (Admittance) Relay:\n==Circle passing through origin== on R–X plane, ==inherently directional==, and least affected by power swings — best for ==long 132/230/400 kV EHV lines==."
+        },
+        {
+          "q": "In standard 3-zone stepped distance protection of a transmission line, Zone 1 is set to protect approximately what percentage of the line instantaneously?",
+          "options": [
+            "50%",
+            "80%–85%",
+            "100%",
+            "120%"
+          ],
+          "ans": 1,
+          "tag": "PGCB / DESCO / DPDC AE",
+          "exp": "Zone 1 Distance Reach:\nSet to ==80%–85%== of the protected line instantaneously (0 s) to prevent over-reaching into the next line section due to CT/PT/line-impedance errors."
+        },
+        {
+          "q": "A 132 kV line has primary impedance Z_pri = 45 Ω. If the distance relay uses a 400/5 A CT and a 132 kV / 110 V PT, what is the corresponding secondary impedance seen by the relay?",
+          "options": [
+            "1.5 Ω",
+            "3.0 Ω",
+            "6.0 Ω",
+            "45.0 Ω"
+          ],
+          "ans": 1,
+          "tag": "BUET AE & PGCB AE",
+          "exp": "Given Data: CTR = [[400|5]] = 80,  PTR = [[132,000|110]] = 1200\nFormula: Z_sec = Z_pri × [[CTR|PTR]]\nZ_sec = 45 × [[80|1200]] = 45 × [[1|15]] = ==3.0 Ω==."
+        },
+        {
+          "q": "A Buchholz relay is installed on an oil-immersed power transformer:",
+          "options": [
+            "Inside the HV bushing porcelain",
+            "In the connecting pipe between the main tank and the conservator tank",
+            "In series with the neutral grounding resistor",
+            "On the secondary side of the PT"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & BREB/BPDB AE",
+          "exp": "Buchholz Relay Mounting:\nInstalled in the inclined pipe (3°–7°) connecting the ==main transformer tank and the conservator tank== to detect internal gas generation (alarm) and severe oil surge (trip)."
+        },
+        {
+          "q": "In a Buchholz relay, the upper float (mercury switch) and lower flap/float respectively initiate:",
+          "options": [
+            "Trip and Alarm",
+            "Alarm (slow gas accumulation) and Trip (severe oil surge)",
+            "Cooling fan start and Tap change",
+            "Auto-reclosing and Grounding"
+          ],
+          "ans": 1,
+          "tag": "DESCO / DPDC / NESCO AE",
+          "exp": "Buchholz Dual Action:\nUpper float → ==Alarm== on slow incipient gas buildup.\nLower baffle/float → ==Immediate Trip== on rapid oil surge during heavy internal fault."
+        },
+        {
+          "q": "What is the main function of a Wave Trap (Line Trap) in Carrier-Current (PLCC) transmission line protection?",
+          "options": [
+            "To block 50 Hz power current from entering the substation",
+            "To pass 50 Hz power current freely while blocking high-frequency carrier signals from entering the substation bus",
+            "To step down 132 kV to 110 V",
+            "To absorb lightning direct strokes"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BCS Technical EEE",
+          "exp": "Wave Trap (Parallel LC Tuned Circuit):\nOffers negligible impedance to ==50 Hz power current== and very high impedance to ==30–500 kHz PLCC carrier signals==, confining them to the protected line."
+        },
+        {
+          "q": "Which relay protects a steam turbine alternator against motoring (drawing active power from the grid) when the steam supply fails?",
+          "options": [
+            "Distance relay (21)",
+            "Reverse power relay (32)",
+            "Buchholz relay (63)",
+            "Negative sequence relay (46)"
+          ],
+          "ans": 1,
+          "tag": "NWPGCL / APSCL / BPDB AE",
+          "exp": "Reverse Power Relay (ANSI 32):\nDetects active power flowing INTO the generator from the busbar (motoring), protecting steam turbine blades from ==windage overheating==."
+        },
+        {
+          "q": "In an 11 kV, 3-phase star-connected alternator grounded via a 4 Ω neutral resistor, if the differential relay operates at a minimum primary earth-fault current of 317.5 A, what percentage of the stator winding is left unprotected?",
+          "options": [
+            "10%",
+            "15%",
+            "20%",
+            "25%"
+          ],
+          "ans": 2,
+          "tag": "BUET AE & BPDB AE",
+          "exp": "Given Data: V_ph = [[11,000|√3]] = 6350.85 V,  R_n = 4 Ω,  I_min = 317.5 A\nFormula: x = [[I_min × R_n|V_ph]] × 100%\nx = [[317.5 × 4|6350.85]] × 100% = [[1270|6350.85]] × 100% = ==20.0%== unprotected."
+        },
+        {
+          "q": "Why are protective zones in a substation arranged to overlap across the circuit breakers?",
+          "options": [
+            "To double the cost of CTs intentionally",
+            "To eliminate any unprotected blind spot between adjacent equipment zones",
+            "To slow down relay operating speed",
+            "To allow AC tripping without a DC battery"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "Overlapping Protection Zones:\nPlacing CTs on both sides of each circuit breaker ensures ==zero unprotected blind spots== anywhere in the substation."
+        },
+        {
+          "q": "In an AC circuit breaker, arc extinction is primarily achieved by:",
+          "options": [
+            "Increasing the fault current continuously",
+            "Rapidly de-ionizing the arc space at a natural current-zero crossing",
+            "Opening the isolator before the circuit breaker",
+            "Applying a DC voltage across the contacts"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "AC Arc Extinction (Current-Zero Method):\n50 Hz AC passes through zero 100 times/sec; rapidly ==de-ionizing the gap at current-zero== prevents arc re-ignition."
+        },
+        {
+          "q": "For a lossless inductive-capacitive circuit (L, C) clearing a zero-pf fault with peak phase recovery voltage V_m, the theoretical maximum peak restriking voltage across the circuit breaker contacts is:",
+          "options": [
+            "0.5 V_m",
+            "1.0 V_m",
+            "1.414 V_m",
+            "2.0 V_m"
+          ],
+          "ans": 3,
+          "tag": "BUET AE & BPDB AE",
+          "exp": "Formula: v_r(t) = V_m (1 − cos ω_n t)\nAt ω_n t = π (cos π = −1), peak restriking voltage V_r,max = V_m (1 − (−1)) = ==2.0 V_m==."
+        },
+        {
+          "q": "A circuit breaker interrupts a fault in a system with L = 4 mH and C = 0.01 µF per phase. What is the critical damping resistance R_crit required across the breaker contacts to prevent restriking voltage oscillation?",
+          "options": [
+            "158.1 Ω",
+            "316.2 Ω",
+            "632.5 Ω",
+            "1265 Ω"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BUET AE",
+          "exp": "Given Data: L = 4 × 10^-3 H,  C = 10^-8 F\nFormula: R_crit = [[1|2]] √([[L|C]])\nR_crit = [[1|2]] √([[4 × 10^-3|10^-8]]) = [[1|2]] √(4 × 10^5) = [[1|2]] × 632.46 = ==316.2 Ω==."
+        },
+        {
+          "q": "Current chopping (premature interruption of small inductive current before natural current-zero) occurs most predominantly in:",
+          "options": [
+            "Bulk oil circuit breakers",
+            "Air-blast and Vacuum circuit breakers",
+            "Rewirable copper fuses",
+            "Off-load isolators"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & DESCO AE",
+          "exp": "Current Chopping:\nHigh-energy de-ionizing breakers — notably ==Air-Blast CBs and Vacuum CBs== — can chop small inductive currents (i_0), generating v_chop = i_0 √([[L|C]])."
+        },
+        {
+          "q": "Which circuit breaker type is the universal standard for 11 kV and 33 kV medium-voltage substations (DESCO, DPDC, BREB, NESCO) in Bangladesh?",
+          "options": [
+            "Air Circuit Breaker (ACB)",
+            "Vacuum Circuit Breaker (VCB)",
+            "Bulk Oil Circuit Breaker (BOCB)",
+            "Miniature Circuit Breaker (MCB)"
+          ],
+          "ans": 1,
+          "tag": "DESCO / DPDC / BREB AE",
+          "exp": "MV Switchgear Standard (11–33 kV):\n==Vacuum Circuit Breaker (VCB)== dominates 11–33 kV due to zero fire hazard, high dielectric strength, long contact life, and virtually maintenance-free operation."
+        },
+        {
+          "q": "Why is SF₆ gas superior to air for arc quenching in 132 kV / 230 kV / 400 kV PGCB EHV circuit breakers?",
+          "options": [
+            "It is flammable and lighter than air",
+            "It is highly electronegative, capturing free electrons to form heavy negative ions with 2.5–3× the dielectric strength of air",
+            "It conducts electricity like copper at room temperature",
+            "It eliminates the need for protective relays"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BCS Technical EEE",
+          "exp": "SF₆ Gas Properties:\n==Electronegative gas== (SF₆ + e⁻ → SF₆⁻), non-flammable, ==2.5–3× dielectric strength== and ~100× arc-quenching capability of air."
+        },
+        {
+          "q": "The rated Making Current (peak) of a 3-phase circuit breaker is related to its rated Symmetrical Breaking Current I_b (RMS) by:",
+          "options": [
+            "I_m = 1.414 I_b",
+            "I_m = 1.80 I_b",
+            "I_m = 2.55 I_b",
+            "I_m = 3.00 I_b"
+          ],
+          "ans": 2,
+          "tag": "BCS Technical EEE & BPDB/PGCB AE",
+          "exp": "Formula: I_making(peak) = √2 × 1.8 × I_b(sym) = 2.5456 I_b ≈ ==2.55 I_b==."
+        },
+        {
+          "q": "A 132 kV, 3-phase circuit breaker has a symmetrical breaking current of 25 kA. What is its symmetrical breaking capacity in MVA?",
+          "options": [
+            "3300 MVA",
+            "4667 MVA",
+            "5716 MVA",
+            "9900 MVA"
+          ],
+          "ans": 2,
+          "tag": "PGCB / NWPGCL AE",
+          "exp": "Formula: MVA_b = √3 × V_L(kV) × I_b(kA)\nMVA_b = 1.73205 × 132 × 25 = ==5715.8 MVA ≈ 5716 MVA==."
+        },
+        {
+          "q": "What is the CORRECT safety sequence when de-energizing (opening) a transmission line bay for maintenance?",
+          "options": [
+            "Isolator Open → CB Open → Earth Switch Close",
+            "CB Open → Isolator Open → Earth Switch Close",
+            "Earth Switch Close → CB Open → Isolator Open",
+            "Isolator Open → Earth Switch Close → CB Open"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & PGCB / DPDC AE",
+          "exp": "Mandatory Substation Switching Sequence:\nOpening: ==CB Open → Isolator Open → Earth Switch Close==.\n(Isolator has NO arc-quenching capability and must only open under zero current!)"
+        },
+        {
+          "q": "The Fusing Factor of an HRC fuse is defined as (Minimum Fusing Current) / (Current Rating). Its value is always:",
+          "options": [
+            "Less than 1",
+            "Equal to 0",
+            "Greater than 1 (typically 1.1 to 1.45)",
+            "Equal to infinity"
+          ],
+          "ans": 2,
+          "tag": "BREB / WZPDCL / NESCO AE",
+          "exp": "Fusing Factor:\nFF = [[Minimum Fusing Current|Rated Current]] is always ==> 1== (for HRC fuses, ~1.1–1.45) so the fuse carries rated current indefinitely without melting."
+        },
+        {
+          "q": "A travelling voltage wave of 50 kV hits the OPEN-CIRCUITED far end of a lossless transmission line. What is the resulting total voltage at the open end?",
+          "options": [
+            "0 kV",
+            "25 kV",
+            "50 kV",
+            "100 kV"
+          ],
+          "ans": 3,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "Open-Circuited End (Z_L = ∞):\nΓ_V = +1, τ_V = 2 ⇒ Total voltage = 2 E_i = 2 × 50 = ==100 kV== (Voltage doubles, current becomes zero!)."
+        },
+        {
+          "q": "A travelling current wave of 200 A reaches the SHORT-CIRCUITED end of a transmission line. The total voltage and total current at the short-circuited end are respectively:",
+          "options": [
+            "Double voltage, zero current",
+            "Zero voltage, 400 A current",
+            "Zero voltage, zero current",
+            "Half voltage, 200 A current"
+          ],
+          "ans": 1,
+          "tag": "BUET AE & BPDB AE",
+          "exp": "Short-Circuited End (Z_L = 0):\nΓ_V = −1 ⇒ E_total = ==0 V==.\nΓ_I = −Γ_V = +1 ⇒ I_total = 2 I_i = 2 × 200 = ==400 A==."
+        },
+        {
+          "q": "An overhead line (Z_1 = 400 Ω) feeds a cable (Z_2 = 100 Ω). For a 100 kV incident surge arriving from the overhead line, the transmitted voltage entering the cable is:",
+          "options": [
+            "20 kV",
+            "40 kV",
+            "60 kV",
+            "80 kV"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BUET AE",
+          "exp": "Formula: E_t = E_i × [[2 Z_2|Z_1 + Z_2]]\nE_t = 100 × [[2 × 100|400 + 100]] = 100 × [[200|500]] = ==40 kV==."
+        },
+        {
+          "q": "What is the typical surge impedance Z_0 of an overhead transmission line compared to an underground power cable?",
+          "options": [
+            "Overhead ~40 Ω; Cable ~400 Ω",
+            "Overhead ~400 Ω; Cable ~40–60 Ω",
+            "Both are equal to 50 Ω",
+            "Overhead ~10 Ω; Cable ~1000 Ω"
+          ],
+          "ans": 1,
+          "tag": "BCS Technical EEE & DESCO/DPDC AE",
+          "exp": "Surge Impedance Z_0 = √([[L|C]]):\nOverhead line (large L, small C) ≈ ==400 Ω==; Underground cable (small L, large C) ≈ ==40–60 Ω==."
+        },
+        {
+          "q": "Why do modern Zinc Oxide (ZnO) Metal-Oxide Surge Arresters NOT require series spark gaps?",
+          "options": [
+            "Because ZnO is a perfect linear resistor",
+            "Because ZnO exhibits an extremely steep non-linear V–I characteristic (I = k V^α, α = 20–50) with negligible leakage at normal voltage",
+            "Because they only protect DC circuits",
+            "Because they are installed in series with the feeder"
+          ],
+          "ans": 1,
+          "tag": "PGCB / EGCB / APSCL AE",
+          "exp": "ZnO Gapless Arrester:\nUltra-steep non-linear V–I curve (α = 20–50) conducts only microamperes at normal grid voltage and ==kiloamperes immediately above protective voltage== without spark gaps."
+        },
+        {
+          "q": "What is the standard lightning impulse waveform used to define the Basic Impulse Insulation Level (BIL) of power equipment?",
+          "options": [
+            "1.2 / 50 µs",
+            "50 / 60 Hz",
+            "10 / 1000 ms",
+            "250 / 2500 µs"
+          ],
+          "ans": 0,
+          "tag": "BCS Technical EEE & PGCB AE",
+          "exp": "Standard IEC/IEEE Lightning Impulse Wave:\n==1.2 / 50 µs== (1.2 µs front time to peak, 50 µs tail time to 50% peak). Note: 250/2500 µs is the Switching Impulse wave!"
+        },
+        {
+          "q": "The main engineering design criterion for sizing a Feeder vs. a Distributor in a power distribution system is respectively:",
+          "options": [
+            "Voltage drop; Current carrying capacity",
+            "Current carrying capacity; Voltage drop",
+            "Corona loss; Skin effect",
+            "Power factor; Short-circuit ratio"
+          ],
+          "ans": 1,
+          "tag": "BREB / DESCO / DPDC AE",
+          "exp": "Distribution Design Rule:\n• Feeder (no consumer tappings) → sized by ==Current Carrying Capacity (Thermal Limit)==.\n• Distributor (tappings along length) → sized by ==Permissible Voltage Drop (±5–6%)==."
+        },
+        {
+          "q": "A uniformly loaded DC distributor of total load current I and total loop resistance R has maximum voltage drop V_1 when fed at one end, and V_2 when fed at both ends at equal voltages. The ratio V_1 / V_2 is:",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "8"
+          ],
+          "ans": 2,
+          "tag": "BCS Technical EEE & BUET AE",
+          "exp": "One end: V_1 = [[1|2]] I R.\nBoth ends (equal V): V_2 = [[1|8]] I R.\nRatio: [[V_1|V_2]] = [[1/2|1/8]] = ==4== (Feeding both ends cuts max voltage drop by 4 times!)."
+        },
+        {
+          "q": "Which organization is the sole owner and operator of the 400 kV, 230 kV, and 132 kV national transmission grid and NLDC in Bangladesh?",
+          "options": [
+            "BPDB",
+            "PGCB (Power Grid Bangladesh PLC)",
+            "BREB",
+            "DESCO"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BCS Technical EEE",
+          "exp": "Bangladesh Grid Architecture:\n==PGCB (Power Grid Bangladesh PLC)== operates the entire 400/230/132 kV national transmission network and the National Load Dispatch Center (NLDC)."
+        },
+        {
+          "q": "Why is the 1000 MW Bheramara cross-border power interconnection between Bangladesh and India built as a Back-to-Back HVDC substation rather than a direct AC tie line?",
+          "options": [
+            "HVDC transformers are cheaper than AC lines",
+            "It allows asynchronous power transfer between two independent 50 Hz grids without propagating faults or angle/frequency instability",
+            "India operates at 60 Hz while Bangladesh operates at 50 Hz",
+            "HVDC eliminates the need for circuit breakers"
+          ],
+          "ans": 1,
+          "tag": "PGCB / BPDB / BCS Technical EEE",
+          "exp": "Bheramara Back-to-Back HVDC:\nBoth grids are 50 Hz, but asynchronous HVDC decoupling enables ==precise MW flow control without transferring grid disturbances, faults, or angle instability== between national grids."
         }
       ]
     },

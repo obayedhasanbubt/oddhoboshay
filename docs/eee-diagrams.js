@@ -830,6 +830,346 @@
         <text x="145" y="168" class="svg-lbl-red" text-anchor="middle">← Under-Excited (Lagging PF)</text>
         <text x="362" y="168" class="svg-lbl-accent" text-anchor="middle">Over-Excited (Leading / Condenser) →</text>
       </svg>`
+    },
+
+    // ==================== POWER SYSTEMS & PROTECTION VECTOR SVG DIAGRAMS ====================
+    'fig-ps-load-curve': {
+      caption: 'Fig. P1.1: Daily Chronological Load Curve vs. Load Duration Curve (Base Load vs. Peak Load, Area = kWh Energy)',
+      svg: `<svg viewBox="0 0 540 180" class="eee-svg" role="img" aria-label="Daily Load Curve and Load Duration Curve">
+        <!-- Left: Daily Load Curve -->
+        <text x="132" y="18" class="svg-fig-sub" text-anchor="middle">Daily Load Curve (MW vs. Time)</text>
+        <line x1="38" y1="145" x2="242" y2="145" class="svg-wire"/>
+        <line x1="38" y1="145" x2="38" y2="30" class="svg-wire"/>
+        <text x="32" y="34" class="svg-lbl" text-anchor="end">MW</text>
+        <text x="246" y="149" class="svg-lbl">24h</text>
+        <path d="M 38 112 L 75 116 L 110 86 L 150 92 L 195 44 L 220 58 L 240 105 L 240 145 L 38 145 Z" class="svg-tri-fill"/>
+        <polyline points="38,112 75,116 110,86 150,92 195,44 220,58 240,105" class="svg-wire-accent" stroke-width="2.4" fill="none"/>
+        <line x1="38" y1="84" x2="240" y2="84" class="svg-wire-red" stroke-dasharray="4 3"/>
+        <text x="195" y="36" class="svg-lbl-red" text-anchor="middle">Peak Load</text>
+        <text x="112" y="78" class="svg-lbl-red">Avg Load</text>
+        <text x="135" y="132" class="svg-lbl-accent" text-anchor="middle">Base Load (Nuclear/Coal/CCGT)</text>
+
+        <line x1="276" y1="18" x2="276" y2="166" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: Load Duration Curve -->
+        <text x="408" y="18" class="svg-fig-sub" text-anchor="middle">Load Duration Curve (Descending)</text>
+        <line x1="312" y1="145" x2="508" y2="145" class="svg-wire"/>
+        <line x1="312" y1="145" x2="312" y2="30" class="svg-wire"/>
+        <path d="M 312 42 C 345 62, 395 96, 505 112 L 505 145 L 312 145 Z" class="svg-tri-fill"/>
+        <path d="M 312 42 C 345 62, 395 96, 505 112" class="svg-wire-accent" stroke-width="2.4" fill="none"/>
+        <line x1="312" y1="112" x2="505" y2="112" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <text x="352" y="54" class="svg-lbl-red">Peak (GT/Hydro)</text>
+        <text x="410" y="132" class="svg-lbl-accent" text-anchor="middle">Base Load Area = kWh</text>
+        <text x="410" y="166" class="svg-lbl-muted" text-anchor="middle">LF = Avg/Max ≤ 1 | Diversity Factor > 1</text>
+      </svg>`
+    },
+
+    'fig-ps-line-models': {
+      caption: 'Fig. P3.1: Medium Transmission Line — Nominal-π Model (A = D = 1 + YZ/2, B = Z, C = Y(1 + YZ/4), AD − BC = 1)',
+      svg: `<svg viewBox="0 0 500 165" class="eee-svg" role="img" aria-label="Nominal Pi Transmission Line Model">
+        <line x1="48" y1="44" x2="185" y2="44" class="svg-wire"/>
+        <line x1="48" y1="132" x2="452" y2="132" class="svg-wire"/>
+        <circle cx="48" cy="44" r="4" class="svg-term"/><circle cx="48" cy="132" r="4" class="svg-term"/>
+        <text x="28" y="92" class="svg-lbl-accent" text-anchor="middle">V_S</text>
+        <text x="82" y="34" class="svg-lbl-accent" text-anchor="middle">I_S →</text>
+
+        <!-- Left Shunt Y/2 -->
+        ${nodeDot(125, 44, '')}
+        <line x1="125" y1="44" x2="125" y2="76" class="svg-wire-accent"/>
+        <line x1="112" y1="76" x2="138" y2="76" class="svg-wire-thick"/>
+        <line x1="112" y1="86" x2="138" y2="86" class="svg-wire-thick"/>
+        <line x1="125" y1="86" x2="125" y2="132" class="svg-wire-accent"/>
+        <text x="106" y="86" class="svg-lbl-accent" text-anchor="end">Y/2</text>
+
+        <!-- Series Z = R + jXL -->
+        ${hRes(185, 44, 'R', true)}
+        <line x1="235" y1="44" x2="255" y2="44" class="svg-wire"/>
+        ${hInd(255, 44, 'jX_L')}
+        <line x1="307" y1="44" x2="452" y2="44" class="svg-wire"/>
+
+        <!-- Right Shunt Y/2 -->
+        ${nodeDot(375, 44, '')}
+        <line x1="375" y1="44" x2="375" y2="76" class="svg-wire-accent"/>
+        <line x1="362" y1="76" x2="388" y2="76" class="svg-wire-thick"/>
+        <line x1="362" y1="86" x2="388" y2="86" class="svg-wire-thick"/>
+        <line x1="375" y1="86" x2="375" y2="132" class="svg-wire-accent"/>
+        <text x="394" y="86" class="svg-lbl-accent" text-anchor="start">Y/2</text>
+
+        <circle cx="452" cy="44" r="4" class="svg-term"/><circle cx="452" cy="132" r="4" class="svg-term"/>
+        <text x="418" y="34" class="svg-lbl-red" text-anchor="middle">I_R →</text>
+        <text x="474" y="92" class="svg-lbl-red" text-anchor="middle">V_R</text>
+        <text x="250" y="156" class="svg-lbl-muted" text-anchor="middle">Ferranti Effect (No-Load): V_R > V_S | SIL = V_L² / √(L/C)</text>
+      </svg>`
+    },
+
+    'fig-ps-sag-insulator': {
+      caption: 'Fig. P4.1: Overhead Conductor Sag (S = wL² / 8T) & 3-Disc Suspension Insulator String (K = C₁/C, η = V / (3 V₃))',
+      svg: `<svg viewBox="0 0 560 175" class="eee-svg" role="img" aria-label="Line Sag and Suspension Insulator String">
+        <!-- Left: Sag -->
+        <text x="138" y="18" class="svg-fig-sub" text-anchor="middle">Overhead Line Sag (Equal Supports)</text>
+        <line x1="38" y1="44" x2="38" y2="148" class="svg-wire-thick"/>
+        <line x1="238" y1="44" x2="238" y2="148" class="svg-wire-thick"/>
+        <line x1="38" y1="48" x2="238" y2="48" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <path d="M 38 48 Q 138 136 238 48" class="svg-wire-accent" stroke-width="2.4" fill="none"/>
+        <line x1="138" y1="48" x2="138" y2="92" class="svg-wire-red" stroke-width="2"/>
+        <text x="148" y="74" class="svg-lbl-red">Sag S</text>
+        <text x="138" y="38" class="svg-lbl" text-anchor="middle">← Span L →</text>
+        <text x="138" y="164" class="svg-lbl-accent" text-anchor="middle">S = wL² / (8T) | Tension T</text>
+
+        <line x1="280" y1="16" x2="280" y2="165" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- Right: 3-Disc Insulator String -->
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">3-Disc Suspension Insulator String</text>
+        <line x1="336" y1="34" x2="466" y2="34" class="svg-wire-thick"/>
+        <text x="332" y="38" class="svg-lbl-muted" text-anchor="end">Tower</text>
+        <line x1="336" y1="34" x2="336" y2="142" class="svg-wire"/>
+        <!-- 3 Discs -->
+        <line x1="422" y1="34" x2="422" y2="142" class="svg-wire-accent"/>
+        <rect x="408" y="48" width="28" height="14" rx="4" class="svg-comp"/><text x="444" y="60" class="svg-lbl">C (V₁)</text>
+        <rect x="408" y="82" width="28" height="14" rx="4" class="svg-comp"/><text x="444" y="94" class="svg-lbl">C (V₂)</text>
+        <rect x="408" y="116" width="28" height="14" rx="4" class="svg-comp"/><text x="444" y="128" class="svg-lbl-red">C (V₃ max!)</text>
+        <!-- Shunt C1 to tower -->
+        <line x1="336" y1="72" x2="422" y2="72" class="svg-grid-line" stroke-dasharray="3 2"/><text x="378" y="68" class="svg-lbl-muted" text-anchor="middle">C₁</text>
+        <line x1="336" y1="106" x2="422" y2="106" class="svg-grid-line" stroke-dasharray="3 2"/><text x="378" y="102" class="svg-lbl-muted" text-anchor="middle">C₁</text>
+        <circle cx="422" cy="142" r="4.5" class="svg-fill-red"/>
+        <text x="458" y="146" class="svg-lbl-red">Conductor (V)</text>
+        <text x="422" y="166" class="svg-lbl-muted" text-anchor="middle">V₃ > V₂ > V₁ | Guard Ring equalizes V</text>
+      </svg>`
+    },
+
+    'fig-ps-underground-cable': {
+      caption: 'Fig. P4.2: Single-Core Underground Cable Cross-Section — Max Electric Stress at Conductor Surface g_max = V / (r ln(R/r))',
+      svg: `<svg viewBox="0 0 460 175" class="eee-svg" role="img" aria-label="Underground Cable Cross Section and Stress">
+        <!-- Concentric Circles -->
+        <circle cx="130" cy="88" r="66" class="svg-tri-fill" stroke="var(--ink)" stroke-width="2.2"/>
+        <circle cx="130" cy="88" r="26" class="svg-comp" stroke-width="2.2"/>
+        <line x1="130" y1="88" x2="156" y2="88" class="svg-wire-red" stroke-width="2"/>
+        <text x="142" y="83" class="svg-lbl-red" text-anchor="middle">r</text>
+        <line x1="130" y1="88" x2="178" y2="42" class="svg-wire-accent" stroke-width="1.8"/>
+        <text x="164" y="52" class="svg-lbl-accent">R</text>
+        <text x="130" y="168" class="svg-lbl-muted" text-anchor="middle">Core (r) • Dielectric • Sheath (R)</text>
+
+        <!-- Stress Profile Graph -->
+        <line x1="242" y1="142" x2="432" y2="142" class="svg-wire"/>
+        <line x1="242" y1="142" x2="242" y2="26" class="svg-wire"/>
+        <text x="236" y="30" class="svg-lbl" text-anchor="end">g</text>
+        <text x="438" y="146" class="svg-lbl">x</text>
+        <path d="M 272 34 Q 320 96 418 118" class="svg-wire-red" stroke-width="2.5" fill="none"/>
+        <line x1="272" y1="34" x2="272" y2="142" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <line x1="418" y1="118" x2="418" y2="142" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <text x="272" y="157" class="svg-lbl-red" text-anchor="middle">r (g_max)</text>
+        <text x="418" y="157" class="svg-lbl" text-anchor="middle">R (g_min)</text>
+        <text x="348" y="54" class="svg-lbl-accent" text-anchor="middle">Optimal: R / r = e = 2.718</text>
+        <text x="348" y="74" class="svg-lbl-red" text-anchor="middle">g_max / g_min = R / r</text>
+      </svg>`
+    },
+
+    'fig-ps-per-unit-sld': {
+      caption: 'Fig. P5.1: Single-Line Diagram (SLD) with 3 Per-Unit Voltage Base Zones (Zone 1: Gen | Zone 2: Line | Zone 3: Motor)',
+      svg: `<svg viewBox="0 0 580 155" class="eee-svg" role="img" aria-label="Power System Single Line Diagram Per Unit Zones">
+        <!-- Zone Separators -->
+        <line x1="168" y1="16" x2="168" y2="132" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <line x1="412" y1="16" x2="412" y2="132" class="svg-grid-line" stroke-dasharray="4 3"/>
+        <text x="90" y="24" class="svg-fig-sub" text-anchor="middle">Zone 1 (11 kV)</text>
+        <text x="290" y="24" class="svg-fig-sub" text-anchor="middle">Zone 2 (132 kV Line)</text>
+        <text x="492" y="24" class="svg-fig-sub" text-anchor="middle">Zone 3 (11 kV)</text>
+
+        <!-- Generator -->
+        <circle cx="62" cy="78" r="20" class="svg-comp"/>
+        <text x="62" y="83" class="svg-lbl-accent" text-anchor="middle">G</text>
+        <line x1="82" y1="78" x2="144" y2="78" class="svg-wire"/>
+
+        <!-- Step-up Transformer T1 -->
+        <circle cx="158" cy="78" r="14" class="svg-comp"/>
+        <circle cx="178" cy="78" r="14" class="svg-comp"/>
+        <text x="168" y="108" class="svg-lbl-accent" text-anchor="middle">T₁ (11/132)</text>
+
+        <!-- Transmission Line -->
+        <line x1="192" y1="78" x2="258" y2="78" class="svg-wire"/>
+        ${hInd(258, 78, 'jX_line')}
+        <line x1="310" y1="78" x2="388" y2="78" class="svg-wire"/>
+
+        <!-- Step-down Transformer T2 -->
+        <circle cx="402" cy="78" r="14" class="svg-comp"/>
+        <circle cx="422" cy="78" r="14" class="svg-comp"/>
+        <text x="412" y="108" class="svg-lbl-accent" text-anchor="middle">T₂ (132/11)</text>
+
+        <!-- Motor -->
+        <line x1="436" y1="78" x2="498" y2="78" class="svg-wire"/>
+        <circle cx="518" cy="78" r="20" class="svg-comp"/>
+        <text x="518" y="83" class="svg-lbl-red" text-anchor="middle">M</text>
+
+        <text x="290" y="144" class="svg-lbl-muted" text-anchor="middle">Same S_base (e.g. 100 MVA) across all zones | Z_base = kV_base² / MVA_base</text>
+      </svg>`
+    },
+
+    'fig-ps-sym-components': {
+      caption: 'Fig. P6.1: Fortescue Symmetrical Components — Positive (a-b-c), Negative (a-c-b) & Zero Sequence (In-Phase)',
+      svg: `<svg viewBox="0 0 540 165" class="eee-svg" role="img" aria-label="Symmetrical Components Positive Negative Zero Sequence">
+        <!-- Positive Sequence -->
+        <text x="90" y="18" class="svg-fig-sub" text-anchor="middle">Positive Seq (1)</text>
+        <line x1="90" y1="88" x2="145" y2="88" class="svg-wire-accent" stroke-width="2.2"/>
+        <line x1="90" y1="88" x2="62" y2="132" class="svg-wire-accent" stroke-width="2.2"/>
+        <line x1="90" y1="88" x2="62" y2="44" class="svg-wire-accent" stroke-width="2.2"/>
+        <text x="150" y="92" class="svg-lbl-accent">I_a1</text>
+        <text x="50" y="142" class="svg-lbl">I_b1</text>
+        <text x="50" y="42" class="svg-lbl">I_c1</text>
+        <text x="90" y="158" class="svg-lbl-muted" text-anchor="middle">120° apart (a→b→c)</text>
+
+        <!-- Negative Sequence -->
+        <text x="270" y="18" class="svg-fig-sub" text-anchor="middle">Negative Seq (2)</text>
+        <line x1="270" y1="88" x2="325" y2="88" class="svg-wire-red" stroke-width="2.2"/>
+        <line x1="270" y1="88" x2="242" y2="44" class="svg-wire-red" stroke-width="2.2"/>
+        <line x1="270" y1="88" x2="242" y2="132" class="svg-wire-red" stroke-width="2.2"/>
+        <text x="330" y="92" class="svg-lbl-red">I_a2</text>
+        <text x="230" y="42" class="svg-lbl">I_b2</text>
+        <text x="230" y="142" class="svg-lbl">I_c2</text>
+        <text x="270" y="158" class="svg-lbl-muted" text-anchor="middle">120° reversed (a→c→b)</text>
+
+        <!-- Zero Sequence -->
+        <text x="450" y="18" class="svg-fig-sub" text-anchor="middle">Zero Seq (0)</text>
+        <line x1="408" y1="62" x2="486" y2="62" class="svg-wire" stroke-width="2.2"/><text x="492" y="66" class="svg-lbl">I_a0</text>
+        <line x1="408" y1="88" x2="486" y2="88" class="svg-wire" stroke-width="2.2"/><text x="492" y="92" class="svg-lbl">I_b0</text>
+        <line x1="408" y1="114" x2="486" y2="114" class="svg-wire" stroke-width="2.2"/><text x="492" y="118" class="svg-lbl">I_c0</text>
+        <text x="450" y="158" class="svg-lbl-muted" text-anchor="middle">Equal &amp; In-Phase (I_n = 3 I_a0)</text>
+      </svg>`
+    },
+
+    'fig-ps-fault-seq': {
+      caption: 'Fig. P7.1: Sequence Network Interconnections — SLG (Series: Z₁+Z₂+Z₀) | LL (Parallel: Z₁ ∥ Z₂) | DLG (Parallel: Z₁ ∥ Z₂ ∥ Z₀)',
+      svg: `<svg viewBox="0 0 580 170" class="eee-svg" role="img" aria-label="Unsymmetrical Fault Sequence Interconnections">
+        <!-- SLG: Series -->
+        <text x="95" y="18" class="svg-fig-sub" text-anchor="middle">SLG Fault (Series)</text>
+        <rect x="40" y="30" width="110" height="30" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="95" y="49" class="svg-lbl-accent" text-anchor="middle">Seq 1 (E_a, Z₁)</text>
+        <rect x="40" y="72" width="110" height="28" rx="5" class="svg-tri-fill" stroke="var(--ink)" stroke-width="1.5"/>
+        <text x="95" y="90" class="svg-lbl" text-anchor="middle">Seq 2 (Z₂)</text>
+        <rect x="40" y="112" width="110" height="28" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="95" y="130" class="svg-lbl-red" text-anchor="middle">Seq 0 (Z₀ + 3Z_f)</text>
+        <line x1="95" y1="60" x2="95" y2="72" class="svg-wire-accent"/>
+        <line x1="95" y1="100" x2="95" y2="112" class="svg-wire-accent"/>
+        <polyline points="150,126 168,126 168,45 150,45" class="svg-wire-accent" fill="none"/>
+        <text x="95" y="160" class="svg-lbl-accent" text-anchor="middle">I_f = 3 I_a1</text>
+
+        <line x1="194" y1="18" x2="194" y2="162" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- LL: Parallel Z1 || Z2 -->
+        <text x="290" y="18" class="svg-fig-sub" text-anchor="middle">LL Fault (No Z₀!)</text>
+        <rect x="218" y="54" width="64" height="58" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="250" y="88" class="svg-lbl-accent" text-anchor="middle">Seq 1</text>
+        <rect x="302" y="54" width="64" height="58" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="334" y="88" class="svg-lbl-red" text-anchor="middle">Seq 2</text>
+        <polyline points="250,54 250,38 334,38 334,54" class="svg-wire-accent" fill="none"/>
+        <polyline points="250,112 250,128 334,128 334,112" class="svg-wire-accent" fill="none"/>
+        <text x="290" y="160" class="svg-lbl-accent" text-anchor="middle">I_a0 = 0 | I_f = √3 I_a1</text>
+
+        <line x1="388" y1="18" x2="388" y2="162" class="svg-grid-line" stroke-dasharray="4 4"/>
+
+        <!-- DLG: All 3 Parallel -->
+        <text x="485" y="18" class="svg-fig-sub" text-anchor="middle">DLG Fault (All Parallel)</text>
+        <rect x="404" y="56" width="48" height="56" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="428" y="88" class="svg-lbl-accent" text-anchor="middle">Z₁</text>
+        <rect x="462" y="56" width="48" height="56" rx="5" class="svg-tri-fill" stroke="var(--ink)" stroke-width="1.5"/>
+        <text x="486" y="88" class="svg-lbl" text-anchor="middle">Z₂</text>
+        <rect x="520" y="56" width="48" height="56" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="544" y="88" class="svg-lbl-red" text-anchor="middle">Z₀</text>
+        <polyline points="428,56 428,38 544,38 544,56" class="svg-wire-accent" fill="none"/>
+        <line x1="486" y1="38" x2="486" y2="56" class="svg-wire-accent"/>
+        <polyline points="428,112 428,128 544,128 544,112" class="svg-wire-accent" fill="none"/>
+        <line x1="486" y1="112" x2="486" y2="128" class="svg-wire-accent"/>
+        <text x="485" y="160" class="svg-lbl-red" text-anchor="middle">Z₁ + (Z₂ ∥ Z₀)</text>
+      </svg>`
+    },
+
+    'fig-ps-equal-area': {
+      caption: 'Fig. P8.1: Equal Area Criterion for Transient Stability — Accelerating Area A₁ = Decelerating Area A₂ (δ_max = π − δ₀)',
+      svg: `<svg viewBox="0 0 490 185" class="eee-svg" role="img" aria-label="Equal Area Criterion Power Angle Curve">
+        <line x1="48" y1="148" x2="452" y2="148" class="svg-wire"/>
+        <line x1="48" y1="148" x2="48" y2="20" class="svg-wire"/>
+        <text x="460" y="152" class="svg-lbl">δ</text>
+        <text x="42" y="24" class="svg-lbl" text-anchor="end">P</text>
+
+        <!-- Sine curve P_max sin(delta) -->
+        <path d="M 48 148 Q 238 -40 428 148" class="svg-wire-accent" stroke-width="2.5" fill="none"/>
+        <text x="238" y="34" class="svg-lbl-accent" text-anchor="middle">P_e = P_max sin δ</text>
+
+        <!-- Mechanical Input P_m -->
+        <line x1="48" y1="98" x2="438" y2="98" class="svg-wire-red" stroke-width="2"/>
+        <text x="442" y="102" class="svg-lbl-red">P_m</text>
+
+        <!-- Vertical lines at delta0, delta_cr, delta_max -->
+        <line x1="116" y1="98" x2="116" y2="148" class="svg-grid-line" stroke-dasharray="3 3"/>
+        <line x1="210" y1="54" x2="210" y2="148" class="svg-wire-red" stroke-dasharray="4 3"/>
+        <line x1="360" y1="98" x2="360" y2="148" class="svg-grid-line" stroke-dasharray="3 3"/>
+
+        <!-- A1 & A2 Labels -->
+        <rect x="116" y="98" width="94" height="50" class="svg-tri-fill" opacity="0.45"/>
+        <text x="163" y="128" class="svg-lbl-red" text-anchor="middle">A₁ (Accel.)</text>
+        <text x="275" y="82" class="svg-lbl-accent" text-anchor="middle">A₂ (Decel.)</text>
+
+        <text x="116" y="164" class="svg-lbl" text-anchor="middle">δ₀</text>
+        <text x="210" y="164" class="svg-lbl-red" text-anchor="middle">δ_cr</text>
+        <text x="360" y="164" class="svg-lbl" text-anchor="middle">δ_max = π−δ₀</text>
+        <text x="428" y="164" class="svg-lbl-muted" text-anchor="middle">180°</text>
+      </svg>`
+    },
+
+    'fig-ps-diff-relay': {
+      caption: 'Fig. P9.1: Merz-Price Percentage Differential Relay — Internal Fault drives (I₁ − I₂) through Operating Coil',
+      svg: `<svg viewBox="0 0 500 165" class="eee-svg" role="img" aria-label="Merz Price Percentage Differential Relay">
+        <!-- Protected Zone (Generator/Transformer) -->
+        <line x1="35" y1="52" x2="175" y2="52" class="svg-wire-thick"/>
+        <rect x="175" y="32" width="150" height="40" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="250" y="56" class="svg-lbl-accent" text-anchor="middle">Protected Equipment</text>
+        <line x1="325" y1="52" x2="465" y2="52" class="svg-wire-thick"/>
+
+        <!-- CT1 & CT2 -->
+        <circle cx="118" cy="52" r="11" class="svg-comp"/><text x="118" y="34" class="svg-lbl" text-anchor="middle">CT₁</text>
+        <circle cx="382" cy="52" r="11" class="svg-comp"/><text x="382" y="34" class="svg-lbl" text-anchor="middle">CT₂</text>
+
+        <!-- Pilot Wires & Restraining Coil -->
+        <polyline points="118,63 118,118 205,118" class="svg-wire-accent" fill="none"/>
+        <polyline points="382,63 382,118 295,118" class="svg-wire-accent" fill="none"/>
+        <rect x="205" y="106" width="90" height="24" rx="5" class="svg-comp"/>
+        <text x="250" y="122" class="svg-lbl" text-anchor="middle">Restraining</text>
+
+        <!-- Operating Coil -->
+        <line x1="250" y1="130" x2="250" y2="152" class="svg-wire-red" stroke-width="2.2"/>
+        <rect x="214" y="138" width="72" height="22" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="250" y="153" class="svg-lbl-red" text-anchor="middle">Op (I₁−I₂)</text>
+        <text x="72" y="96" class="svg-lbl-accent">I₁↓</text>
+        <text x="404" y="96" class="svg-lbl-accent">↓I₂</text>
+      </svg>`
+    },
+
+    'fig-ps-cb-distance': {
+      caption: 'Fig. P9.2: 3-Zone Stepped Distance (Mho) Relay Protection (Zone 1: 80% Inst. | Zone 2: 120% 0.3s | Zone 3: Backup)',
+      svg: `<svg viewBox="0 0 540 165" class="eee-svg" role="img" aria-label="Three Zone Distance Relay Protection">
+        <!-- Substations A, B, C -->
+        <line x1="48" y1="132" x2="495" y2="132" class="svg-wire-thick"/>
+        <line x1="48" y1="118" x2="48" y2="144" class="svg-wire-thick"/>
+        <line x1="275" y1="118" x2="275" y2="144" class="svg-wire-thick"/>
+        <line x1="478" y1="118" x2="478" y2="144" class="svg-wire-thick"/>
+        <text x="48" y="158" class="svg-node-lbl" text-anchor="middle">Bus A (Relay)</text>
+        <text x="275" y="158" class="svg-node-lbl" text-anchor="middle">Bus B</text>
+        <text x="478" y="158" class="svg-node-lbl" text-anchor="middle">Bus C</text>
+
+        <!-- Time Axis -->
+        <line x1="48" y1="132" x2="48" y2="24" class="svg-wire"/>
+        <text x="40" y="28" class="svg-lbl" text-anchor="end">t</text>
+
+        <!-- Zone 1 (80% of AB, t1 ~ 0s) -->
+        <polyline points="48,112 230,112 230,82" class="svg-wire-accent" stroke-width="2.5" fill="none"/>
+        <text x="138" y="104" class="svg-lbl-accent" text-anchor="middle">Zone 1 (80–85% AB, Inst.)</text>
+
+        <!-- Zone 2 (100% AB + 20-50% BC, t2 ~ 0.3s) -->
+        <polyline points="230,82 340,82 340,48" class="svg-wire-red" stroke-width="2.4" fill="none"/>
+        <text x="285" y="74" class="svg-lbl-red" text-anchor="middle">Zone 2 (~120%, t₂)</text>
+
+        <!-- Zone 3 (AB + 100% BC + 20% next, t3 ~ 0.8s) -->
+        <line x1="340" y1="48" x2="495" y2="48" class="svg-wire" stroke-width="2.2"/>
+        <text x="422" y="40" class="svg-lbl" text-anchor="middle">Zone 3 (Remote Backup, t₃)</text>
+      </svg>`
     }
   };
 
