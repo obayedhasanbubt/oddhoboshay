@@ -1,23 +1,23 @@
 // অধ্যবসায় Service Worker — Network-First with Offline Cache Fallback (100% Free PWA)
-const CACHE_NAME = 'oddhoboshay-cache-20261229v48';
+const CACHE_NAME = 'oddhoboshay-cache-20261229v49';
 
 const CORE_SHELL = [
   './',
   './index.html',
-  './styles.css?v=20261229v48',
-  './app.js?v=20261229v48',
-  './math-render.js?v=20261229v48',
-  './cloud-platform.js?v=20261229v48',
-  './study-hub.js?v=20261229v48',
-  './smart-search.js?v=20261229v48',
-  './study-tools.js?v=20261229v48',
-  './flashcards.js?v=20261229v48',
-  './career-viva-written.js?v=20261229v48',
+  './styles.css?v=20261229v49',
+  './app.js?v=20261229v49',
+  './math-render.js?v=20261229v49',
+  './cloud-platform.js?v=20261229v49',
+  './study-hub.js?v=20261229v49',
+  './smart-search.js?v=20261229v49',
+  './study-tools.js?v=20261229v49',
+  './flashcards.js?v=20261229v49',
+  './career-viva-written.js?v=20261229v49',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
-  './data/study/catalog.json?v=20261229v48',
-  './data/study/banks-index.json?v=20261229v48'
+  './data/study/catalog.json?v=20261229v49',
+  './data/study/banks-index.json?v=20261229v49'
 ];
 
 self.addEventListener('install', (event) => {
@@ -80,7 +80,25 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Same-origin assets & study books/banks: Network-First with Offline Cache Fallback
+  // Same-origin versioned JSON datasets & icons: Cache-First (instant 0ms repeat loads!)
+  // Because every release bumps ?v=, cached versioned JSONs stay safely immutable.
+  if (
+    url.origin === self.location.origin &&
+    ((url.pathname.includes('/data/') && url.searchParams.has('v')) || url.pathname.includes('/icons/'))
+  ) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(async (cache) => {
+        const cached = await cache.match(req);
+        if (cached) return cached;
+        const netRes = await fetch(req);
+        if (netRes && netRes.ok) cache.put(req, netRes.clone()).catch(() => {});
+        return netRes;
+      })
+    );
+    return;
+  }
+
+  // Same-origin HTML/JS/CSS & unversioned assets: Network-First with Offline Cache Fallback
   if (url.origin === self.location.origin) {
     event.respondWith(
       fetch(req).then((res) => {

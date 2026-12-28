@@ -105,11 +105,15 @@ function main() {
   }
   jb.updatedAt = new Date().toISOString().slice(0, 10);
 
-  // Cache all subject files, validate them, and build source-book backlink map
+  // Cache all subject files, validate them, build source-book backlink map,
+  // and emit ultra-compact MCQ-only files (15x smaller for instant Custom Model Tests!)
   const subjectCache = {};
   const subjectMcqSourceMap = new Map();
+  const mcqsDir = path.join(STUDY_DIR, 'mcqs');
+  fs.mkdirSync(mcqsDir, { recursive: true });
   const catalog = JSON.parse(fs.readFileSync(path.join(STUDY_DIR, 'catalog.json'), 'utf8'));
   let totalSubjectMcqs = 0;
+  let totalMcqBundleBytes = 0;
   let totalWritten = 0;
   let totalTopics = 0;
 
@@ -118,9 +122,11 @@ function main() {
     const data = JSON.parse(fs.readFileSync(path.join(STUDY_DIR, s.file), 'utf8'));
     subjectCache[s.file] = data;
     const shortName = String(s.name || data.name || s.id).split('(')[0].trim();
+    const compactTopics = [];
     data.topics.forEach((t, tidx) => {
       totalTopics++;
       totalWritten += (t.written || []).length;
+      const compactMcqs = [];
       for (const m of t.mcqs || []) {
         if (!m.q || !Array.isArray(m.options) || m.options.length !== 4 || m.ans < 0 || m.ans > 3 || !m.exp) {
           throw new Error(`Invalid Subject MCQ in ${s.file}: ${m.q}`);
@@ -134,10 +140,23 @@ function main() {
             ttitle: t.title
           });
         }
+        compactMcqs.push({
+          q: m.q,
+          options: m.options,
+          ans: m.ans,
+          exp: m.exp,
+          tag: m.examTag || m.tag || shortName,
+          ...(m.difficulty ? { difficulty: m.difficulty } : {})
+        });
         totalSubjectMcqs++;
       }
+      compactTopics.push({ tidx, title: t.title, mcqs: compactMcqs });
     });
+    const mcqOutPath = path.join(mcqsDir, `${s.id}.json`);
+    fs.writeFileSync(mcqOutPath, JSON.stringify({ id: s.id, name: shortName, topics: compactTopics }), 'utf8');
+    totalMcqBundleBytes += fs.statSync(mcqOutPath).size;
   }
+  console.log(`Generated ${catalog.subjects.length} fast MCQ-only bundles -> docs/data/study/mcqs/*.json (${Math.round(totalMcqBundleBytes / 1024)} KB total!)`);
 
   let totalBankMcqs = 0;
   let totalWithSrc = 0;

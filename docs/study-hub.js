@@ -28,6 +28,7 @@
     activeSubjectId: savedNav.activeSubjectId || null,
     activeTopicIdx: Number(savedNav.activeTopicIdx || 0),
     activeTopicTab: savedNav.activeTopicTab || 'guide',
+    activeRefHighlight: null, // In-memory only: clears automatically when going back
     topicMcqMode: 'read', // 'read' (option-ei answer!) or 'practice'
     topicPracticeAnswers: {},
     activeBankId: savedNav.activeBankId || 'eee-power-tech',
@@ -100,7 +101,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v48', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v49', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -108,7 +109,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v48', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v49', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -119,7 +120,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v48`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v49`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -127,7 +128,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v48`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v49`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -270,6 +271,10 @@
     const totalTopics = subjData.topics.length;
     const doneTopics = subjData.topics.filter(t => hub.progress.masteredTopics.includes(`${subjMeta.id}:${t.id}`)).length;
 
+    const activeHl = (hub.activeRefHighlight && hub.activeRefHighlight.sid === subjMeta.id && Number(hub.activeRefHighlight.tidx) === Number(hub.activeTopicIdx) && hub.activeTopicTab === 'guide')
+      ? hub.activeRefHighlight
+      : null;
+
     el.innerHTML = `
       <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;">
         <button class="btn btn-outline btn-sm" id="btnBackSubjects">← All Subjects</button>
@@ -281,6 +286,19 @@
           <button class="btn btn-sm btn-outline" id="btnChapterZen" title="Focus / Zen Reading Mode">🧘 Focus</button>
         </div>
       </div>
+
+      ${activeHl ? `
+        <div class="ref-highlight-banner bn-text">
+          <div>
+            <strong>✨ রেফারেন্স হাইলাইট চালু আছে</strong>
+            ${activeHl.correctOpt ? `<span class="small"> — মিলানো উত্তর: <em>${esc(activeHl.correctOpt.slice(0, 70))}</em></span>` : ''}
+          </div>
+          <div class="row-gap">
+            ${activeHl.returnView && activeHl.returnView !== 'subject-care' ? `<button type="button" class="btn btn-primary btn-sm" id="btnReturnToExamSheet">← উত্তরপত্রে ফিরে যান</button>` : ''}
+            <button type="button" class="btn btn-outline btn-sm" id="btnClearRefHighlight">✕ হাইলাইট সরান</button>
+          </div>
+        </div>
+      ` : ''}
 
       <div class="hero-banner" style="padding:20px 24px;margin-bottom:16px;">
         <h2 style="font-size:22px;">${esc(subjMeta.icon)} ${esc(subjData.name)}</h2>
@@ -315,7 +333,25 @@
 
     el.querySelector('#btnBackSubjects').addEventListener('click', () => {
       hub.activeSubjectId = null;
+      hub.activeRefHighlight = null;
       saveNavState();
+      renderSubjectCare();
+    });
+
+    el.querySelector('#btnReturnToExamSheet')?.addEventListener('click', () => {
+      const targetView = activeHl?.returnView;
+      hub.activeRefHighlight = null;
+      if (targetView) {
+        const navBtn = document.querySelector(`.nav-item[data-view="${targetView}"]`);
+        if (navBtn) navBtn.click();
+        else if (window.BCSApp?.switchView) window.BCSApp.switchView(targetView);
+      } else {
+        renderSubjectCare();
+      }
+    });
+
+    el.querySelector('#btnClearRefHighlight')?.addEventListener('click', () => {
+      hub.activeRefHighlight = null;
       renderSubjectCare();
     });
 
@@ -359,6 +395,7 @@
     el.querySelectorAll('.topic-pill-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         hub.activeTopicIdx = Number(btn.dataset.tidx);
+        hub.activeRefHighlight = null;
         hub.topicPracticeAnswers = {};
         saveNavState();
         renderSubjectCare();
@@ -368,12 +405,18 @@
     el.querySelectorAll('.study-tab').forEach(tab => {
       tab.addEventListener('click', () => {
         hub.activeTopicTab = tab.dataset.ttab;
+        if (hub.activeTopicTab !== 'guide') hub.activeRefHighlight = null;
         saveNavState();
         renderSubjectCare();
       });
     });
 
     bindTopicTabEvents(el, topic, subjData.name);
+
+    if (activeHl) {
+      const panelEl = el.querySelector('#topicStudyPanel');
+      if (panelEl) applySmartRefHighlight(panelEl, activeHl);
+    }
   }
 
   function renderTopicTabBody(topic, subjName = '', subjId = '', topicIdx = 0) {
@@ -968,10 +1011,206 @@
     });
   }
 
+  // ==================== SMART REFERENCE HIGHLIGHTER & RIGHT-SIDE DRAWER ====================
+  const HL_STOPWORDS = new Set([
+    'এবং','অথবা','কিন্তু','তবে','যদি','তাহলে','কারণ','কোনটি','কোন','কত','কী','কি','কে','কবে','কোথায়','কেন','হয়','হয়','নয়','নয়','করা','করে','হবে','ছিল','আছে','নেই','থেকে','জন্য','সাথে','দ্বারা','দিয়ে','দিয়ে','হিসেবে','এর','ও','বা','না','যে','এই','সেই','তার','তাদের','বলে','বলা','সঠিক','উত্তর','ব্যাখ্যা','নিচের','কোনো','একটি','হলো','হচ্ছে',
+    'the','and','for','with','that','this','from','which','what','who','when','where','why','how','are','was','were','has','have','had','not','but','can','will','its','into','than','then','also','does','did','been','being','about','most','more','following','correct','answer','option','true','false','given','formula','value'
+  ]);
+
+  function escapeRegExp(s) {
+    return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function extractHighlightTerms(refObj) {
+    const cleanOpt = String(refObj?.correctOpt || '')
+      .replace(/^[A-Dক-ঘ][.)\s]+/, '')
+      .replace(/\s*\([^)]*\)\s*/g, ' ')
+      .trim();
+    const rawBlob = `${refObj?.qText || ''} ${refObj?.expText || ''}`;
+
+    const exactPhrases = [];
+    if (cleanOpt.length >= 2 && cleanOpt.length <= 80) exactPhrases.push(cleanOpt);
+    const quotes = rawBlob.match(/['"‘’“”`]([^'"‘’“”`]{2,40})['"‘’“”`]/g) || [];
+    quotes.forEach(q => {
+      const inner = q.slice(1, -1).trim();
+      if (inner.length >= 2 && !HL_STOPWORDS.has(inner.toLowerCase())) exactPhrases.push(inner);
+    });
+    const articles = rawBlob.match(/(?:অনুচ্ছেদ\s*[\d০-৯]+|Article\s*\d+|\b(?:1[89]\d\d|20\d\d)\b)/gi) || [];
+    articles.forEach(a => exactPhrases.push(a.trim()));
+
+    const tokenSet = new Set();
+    const addTokens = (txt) => {
+      String(txt || '')
+        .split(/[\s,.;:!?()[\]{}"'‘’“”`/\\|+=×÷−—–•]+/)
+        .map(t => t.trim())
+        .filter(t => t.length >= 3 && !HL_STOPWORDS.has(t.toLowerCase()))
+        .forEach(t => tokenSet.add(t));
+    };
+    addTokens(cleanOpt);
+    addTokens(refObj?.qText || '');
+    addTokens(String(refObj?.expText || '').slice(0, 220));
+
+    return {
+      exactPhrases: [...new Set(exactPhrases)].filter(Boolean).sort((a, b) => b.length - a.length).slice(0, 12),
+      tokens: [...tokenSet].sort((a, b) => b.length - a.length).slice(0, 22),
+      cleanOpt: cleanOpt.toLowerCase()
+    };
+  }
+
+  function wrapMatchesInElement(el, patterns) {
+    if (!el || !patterns.length) return 0;
+    let wrapped = 0;
+    const combined = new RegExp(`(${patterns.map(escapeRegExp).join('|')})`, 'gi');
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        const parent = node.parentElement;
+        if (!parent) return NodeFilter.FILTER_REJECT;
+        if (parent.closest('mark.src-ref-hl, svg, script, style, .m-frac, .m-sub, .m-sup')) return NodeFilter.FILTER_REJECT;
+        return node.nodeValue && node.nodeValue.trim().length >= 2 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    const textNodes = [];
+    while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+    for (const node of textNodes) {
+      const text = node.nodeValue;
+      combined.lastIndex = 0;
+      if (!combined.test(text)) continue;
+      combined.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let lastIdx = 0;
+      let match;
+      while ((match = combined.exec(text)) !== null) {
+        if (match.index > lastIdx) frag.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
+        const mark = document.createElement('mark');
+        mark.className = 'src-ref-hl';
+        mark.textContent = match[0];
+        frag.appendChild(mark);
+        lastIdx = match.index + match[0].length;
+        wrapped++;
+        if (wrapped >= 18) break;
+      }
+      if (lastIdx < text.length) frag.appendChild(document.createTextNode(text.slice(lastIdx)));
+      node.parentNode?.replaceChild(frag, node);
+      if (wrapped >= 18) break;
+    }
+    return wrapped;
+  }
+
+  function applySmartRefHighlight(container, refObj) {
+    if (!container || !refObj) return 0;
+    const { exactPhrases, tokens, cleanOpt } = extractHighlightTerms(refObj);
+    const candidates = [...container.querySelectorAll('.tb-bullets li, .formula-table tbody tr, .tb-sec-body, .para-bn, .worked-example-card')];
+    const scored = [];
+
+    for (const el of candidates) {
+      const txt = (el.textContent || '').toLowerCase();
+      if (!txt) continue;
+      let score = 0;
+      if (cleanOpt && cleanOpt.length >= 2 && txt.includes(cleanOpt)) score += 20;
+      for (const p of exactPhrases) {
+        if (txt.includes(p.toLowerCase())) score += 8;
+      }
+      for (const tok of tokens) {
+        if (txt.includes(tok.toLowerCase())) score += 2;
+      }
+      if (score >= 4) scored.push({ el, score });
+    }
+
+    scored.sort((a, b) => b.score - a.score);
+    const topBlocks = scored.slice(0, 2);
+    const highlightPatterns = [...exactPhrases, ...tokens].slice(0, 14);
+    let totalMarks = 0;
+    topBlocks.forEach(({ el }) => {
+      el.classList.add('src-ref-hit-block');
+      totalMarks += wrapMatchesInElement(el, highlightPatterns);
+    });
+
+    if (topBlocks[0]?.el) {
+      setTimeout(() => {
+        topBlocks[0].el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 120);
+    }
+    return totalMarks;
+  }
+
+  function closeSourceRefDrawer() {
+    document.getElementById('sourceRefDrawer')?.classList.add('hidden');
+    document.getElementById('srcDrawerBackdrop')?.classList.add('hidden');
+  }
+
+  async function openSourceReferenceDrawer(refObj) {
+    const drawer = document.getElementById('sourceRefDrawer');
+    const backdrop = document.getElementById('srcDrawerBackdrop');
+    const tagEl = document.getElementById('srcDrawerBookTag');
+    const titleEl = document.getElementById('srcDrawerTitle');
+    const ctxEl = document.getElementById('srcDrawerContext');
+    const bodyEl = document.getElementById('srcDrawerBody');
+    const fullBtn = document.getElementById('btnSrcDrawerFullBook');
+    if (!drawer || !bodyEl) return;
+
+    drawer.classList.remove('hidden');
+    backdrop?.classList.remove('hidden');
+    bodyEl.innerHTML = `<div class="empty-state">📖 মূল বইয়ের প্রাসঙ্গিক অংশ লোড হচ্ছে...</div>`;
+    if (ctxEl) {
+      ctxEl.innerHTML = refObj.correctOpt
+        ? `<strong>✅ সঠিক উত্তর:</strong> ${esc(refObj.correctOpt)} <span class="small muted">• নিচে মিলানো লাইনটি হাইলাইট করা হয়েছে</span>`
+        : `<span class="small muted">মূল বইয়ের প্রাসঙ্গিক অধ্যায় দেখানো হচ্ছে</span>`;
+    }
+
+    const cat = await ensureCatalogLoaded();
+    const subjMeta = (cat.subjects || []).find(s => s.id === refObj.sid);
+    if (!subjMeta) {
+      bodyEl.innerHTML = `<div class="trap-card">বইটি খুঁজে পাওয়া যায়নি।</div>`;
+      return;
+    }
+
+    if (tagEl) tagEl.textContent = `📖 ${subjMeta.icon || ''} ${subjMeta.name.split('(')[0].trim()}`;
+    const subjData = await loadSubjectData(subjMeta);
+    const tidx = Math.min(Math.max(0, Number(refObj.tidx || 0)), Math.max(0, (subjData.topics || []).length - 1));
+    const topic = subjData.topics[tidx];
+    if (titleEl) titleEl.textContent = topic?.title || subjData.name;
+
+    const prevTab = hub.activeTopicTab;
+    hub.activeTopicTab = 'guide';
+    bodyEl.innerHTML = renderTopicTabBody(topic, subjData.name, subjMeta.id, tidx);
+    hub.activeTopicTab = prevTab;
+
+    const hitCount = applySmartRefHighlight(bodyEl, refObj);
+    if (ctxEl && hitCount === 0 && refObj.correctOpt) {
+      ctxEl.innerHTML = `<strong>✅ সঠিক উত্তর:</strong> ${esc(refObj.correctOpt)} <span class="small muted">• অধ্যায়টি নিচে সংযুক্ত আছে</span>`;
+    }
+
+    if (fullBtn) {
+      const freshBtn = fullBtn.cloneNode(true);
+      fullBtn.parentNode.replaceChild(freshBtn, fullBtn);
+      freshBtn.addEventListener('click', () => {
+        const currentView = window.BCSApp?.getState?.()?.activeView || '';
+        closeSourceRefDrawer();
+        document.getElementById('examReviewModal')?.classList.add('hidden');
+        window.openStudySubjectTopic(subjMeta.id, tidx, {
+          ...refObj,
+          sid: subjMeta.id,
+          tidx,
+          returnView: currentView
+        });
+      });
+    }
+  }
+
+  document.getElementById('btnCloseSrcDrawer')?.addEventListener('click', closeSourceRefDrawer);
+  document.getElementById('srcDrawerBackdrop')?.addEventListener('click', closeSourceRefDrawer);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !document.getElementById('sourceRefDrawer')?.classList.contains('hidden')) {
+      closeSourceRefDrawer();
+    }
+  });
+
   // Hook into existing navigation clicks seamlessly
   document.querySelectorAll('.nav-item').forEach(btn => {
     btn.addEventListener('click', () => {
       const v = btn.dataset.view;
+      if (v !== 'subject-care') hub.activeRefHighlight = null;
       if (v === 'exam-tracks') renderExamTracks();
       if (v === 'subject-care') renderSubjectCare();
       if (v === 'job-solution') renderJobSolution();
@@ -988,10 +1227,14 @@
     }
   };
 
-  window.openStudySubjectTopic = (subjectId, topicIdx = 0) => {
+  window.openSourceReferenceDrawer = openSourceReferenceDrawer;
+  window.closeSourceRefDrawer = closeSourceRefDrawer;
+
+  window.openStudySubjectTopic = (subjectId, topicIdx = 0, refHighlight = null) => {
     hub.activeSubjectId = subjectId;
     hub.activeTopicIdx = Number(topicIdx || 0);
     hub.activeTopicTab = 'guide';
+    hub.activeRefHighlight = refHighlight ? { ...refHighlight, sid: subjectId, tidx: Number(topicIdx || 0) } : null;
     hub.topicPracticeAnswers = {};
     saveNavState();
     const btn = document.querySelector('.nav-item[data-view="subject-care"]');

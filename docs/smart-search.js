@@ -4,7 +4,7 @@
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
   const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v1';
-  const ASSET_VER = '20261229v48';
+  const ASSET_VER = '20261229v49';
 
   // 1. Clean URL immediately: capture ?ref=... then strip ?v=... / ?ref=... so address bar stays spotless!
   (function cleanAddressBar() {
@@ -437,9 +437,20 @@
     `;
     if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(body);
     body.querySelector('.btn-jump-src-modal')?.addEventListener('click', (e) => {
-      modal.classList.add('hidden');
       const b = e.currentTarget;
-      if (window.openStudySubjectTopic) window.openStudySubjectTopic(b.dataset.sid, Number(b.dataset.tidx || 0));
+      const refObj = {
+        sid: b.dataset.sid,
+        tidx: Number(b.dataset.tidx || 0),
+        qText: qObj.q || '',
+        correctOpt: (qObj.options || [])[qObj.ans] || '',
+        expText: String(qObj.exp || '').slice(0, 280)
+      };
+      if (window.openSourceReferenceDrawer) {
+        window.openSourceReferenceDrawer(refObj);
+      } else {
+        modal.classList.add('hidden');
+        if (window.openStudySubjectTopic) window.openStudySubjectTopic(refObj.sid, refObj.tidx, refObj);
+      }
     });
   }
 

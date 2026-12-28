@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v48';
+  const ASSET_VER = '20261229v49';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -55,7 +55,12 @@
     if (!brand) return;
     const doRefresh = () => {
       brand.style.opacity = '0.75';
-      notify('অধ্যবসায় রিফ্রেশ হচ্ছে...');
+      try {
+        sessionStorage.setItem('oddhoboshay_force_profile', '1');
+        sessionStorage.setItem('bcs_hub_active_view', 'profile');
+        history.replaceState(null, '', window.location.pathname + window.location.search + '#profile');
+      } catch {}
+      notify('অধ্যবসায় রিফ্রেশ হচ্ছে — My Profile খোলা হচ্ছে...');
       setTimeout(() => window.location.reload(), 120);
     };
     brand.addEventListener('click', doRefresh);

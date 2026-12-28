@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v48';
+  const ASSET_VER = '20261229v49';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -84,6 +84,7 @@
     // Custom Exam State
     allCatalog: null,
     allBanks: null,
+    subjectMcqCache: {},
     statsCache: {},
     syncTimers: {},
     customExam: {
@@ -701,11 +702,13 @@
     const src = qObj.src || fallbackSrc || null;
     const safeKey = String(idxKey).replace(/[^a-zA-Z0-9_-]/g, '_');
     const qEnc = esc(qObj.q);
+    const ansOptText = (Array.isArray(qObj.options) && qObj.ans !== undefined) ? String(qObj.options[qObj.ans] || '') : '';
+    const expSnippet = String(qObj.exp || '').slice(0, 280);
     return `
       <div class="mcq-action-bar" data-abar-key="${safeKey}">
         <span class="mcq-act-pill mcq-act-ans ${alreadyOpen ? 'is-on' : ''}" title="যাচাইকৃত উত্তর ও ব্যাখ্যা">✅ উত্তর ও ব্যাখ্যা</span>
         <button type="button" class="mcq-act-pill btn-mcq-analytics" data-qhash="${esc(qHash)}" data-target="an_${safeKey}" title="এই প্রশ্নে অন্যদের পারফরম্যান্স দেখুন">📊 Analytics</button>
-        ${src ? `<button type="button" class="mcq-act-pill mcq-act-src btn-mcq-jump-src" data-sid="${esc(src.sid)}" data-tidx="${Number(src.tidx || 0)}" title="${esc(src.ttitle || '')}">📖 বইয়ের উৎস: ${esc(src.sname)} →</button>` : ''}
+        ${src ? `<button type="button" class="mcq-act-pill mcq-act-src btn-mcq-jump-src" data-sid="${esc(src.sid)}" data-tidx="${Number(src.tidx || 0)}" data-rq="${qEnc}" data-rans="${esc(ansOptText)}" data-rexp="${esc(expSnippet)}" title="${esc(src.ttitle || '')}">📖 বইয়ের উৎস: ${esc(src.sname)} →</button>` : ''}
         <button type="button" class="mcq-act-pill btn-mcq-bar-report" data-rsrc="${esc(sourceLabel)}" data-rq="${qEnc}" title="ভুল বা টাইপো রিপোর্ট করুন">🚩 রিপোর্ট</button>
       </div>
       <div class="mcq-analytics-drawer hidden" id="an_${safeKey}"></div>
@@ -718,9 +721,20 @@
       if (btn.dataset.boundSrc) return;
       btn.dataset.boundSrc = '1';
       btn.addEventListener('click', () => {
-        document.getElementById('examReviewModal')?.classList.add('hidden');
-        if (window.openStudySubjectTopic) {
-          window.openStudySubjectTopic(btn.dataset.sid, Number(btn.dataset.tidx || 0));
+        const refPayload = {
+          sid: btn.dataset.sid,
+          tidx: Number(btn.dataset.tidx || 0),
+          qText: btn.dataset.rq || '',
+          correctOpt: btn.dataset.rans || '',
+          expText: btn.dataset.rexp || ''
+        };
+        if (window.openSourceReferenceDrawer) {
+          window.openSourceReferenceDrawer(refPayload);
+        } else {
+          document.getElementById('examReviewModal')?.classList.add('hidden');
+          if (window.openStudySubjectTopic) {
+            window.openStudySubjectTopic(refPayload.sid, refPayload.tidx, refPayload);
+          }
         }
       });
     });
@@ -1580,10 +1594,17 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
-        const data = await res.json();
+        let data = cloud.subjectMcqCache[s.id];
+        if (!data) {
+          // Ultra-fast compact MCQ-only bundle (~15x smaller than full textbook JSON!)
+          let res = await fetch(`./data/study/mcqs/${s.id}.json?v=${ASSET_VER}`);
+          if (!res.ok) res = await fetch(`./data/study/${s.file}?v=${ASSET_VER}`);
+          data = await res.json();
+          cloud.subjectMcqCache[s.id] = data;
+        }
         const shortName = s.name.split('(')[0].trim();
-        (data.topics || []).forEach((t, tidx) => {
+        (data.topics || []).forEach((t, arrIdx) => {
+          const tidx = typeof t.tidx === 'number' ? t.tidx : arrIdx;
           const tMcqs = t.mcqs || [];
           tMcqs.forEach((m, mi) => {
             const key = hashQuestion(m.q);

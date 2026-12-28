@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v48', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v48', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v48', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v48', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v48', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v49', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v49', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v49', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v49', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v49', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1621,9 +1621,27 @@ init();
   }, 400);
 })();
 
-// Restore last active view on page refresh (so Refresh stays on the exact page!)
+// Refresh & Logo Click always land cleanly on 👤 My Profile & Stats
 window.addEventListener('DOMContentLoaded', () => {
   setTimeout(() => {
+    const navEntry = performance.getEntriesByType?.('navigation')?.[0];
+    const isReload = navEntry?.type === 'reload' || (performance.navigation && performance.navigation.type === 1);
+    let forceProfile = false;
+    try {
+      if (sessionStorage.getItem('oddhoboshay_force_profile') === '1') {
+        forceProfile = true;
+        sessionStorage.removeItem('oddhoboshay_force_profile');
+      }
+    } catch {}
+
+    if (forceProfile || isReload) {
+      const profBtn = document.querySelector('.nav-item[data-view="profile"]');
+      if (profBtn) {
+        profBtn.click();
+        return;
+      }
+    }
+
     const fromHash = (window.location.hash || '').replace(/^#/, '').trim();
     let savedView = fromHash;
     if (!savedView) {

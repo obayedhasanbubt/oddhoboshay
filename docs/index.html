@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261229v48" />
+  <link rel="stylesheet" href="./styles.css?v=20261229v49" />
 </head>
 <body>
   <!-- Top Header -->
@@ -576,17 +576,34 @@
     </div>
   </div>
 
+  <!-- Right-Side Slide-Over Source Book Reference Drawer -->
+  <div class="src-drawer-backdrop hidden" id="srcDrawerBackdrop"></div>
+  <aside class="src-drawer hidden" id="sourceRefDrawer" aria-label="Source Book Reference">
+    <div class="src-drawer-header">
+      <div class="src-drawer-head-text">
+        <span class="bcs-tag" id="srcDrawerBookTag">📖 বইয়ের উৎস</span>
+        <h3 id="srcDrawerTitle" class="bn-text">Loading...</h3>
+      </div>
+      <div class="row-gap">
+        <button type="button" class="btn btn-primary btn-sm" id="btnSrcDrawerFullBook">📖 সম্পূর্ণ বইয়ে খুলুন →</button>
+        <button type="button" class="close-btn" id="btnCloseSrcDrawer" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="src-drawer-context bn-text" id="srcDrawerContext"></div>
+    <div class="src-drawer-body bn-text" id="srcDrawerBody"></div>
+  </aside>
+
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast"></div>
 
-  <script src="./app.js?v=20261229v48"></script>
-  <script src="./eee-diagrams.js?v=20261229v48"></script>
-  <script src="./math-render.js?v=20261229v48"></script>
-  <script src="./cloud-platform.js?v=20261229v48"></script>
-  <script src="./study-hub.js?v=20261229v48"></script>
-  <script src="./smart-search.js?v=20261229v48"></script>
-  <script src="./study-tools.js?v=20261229v48"></script>
-  <script src="./flashcards.js?v=20261229v48"></script>
-  <script src="./career-viva-written.js?v=20261229v48"></script>
+  <script src="./app.js?v=20261229v49"></script>
+  <script src="./eee-diagrams.js?v=20261229v49"></script>
+  <script src="./math-render.js?v=20261229v49"></script>
+  <script src="./cloud-platform.js?v=20261229v49"></script>
+  <script src="./study-hub.js?v=20261229v49"></script>
+  <script src="./smart-search.js?v=20261229v49"></script>
+  <script src="./study-tools.js?v=20261229v49"></script>
+  <script src="./flashcards.js?v=20261229v49"></script>
+  <script src="./career-viva-written.js?v=20261229v49"></script>
 </body>
 </html>
