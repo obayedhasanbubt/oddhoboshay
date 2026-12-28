@@ -1126,11 +1126,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261228v34', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261228v35', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261228v34', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261228v35', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1154,7 +1154,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261228v34`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261228v35`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];
@@ -1494,7 +1494,7 @@
       'bangla-30': { title: 'সম্পূর্ণ বাংলা মডেল টেস্ট (৩০ প্রশ্ন)', category: 'bcs-constitution', subjectIds: ['bn-grammar', 'bn-literature'], count: 30, negMark: 0.5, timeMin: 20 },
       'english-30': { title: 'Complete English Model Test (30 Q)', category: 'bcs-constitution', subjectIds: ['en-grammar', 'en-literature'], count: 30, negMark: 0.5, timeMin: 20 },
       'bd-const-25': { title: 'বাংলাদেশ ও সংবিধান স্পেশাল টেস্ট (২৫ প্রশ্ন)', category: 'bcs-constitution', subjectIds: ['gk-bd-constitution'], count: 25, negMark: 0.5, timeMin: 18 },
-      'eee-tech': { title: 'EEE Power Sector & BCS Tech Test (30 Q)', category: 'eee-power-tech', subjectIds: ['eee-circuits', 'eee-machines', 'eee-power-systems', 'eee-electronics', 'eee-comm-control-digital'], count: 30, negMark: 0.25, timeMin: 25 },
+      'eee-tech': { title: 'EEE Power Sector & BCS Tech Test (30 Q)', category: 'eee-power-tech', subjectIds: ['eee-circuits', 'eee-machines', 'eee-power-systems', 'eee-electronics', 'eee-comm-control-digital', 'eee-measurements-em-signals'], count: 30, negMark: 0.25, timeMin: 25 },
       'bank-it': { title: 'Bangladesh Bank & IT Combined Test (30 Q)', category: 'bb-combined-bank', subjectIds: ['en-grammar', 'bank-math', 'banking-finance', 'it-programming-dsa', 'it-dbms', 'it-networks-security', 'it-os-se'], count: 30, negMark: 0.25, timeMin: 25 }
     };
 

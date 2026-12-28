@@ -1896,6 +1896,480 @@
         <text x="436" y="159" class="svg-lbl-muted" text-anchor="middle">RD, WR, IO/M, S₁, S₀, CLK</text>
         <line x1="436" y1="30" x2="436" y2="50" class="svg-wire"/>
       </svg>`
+    },
+
+    // =========================================================================
+    // BOOK 6: MEASUREMENTS, INSTRUMENTATION, ELECTROMAGNETICS & SIGNALS (10 SVGs)
+    // =========================================================================
+    'fig-ms-pmmc-mi': {
+      caption: 'Fig. MS1.1: PMMC Meter (Linear Scale θ ∝ I, DC-Only, Ammeter Shunt R_sh & Voltmeter Multiplier R_se) vs. Moving Iron (θ ∝ I², AC/DC)',
+      svg: `<svg viewBox="0 0 560 195" class="eee-svg" role="img" aria-label="PMMC and Moving Iron Meter Scales and Range Extension">
+        <!-- Left: PMMC Ammeter Shunt -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">(a) PMMC Ammeter Shunt (DC Only)</text>
+        <line x1="20" y1="78" x2="80" y2="78" class="svg-wire"/>
+        <circle cx="80" cy="78" r="2.8" fill="var(--primary)"/>
+        <line x1="80" y1="78" x2="80" y2="48" class="svg-wire"/>
+        <line x1="80" y1="48" x2="108" y2="48" class="svg-wire"/>
+        <circle cx="135" cy="48" r="20" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="135" y="45" class="svg-lbl-accent" text-anchor="middle">PMMC</text>
+        <text x="135" y="57" class="svg-lbl-muted" text-anchor="middle">R_m, I_m</text>
+        <line x1="155" y1="48" x2="190" y2="48" class="svg-wire"/>
+        <line x1="190" y1="48" x2="190" y2="78" class="svg-wire"/>
+        <circle cx="190" cy="78" r="2.8" fill="var(--primary)"/>
+        <line x1="190" y1="78" x2="250" y2="78" class="svg-wire"/>
+        <!-- Shunt branch -->
+        <line x1="80" y1="78" x2="80" y2="106" class="svg-wire-accent"/>
+        <line x1="80" y1="106" x2="105" y2="106" class="svg-wire-accent"/>
+        <rect x="105" y="96" width="60" height="20" rx="3" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="135" y="110" class="svg-lbl-red" text-anchor="middle">R_sh</text>
+        <line x1="165" y1="106" x2="190" y2="106" class="svg-wire-accent"/>
+        <line x1="190" y1="106" x2="190" y2="78" class="svg-wire-accent"/>
+        <text x="48" y="70" class="svg-lbl-accent" text-anchor="middle">I →</text>
+        <text x="135" y="136" class="svg-lbl" text-anchor="middle">R_sh = R_m / (m − 1), m = I/I_m</text>
+        <!-- Linear scale bar -->
+        <line x1="40" y1="162" x2="230" y2="162" class="svg-wire-accent" stroke-width="2"/>
+        <line x1="40" y1="156" x2="40" y2="168" class="svg-wire"/>
+        <line x1="87.5" y1="156" x2="87.5" y2="168" class="svg-wire"/>
+        <line x1="135" y1="156" x2="135" y2="168" class="svg-wire"/>
+        <line x1="182.5" y1="156" x2="182.5" y2="168" class="svg-wire"/>
+        <line x1="230" y1="156" x2="230" y2="168" class="svg-wire"/>
+        <text x="40" y="180" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <text x="87.5" y="180" class="svg-lbl-muted" text-anchor="middle">25</text>
+        <text x="135" y="180" class="svg-lbl-muted" text-anchor="middle">50</text>
+        <text x="182.5" y="180" class="svg-lbl-muted" text-anchor="middle">75</text>
+        <text x="230" y="180" class="svg-lbl-muted" text-anchor="middle">100</text>
+        <text x="135" y="191" class="svg-lbl-accent" text-anchor="middle">Uniform Scale: θ ∝ I</text>
+
+        <!-- Divider -->
+        <line x1="280" y1="12" x2="280" y2="188" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Voltmeter Multiplier & MI Non-linear Scale -->
+        <text x="420" y="18" class="svg-fig-sub" text-anchor="middle">(b) Voltmeter Multiplier &amp; MI Scale</text>
+        <line x1="305" y1="54" x2="340" y2="54" class="svg-wire"/>
+        <rect x="340" y="44" width="66" height="20" rx="3" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="373" y="58" class="svg-lbl-red" text-anchor="middle">R_se</text>
+        <line x1="406" y1="54" x2="438" y2="54" class="svg-wire"/>
+        <circle cx="460" cy="54" r="20" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="460" y="51" class="svg-lbl-accent" text-anchor="middle">PMMC</text>
+        <text x="460" y="63" class="svg-lbl-muted" text-anchor="middle">R_m, V_m</text>
+        <line x1="480" y1="54" x2="532" y2="54" class="svg-wire"/>
+        <text x="420" y="92" class="svg-lbl" text-anchor="middle">R_se = R_m(m − 1), m = V/V_m</text>
+        <text x="420" y="108" class="svg-lbl-muted" text-anchor="middle">Swamping R (Manganin) reduces Temp Error</text>
+
+        <!-- Moving Iron cramped scale -->
+        <rect x="315" y="122" width="210" height="22" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="420" y="137" class="svg-lbl-accent" text-anchor="middle">Moving Iron (AC/DC RMS Reading)</text>
+        <line x1="325" y1="162" x2="515" y2="162" class="svg-wire-accent" stroke-width="2"/>
+        <line x1="325" y1="156" x2="325" y2="168" class="svg-wire"/>
+        <line x1="337" y1="156" x2="337" y2="168" class="svg-wire"/>
+        <line x1="372" y1="156" x2="372" y2="168" class="svg-wire"/>
+        <line x1="432" y1="156" x2="432" y2="168" class="svg-wire"/>
+        <line x1="515" y1="156" x2="515" y2="168" class="svg-wire"/>
+        <text x="325" y="180" class="svg-lbl-muted" text-anchor="middle">0</text>
+        <text x="341" y="180" class="svg-lbl-muted" text-anchor="middle">25</text>
+        <text x="372" y="180" class="svg-lbl-muted" text-anchor="middle">50</text>
+        <text x="432" y="180" class="svg-lbl-muted" text-anchor="middle">75</text>
+        <text x="515" y="180" class="svg-lbl-muted" text-anchor="middle">100</text>
+        <text x="420" y="191" class="svg-lbl-red" text-anchor="middle">Cramped Scale: θ ∝ I² (Non-Uniform)</text>
+      </svg>`
+    },
+
+    'fig-ms-watt-energy': {
+      caption: 'Fig. MS2.1: Electrodynamometer Wattmeter (CC Series, PC Parallel) & 1-Phase Induction Energy Meter (Shunt/Series Magnets, Al Disc, Brake)',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Electrodynamometer Wattmeter and Single Phase Induction Energy Meter">
+        <!-- Left: Wattmeter -->
+        <text x="135" y="18" class="svg-fig-sub" text-anchor="middle">(a) Dynamometer Wattmeter</text>
+        <text x="26" y="64" class="svg-lbl-accent">L</text>
+        <text x="26" y="142" class="svg-lbl">N</text>
+        <line x1="40" y1="60" x2="88" y2="60" class="svg-wire"/>
+        <rect x="88" y="48" width="58" height="24" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="117" y="64" class="svg-lbl-accent" text-anchor="middle">CC (M→L)</text>
+        <line x1="146" y1="60" x2="215" y2="60" class="svg-wire"/>
+        <line x1="40" y1="138" x2="215" y2="138" class="svg-wire"/>
+        <!-- Load box -->
+        <rect x="200" y="76" width="32" height="46" rx="3" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="216" y="102" class="svg-lbl-red" text-anchor="middle">Load</text>
+        <!-- Pressure Coil -->
+        <circle cx="164" cy="60" r="2.8" fill="var(--primary)"/>
+        <line x1="164" y1="60" x2="164" y2="78" class="svg-wire-accent"/>
+        <rect x="147" y="78" width="34" height="42" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="164" y="96" class="svg-lbl-accent" text-anchor="middle">PC</text>
+        <text x="164" y="110" class="svg-lbl-muted" text-anchor="middle">R_p</text>
+        <line x1="164" y1="120" x2="164" y2="138" class="svg-wire-accent"/>
+        <circle cx="164" cy="138" r="2.8" fill="var(--primary)"/>
+        <text x="135" y="162" class="svg-lbl" text-anchor="middle">P = V I cos φ   (CC: thick, low R)</text>
+        <text x="135" y="178" class="svg-lbl-red" text-anchor="middle">%Err ≈ tan φ · tan β × 100%</text>
+
+        <!-- Divider -->
+        <line x1="278" y1="12" x2="278" y2="184" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Induction Energy Meter -->
+        <text x="422" y="18" class="svg-fig-sub" text-anchor="middle">(b) 1-Phase Induction Energy Meter</text>
+        <!-- Shunt magnet top -->
+        <rect x="372" y="34" width="76" height="40" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="410" y="51" class="svg-lbl-accent" text-anchor="middle">Shunt Magnet</text>
+        <text x="410" y="65" class="svg-lbl-muted" text-anchor="middle">PC (Lag 90°)</text>
+        <!-- Aluminium Disc -->
+        <ellipse cx="410" cy="96" rx="76" ry="11" class="svg-comp" stroke="var(--primary)" stroke-width="2.2"/>
+        <text x="410" y="100" class="svg-lbl-accent" text-anchor="middle">Al Disc (Anti-Creep Holes)</text>
+        <!-- Spindle -->
+        <line x1="410" y1="74" x2="410" y2="152" class="svg-wire" stroke-width="2" stroke-dasharray="3 2"/>
+        <!-- Series magnet bottom -->
+        <rect x="372" y="118" width="76" height="32" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="410" y="138" class="svg-lbl-accent" text-anchor="middle">Series Magnet (CC)</text>
+        <!-- Brake Magnet -->
+        <rect x="492" y="76" width="44" height="40" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="514" y="93" class="svg-lbl-red" text-anchor="middle">Brake</text>
+        <text x="514" y="106" class="svg-lbl-red" text-anchor="middle">Mag</text>
+        <!-- Register gear box -->
+        <rect x="294" y="82" width="42" height="28" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="315" y="100" class="svg-lbl" text-anchor="middle">kWh</text>
+        <text x="422" y="167" class="svg-lbl" text-anchor="middle">T_d ∝ V I cos φ ,  T_b ∝ N</text>
+        <text x="422" y="182" class="svg-lbl-accent" text-anchor="middle">K = rev / kWh (Meter Constant)</text>
+      </svg>`
+    },
+
+    'fig-ms-bridges': {
+      caption: 'Fig. MS3.1: Kelvin Double Bridge (Low R < 1 Ω) & General AC Bridge Balance (Z₁Z₄ = Z₂Z₃: Maxwell, Hay, Schering, Wien)',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Kelvin Double Bridge and AC Bridge Balance">
+        <!-- Left: AC Bridge Diamond -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) General AC Bridge (Z₁Z₄ = Z₂Z₃)</text>
+        <polygon points="140,36 226,98 140,156 54,98" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <!-- Arms boxes -->
+        <rect x="74" y="54" width="38" height="20" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="93" y="68" class="svg-lbl-accent" text-anchor="middle">Z₁</text>
+        <rect x="168" y="54" width="38" height="20" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="187" y="68" class="svg-lbl-accent" text-anchor="middle">Z₂</text>
+        <rect x="74" y="116" width="38" height="20" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="93" y="130" class="svg-lbl-accent" text-anchor="middle">Z₃</text>
+        <rect x="168" y="116" width="38" height="20" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="187" y="130" class="svg-lbl-accent" text-anchor="middle">Z₄</text>
+        <!-- Detector -->
+        <line x1="54" y1="98" x2="122" y2="98" class="svg-wire-accent"/>
+        <circle cx="140" cy="98" r="16" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="140" y="102" class="svg-lbl-red" text-anchor="middle">D</text>
+        <line x1="158" y1="98" x2="226" y2="98" class="svg-wire-accent"/>
+        <!-- AC supply labels -->
+        <text x="140" y="31" class="svg-lbl-muted" text-anchor="middle">AC Source ~</text>
+        <text x="140" y="172" class="svg-lbl-accent" text-anchor="middle">∣Z₁∣·∣Z₄∣ = ∣Z₂∣·∣Z₃∣</text>
+        <text x="140" y="185" class="svg-lbl-red" text-anchor="middle">θ₁ + θ₄ = θ₂ + θ₃</text>
+
+        <!-- Divider -->
+        <line x1="278" y1="12" x2="278" y2="184" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Kelvin Double Bridge Summary -->
+        <text x="420" y="18" class="svg-fig-sub" text-anchor="middle">(b) Kelvin Double Bridge &amp; Bridge Map</text>
+        <!-- Mini double arm -->
+        <line x1="306" y1="54" x2="364" y2="54" class="svg-wire"/>
+        <rect x="314" y="44" width="44" height="19" rx="3" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="336" y="57" class="svg-lbl-accent" text-anchor="middle">R_x (low)</text>
+        <line x1="364" y1="54" x2="430" y2="54" class="svg-wire"/>
+        <rect x="374" y="44" width="32" height="19" rx="3" class="svg-comp" stroke="var(--red)" stroke-width="1.5"/>
+        <text x="390" y="57" class="svg-lbl-red" text-anchor="middle">r_y</text>
+        <line x1="406" y1="54" x2="450" y2="54" class="svg-wire"/>
+        <rect x="450" y="44" width="44" height="19" rx="3" class="svg-comp" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="472" y="57" class="svg-lbl-accent" text-anchor="middle">S (std)</text>
+        <line x1="494" y1="54" x2="534" y2="54" class="svg-wire"/>
+        <!-- Inner ratio box -->
+        <rect x="314" y="76" width="204" height="22" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="416" y="91" class="svg-lbl" text-anchor="middle">Ratio: P/Q = p/q ⇒ eliminates lead r_y</text>
+        <!-- Quick map boxes -->
+        <rect x="300" y="108" width="116" height="32" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="358" y="122" class="svg-lbl-accent" text-anchor="middle">Maxwell L-C</text>
+        <text x="358" y="135" class="svg-lbl-muted" text-anchor="middle">1 &lt; Q &lt; 10 (Med)</text>
+        <rect x="424" y="108" width="116" height="32" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="482" y="122" class="svg-lbl-accent" text-anchor="middle">Hay Bridge</text>
+        <text x="482" y="135" class="svg-lbl-muted" text-anchor="middle">Q &gt; 10 (High Q)</text>
+        <rect x="300" y="146" width="116" height="32" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.2"/>
+        <text x="358" y="160" class="svg-lbl-red" text-anchor="middle">Schering</text>
+        <text x="358" y="173" class="svg-lbl-muted" text-anchor="middle">C &amp; tan δ = ωC₄R₄</text>
+        <rect x="424" y="146" width="116" height="32" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.2"/>
+        <text x="482" y="160" class="svg-lbl-red" text-anchor="middle">Wien Bridge</text>
+        <text x="482" y="173" class="svg-lbl-muted" text-anchor="middle">f = 1 / (2πRC)</text>
+      </svg>`
+    },
+
+    'fig-ms-ct-pt-cro': {
+      caption: 'Fig. MS4.1: CT Phasor Diagram (Ratio & Phase-Angle Error θ; Never Open Secondary!) & CRO Lissajous Phase Ellipse (sin φ = Y₁ / Y₂)',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="CT Phasor Diagram and CRO Lissajous Pattern">
+        <!-- Left: CT Phasor -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) CT Phasor &amp; Safety Rule</text>
+        <line x1="65" y1="138" x2="215" y2="138" class="svg-wire" stroke-dasharray="3 2"/>
+        <text x="220" y="142" class="svg-lbl-muted">Φ</text>
+        <!-- I0 excitation -->
+        <line x1="65" y1="138" x2="96" y2="96" class="svg-wire-accent" stroke-width="2"/>
+        <text x="68" y="106" class="svg-lbl-red">I₀</text>
+        <!-- nIs vector -->
+        <line x1="65" y1="138" x2="178" y2="70" class="svg-wire" stroke="var(--primary)" stroke-width="2.2"/>
+        <text x="150" y="114" class="svg-lbl-accent">nI_s</text>
+        <!-- Ip vector -->
+        <line x1="65" y1="138" x2="206" y2="44" class="svg-wire-accent" stroke="var(--red)" stroke-width="2.2"/>
+        <text x="128" y="68" class="svg-lbl-red">I_p = nI_s + I₀</text>
+        <line x1="178" y1="70" x2="206" y2="44" class="svg-wire" stroke-dasharray="3 2"/>
+        <!-- Phase error theta arc label -->
+        <text x="158" y="88" class="svg-lbl">θ</text>
+        <rect x="26" y="150" width="230" height="30" rx="5" class="svg-tri-fill" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="141" y="164" class="svg-lbl-red" text-anchor="middle">NEVER Open CT Secondary!</text>
+        <text x="141" y="176" class="svg-lbl-muted" text-anchor="middle">All I_p → I₀ ⇒ High V + Core Saturation</text>
+
+        <!-- Divider -->
+        <line x1="280" y1="12" x2="280" y2="184" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: CRO Lissajous Ellipse -->
+        <text x="420" y="18" class="svg-fig-sub" text-anchor="middle">(b) CRO Lissajous Phase Ellipse</text>
+        <!-- Grid box -->
+        <rect x="330" y="34" width="180" height="110" rx="4" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <line x1="330" y1="89" x2="510" y2="89" class="svg-wire" stroke-dasharray="3 2" opacity="0.6"/>
+        <line x1="420" y1="34" x2="420" y2="144" class="svg-wire" stroke-dasharray="3 2" opacity="0.6"/>
+        <!-- Tilted Ellipse -->
+        <ellipse cx="420" cy="89" rx="68" ry="26" transform="rotate(-28 420 89)" fill="none" stroke="var(--primary)" stroke-width="2.4"/>
+        <!-- Y1 intercept marker -->
+        <line x1="420" y1="61" x2="420" y2="117" stroke="var(--red)" stroke-width="2.2"/>
+        <text x="434" y="72" class="svg-lbl-red">Y₁</text>
+        <!-- Y2 max marker -->
+        <line x1="498" y1="44" x2="498" y2="134" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="502" y="54" class="svg-lbl-accent">Y₂</text>
+        <text x="420" y="162" class="svg-lbl-accent" text-anchor="middle">sin φ = Y₁ / Y₂   (same freq)</text>
+        <text x="420" y="178" class="svg-lbl-muted" text-anchor="middle">f_y / f_x = (Horiz. tangencies) / (Vert. tangencies)</text>
+      </svg>`
+    },
+
+    'fig-ms-transducers': {
+      caption: 'Fig. MS5.1: LVDT Differential Transformer (V_o = V_s1 − V_s2 Linear vs. Core Displacement) & Strain Gauge Bridge (GF = (ΔR/R) / ε)',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="LVDT and Strain Gauge Transducers">
+        <!-- Left: LVDT -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) LVDT (Inductive Transducer)</text>
+        <rect x="44" y="58" width="46" height="44" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="67" y="84" class="svg-lbl-accent" text-anchor="middle">S₁</text>
+        <rect x="108" y="58" width="60" height="44" rx="4" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="138" y="77" class="svg-lbl-red" text-anchor="middle">Primary</text>
+        <text x="138" y="92" class="svg-lbl-muted" text-anchor="middle">V_in (AC)</text>
+        <rect x="186" y="58" width="46" height="44" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="209" y="84" class="svg-lbl-accent" text-anchor="middle">S₂</text>
+        <!-- Soft Iron Core -->
+        <rect x="86" y="114" width="104" height="14" rx="3" fill="var(--primary)" opacity="0.75"/>
+        <text x="138" y="142" class="svg-lbl" text-anchor="middle">← Soft Iron Core (±x) →</text>
+        <!-- Null output curve -->
+        <line x1="60" y1="176" x2="216" y2="176" class="svg-wire" stroke-dasharray="2 2"/>
+        <line x1="138" y1="150" x2="138" y2="180" class="svg-wire" stroke-dasharray="2 2"/>
+        <polyline points="72,155 138,176 204,155" fill="none" stroke="var(--red)" stroke-width="2.2"/>
+        <text x="138" y="168" class="svg-lbl-accent" text-anchor="middle">Null: V_o = 0</text>
+        <text x="138" y="188" class="svg-lbl-muted" text-anchor="middle">V_o = ∣V_s1 − V_s2∣ (180° phase flip at 0)</text>
+
+        <!-- Divider -->
+        <line x1="278" y1="12" x2="278" y2="184" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Strain Gauge Quarter Bridge -->
+        <text x="420" y="18" class="svg-fig-sub" text-anchor="middle">(b) Strain Gauge Wheatstone Bridge</text>
+        <polygon points="420,38 498,92 420,146 342,92" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <rect x="355" y="54" width="44" height="18" rx="3" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/>
+        <text x="377" y="67" class="svg-lbl-red" text-anchor="middle">R+ΔR</text>
+        <rect x="444" y="54" width="32" height="18" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="460" y="67" class="svg-lbl-accent" text-anchor="middle">R</text>
+        <rect x="362" y="112" width="32" height="18" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="378" y="125" class="svg-lbl-accent" text-anchor="middle">R</text>
+        <rect x="444" y="112" width="32" height="18" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="460" y="125" class="svg-lbl-accent" text-anchor="middle">R</text>
+        <line x1="342" y1="92" x2="498" y2="92" class="svg-wire-accent"/>
+        <circle cx="420" cy="92" r="14" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="420" y="96" class="svg-lbl-red" text-anchor="middle">V_o</text>
+        <text x="420" y="33" class="svg-lbl-muted" text-anchor="middle">V_in</text>
+        <text x="420" y="164" class="svg-lbl-accent" text-anchor="middle">GF = (ΔR/R) / ε = 1 + 2ν + piezo</text>
+        <text x="420" y="180" class="svg-lbl-muted" text-anchor="middle">Quarter Bridge: V_o ≈ (V_in/4) · GF · ε</text>
+      </svg>`
+    },
+
+    'fig-em-electro-mag': {
+      caption: 'Fig. EM1.1: Gauss’s Law (∮ D·dS = Q_enc, Spherical/Cylindrical Symmetry) & Ampère’s Circuital Law (∮ H·dl = I_enc)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Gauss Law and Ampere Circuital Law">
+        <!-- Left: Gauss Sphere -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) Gauss’s Law: ∮ D·dS = Q_enc</text>
+        <circle cx="140" cy="92" r="56" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-dasharray="5 3"/>
+        <circle cx="140" cy="92" r="18" class="svg-tri-fill" stroke="var(--red)" stroke-width="2"/>
+        <text x="140" y="96" class="svg-lbl-red" text-anchor="middle">+Q</text>
+        <!-- Radial D arrows -->
+        <line x1="140" y1="74" x2="140" y2="29" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="140" y1="110" x2="140" y2="154" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="158" y1="92" x2="206" y2="92" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="122" y1="92" x2="74" y2="92" class="svg-wire-accent" stroke-width="1.8"/>
+        <text x="190" y="54" class="svg-lbl-accent">D = εE</text>
+        <text x="140" y="168" class="svg-lbl" text-anchor="middle">Point: E = Q / (4πεr²)</text>
+        <text x="140" y="181" class="svg-lbl-muted" text-anchor="middle">∇ · D = ρ_v   (Maxwell’s 1st Eq.)</text>
+
+        <!-- Divider -->
+        <line x1="280" y1="12" x2="280" y2="180" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Ampere Law -->
+        <text x="420" y="18" class="svg-fig-sub" text-anchor="middle">(b) Ampère’s Law: ∮ H·dl = I_enc</text>
+        <!-- Vertical current conductor -->
+        <line x1="420" y1="30" x2="420" y2="148" class="svg-wire-accent" stroke="var(--red)" stroke-width="3.2"/>
+        <text x="434" y="42" class="svg-lbl-red">I ↑</text>
+        <!-- Amperian loop ellipse -->
+        <ellipse cx="420" cy="96" rx="74" ry="24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-dasharray="6 3"/>
+        <circle cx="494" cy="96" r="3" fill="var(--primary)"/>
+        <text x="502" y="100" class="svg-lbl-accent">H</text>
+        <text x="358" y="84" class="svg-lbl-muted">r</text>
+        <line x1="420" y1="96" x2="346" y2="96" class="svg-wire" stroke-dasharray="2 2"/>
+        <text x="420" y="158" class="svg-lbl" text-anchor="middle">Infinite Wire: H = I / (2πr)</text>
+        <text x="420" y="172" class="svg-lbl-muted" text-anchor="middle">Solenoid: H = nI ,  Toroid: NI / (2πr)</text>
+        <text x="420" y="183" class="svg-lbl-accent" text-anchor="middle">∇ × H = J + ∂D/∂t</text>
+      </svg>`
+    },
+
+    'fig-em-maxwell-wave': {
+      caption: 'Fig. EM2.1: Uniform Plane EM Wave (E ⊥ H ⊥ k, η₀ = 377 Ω, Poynting P = E × H) & Skin Depth Decay (δ = 1/√(πfμσ))',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Uniform Plane EM Wave and Skin Depth">
+        <!-- Left: E, H, k Wave -->
+        <text x="165" y="18" class="svg-fig-sub" text-anchor="middle">(a) Plane EM Wave (E ⊥ H ⊥ k)</text>
+        <!-- Propagation axis z/k -->
+        <line x1="30" y1="96" x2="302" y2="96" class="svg-wire" stroke-width="1.6"/>
+        <text x="308" y="100" class="svg-lbl-accent">k (z)</text>
+        <!-- E field vertical sine -->
+        <path d="M 35 96 Q 68 28 101 96 T 167 96 T 233 96 T 299 96" fill="none" stroke="var(--red)" stroke-width="2.4"/>
+        <text x="68" y="42" class="svg-lbl-red" text-anchor="middle">E (x)</text>
+        <!-- H field tilted/dashed sine -->
+        <path d="M 35 96 Q 68 128 101 96 T 167 96 T 233 96 T 299 96" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-dasharray="5 3"/>
+        <text x="134" y="128" class="svg-lbl-accent" text-anchor="middle">H (y)</text>
+        <text x="165" y="156" class="svg-lbl" text-anchor="middle">η₀ = √(μ₀/ε₀) = 120π ≈ 377 Ω</text>
+        <text x="165" y="172" class="svg-lbl-red" text-anchor="middle">P_avg = E₀² / (2η)   [W/m²]</text>
+        <text x="165" y="185" class="svg-lbl-muted" text-anchor="middle">v_p = ω/β = 1/√(με) = c/√(μ_r ε_r)</text>
+
+        <!-- Divider -->
+        <line x1="328" y1="12" x2="328" y2="184" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Skin Depth -->
+        <text x="444" y="18" class="svg-fig-sub" text-anchor="middle">(b) Skin Depth in Conductor</text>
+        <line x1="354" y1="138" x2="534" y2="138" class="svg-wire"/>
+        <line x1="354" y1="36" x2="354" y2="138" class="svg-wire"/>
+        <!-- Exponential decay -->
+        <path d="M 354 44 C 380 86 410 118 525 135" fill="none" stroke="var(--primary)" stroke-width="2.4"/>
+        <!-- 1/e line -->
+        <line x1="354" y1="103" x2="412" y2="103" class="svg-wire" stroke-dasharray="3 2"/>
+        <line x1="412" y1="103" x2="412" y2="138" class="svg-wire" stroke="var(--red)" stroke-width="1.6" stroke-dasharray="3 2"/>
+        <text x="348" y="48" class="svg-lbl-muted" text-anchor="end">E₀</text>
+        <text x="378" y="99" class="svg-lbl-red">0.368 E₀</text>
+        <text x="412" y="151" class="svg-lbl-red" text-anchor="middle">δ</text>
+        <text x="520" y="151" class="svg-lbl-muted" text-anchor="middle">depth z</text>
+        <text x="444" y="168" class="svg-lbl-accent" text-anchor="middle">δ = 1 / √(πfμσ)</text>
+        <text x="444" y="182" class="svg-lbl-muted" text-anchor="middle">Higher f ⇒ smaller δ (Skin Effect)</text>
+      </svg>`
+    },
+
+    'fig-em-txline-smith': {
+      caption: 'Fig. EM3.1: RF Transmission Line (Z₀, Load Z_L, Γ, VSWR) & Quarter-Wave Impedance Matching Transformer (Z_q = √(Z₀·Z_L))',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="RF Transmission Line and Quarter Wave Matching">
+        <!-- Source -->
+        <circle cx="46" cy="84" r="18" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="46" y="88" class="svg-lbl-accent" text-anchor="middle">V_g</text>
+        <line x1="46" y1="102" x2="46" y2="118" class="svg-wire"/>
+        <line x1="46" y1="118" x2="108" y2="118" class="svg-wire"/>
+        <line x1="46" y1="66" x2="46" y2="52" class="svg-wire"/>
+        <rect x="60" y="43" width="34" height="18" rx="3" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="77" y="56" class="svg-lbl-muted" text-anchor="middle">Z_g</text>
+        <line x1="94" y1="52" x2="108" y2="52" class="svg-wire"/>
+
+        <!-- Main Tx Line Z0 -->
+        <rect x="108" y="48" width="166" height="74" rx="5" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="191" y="76" class="svg-lbl-accent" text-anchor="middle">Tx Line: Z₀ = √(L/C)</text>
+        <text x="191" y="94" class="svg-lbl-muted" text-anchor="middle">V⁺ →   ← V⁻ = Γ V⁺</text>
+        <text x="191" y="111" class="svg-lbl-red" text-anchor="middle">β = 2π/λ</text>
+
+        <!-- Quarter-wave transformer -->
+        <line x1="274" y1="52" x2="296" y2="52" class="svg-wire"/>
+        <line x1="274" y1="118" x2="296" y2="118" class="svg-wire"/>
+        <rect x="296" y="48" width="128" height="74" rx="5" class="svg-comp" stroke="var(--red)" stroke-width="2"/>
+        <text x="360" y="74" class="svg-lbl-red" text-anchor="middle">λ/4 Transformer</text>
+        <text x="360" y="93" class="svg-lbl-accent" text-anchor="middle">Z_q = √(Z₀ · Z_L)</text>
+        <text x="360" y="111" class="svg-lbl-muted" text-anchor="middle">Length l = λ / 4</text>
+
+        <!-- Load Z_L -->
+        <line x1="424" y1="52" x2="478" y2="52" class="svg-wire"/>
+        <line x1="424" y1="118" x2="478" y2="118" class="svg-wire"/>
+        <rect x="462" y="64" width="38" height="42" rx="4" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="481" y="89" class="svg-lbl-accent" text-anchor="middle">Z_L</text>
+
+        <!-- Bottom formulas -->
+        <rect x="28" y="138" width="504" height="36" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.2"/>
+        <text x="160" y="154" class="svg-lbl-accent" text-anchor="middle">Γ = (Z_L − Z₀) / (Z_L + Z₀)</text>
+        <text x="372" y="154" class="svg-lbl-red" text-anchor="middle">VSWR = (1 + ∣Γ∣) / (1 − ∣Γ∣)</text>
+        <text x="280" y="168" class="svg-lbl-muted" text-anchor="middle">Matched: Z_L = Z₀ ⇒ Γ = 0, VSWR = 1 | Open/Short: ∣Γ∣ = 1, VSWR = ∞</text>
+      </svg>`
+    },
+
+    'fig-sig-lti-conv': {
+      caption: 'Fig. SG1.1: LTI System Impulse Response & Convolution y(t) = x(t) * h(t) — Causality h(t)=0 (t<0) & BIBO Stability ∫∣h(t)∣dt < ∞',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="LTI System Convolution Block Diagram and Properties">
+        <!-- Input -->
+        <text x="72" y="54" class="svg-lbl-accent" text-anchor="middle">Input x(t)</text>
+        <line x1="26" y1="68" x2="128" y2="68" class="svg-wire-accent" stroke-width="2.2"/>
+        <polygon points="128,63 138,68 128,73" fill="var(--primary)"/>
+        <!-- LTI System Box -->
+        <rect x="138" y="40" width="212" height="58" rx="8" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2.2"/>
+        <text x="244" y="64" class="svg-fig-sub" text-anchor="middle">LTI System</text>
+        <text x="244" y="84" class="svg-lbl-red" text-anchor="middle">Impulse Response: h(t) / h[n]</text>
+        <!-- Output -->
+        <line x1="350" y1="68" x2="432" y2="68" class="svg-wire-accent" stroke-width="2.2"/>
+        <polygon points="432,63 442,68 432,73" fill="var(--primary)"/>
+        <text x="492" y="62" class="svg-lbl-accent" text-anchor="middle">Output y(t)</text>
+        <text x="492" y="78" class="svg-lbl-red" text-anchor="middle">y(t) = x(t) * h(t)</text>
+
+        <!-- Three property cards -->
+        <rect x="24" y="114" width="164" height="58" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="106" y="132" class="svg-lbl-accent" text-anchor="middle">Convolution Formula</text>
+        <text x="106" y="148" class="svg-lbl" text-anchor="middle">∫ x(τ) h(t − τ) dτ</text>
+        <text x="106" y="162" class="svg-lbl-muted" text-anchor="middle">Len(x*h) = L_x + L_h − 1</text>
+
+        <rect x="198" y="114" width="164" height="58" rx="6" class="svg-comp" stroke="var(--red)" stroke-width="1.4"/>
+        <text x="280" y="132" class="svg-lbl-red" text-anchor="middle">Causality</text>
+        <text x="280" y="148" class="svg-lbl" text-anchor="middle">h(t) = 0 for t &lt; 0</text>
+        <text x="280" y="162" class="svg-lbl-muted" text-anchor="middle">h[n] = 0 for n &lt; 0</text>
+
+        <rect x="372" y="114" width="164" height="58" rx="6" class="svg-comp" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="454" y="132" class="svg-lbl-accent" text-anchor="middle">BIBO Stability</text>
+        <text x="454" y="148" class="svg-lbl" text-anchor="middle">∫ ∣h(t)∣ dt &lt; ∞</text>
+        <text x="454" y="162" class="svg-lbl-muted" text-anchor="middle">Σ ∣h[n]∣ &lt; ∞</text>
+      </svg>`
+    },
+
+    'fig-sig-fourier-z': {
+      caption: 'Fig. SG2.1: Fourier Duality (rect ↔ sinc), Nyquist Sampling (f_s ≥ 2f_m) & Z-Plane Unit Circle ROC Stability (All Poles Inside ∣z∣ < 1)',
+      svg: `<svg viewBox="0 0 560 190" class="eee-svg" role="img" aria-label="Fourier Transform Duality and Z-Plane Unit Circle ROC">
+        <!-- Left: Rect <-> Sinc -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) Fourier Duality: rect ↔ sinc</text>
+        <!-- rect -->
+        <line x1="28" y1="84" x2="112" y2="84" class="svg-wire"/>
+        <polyline points="42,84 42,46 98,46 98,84" fill="none" stroke="var(--primary)" stroke-width="2.2"/>
+        <text x="70" y="100" class="svg-lbl-muted" text-anchor="middle">rect(t / τ)</text>
+        <text x="132" y="68" class="svg-lbl-red" text-anchor="middle">⇄</text>
+        <!-- sinc -->
+        <line x1="150" y1="84" x2="262" y2="84" class="svg-wire"/>
+        <path d="M 152 84 Q 164 74 176 84 Q 186 96 194 84 Q 206 36 218 84 Q 226 96 236 84 Q 248 74 260 84" fill="none" stroke="var(--red)" stroke-width="2.2"/>
+        <text x="206" y="100" class="svg-lbl-muted" text-anchor="middle">τ · sinc(fτ)</text>
+        <!-- Nyquist box -->
+        <rect x="26" y="116" width="228" height="58" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.4"/>
+        <text x="140" y="135" class="svg-lbl-accent" text-anchor="middle">Nyquist Sampling Theorem</text>
+        <text x="140" y="152" class="svg-lbl-red" text-anchor="middle">f_s ≥ 2 f_m   (No Aliasing)</text>
+        <text x="140" y="167" class="svg-lbl-muted" text-anchor="middle">f_s &lt; 2 f_m ⇒ Spectral Overlap (Aliasing)</text>
+
+        <!-- Divider -->
+        <line x1="280" y1="12" x2="280" y2="184" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Right: Z-Plane Unit Circle -->
+        <text x="420" y="18" class="svg-fig-sub" text-anchor="middle">(b) Z-Plane Unit Circle &amp; ROC</text>
+        <line x1="336" y1="98" x2="504" y2="98" class="svg-wire"/>
+        <line x1="420" y1="30" x2="420" y2="162" class="svg-wire"/>
+        <!-- Unit Circle -->
+        <circle cx="420" cy="98" r="50" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-dasharray="5 3"/>
+        <text x="476" y="92" class="svg-lbl-accent">∣z∣=1</text>
+        <!-- Inner pole circle (causal & stable) -->
+        <circle cx="420" cy="98" r="26" fill="var(--primary)" opacity="0.14" stroke="var(--red)" stroke-width="1.4"/>
+        <!-- X poles -->
+        <text x="436" y="94" class="svg-lbl-red" text-anchor="middle">×</text>
+        <text x="404" y="106" class="svg-lbl-red" text-anchor="middle">×</text>
+        <text x="420" y="42" class="svg-lbl-muted" text-anchor="middle">ROC: ∣z∣ &gt; r_max</text>
+        <text x="420" y="170" class="svg-lbl-accent" text-anchor="middle">Causal &amp; Stable ⇔ All poles in ∣z∣ &lt; 1</text>
+        <text x="420" y="183" class="svg-lbl-muted" text-anchor="middle">Laplace: All poles in LHP (Re(s) &lt; 0)</text>
+      </svg>`
     }
   };
 

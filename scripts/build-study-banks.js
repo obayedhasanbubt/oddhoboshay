@@ -74,7 +74,7 @@ const EXTRA_BANK_QUESTIONS = {
 
 // Cross-index mapping: also pull verified MCQs from Subject Care files into their matching Job Solution Banks!
 const SUBJECT_TO_BANK_MAP = {
-  'eee-power-tech': ['eee-circuits.json', 'eee-machines.json', 'eee-power-systems.json', 'eee-electronics.json', 'eee-comm-control-digital.json'],
+  'eee-power-tech': ['eee-circuits.json', 'eee-machines.json', 'eee-power-systems.json', 'eee-electronics.json', 'eee-comm-control-digital.json', 'eee-measurements-em-signals.json'],
   'bcs-constitution': ['bn-grammar.json', 'bn-literature.json', 'en-grammar.json', 'en-literature.json', 'gk-bd-constitution.json', 'gk-intl.json', 'general-science.json', 'math-general.json', 'mental-ability.json', 'bcs-ict.json', 'geo-environment.json', 'ethics-governance.json'],
   'bb-combined-bank': ['bank-math.json', 'iba-analytical.json', 'banking-finance.json', 'en-grammar.json'],
   'nsi-iba-petrobangla': ['iba-analytical.json', 'bank-math.json', 'gk-intl.json', 'gk-bd-constitution.json', 'math-general.json', 'mental-ability.json', 'bn-grammar.json'],

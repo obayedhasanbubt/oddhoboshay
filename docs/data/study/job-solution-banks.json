@@ -14167,6 +14167,2406 @@
           "ans": 1,
           "tag": "BCS Tech / CAAB AE",
           "exp": "Formula:\n[[11,059,200|12 × 32 × 9600]] = ==3== (একদম পূর্ণসংখ্যা, 0% Baud Error!)।\nAnswer: ==11.0592 MHz divides evenly by 12×32 to yield exact standard baud rates (9600, 4800, etc.)==."
+        },
+        {
+          "q": "A 0–250 V voltmeter has a guaranteed accuracy of ±2% of full-scale deflection. The limiting percentage error when reading 50 V is:",
+          "options": [
+            "±2%",
+            "±5%",
+            "±10%",
+            "±0.4%"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "Formula: % Error_x = (% FSD Error) × [[FSD|x]]\n% Error_50 = ±2% × [[250|50]] = ±2% × 5 = ==±10%=="
+        },
+        {
+          "q": "Which error is caused by the observer viewing the pointer at an angle rather than straight above the scale?",
+          "options": [
+            "Gross error",
+            "Parallax error",
+            "Random error",
+            "Hysteresis error"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "অবজারভারের চোখের কোণজনিত ভুলকে ==Parallax error== (Observational systematic error) বলে। এর সমাধানে অ্যানালগ মিটারে স্কেলের নিচে **Anti-parallax mirror** ও knife-edge pointer ব্যবহৃত হয়।"
+        },
+        {
+          "q": "If X = A^2 B / C^3 and percentage limiting errors in A, B, and C are ±1%, ±2%, and ±1% respectively, the maximum percentage error in X is:",
+          "options": [
+            "±1%",
+            "±4%",
+            "±7%",
+            "±6%"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "Formula: [[δX|X]] = 2[[δA|A]] + 1[[δB|B]] + 3[[δC|C]]\n% ε_X = 2(1%) + 1(2%) + 3(1%) = 2 + 2 + 3 = ==±7%==\n(ভাগের ক্ষেত্রেও ত্রুটি কখনো বিয়োগ হয় না, সর্বদা যোগ হয়!)"
+        },
+        {
+          "q": "If a resistor R_1 = 200 ± 4 Ω and R_2 = 100 ± 3 Ω are connected in series, the limiting percentage error of the equivalent resistance is:",
+          "options": [
+            "±2.33%",
+            "±3.50%",
+            "±7.00%",
+            "±1.00%"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "R_eq = R_1 + R_2 = 200 + 100 = 300 Ω\nδR_eq = δR_1 + δR_2 = 4 + 3 = ±7 Ω\n% Error = [[7|300]] × 100% = ==±2.33%=="
+        },
+        {
+          "q": "Which statement correctly distinguishes Accuracy from Precision?",
+          "options": [
+            "Precision guarantees accuracy",
+            "A meter can be precise without being accurate",
+            "Accuracy is independent of systematic error",
+            "A meter can be accurate without being precise"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "স্থির অফসেট বা ভুল ক্যালিব্রেশন থাকলে একই ভুল পাঠ বারবার আসতে পারে — অর্থাৎ ==Precise without being accurate== সম্ভব। কিন্তু সত্য মানের কাছাকাছি স্থির থাকতে হলে পুনরাবৃত্তিযোগ্যতা (Precision) থাকতেই হবে।"
+        },
+        {
+          "q": "In spring-controlled indicating instruments, the controlling torque T_c is proportional to:",
+          "options": [
+            "sin θ",
+            "θ²",
+            "θ",
+            "1/θ"
+          ],
+          "ans": 2,
+          "tag": "DPDC AE",
+          "exp": "Spring control-এ **T_c = K θ** (অর্থাৎ T_c ∝ ==θ==), তাই T_d ∝ I হলে স্কেল রৈখিক হয়। (Gravity control-এ T_c ∝ sin θ হয়।)"
+        },
+        {
+          "q": "Which damping method is universally used in PMMC instruments?",
+          "options": [
+            "Air friction damping",
+            "Fluid friction damping",
+            "Eddy current damping",
+            "Hydraulic damping"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "PMMC মিটারে শক্তিশালী স্থায়ী চুম্বকের মাঝে কয়েলের অ্যালুমিনিয়াম ফর্মারটি ঘুরে ==Eddy current damping== তৈরি করে — যা সবচেয়ে কার্যকর ও স্থিতিশীল।"
+        },
+        {
+          "q": "A PMMC meter connected to a 220 V, 50 Hz sinusoidal AC supply will read:",
+          "options": [
+            "220 V",
+            "311 V",
+            "198 V",
+            "0 V"
+          ],
+          "ans": 3,
+          "tag": "PGCB AE",
+          "exp": "PMMC কেবল **average (DC)** মানের প্রতি সাড়া দেয়। পূর্ণ সাইকেলে সাইন ওয়েভের গড় মান শূন্য হওয়ায় পয়েন্টার ==0 V== দেখাবে।"
+        },
+        {
+          "q": "A swamping resistor is connected in series with a PMMC moving coil primarily to:",
+          "options": [
+            "Extend the voltage range",
+            "Reduce temperature error",
+            "Provide eddy current damping",
+            "Block AC components"
+          ],
+          "ans": 1,
+          "tag": "BUET AE",
+          "exp": "তামার কয়েলের তাপমাত্রা সহগ α ≈ +0.004/°C। এর সাথে সিরিজে Manganin-এর (α ≈ 0) Swamping Resistor দিলে ==temperature error== অনেক কমে যায়।"
+        },
+        {
+          "q": "A 1 mA PMMC meter has coil resistance 100 Ω. What shunt resistance is needed to extend its range to 100 mA?",
+          "options": [
+            "1.00 Ω",
+            "1.01 Ω",
+            "99 Ω",
+            "10.1 Ω"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "m = [[I|I_m]] = [[100|1]] = 100\nFormula: R_sh = [[R_m|m − 1]] = [[100|100 − 1]] = [[100|99]] = ==1.01 Ω=="
+        },
+        {
+          "q": "A 50 μA PMMC meter movement with internal resistance 1000 Ω is used as a DC voltmeter for 0–100 V. The required series multiplier resistance R_se is:",
+          "options": [
+            "1999 kΩ",
+            "2000 kΩ",
+            "199 kΩ",
+            "999 kΩ"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "R_total = [[V|I_m]] = [[100|50 × 10⁻⁶]] = 2,000,000 Ω = 2000 kΩ\nR_se = R_total − R_m = 2000 kΩ − 1 kΩ = ==1999 kΩ=="
+        },
+        {
+          "q": "What is the DC sensitivity of a voltmeter that uses a 200 μA full-scale deflection PMMC movement?",
+          "options": [
+            "2 kΩ/V",
+            "5 kΩ/V",
+            "10 kΩ/V",
+            "20 kΩ/V"
+          ],
+          "ans": 1,
+          "tag": "BTCL AE",
+          "exp": "Formula: S_dc = [[1|I_fsd]] = [[1|200 × 10⁻⁶]] = ==5,000 Ω/V (5 kΩ/V)=="
+        },
+        {
+          "q": "For a full-wave bridge rectifier AC voltmeter using a PMMC meter of DC sensitivity 10 kΩ/V, the AC sensitivity S_ac is:",
+          "options": [
+            "10 kΩ/V",
+            "4.5 kΩ/V",
+            "9.0 kΩ/V",
+            "11.1 kΩ/V"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "Full-wave sinusoidal rectifier-এ I_avg / I_rms = [[2√2|π]] ≈ 0.90\nS_ac,FWR = 0.9 × S_dc = 0.9 × 10 kΩ/V = ==9.0 kΩ/V==\n(Half-wave হলে 0.45 × S_dc = 4.5 kΩ/V হতো।)"
+        },
+        {
+          "q": "The material most commonly used for precision ammeter shunts due to negligible temperature coefficient and low thermal EMF with copper is:",
+          "options": [
+            "Nichrome",
+            "Manganin",
+            "Tungsten",
+            "Soft Iron"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "==Manganin== (86% Cu, 12% Mn, 2% Ni)-এর তাপমাত্রা সহগ প্রায় শূন্য (~10⁻⁵/°C) এবং তামার সাথে Thermal EMF অতি নগণ্য (প্রায় 2–3 μV/°C)।"
+        },
+        {
+          "q": "The deflecting torque in a Moving Iron (MI) instrument is proportional to:",
+          "options": [
+            "I",
+            "I²",
+            "√I",
+            "cos φ"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE",
+          "exp": "Formula: T_d = [[1|2]] I² [[dL|dθ]]\nসুতরাং টর্ক ==I²==-এর সমানুপাতিক; ফলে এটি AC/DC উভয়েই true RMS মান মাপে এবং শুরুর স্কেল cramped হয়।"
+        },
+        {
+          "q": "Which damping method is used in Moving Iron (MI) instruments?",
+          "options": [
+            "Eddy current damping",
+            "Air friction damping",
+            "Magnetic damping",
+            "No damping is needed"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "MI যন্ত্রের নিজস্ব অপারেটিং চৌম্বকক্ষেত্র দুর্বল বলে স্থায়ী চুম্বক রাখলে পাঠ বিকৃত হয়; তাই এতে ==Air friction damping== ব্যবহৃত হয়।"
+        },
+        {
+          "q": "An Electrodynamometer instrument is widely known as a \"Transfer Instrument\" because:",
+          "options": [
+            "It transfers power between feeders",
+            "It reads accurately on both DC and AC with the same calibration",
+            "It requires no controlling torque",
+            "It has zero power consumption"
+          ],
+          "ans": 1,
+          "tag": "BUET AE",
+          "exp": "Air-cored Electrodynamometer DC ও AC উভয়ে একই নির্ভুলতায় RMS মান দেয়; তাই ==DC স্ট্যান্ডার্ড দিয়ে ক্যালিব্রেট করে AC পরিমাপে== ট্রান্সফার স্ট্যান্ডার্ড হিসেবে ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which instrument has essentially infinite input resistance on DC and is best suited for direct measurement of very high voltages (10 kV–200 kV)?",
+          "options": [
+            "PMMC Voltmeter",
+            "Moving Iron Voltmeter",
+            "Electrostatic Voltmeter",
+            "Electrodynamometer Voltmeter"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE",
+          "exp": "==Electrostatic Voltmeter== ক্যাপাসিটরের প্লেট আকর্ষণে (T_d = ½ V² dC/dθ) কাজ করে; DC-তে কোনো কারেন্ট টানে না বলে অসীম রোধ ও অতি-উচ্চ ভোল্টেজ মাপার জন্য আদর্শ।"
+        },
+        {
+          "q": "A moving-iron voltmeter has inductance L = (10 + 5 θ) μH and spring constant K = 2.5 × 10⁻⁶ N·m/rad. At I = 2 A, its steady deflection θ is:",
+          "options": [
+            "2.0 rad",
+            "4.0 rad",
+            "1.0 rad",
+            "0.5 rad"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "[[dL|dθ]] = 5 × 10⁻⁶ H/rad\nFormula: θ = [[I²|2 K]] [[dL|dθ]] = [[2² × 5 × 10⁻⁶|2 × 2.5 × 10⁻⁶]] = [[20|5]] = ==4.0 rad=="
+        },
+        {
+          "q": "Gravity-controlled indicating instruments must always be used in:",
+          "options": [
+            "Horizontal position",
+            "Vertical position",
+            "Any inclined position",
+            "Upside-down position"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "Gravity control-এ T_c = W L sin θ কেবল অভিকর্ষের উল্লম্ব উপাংশের ওপর নির্ভর করে; তাই যন্ত্রটি অবশ্যই ==Vertical position==-এ রাখতে হয়।"
+        },
+        {
+          "q": "In an electrodynamometer wattmeter, the moving coil is always used as the:",
+          "options": [
+            "Current coil",
+            "Pressure (potential) coil",
+            "Compensating coil",
+            "Shading coil"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "মুভিং কয়েল হালকা হতে হয় বলে সরু তারের ==Pressure coil== কে moving coil এবং মোটা তারের Current coil-কে fixed coil হিসেবে ব্যবহার করা হয়।"
+        },
+        {
+          "q": "If a wattmeter pressure coil has inductance L_p and total resistance R_p, the percentage error at lagging power factor angle φ is:",
+          "options": [
+            "+tan φ · tan β × 100%",
+            "−tan φ · tan β × 100%",
+            "+sin φ · sin β × 100%",
+            "+cos φ · tan β × 100%"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Lagging PF লোডে I_p ও I-এর মধ্যবর্তী কোণ (φ − β) কমে যায় বলে ওয়াটমিটার বেশি পাঠ দেখায়: % Error = ==+tan φ · tan β × 100%== (যেখানে tan β = ωL_p/R_p)।"
+        },
+        {
+          "q": "A wattmeter reads high on a lagging power factor load and reads low on a leading power factor load due to:",
+          "options": [
+            "Eddy current loss in core",
+            "Inductance of the pressure coil",
+            "Friction in jewel bearings",
+            "Resistance of the current coil"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "==Inductance of the pressure coil==-এর কারণে I_p ভোল্টেজ থেকে ক্ষুদ্র কোণ β পিছিয়ে থাকে — ফলে lagging লোডে over-read ও leading লোডে under-read করে।"
+        },
+        {
+          "q": "An LPF (Low Power Factor) wattmeter includes a compensating coil primarily to eliminate the error caused by:",
+          "options": [
+            "Current drawn by the pressure coil",
+            "Eddy currents in the pointer",
+            "Capacitance of the load",
+            "Frequency drift"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "CC-র সাথে বিপরীতমুখী সমান পাকসংখ্যার **Compensating coil** যুক্ত করলে CC দিয়ে প্রবাহিত ==pressure coil current (I_p)==-এর অতিরিক্ত ফ্লাক্স ও লস বাতিল হয়ে যায়।"
+        },
+        {
+          "q": "In the two-wattmeter method of 3-phase power measurement, if one wattmeter reads zero and the other reads positive, the power factor of the balanced load is:",
+          "options": [
+            "1.0",
+            "0.866",
+            "0.5",
+            "0.0"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "W₂ = V_L I_L cos(30° + φ) = 0 ⇒ 30° + φ = 90° ⇒ φ = 60° ⇒ cos 60° = ==0.5=="
+        },
+        {
+          "q": "In the two-wattmeter method on a balanced load, if W₁ = 2 W₂ (both positive), the load power factor is:",
+          "options": [
+            "0.5",
+            "0.707",
+            "0.866",
+            "1.0"
+          ],
+          "ans": 2,
+          "tag": "DESCO AE",
+          "exp": "tan φ = √3 [[2 W₂ − W₂|2 W₂ + W₂]] = [[√3|3]] = [[1|√3]] ⇒ φ = 30° ⇒ cos 30° = ==0.866=="
+        },
+        {
+          "q": "When two wattmeters read W₁ = +10 kW and W₂ = −4 kW (reversed connection) for a balanced 3-phase load, the total active power is:",
+          "options": [
+            "14 kW",
+            "6 kW",
+            "10 kW",
+            "7 kW"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE",
+          "exp": "Formula: P = W₁ + W₂ = 10 + (−4) = ==6 kW== (উল্টিয়ে পাঠ নেওয়া হলে অবশ্যই ঋণাত্মক চিহ্ন ধরতে হয়!)"
+        },
+        {
+          "q": "For measuring power of a 3-phase, 4-wire unbalanced load using Blondel’s theorem, the minimum number of wattmeters required is:",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "Blondel’s theorem অনুযায়ী n-তারের সিস্টেমে (n − 1) টি ওয়াটমিটার লাগে। তাই ৪-তারের আনব্যালেন্সড সিস্টেমে 4 − 1 = ==3== টি ওয়াটমিটার আবশ্যক।"
+        },
+        {
+          "q": "In the two-wattmeter method, the reactive power Q of a balanced sinusoidal 3-phase load is given by:",
+          "options": [
+            "W₁ + W₂",
+            "W₁ − W₂",
+            "√3 (W₁ − W₂)",
+            "(W₁ − W₂) / √3"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE",
+          "exp": "W₁ − W₂ = V_L I_L sin φ ⇒ Q = √3 V_L I_L sin φ = ==√3 (W₁ − W₂)=="
+        },
+        {
+          "q": "In a single-phase induction-type energy meter, creeping error is prevented by:",
+          "options": [
+            "Adding a heavy brake magnet",
+            "Drilling two diametrically opposite holes in the aluminium disc",
+            "Increasing shunt coil turns",
+            "Connecting a capacitor in parallel with series coil"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "নো-লোডে ডিস্ক ঘোরা (Creeping) বন্ধ করতে অ্যালুমিনিয়াম ডিস্কের ব্যাসীয় বিপরীত পাশে ==২টি ছিদ্র (anti-creep holes)== করা হয়।"
+        },
+        {
+          "q": "In a 1-phase induction energy meter, lag adjustment is performed so that the shunt magnet flux Φ_sh lags the supply voltage V by:",
+          "options": [
+            "0°",
+            "45°",
+            "90°",
+            "180°"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE",
+          "exp": "Shading band সমন্বয় করে Φ_sh-কে ভোল্টেজ V থেকে ঠিক ==90°== পিছিয়ে আনলে ড্রাইভিং টর্ক T_d ∝ V I cos φ (প্রকৃত পাওয়ার) হয়।"
+        },
+        {
+          "q": "A 1-phase energy meter has a constant of 1200 rev/kWh. If a 2 kW purely resistive load operates for 30 minutes, the expected revolutions are:",
+          "options": [
+            "600",
+            "1200",
+            "2400",
+            "1800"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "Energy = P × t = 2 kW × 0.5 h = 1.0 kWh\nRevolutions = 1200 rev/kWh × 1.0 kWh = ==1200=="
+        },
+        {
+          "q": "If the permanent brake magnet of an induction energy meter loses some of its magnetic strength due to aging, the meter will:",
+          "options": [
+            "Stop rotating",
+            "Run slow",
+            "Run fast",
+            "Show negative reading"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "T_b ∝ B_brake² N। ব্রেক চুম্বক দুর্বল হলে ব্রেকিং টর্ক কমে যায় বলে ডিস্ককে একই টর্ক পেতে দ্রুত ঘুরতে হয় — ফলে মিটার ==Run fast== (বেশি বিল দেখায়!)।"
+        },
+        {
+          "q": "Why must the secondary winding of a live Current Transformer (CT) never be left open-circuited?",
+          "options": [
+            "Primary current becomes zero",
+            "Core saturates severely producing dangerously high secondary voltage",
+            "Meter reads negative power",
+            "Primary winding melts instantly"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "CT-তে I_p লোড দ্বারা স্থির। Secondary open হলে N_s I_s = 0 ⇒ সম্পূর্ণ I_p কোরকে স্যাচুরেট করে এবং ==প্রাণঘাতী উচ্চ ভোল্টেজ স্পাইক== তৈরি করে।"
+        },
+        {
+          "q": "The standard secondary current rating of a CT and secondary voltage rating of a PT are respectively:",
+          "options": [
+            "5 A (or 1 A) and 110 V",
+            "10 A and 220 V",
+            "5 A and 400 V",
+            "1 A and 230 V"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "আন্তর্জাতিক ও বাংলাদেশ সাবস্টেশন স্ট্যান্ডার্ড অনুযায়ী CT সেকেন্ডারি ==5 A বা 1 A== এবং PT সেকেন্ডারি ==110 V== (অথবা 120 V)।"
+        },
+        {
+          "q": "If a 500/5 A CT has a rated burden of 15 VA, the maximum permissible secondary burden impedance is:",
+          "options": [
+            "0.3 Ω",
+            "0.6 Ω",
+            "3.0 Ω",
+            "15 Ω"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE",
+          "exp": "Formula: Z_b = [[VA|I_s²]] = [[15|5²]] = [[15|25]] = ==0.6 Ω=="
+        },
+        {
+          "q": "In an HV substation with 200/5 A CT and 11000/110 V PT, a wattmeter reads 350 W. The actual primary power is:",
+          "options": [
+            "1.4 MW",
+            "1.05 MW",
+            "14 MW",
+            "350 kW"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "CT Ratio = [[200|5]] = 40; PT Ratio = [[11000|110]] = 100\nMF = 40 × 100 = 4000\nP_actual = 350 × 4000 = 1,400,000 W = ==1.4 MW=="
+        },
+        {
+          "q": "For a CT feeding a purely resistive burden (δ = 0°), the phase-angle error θ depends predominantly on:",
+          "options": [
+            "Core-loss component I_w",
+            "Magnetizing component I_m",
+            "Primary voltage V_p",
+            "Secondary resistance only"
+          ],
+          "ans": 1,
+          "tag": "BUET AE",
+          "exp": "δ = 0° হলে θ ≈ [[I_m|n I_s]] — তাই Phase-angle error মূলত ==Magnetizing component I_m==-এর ওপর নির্ভর করে (আর Ratio error নির্ভর করে I_w-এর ওপর)।"
+        },
+        {
+          "q": "Why is a 1 A secondary CT preferred over a 5 A secondary CT for long control cable runs in 230 kV substations?",
+          "options": [
+            "Lower insulation voltage",
+            "Cable I²R burden loss drops by a factor of 25",
+            "Smaller primary turns required",
+            "Higher creeping torque"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "একই কেবল রোধ R_lead-এ 5²/1² = ==25 গুণ কম== I²R বার্ডেন লস হয়; তাই দূরবর্তী কন্ট্রোল রুমের জন্য 1 A CT উত্তম।"
+        },
+        {
+          "q": "For EHV lines (132 kV and above), which voltage transformer is commonly preferred over a wound electromagnetic PT because it also couples PLCC signals?",
+          "options": [
+            "Bar-type VT",
+            "Capacitive Voltage Transformer (CVT)",
+            "Auto-transformer",
+            "Clamp meter"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "132 kV+ লাইনে ==CVT (Capacitive Voltage Transformer)== সাশ্রয়ী এবং একই সাথে PLCC কমিউনিকেশনের coupling capacitor হিসেবে কাজ করে।"
+        },
+        {
+          "q": "Which bridge is specifically designed to measure very low resistances (less than 1 Ω) accurately by eliminating lead and contact resistance errors?",
+          "options": [
+            "Wheatstone bridge",
+            "Kelvin double bridge",
+            "Schering bridge",
+            "Wien bridge"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "1 Ω-এর নিচের লো রেজিস্ট্যান্স (যেমন শান্ট ও আর্মেচার রোধ) মাপতে ==Kelvin double bridge== (P/Q = p/q শর্তে) ব্যবহৃত হয়।"
+        },
+        {
+          "q": "A Wheatstone bridge exhibits maximum sensitivity when:",
+          "options": [
+            "Two ratio arms are infinite",
+            "All four bridge arm resistances are equal",
+            "One arm is zero resistance",
+            "Battery voltage is minimized"
+          ],
+          "ans": 1,
+          "tag": "BUET AE",
+          "exp": "Wheatstone ব্রিজের ৪টি বাহুর রোধ সমান হলে (**P = Q = R = S**) গ্যালভানোমিটার কারেন্টের পরিবর্তনের হার অর্থাৎ ==sensitivity সর্বোচ্চ== হয়।"
+        },
+        {
+          "q": "Which instrument is universally used for measuring high insulation resistance (> 1 MΩ) of power cables and transformer windings?",
+          "options": [
+            "Kelvin double bridge",
+            "Megger",
+            "Hay’s bridge",
+            "Moving iron voltmeter"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "হাই-ভোল্টেজ DC জেনারেটরযুক্ত ==Megger== (500 V–5000 V DC) ইনসুলেশন রোধ মাপতে এবং এর Guard terminal সারফেস লিকেজ বাইপাস করতে ব্যবহৃত হয়।"
+        },
+        {
+          "q": "The guard terminal in an insulation tester (Megger) is provided to:",
+          "options": [
+            "Protect the operator from electric shock",
+            "Bypass surface leakage current so only volume insulation resistance is measured",
+            "Increase test voltage",
+            "Eliminate battery drain"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "আর্দ্র/ময়লা পৃষ্ঠের ==surface leakage current==-কে মেজারিং কয়েল থেকে বাইপাস করে কেবল প্রকৃত অভ্যন্তরীণ ইনসুলেশন রোধ মাপতে Guard terminal ব্যবহৃত হয়।"
+        },
+        {
+          "q": "For measuring the inductance of a high-Q coil (Q > 10), which AC bridge is most suitable?",
+          "options": [
+            "Maxwell’s L-C bridge",
+            "Hay’s bridge",
+            "Anderson’s bridge",
+            "Schering bridge"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "Q > 10 উচ্চ-মানের কয়েলের জন্য ==Hay’s bridge== উপযুক্ত — কারণ এতে সিরিজ R₄ ছোট থাকে এবং L₁ ≈ R₂R₃C₄ (Maxwell-এ R₄ বিশাল হয়ে যায়)।"
+        },
+        {
+          "q": "Which AC bridge is universally used to measure unknown capacitance and dielectric dissipation factor (tan δ) of HV insulators and cables?",
+          "options": [
+            "Wien bridge",
+            "Schering bridge",
+            "Maxwell bridge",
+            "Owen bridge"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "==Schering bridge== দিয়ে C₁ = C₂(R₄/R₃) এবং ডাইইলেকট্রিক লস **tan δ = ω C₄ R₄** অতি নিখুঁতভাবে পরিমাপ করা হয়।"
+        },
+        {
+          "q": "In a Maxwell L-C bridge with R₂ = 500 Ω, R₃ = 1000 Ω, and C₄ = 0.4 μF, the unknown inductance L₁ is:",
+          "options": [
+            "0.2 H",
+            "0.4 H",
+            "2.0 H",
+            "0.02 H"
+          ],
+          "ans": 0,
+          "tag": "DPDC AE",
+          "exp": "Formula: L₁ = R₂ R₃ C₄\nL₁ = 500 × 1000 × 0.4 × 10⁻⁶ = ==0.2 H== (200 mH)"
+        },
+        {
+          "q": "A symmetric Wien bridge has R₁ = R₂ = 10 kΩ and C₁ = C₂ = 0.01 μF. Its balance frequency is approximately:",
+          "options": [
+            "159 Hz",
+            "1.59 kHz",
+            "15.9 kHz",
+            "10 kHz"
+          ],
+          "ans": 1,
+          "tag": "BTCL AE",
+          "exp": "Formula: f = [[1|2π R C]] = [[1|2π × 10⁴ × 10⁻⁸]] = [[1|6.283 × 10⁻⁴]] = ==1591.5 Hz (1.59 kHz)=="
+        },
+        {
+          "q": "In a Schering bridge at 50 Hz, if R₄ = 1000 Ω and C₄ = 0.1 μF, the dissipation factor tan δ is approximately:",
+          "options": [
+            "0.0314",
+            "0.314",
+            "0.00314",
+            "0.628"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Formula: tan δ = ω C₄ R₄ = (2π × 50) × (0.1 × 10⁻⁶) × 1000 = 314.16 × 10⁻⁴ = ==0.0314=="
+        },
+        {
+          "q": "If the accelerating anode voltage V_a of a CRT is doubled (other geometry unchanged), the electrostatic deflection sensitivity S:",
+          "options": [
+            "Doubles",
+            "Remains unchanged",
+            "Reduces to half",
+            "Reduces to one-fourth"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE",
+          "exp": "Formula: S = [[l L|2 d V_a]] ⇒ S ∝ [[1|V_a]]\nতাই V_a দ্বিগুণ করলে সংবেদনশীলতা ==অর্ধেক (half)== হয়ে যায়।"
+        },
+        {
+          "q": "Why is a delay line incorporated in the vertical amplifier channel of a laboratory CRO?",
+          "options": [
+            "To increase brightness",
+            "To allow time-base sweep to start before the leading edge of a pulse reaches the Y-plates",
+            "To eliminate parallax error",
+            "To attenuate high-voltage signals"
+          ],
+          "ans": 1,
+          "tag": "BTCL AE",
+          "exp": "==Delay line== সিগন্যালকে ~150–200 ns দেরি করিয়ে দেয় যাতে trigger ও time-base sweep চালু হওয়ার পর পালসের শুরুর অংশ পর্দায় সম্পূর্ণ দেখা যায়।"
+        },
+        {
+          "q": "A stationary Lissajous figure on a CRO touches a horizontal line at 4 points and a vertical line at 2 points. If f_x = 500 Hz, the unknown frequency f_y is:",
+          "options": [
+            "250 Hz",
+            "500 Hz",
+            "1000 Hz",
+            "2000 Hz"
+          ],
+          "ans": 2,
+          "tag": "BPDB AE",
+          "exp": "Formula: [[f_y|f_x]] = [[n_x|n_y]] = [[4|2]] = 2\nf_y = 2 × 500 = ==1000 Hz=="
+        },
+        {
+          "q": "Two sinusoidal signals of equal frequency and equal amplitude produce a perfect circle on a CRO X–Y screen. The phase difference φ between them is:",
+          "options": [
+            "0°",
+            "45°",
+            "90° (or 270°)",
+            "180°"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "সমান অ্যামপ্লিটিউডে **sin φ = Y₁/Y₂ = 1** হলেই পর্দায় পূর্ণ বৃত্ত দেখা যায় ⇒ φ = ==90° (বা 270°)==।"
+        },
+        {
+          "q": "If a 1:1 Lissajous ellipse is tilted in the 2nd and 4th quadrants with Y₁ = 3 cm and Y₂ = 6 cm, the phase angle φ is:",
+          "options": [
+            "30°",
+            "60°",
+            "150°",
+            "120°"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "sin φ = [[Y₁|Y₂]] = [[3|6]] = 0.5 ⇒ principal angle 30°।\nউপবৃত্তটি Q2–Q4 দিকে হেলানো (negative slope) হওয়ায় স্থূলকোণ: φ = 180° − 30° = ==150°=="
+        },
+        {
+          "q": "Which of the following is an ACTIVE (self-generating) transducer?",
+          "options": [
+            "LVDT",
+            "RTD",
+            "Thermocouple",
+            "Strain gauge"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "==Thermocouple== (Seebeck effect) এবং Piezoelectric crystal বাহ্যিক পাওয়ার ছাড়াই নিজেই EMF তৈরি করে — এরা Active transducer।"
+        },
+        {
+          "q": "In an LVDT, when the magnetic core moves from one side of the null position to the other side, the output voltage:",
+          "options": [
+            "Stays at zero",
+            "Undergoes a 180° phase reversal",
+            "Doubles its frequency",
+            "Becomes DC"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "V_o = V_s1 − V_s2। Null অবস্থানের এক পাশে V_s1 > V_s2 এবং অন্য পাশে V_s2 > V_s1 হওয়ায় আউটপুট ভোল্টেজে ==180° phase reversal== ঘটে।"
+        },
+        {
+          "q": "A strain gauge has Poisson’s ratio ν = 0.3 and negligible piezoresistive effect. Its approximate Gauge Factor (GF) is:",
+          "options": [
+            "1.0",
+            "1.3",
+            "1.6",
+            "100"
+          ],
+          "ans": 2,
+          "tag": "DPDC AE",
+          "exp": "Formula: GF = 1 + 2ν + [[Δρ/ρ|ε]]\nGF ≈ 1 + 2(0.3) + 0 = ==1.6=="
+        },
+        {
+          "q": "Which transducer is completely unsuitable for measuring static (DC) force or constant pressure?",
+          "options": [
+            "Strain gauge",
+            "LVDT",
+            "Piezoelectric crystal",
+            "Capacitive load cell"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE",
+          "exp": "==Piezoelectric crystal== কেবল পরিবর্তনশীল (Dynamic) চাপে আউটপুট দেয়; স্থির চাপে চার্জ লিক হয়ে ভোল্টেজ শূন্য হয়ে যায়।"
+        },
+        {
+          "q": "A thermistor is typically characterized as having:",
+          "options": [
+            "Linear positive temperature coefficient (PTC)",
+            "Exponential negative temperature coefficient (NTC)",
+            "Zero temperature coefficient",
+            "Self-generating EMF output"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "সাধারণ সেমিকন্ডাক্টর ==Thermistor== হলো **NTC** — তাপমাত্রা বাড়লে রোধ সূচকীয়ভাবে (exponentially) কমে যায়।"
+        },
+        {
+          "q": "A Pt100 RTD has resistance 100 Ω at 0°C and α = 0.00385/°C. Its approximate resistance at 100°C is:",
+          "options": [
+            "103.85 Ω",
+            "138.5 Ω",
+            "200 Ω",
+            "61.5 Ω"
+          ],
+          "ans": 1,
+          "tag": "BUET AE",
+          "exp": "Formula: R_T = R_0 (1 + α ΔT)\nR_100 = 100 × (1 + 0.00385 × 100) = 100 × 1.385 = ==138.5 Ω=="
+        },
+        {
+          "q": "Which vector identity is identically equal to zero for any twice-differentiable scalar field V?",
+          "options": [
+            "∇ · (∇V)",
+            "∇ × (∇V)",
+            "∇(∇²V)",
+            "V (∇V)"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "যেকোনো স্কেলার ফিল্ডের গ্র্যাডিয়েন্টের কার্ল সর্বদা শূন্য: ==∇ × (∇V) ≡ 0==। (এটিই স্থির তড়িৎক্ষেত্র E = −∇V-কে conservative প্রমাণ করে!)"
+        },
+        {
+          "q": "The Divergence Theorem converts:",
+          "options": [
+            "A closed line integral into a surface integral",
+            "A closed surface integral into a volume integral",
+            "A scalar into a vector",
+            "A curl into a gradient"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "Divergence Theorem: ∮_S A·dS = ∫_V (∇·A) dv — অর্থাৎ ==closed surface integral-কে volume integral==-এ রূপান্তর করে।"
+        },
+        {
+          "q": "A vector field B satisfying ∇ · B = 0 everywhere is called:",
+          "options": [
+            "Irrotational",
+            "Conservative",
+            "Solenoidal",
+            "Electrostatic"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "ডাইভারজেন্স শূন্য (∇·B = 0) হলে ভেক্টর ক্ষেত্রটিকে ==Solenoidal== বলে (যেমন চৌম্বক ফ্লাক্স ডেনসিটি B — কোনো একক মেরু নেই!)।"
+        },
+        {
+          "q": "What is the approximate numerical value of the permittivity of free space ε₀?",
+          "options": [
+            "4π × 10⁻⁷ F/m",
+            "8.854 × 10⁻¹² F/m",
+            "3 × 10⁸ F/m",
+            "1.6 × 10⁻¹⁹ F/m"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "ε₀ = [[1|36π]] × 10⁻⁹ F/m = ==8.854 × 10⁻¹² F/m== (আর μ₀ = 4π × 10⁻⁷ H/m)।"
+        },
+        {
+          "q": "The electric field intensity due to an infinitely long straight line charge ρ_L at perpendicular distance ρ varies as:",
+          "options": [
+            "1 / ρ",
+            "1 / ρ²",
+            "1 / ρ³",
+            "Independent of ρ"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "Gauss’s law থেকে E = [[ρ_L|2π ε ρ]] a_ρ ⇒ ==1 / ρ== অনুপাতে কমে।"
+        },
+        {
+          "q": "The electric field intensity due to an infinite uniform sheet of surface charge ρ_s in free space is:",
+          "options": [
+            "ρ_s / ε₀",
+            "ρ_s / (2ε₀)",
+            "ρ_s / (4πε₀ r²)",
+            "ρ_s / (2πε₀ r)"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "অসীম সমতল শিটের জন্য তড়িৎক্ষেত্র দূরত্ব-নিরপেক্ষ ও সুষম: E = ==ρ_s / (2ε₀)==।"
+        },
+        {
+          "q": "Inside a hollow charged conducting spherical shell of radius a carrying total charge Q, the electric field E and potential V are respectively:",
+          "options": [
+            "E = 0 and V = 0",
+            "E = 0 and V = Q / (4πε₀ a)",
+            "E = Q / (4πε₀ a²) and V = 0",
+            "E ∝ r and V = constant"
+          ],
+          "ans": 1,
+          "tag": "BUET AE",
+          "exp": "ফাঁপা পরিবাহী গোলকের ভেতরে কোনো আবদ্ধ চার্জ নেই বলে **E = 0**; কিন্তু যেহেতু E = −dV/dr = 0, তাই বিভব পৃষ্ঠের সমান ধ্রুব থাকে: V = ==Q / (4πε₀ a)==!"
+        },
+        {
+          "q": "Inside a uniformly charged non-conducting solid sphere of radius a (volume density ρ_v), the electric field E for r < a is:",
+          "options": [
+            "0",
+            "ρ_v r / (3ε)",
+            "ρ_v a / (3ε)",
+            "Q / (4πεr²)"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "Q_enc = (4/3)πr³ ρ_v বসিয়ে Gauss’s law থেকে E(4πr²) = Q_enc/ε ⇒ E = ==ρ_v r / (3ε)== (ব্যাসার্ধ r-এর সাথে রৈখিকভাবে বাড়ে!)।"
+        },
+        {
+          "q": "The far-field electric field intensity of an electric dipole decays with distance r as:",
+          "options": [
+            "1 / r",
+            "1 / r²",
+            "1 / r³",
+            "1 / r⁴"
+          ],
+          "ans": 2,
+          "tag": "BTCL AE",
+          "exp": "ডাইপোলের বিভব V ∝ 1/r², তাই গ্র্যাডিয়েন্ট E = −∇V কমে ==1 / r³== হারে!"
+        },
+        {
+          "q": "Which static electric field relation directly gives rise to Kirchhoff’s Voltage Law (KVL)?",
+          "options": [
+            "∮ D · dS = Q_enc",
+            "∮ E · dl = 0",
+            "∇ · B = 0",
+            "D = ε E"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE",
+          "exp": "যেকোনো বদ্ধ পথে মোট বিভব পার্থক্য শূন্য: **∮ E · dl = ==0==** (Conservative field) — এটাই KVL (ΣV = 0)-এর মূল ভিত্তি।"
+        },
+        {
+          "q": "At a charge-free boundary between two different dielectrics (ε₁ and ε₂), which pair of conditions is ALWAYS true?",
+          "options": [
+            "E_t1 = E_t2 and E_n1 = E_n2",
+            "E_t1 = E_t2 and D_n1 = D_n2",
+            "D_t1 = D_t2 and E_n1 = E_n2",
+            "D_t1 = D_t2 and D_n1 = D_n2"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "চার্জ-মুক্ত সীমানায় (ρ_s = 0) tangential তড়িৎক্ষেত্র E_t1 = ==E_t2== এবং normal ফ্লাক্স ঘনত্ব D_n1 = ==D_n2== (অর্থাৎ ε₁E_n1 = ε₂E_n2)!"
+        },
+        {
+          "q": "If the electric field lines pass from air (ε_r1 = 1) into a dielectric (ε_r2 = 4) at an angle of θ₁ = 30° to the normal, tan θ₂ equals:",
+          "options": [
+            "4 tan 30°",
+            "0.25 tan 30°",
+            "tan 30°",
+            "2 tan 30°"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Refraction law: [[tan θ₁|tan θ₂]] = [[ε_r1|ε_r2]] ⇒ tan θ₂ = [[ε_r2|ε_r1]] tan θ₁ = [[4|1]] tan 30° = ==4 tan 30°=="
+        },
+        {
+          "q": "In a single-core coaxial cable with conductor radius a and outer sheath inner radius b, the electric field stress is maximum at:",
+          "options": [
+            "Outer sheath surface (ρ = b)",
+            "Midway between a and b",
+            "Inner conductor surface (ρ = a)",
+            "Uniform everywhere"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE",
+          "exp": "E(ρ) = [[V|ρ ln(b/a)]] — ব্যাসার্ধ ρ যত ছোট, E তত বেশি! তাই সর্বোচ্চ স্ট্রেস থাকে ==inner conductor surface==-তে (ρ = a)।"
+        },
+        {
+          "q": "For minimum peak electric field stress in a coaxial cable with fixed outer sheath radius b, the optimum ratio b/a is:",
+          "options": [
+            "2.0",
+            "e ≈ 2.718",
+            "π ≈ 3.1416",
+            "√2 ≈ 1.414"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "E_max = V / [a ln(b/a)]-কে a-এর সাপেক্ষে মিনিমাইজ করলে ln(b/a) = 1 ⇒ b/a = ==e ≈ 2.718=="
+        },
+        {
+          "q": "The capacitance per unit length of a coaxial cable with radii a, b and permittivity ε is:",
+          "options": [
+            "2πε / ln(b/a)",
+            "ε ln(b/a) / (2π)",
+            "4πε ab / (b−a)",
+            "ε A / d"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "কো-অ্যাক্সিয়াল কেবলের প্রতি একক দৈর্ঘ্যে ধারকত্ব: C/L = ==2πε / ln(b/a)== (F/m)।"
+        },
+        {
+          "q": "If a parallel-plate capacitor has two series dielectric layers of equal thickness with ε_r1 = 1 (air) and ε_r2 = 5, the electric field in the air layer compared to the second layer is:",
+          "options": [
+            "5 times smaller",
+            "Equal",
+            "5 times larger",
+            "25 times larger"
+          ],
+          "ans": 2,
+          "tag": "DPDC AE",
+          "exp": "সিরিজে D = ε₁E₁ = ε₂E₂ ⇒ E₁ / E₂ = ε₂ / ε₁ = 5/1 = ==5 times larger== (তাই বায়ু গ্যাপে সবার আগে ব্রেকডাউন ঘটে!)।"
+        },
+        {
+          "q": "The electrostatic energy density stored in a linear isotropic dielectric medium is:",
+          "options": [
+            "ε E",
+            "½ ε E²",
+            "ε E²",
+            "½ D / E"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "একক আয়তনে স্থির-তড়িৎ শক্তি ঘনত্ব: w_E = ½ D·E = ==½ ε E²== = D²/(2ε) (J/m³)।"
+        },
+        {
+          "q": "In a homogeneous medium with permittivity ε and volume charge density ρ_v, Poisson’s equation is:",
+          "options": [
+            "∇²V = 0",
+            "∇²V = −ρ_v / ε",
+            "∇²V = +ρ_v / ε",
+            "∇ · E = 0"
+          ],
+          "ans": 1,
+          "tag": "BTCL AE",
+          "exp": "∇·(εE) = ρ_v-এ E = −∇V বসালে পাওয়া যায় Poisson’s equation: ∇²V = ==−ρ_v / ε== (ρ_v = 0 হলে Laplace: ∇²V = 0)।"
+        },
+        {
+          "q": "The approximate dielectric breakdown strength of dry air at STP is:",
+          "options": [
+            "3 kV/cm",
+            "30 kV/cm (3 × 10⁶ V/m)",
+            "300 kV/cm",
+            "0.3 kV/cm"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "সাধারণ তাপমাত্রা ও চাপে শুষ্ক বাতাসের পিক ব্রেকডাউন স্ট্রেংথ প্রায় ==30 kV/cm (3 × 10⁶ V/m)== (RMS ≈ 21.2 kV/cm)।"
+        },
+        {
+          "q": "Given D = (3 x²) a_x + (2 y) a_y + (z) a_z C/m², the volume charge density ρ_v at point (1, 0, 2) is:",
+          "options": [
+            "6 C/m³",
+            "8 C/m³",
+            "9 C/m³",
+            "3 C/m³"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "ρ_v = ∇ · D = [[∂(3x²)|∂x]] + [[∂(2y)|∂y]] + [[∂z|∂z]] = 6x + 2 + 1 = 6x + 3\nAt (1, 0, 2): ρ_v = 6(1) + 3 = ==9 C/m³=="
+        },
+        {
+          "q": "The SI unit of Magnetic Field Intensity (H) is:",
+          "options": [
+            "A/m",
+            "Tesla (T)",
+            "Wb/m²",
+            "Wb"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Ampère’s Law: ∮ H · dl = I_enc ⇒ [H] = [[A|m]] = ==A/m==\n(Tesla বা Wb/m² হলো B-এর একক, আর Wb হলো ফ্লাক্স Φ-এর একক।)"
+        },
+        {
+          "q": "A long straight wire carries 20 A DC. The magnetic field intensity H at a radial distance of 5 cm is:",
+          "options": [
+            "63.66 A/m",
+            "127.32 A/m",
+            "31.83 A/m",
+            "100 A/m"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Formula: H = [[I|2π r]]\nI = 20 A, r = 0.05 m\nH = [[20|2π × 0.05]] = [[200|π]] = ==63.66 A/m=="
+        },
+        {
+          "q": "Inside a long tightly wound solenoid with n turns per meter carrying current I, the magnetic field intensity H at the center is:",
+          "options": [
+            "n I",
+            "n I / 2",
+            "μ₀ n I",
+            "n I / (2π)"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "Ampère’s Law দিয়ে দীর্ঘ সোলেনয়েডের ভেতরে সুষম ক্ষেত্র:\nH = ==n I== (প্রান্তে [[n I|2]] এবং B = μ₀ n I)"
+        },
+        {
+          "q": "For a coaxial cable carrying +I on the inner conductor (radius a) and −I on the outer shield (inner radius b, outer radius c), the magnetic field H for r > c is:",
+          "options": [
+            "Zero",
+            "I / (2πr)",
+            "I / (2πc)",
+            "I r / (2πa²)"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "r > c হলে Amperian লুপের ভেতর আবদ্ধ মোট কারেন্ট:\nI_enc = +I − I = 0 ⇒ ∮ H · dl = 0 ⇒ H = ==Zero=="
+        },
+        {
+          "q": "Which Maxwell’s equation proves mathematically that magnetic monopoles do NOT exist?",
+          "options": [
+            "∇ · B = 0",
+            "∇ · D = ρ_v",
+            "∇ × E = −∂B/∂t",
+            "∇ × H = J + ∂D/∂t"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Gauss’s law for magnetism: **∇ · B = 0** (∮ B · dS = 0)\nএর অর্থ কোনো বদ্ধ পৃষ্ঠ থেকে নিট চৌম্বক ফ্লাক্স বের হয় না — একক চৌম্বক মেরুর অস্তিত্ব নেই! উত্তর: ∇ · B = ==0=="
+        },
+        {
+          "q": "The magnetic vector potential A is related to the magnetic flux density B by:",
+          "options": [
+            "B = ∇ × A",
+            "B = −∇ A",
+            "B = ∇ · A",
+            "A = ∇ × B"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "যেহেতু যেকোনো ভেক্টরের curl-এর divergence শূন্য [∇·(∇ × A) = 0] এবং ∇·B = 0,\nতাই **B = ==∇ × A==**"
+        },
+        {
+          "q": "A charge q enters a uniform magnetic field B with velocity v perpendicular to B. The work done by the magnetic force is:",
+          "options": [
+            "Zero",
+            "q v B d",
+            "(1/2) m v²",
+            "q v² B"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Lorentz magnetic force F_m = q (v × B) সর্বদা বেগ v-এর লম্ব।\n∴ Power P = F_m · v = 0 ⇒ Work done = ==Zero=="
+        },
+        {
+          "q": "Two parallel conductors separated by 1 m carry currents in opposite directions. The force between them is:",
+          "options": [
+            "Repulsive",
+            "Attractive",
+            "Zero",
+            "Tangential"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "সমান্তরাল তারে একই দিকে প্রবাহ ⇒ আকর্ষণ;\nবিপরীত দিকে প্রবাহ ⇒ ==Repulsive== (বিকর্ষণ বল, F/l = [[μ₀ I_1 I_2|2π d]])"
+        },
+        {
+          "q": "Two parallel wires 20 cm apart carry 10 A each in the same direction. The force per meter length is:",
+          "options": [
+            "1 × 10⁻⁴ N/m",
+            "2 × 10⁻⁴ N/m",
+            "5 × 10⁻⁵ N/m",
+            "4 × 10⁻⁴ N/m"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "Formula: [[F|l]] = [[μ₀ I_1 I_2|2π d]]\n= [[2 × 10⁻⁷ × 10 × 10|0.20]] = [[2 × 10⁻⁵|0.20]] = ==1 × 10⁻⁴ N/m== (attractive)"
+        },
+        {
+          "q": "A current loop of magnetic moment m = 0.5 A·m² lies with its PLANE parallel to a uniform field B = 0.4 T. The torque on the loop is:",
+          "options": [
+            "0.20 N·m",
+            "0 N·m",
+            "0.10 N·m",
+            "0.40 N·m"
+          ],
+          "ans": 0,
+          "tag": "DPDC AE",
+          "exp": "কয়েলের তল B-এর সমান্তরাল ⇒ অভিলম্ব B-এর সাথে θ = 90° কোণে!\nT = m B sin 90° = 0.5 × 0.4 × 1 = ==0.20 N·m== (সর্বোচ্চ টর্ক!)"
+        },
+        {
+          "q": "For a ferromagnetic material like silicon steel, relative permeability μ_r is:",
+          "options": [
+            "Much greater than 1 (10³–10⁵)",
+            "Slightly less than 1",
+            "Slightly greater than 1",
+            "Exactly equal to 1"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Diamagnetic: μ_r < 1; Paramagnetic: μ_r ≈ 1⁺;\nFerromagnetic: μ_r ==Much greater than 1 (10³–10⁵)=="
+        },
+        {
+          "q": "At the boundary between two magnetic media with surface current density K = 0, which pair is always continuous?",
+          "options": [
+            "B_n and H_t",
+            "H_n and B_t",
+            "B_n and B_t",
+            "H_n and H_t"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Maxwell’s boundary conditions (K = 0):\nB_n1 = B_n2 এবং H_t1 = H_t2 ⇒ ==B_n and H_t== সর্বদা অবিচ্ছিন্ন।"
+        },
+        {
+          "q": "At a current-free interface between air (μ_r1 = 1) and iron (μ_r2 = 100), if a magnetic field line enters iron at θ_2 = 85° from normal, the angle θ_1 in air is given by:",
+          "options": [
+            "tan θ_1 = (1/100) tan 85° ≈ 6.5°",
+            "tan θ_1 = 100 tan 85°",
+            "sin θ_1 = (1/100) sin 85°",
+            "θ_1 = 85°"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "Refraction law: [[tan θ_1|tan θ_2]] = [[μ_r1|μ_r2]] = [[1|100]]\n∴ tan θ_1 = [[tan 85°|100]] = [[11.43|100]] = 0.1143 ⇒ θ_1 ≈ ==6.5°=="
+        },
+        {
+          "q": "The magnetic energy density w_m in a linear medium of permeability μ is:",
+          "options": [
+            "(1/2) μ H²",
+            "μ H²",
+            "(1/2) B² μ",
+            "(1/2) H² / μ"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "Formula: w_m = [[1|2]] B · H = ==[[1|2]] μ H²== = [[B²|2 μ]] (J/m³)"
+        },
+        {
+          "q": "If the magnetic flux through a 100-turn coil changes uniformly from 0.2 mWb to 0.6 mWb in 4 ms, the magnitude of induced EMF is:",
+          "options": [
+            "10 V",
+            "1 V",
+            "100 V",
+            "4 V"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "Faraday’s Law: ∣e∣ = N [[ΔΦ|Δt]]\n= 100 × [[(0.6 − 0.2) × 10⁻³|4 × 10⁻³]] = 100 × 0.1 = ==10 V=="
+        },
+        {
+          "q": "A conductor of length 0.4 m moves at 5 m/s perpendicular to a 0.5 T magnetic field. The motional EMF induced is:",
+          "options": [
+            "1.0 V",
+            "2.0 V",
+            "0.5 V",
+            "4.0 V"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "Formula: e_m = B l v sin 90°\n= 0.5 × 0.4 × 5 = ==1.0 V=="
+        },
+        {
+          "q": "Why did Maxwell introduce the displacement current term ∂D/∂t in Ampère’s law?",
+          "options": [
+            "To satisfy the continuity equation (charge conservation)",
+            "To eliminate magnetic monopoles",
+            "To model eddy current losses",
+            "To account for conductor resistance"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "∇·(∇×H) = 0 কিন্তু সময়-পরিবর্তনশীল ক্ষেত্রে ∇·J = −[[∂ρ_v|∂t]] ≠ 0।\nতাই ==continuity equation== রক্ষার্থে ∇×H = J + [[∂D|∂t]] প্রবর্তন করেন।"
+        },
+        {
+          "q": "In a medium with conductivity σ = 4 S/m and ε_r = 81 at angular frequency ω = 10⁸ rad/s, the ratio ∣J_c∣/∣J_d∣ is approximately:",
+          "options": [
+            "55.8 (Good Conductor)",
+            "0.018 (Good Dielectric)",
+            "1.0 (Quasi-conductor)",
+            "5580"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "ω ε = 10⁸ × 81 × 8.854 × 10⁻¹² = 0.07172 S/m\n[[∣J_c∣|∣J_d∣]] = [[σ|ω ε]] = [[4|0.07172]] = ==55.8== (≫ 1 ⇒ Good Conductor!)"
+        },
+        {
+          "q": "The differential form of Faraday’s law in a time-varying electromagnetic field is:",
+          "options": [
+            "∇ × E = −∂B/∂t",
+            "∇ × E = ∂B/∂t",
+            "∇ × E = 0",
+            "∇ · E = −∂B/∂t"
+          ],
+          "ans": 0,
+          "tag": "DPDC AE",
+          "exp": "Stokes’ Theorem অনুযায়ী ∮ E·dl = −∫ [[∂B|∂t]]·dS থেকে সরাসরি পাওয়া যায়:\n∇ × E = ==−[[∂B|∂t]]=="
+        },
+        {
+          "q": "The negative sign in Faraday’s law e = −N (dΦ/dt) represents:",
+          "options": [
+            "Lenz’s Law (conservation of energy)",
+            "Biot-Savart Law",
+            "Ampère’s Law",
+            "Gauss’s Law"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "ঋণাত্মক চিহ্নটি ==Lenz’s Law== নির্দেশ করে — আবিষ্ট EMF তার উৎপত্তির কারণ (ফ্লাক্স পরিবর্তন)-কে বাধা দেয়, যা শক্তি সংরক্ষণশীলতা নিশ্চিত করে।"
+        },
+        {
+          "q": "The intrinsic impedance of free space (η₀ = √(μ₀/ε₀)) is approximately:",
+          "options": [
+            "377 Ω (120π Ω)",
+            "50 Ω",
+            "75 Ω",
+            "188.5 Ω"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "η₀ = √([[μ₀|ε₀]]) = √([[4π × 10⁻⁷|8.854 × 10⁻¹²]]) = 120π ≈ ==377 Ω=="
+        },
+        {
+          "q": "In a uniform plane EM wave propagating in +z direction with E along +x, the H field points along:",
+          "options": [
+            "+y",
+            "−y",
+            "+z",
+            "−x"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Poynting direction a_k = a_E × a_H।\na_x × a_y = +a_z ⇒ H points along ==+y==।"
+        },
+        {
+          "q": "In a good conductor, the electric field E leads the magnetic field H in phase by:",
+          "options": [
+            "45°",
+            "0°",
+            "90°",
+            "180°"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "Good conductor-এ η = √([[ω μ|σ]]) ∠45°\n∴ [[E|H]] = ∣η∣ ∠45° ⇒ E leads H by ==45°=="
+        },
+        {
+          "q": "If the frequency of an EM wave in a good conductor is quadrupled (4×), the skin depth δ becomes:",
+          "options": [
+            "Half (δ/2)",
+            "One-fourth (δ/4)",
+            "Double (2δ)",
+            "Unchanged"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "Formula: δ = [[1|√(π f μ σ)]] ∝ [[1|√f]]\nf চার গুণ হলে δ = [[δ|√4]] = ==Half (δ/2)=="
+        },
+        {
+          "q": "A plane wave in free space has peak electric field E₀ = 60 V/m. The time-average power density P_avg is approximately:",
+          "options": [
+            "4.77 W/m²",
+            "9.55 W/m²",
+            "1.59 W/m²",
+            "12.0 W/m²"
+          ],
+          "ans": 0,
+          "tag": "CAAB AE",
+          "exp": "Formula: P_avg = [[E₀²|2 η₀]] = [[60²|2 × 377]] = [[3600|754]] = ==4.77 W/m²=="
+        },
+        {
+          "q": "If a wave traveling in medium 1 (η₁ = 100 Ω) strikes medium 2 (η₂ = 300 Ω) normally, the reflection coefficient Γ is:",
+          "options": [
+            "+0.5",
+            "−0.5",
+            "+0.75",
+            "+1.5"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Formula: Γ = [[η_2 − η_1|η_2 + η_1]] = [[300 − 100|300 + 100]] = [[200|400]] = ==+0.5=="
+        },
+        {
+          "q": "A plane wave in air strikes glass (ε_r = 4, μ_r = 1). The Brewster angle θ_B for zero reflection of parallel polarization is:",
+          "options": [
+            "63.43°",
+            "45.0°",
+            "26.57°",
+            "30.0°"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "tan θ_B = √([[ε_2|ε_1]]) = √4 = 2.0 ⇒ θ_B = tan⁻¹(2) = ==63.43°=="
+        },
+        {
+          "q": "At the Brewster angle, the angle between the reflected ray and the transmitted (refracted) ray is:",
+          "options": [
+            "90°",
+            "0°",
+            "45°",
+            "180°"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "θ_B + θ_t = ==90°== (প্রতিফলিত ও প্রতিসরিত রশ্মি পরস্পর লম্ব হয়!)"
+        },
+        {
+          "q": "A lossless transmission line has L = 250 nH/m and C = 100 pF/m. Its characteristic impedance Z₀ is:",
+          "options": [
+            "50 Ω",
+            "75 Ω",
+            "100 Ω",
+            "25 Ω"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "Formula: Z₀ = √([[L|C]]) = √([[250 × 10⁻⁹|100 × 10⁻¹²]]) = √2500 = ==50 Ω=="
+        },
+        {
+          "q": "The Heaviside condition for a distortionless transmission line is:",
+          "options": [
+            "R / L = G / C",
+            "R C = G L",
+            "R L = G C",
+            "R + G = L + C"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "Distortionless condition: **R / L = ==G / C==** (এতে α = √(RG) ফ্রিকোয়েন্সি-নিরপেক্ষ হয়!)"
+        },
+        {
+          "q": "If a 50 Ω line is terminated in a 100 Ω resistive load, the VSWR is:",
+          "options": [
+            "2.0",
+            "0.5",
+            "1.5",
+            "3.0"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Γ = [[100 − 50|100 + 50]] = [[1|3]]\nVSWR = [[1 + 1/3|1 − 1/3]] = [[4/3|2/3]] = ==2.0=="
+        },
+        {
+          "q": "A transmission line has a VSWR of 3. The magnitude of reflection coefficient ∣Γ∣ and percentage reflected power are:",
+          "options": [
+            "0.5 and 25%",
+            "0.5 and 50%",
+            "0.33 and 11.1%",
+            "0.67 and 44.4%"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "∣Γ∣ = [[S − 1|S + 1]] = [[3 − 1|3 + 1]] = ==0.5==\nReflected power = ∣Γ∣² = (0.5)² = ==25%=="
+        },
+        {
+          "q": "A short-circuited lossless transmission line of length λ/4 behaves as:",
+          "options": [
+            "An open circuit (∞ impedance)",
+            "A short circuit (0 impedance)",
+            "A resistor equal to Z₀",
+            "An inductor"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "Z_in = j Z₀ tan([[2π|λ]] · [[λ|4]]) = j Z₀ tan(90°) = ==∞ (Open circuit!)=="
+        },
+        {
+          "q": "To match a 200 Ω resistive antenna to a 50 Ω feeder using a quarter-wave transformer, the required impedance Z_q is:",
+          "options": [
+            "100 Ω",
+            "125 Ω",
+            "75 Ω",
+            "141.4 Ω"
+          ],
+          "ans": 0,
+          "tag": "CAAB AE",
+          "exp": "Formula: Z_q = √(Z₀ Z_L) = √(50 × 200) = √10000 = ==100 Ω=="
+        },
+        {
+          "q": "On a Smith Chart, a full 360° clockwise rotation corresponds to moving toward the generator by a distance of:",
+          "options": [
+            "λ / 2",
+            "λ / 4",
+            "λ",
+            "λ / 8"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "Γ(l) = Γ_L e^(−j 2βl); 2βl = 2π ⇒ βl = π ⇒ l = ==λ / 2=="
+        },
+        {
+          "q": "If the Return Loss of a matched antenna port is 20 dB, the magnitude of reflection coefficient ∣Γ∣ is:",
+          "options": [
+            "0.1",
+            "0.01",
+            "0.2",
+            "0.5"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "RL = −20 log₁₀(∣Γ∣) = 20 dB ⇒ log₁₀(∣Γ∣) = −1 ⇒ ∣Γ∣ = ==0.1== (মাত্র 1% পাওয়ার প্রতিফলিত!)"
+        },
+        {
+          "q": "For an air-filled rectangular waveguide with a = 3 cm and b = 1.5 cm, the dominant TE₁₀ cutoff frequency is:",
+          "options": [
+            "5.0 GHz",
+            "10.0 GHz",
+            "2.5 GHz",
+            "15.0 GHz"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Formula: f_c,10 = [[c|2 a]] = [[3 × 10⁸|2 × 0.03]] = [[3 × 10⁸|0.06]] = ==5.0 GHz=="
+        },
+        {
+          "q": "Which mode CANNOT propagate inside a hollow single-conductor rectangular waveguide?",
+          "options": [
+            "TEM mode",
+            "TE₁₀ mode",
+            "TE₂₀ mode",
+            "TM₁₁ mode"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "একক ফাঁপা পরিবাহীর ভেতরে স্থির চার্জবিহীন ∇²Φ = 0 হলে কোনো বিভব পার্থক্য থাকে না, তাই ==TEM mode== অসম্ভব!"
+        },
+        {
+          "q": "In an air-filled rectangular waveguide above cutoff, the product of phase velocity (v_p) and group velocity (v_g) is:",
+          "options": [
+            "c²",
+            "c",
+            "c / 2",
+            "2 c²"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "v_p = [[c|K]] এবং v_g = c K ⇒ v_p × v_g = ==c²== (যেখানে K = √(1 − (f_c/f)²))"
+        },
+        {
+          "q": "The lowest possible Transverse Magnetic (TM) mode in a rectangular waveguide is:",
+          "options": [
+            "TM₁₁",
+            "TM₁₀",
+            "TM₀₁",
+            "TM₀₀"
+          ],
+          "ans": 0,
+          "tag": "DPDC AE",
+          "exp": "TM মোডে H_z = 0 এবং E_z ∝ sin(mπx/a) sin(nπy/b)।\nm = 0 বা n = 0 হলে E_z ≡ 0! তাই সর্বনিম্ন TM মোড হলো ==TM₁₁==।"
+        },
+        {
+          "q": "The discrete-time signal x[n] = cos(2n) is:",
+          "options": [
+            "Aperiodic",
+            "Periodic with N = π",
+            "Periodic with N = 2",
+            "Periodic with N = 2π"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "DT periodicity শর্ত: [[ω₀|2π]] = [[2|2π]] = [[1|π]]\nযা অমূলদ (Irrational)! তাই cos(2n) হলো ==Aperiodic==।"
+        },
+        {
+          "q": "The fundamental period of x(t) = 2 cos(3πt) + 4 sin(5πt) is:",
+          "options": [
+            "2.0 s",
+            "1.0 s",
+            "0.5 s",
+            "1/15 s"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "T_1 = [[2π|3π]] = [[2|3]] s,  T_2 = [[2π|5π]] = [[2|5]] s\nT₀ = LCM([[2|3]], [[2|5]]) = [[LCM(2,2)|GCD(3,5)]] = [[2|1]] = ==2.0 s=="
+        },
+        {
+          "q": "The fundamental period of the discrete-time signal x[n] = e^(j 3πn / 5) is:",
+          "options": [
+            "10",
+            "5",
+            "3",
+            "6"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "[[ω₀|2π]] = [[3π/5|2π]] = [[3|10]] (coprime!)\nসুতরাং fundamental period N₀ = ==10=="
+        },
+        {
+          "q": "For ANY odd signal x_o(t), its value at the origin t = 0 is always:",
+          "options": [
+            "0",
+            "1",
+            "−1",
+            "Undefined"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Odd শর্ত: x_o(−t) = −x_o(t); t = 0 বসালে x_o(0) = −x_o(0) ⇒ 2 x_o(0) = 0 ⇒ x_o(0) = ==0=="
+        },
+        {
+          "q": "The signal x(t) = 4 sin(100π t + π/4) is classified as:",
+          "options": [
+            "Power signal with P = 8 W",
+            "Energy signal with E = 8 J",
+            "Power signal with P = 16 W",
+            "Neither energy nor power"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "Sinusoid ⇒ Power signal: P = [[A²|2]] = [[4²|2]] = [[16|2]] = ==8 W=="
+        },
+        {
+          "q": "The total energy of the causal decaying exponential x(t) = e^(−5t) u(t) is:",
+          "options": [
+            "0.1 J",
+            "0.2 J",
+            "0.5 J",
+            "∞"
+          ],
+          "ans": 0,
+          "tag": "DPDC AE",
+          "exp": "E = ∫₀^∞ e^(−10t) dt = [[1|10]] = ==0.1 J== (Energy Signal!)"
+        },
+        {
+          "q": "The unit ramp signal x(t) = t u(t) is classified as:",
+          "options": [
+            "Neither energy nor power signal",
+            "Energy signal",
+            "Power signal",
+            "Periodic signal"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "t u(t)-এর ক্ষেত্রে E = ∞ এবং P = lim(T→∞) [[T²|6]] = ∞।\nতাই এটি ==Neither energy nor power signal==।"
+        },
+        {
+          "q": "The scaled Dirac delta function δ(−4t) is equal to:",
+          "options": [
+            "(1/4) δ(t)",
+            "−(1/4) δ(t)",
+            "4 δ(t)",
+            "−4 δ(t)"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "Scaling property: δ(a t) = [[1|∣a∣]] δ(t)\nএখানে ∣a∣ = ∣−4∣ = 4 ⇒ ==(1/4) δ(t)=="
+        },
+        {
+          "q": "The value of the integral ∫(−∞ to ∞) (t³ + 2t + 1) δ(t − 2) dt is:",
+          "options": [
+            "13",
+            "9",
+            "5",
+            "1"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "Sifting property: t = 2 বসালে:\n2³ + 2(2) + 1 = 8 + 4 + 1 = ==13=="
+        },
+        {
+          "q": "The derivative of the continuous-time unit step function u(t) is:",
+          "options": [
+            "Unit impulse δ(t)",
+            "Unit ramp r(t)",
+            "Signum sgn(t)",
+            "Zero"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "মৌলিক সম্পর্ক: [[d u(t)|dt]] = ==δ(t)== (এবং ∫(−∞ to t) δ(τ) dτ = u(t))"
+        },
+        {
+          "q": "If x(t) is non-zero for 2 ≤ t ≤ 6, then x(2t) is non-zero for:",
+          "options": [
+            "1 ≤ t ≤ 3",
+            "4 ≤ t ≤ 12",
+            "2 ≤ t ≤ 6",
+            "0 ≤ t ≤ 4"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "2 ≤ 2t ≤ 6 ⇒ 2 দিয়ে ভাগ করলে ==1 ≤ t ≤ 3== (Compression by factor 2!)"
+        },
+        {
+          "q": "The system described by y(t) = 3 x(t) + 4 is:",
+          "options": [
+            "Non-linear, time-invariant, causal, memoryless",
+            "Linear, time-invariant, causal, memoryless",
+            "Linear, time-variant, causal",
+            "Non-linear, non-causal"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "x = 0 দিলে y = 4 ≠ 0 (Zero-in Zero-out ব্যর্থ) ⇒ ==Non-linear==; বাকি সব ধর্ম (TI, causal, memoryless) সিদ্ধ।"
+        },
+        {
+          "q": "The system y(t) = x(t − 2) + x(t + 1) is:",
+          "options": [
+            "Linear, time-invariant, non-causal",
+            "Linear, time-invariant, causal",
+            "Non-linear, time-invariant, non-causal",
+            "Linear, time-variant, causal"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "x(t + 1) ভবিষ্যৎ ইনপুট প্রয়োজন করে ⇒ ==Non-causal==; আর এটি অবশ্যই Linear ও Time-Invariant।"
+        },
+        {
+          "q": "Which of the following systems is BIBO UNSTABLE?",
+          "options": [
+            "y(t) = t x(t)",
+            "y(t) = cos(x(t))",
+            "y(t) = x(t − 5)",
+            "y(t) = e^(−∣x(t)∣)"
+          ],
+          "ans": 0,
+          "tag": "DPDC AE",
+          "exp": "Bounded ইনপুট x(t) = 1 দিলে y(t) = t → ∞ (যখন t → ∞)!\nতাই **y(t) = ==t x(t)==** BIBO Unstable।"
+        },
+        {
+          "q": "If x[n] has length 5 and h[n] has length 4, the length of their linear convolution y[n] = x[n] * h[n] is:",
+          "options": [
+            "8",
+            "9",
+            "20",
+            "7"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Formula: L_y = L_x + L_h − 1 = 5 + 4 − 1 = ==8=="
+        },
+        {
+          "q": "The convolution of u[n] with u[n] equals:",
+          "options": [
+            "(n + 1) u[n]",
+            "n u[n]",
+            "u[n]",
+            "2 u[n]"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "y[n] = Σ(k=0 to n) 1 = ==(n + 1) u[n]== (n = 0-এ মান 1, n = 1-এ 2, ...)"
+        },
+        {
+          "q": "The convolution x(t) * δ(t − 5) equals:",
+          "options": [
+            "x(t − 5)",
+            "x(t + 5)",
+            "5 x(t)",
+            "x(5)"
+          ],
+          "ans": 0,
+          "tag": "CAAB AE",
+          "exp": "Identity/Shifting property: x(t) * δ(t − t₀) = ==x(t − 5)=="
+        },
+        {
+          "q": "An LTI system with impulse response h(t) = e^(−2∣t∣) is:",
+          "options": [
+            "Non-causal and BIBO stable",
+            "Causal and BIBO stable",
+            "Non-causal and unstable",
+            "Causal and unstable"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "t < 0-এ h(t) ≠ 0 ⇒ Non-causal;\n∫(−∞ to ∞) e^(−2∣t∣) dt = 2 × [[1|2]] = 1 < ∞ ⇒ BIBO Stable।\n∴ ==Non-causal and BIBO stable=="
+        },
+        {
+          "q": "For what range of real constant a is the discrete-time causal LTI system h[n] = a^n u[n] BIBO stable?",
+          "options": [
+            "∣a∣ < 1",
+            "a < 1",
+            "0 < a ≤ 1",
+            "a > 0"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "BIBO Stability: Σ(n=0 to ∞) ∣a∣^n = [[1|1 − ∣a∣]] < ∞ ⇔ ==∣a∣ < 1=="
+        },
+        {
+          "q": "Two LTI systems with impulse responses h₁[n] and h₂[n] are connected in cascade (series). The overall impulse response is:",
+          "options": [
+            "h₁[n] * h₂[n]",
+            "h₁[n] + h₂[n]",
+            "h₁[n] × h₂[n]",
+            "h₁[n] / h₂[n]"
+          ],
+          "ans": 0,
+          "tag": "BPDB AE",
+          "exp": "Associative property অনুযায়ী ক্যাসকেড (সিরিজ) LTI সিস্টেমের সমতুল্য ইম্পালস রেসপন্স হলো কনভোলিউশন ==h₁[n] * h₂[n]== (আর সমান্তরালে যোগফল h₁ + h₂)।"
+        },
+        {
+          "q": "Which harmonics are absent in a periodic waveform satisfying half-wave symmetry x(t + T_0/2) = −x(t)?",
+          "options": [
+            "Even harmonics and DC component",
+            "Odd harmonics only",
+            "Cosine terms only",
+            "Sine terms only"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Half-Wave Symmetry x(t ± T_0/2) = −x(t) হলে ধনাত্মক ও ঋণাত্মক অর্ধ-চক্রের ক্ষেত্রফল পরস্পরকে বাতিল করে (a_0 = 0) এবং সব জোড় হারমোনিক শূন্য হয়।\nসঠিক উত্তর: ==Even harmonics and DC component==।"
+        },
+        {
+          "q": "If a periodic function is both odd and half-wave symmetric, which trigonometric Fourier coefficients survive?",
+          "options": [
+            "a_0 only",
+            "a_n for even n",
+            "b_n for odd n only",
+            "a_n and b_n for odd n"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "Odd symmetry ⇒ a_0 = 0, a_n = 0 (কেবল b_n থাকে)।\nHalf-wave symmetry ⇒ জোড় n শূন্য (কেবল বিজোড় n থাকে)।\nদুটি একসাথে ⇒ ==b_n for odd n only==।"
+        },
+        {
+          "q": "For a symmetrical odd square wave of amplitude ±A, the amplitude of the 3rd harmonic relative to the fundamental is:",
+          "options": [
+            "1/9",
+            "1/3",
+            "1/2",
+            "3"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "Formula: b_n = [[4A|nπ]] (odd n)\n[[b_3|b_1]] = [[4A/(3π)|4A/π]] = ==1/3==\n(মনে রাখো: পাওয়ারের অনুপাত হবে (1/3)² = 1/9, কিন্তু অ্যামপ্লিটিউডের অনুপাত 1/3!)"
+        },
+        {
+          "q": "The persistent ~9% overshoot near a jump discontinuity when approximating a square wave with finitely many Fourier terms is called:",
+          "options": [
+            "Aliasing",
+            "Gibbs Phenomenon",
+            "Spectral Leakage",
+            "Picket-Fence Effect"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "সসীম হারমোনিক (N) দিয়ে ডিসকন্টিনিউয়াস সিগন্যাল পুনর্গঠন করলে জাম্পের পাশে ~8.95% (প্রায় 9%) ওভারশুট স্থায়ী থাকে। একে ==Gibbs Phenomenon== বলে।"
+        },
+        {
+          "q": "The total average power (in 1 Ω) of x(t) = 3 + 4 cos(10t) + 4 sin(20t) is:",
+          "options": [
+            "17 W",
+            "25 W",
+            "41 W",
+            "33 W"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "Parseval Power Theorem:\nP = A_0² + [[A_1²|2]] + [[A_2²|2]] = 3² + [[4²|2]] + [[4²|2]] = 9 + 8 + 8 = ==25 W=="
+        },
+        {
+          "q": "What is the Fourier transform of the constant DC signal x(t) = 1 in angular frequency ω?",
+          "options": [
+            "δ(ω)",
+            "2π δ(ω)",
+            "1/(jω)",
+            "π δ(ω)"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "Inverse CTFT check: [[1|2π]] ∫ 2π δ(ω) e^(jωt) dω = e^0 = 1।\nসুতরাং 1 ↔ ==2π δ(ω)== (কিন্তু হার্টজ ফর্মে 1 ↔ δ(f))।"
+        },
+        {
+          "q": "The continuous-time Fourier transform of the unit step function u(t) is:",
+          "options": [
+            "1/(jω)",
+            "2/(jω)",
+            "π δ(ω) + 1/(jω)",
+            "2π δ(ω) + 1/(jω)"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "যেহেতু u(t) = [[1|2]] + [[1|2]] sgn(t), এবং 1 ↔ 2π δ(ω), sgn(t) ↔ [[2|jω]]:\nU(ω) = [[2π δ(ω)|2]] + [[2|2 jω]] = ==π δ(ω) + 1/(jω)==।"
+        },
+        {
+          "q": "For the energy signal x(t) = e^(−3t) u(t), the total signal energy E is:",
+          "options": [
+            "1/3 J",
+            "1/6 J",
+            "1/9 J",
+            "2/3 J"
+          ],
+          "ans": 1,
+          "tag": "BTCL AE",
+          "exp": "Formula: E = ∫₀^∞ ∣e^(−at)∣² dt = ∫₀^∞ e^(−2at) dt = [[1|2a]]\nএখানে a = 3 ⇒ E = [[1|2 × 3]] = ==1/6 J=="
+        },
+        {
+          "q": "A rectangular pulse p(t) = rect(t / 2 ms) has its first zero crossing (spectral null) in the frequency domain at:",
+          "options": [
+            "250 Hz",
+            "500 Hz",
+            "1000 Hz",
+            "2000 Hz"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "Formula: rect([[t|τ]]) ↔ τ sinc(fτ)\nপ্রথম শূন্য (null) ঘটে fτ = 1 ⇒ f = [[1|τ]] = [[1|0.002]] = ==500 Hz=="
+        },
+        {
+          "q": "If x(t) has Fourier transform X(ω), then the Fourier transform of x(4t) is:",
+          "options": [
+            "4 X(4ω)",
+            "(1/4) X(ω/4)",
+            "(1/4) X(4ω)",
+            "4 X(ω/4)"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "Time Scaling Property: x(at) ↔ [[1|∣a∣]] X([[ω|a]])\na = 4 বসালে ⇒ ==(1/4) X(ω/4)==।"
+        },
+        {
+          "q": "Time shifting a signal x(t) to x(t − t_0) affects its Fourier spectrum X(ω) by:",
+          "options": [
+            "Changing magnitude only",
+            "Adding a linear phase term −ωt_0 while keeping magnitude unchanged",
+            "Shifting the spectrum along ω",
+            "Doubling the bandwidth"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "Time Shift Property: x(t − t_0) ↔ e^(−jωt_0) X(ω)\nযেহেতু ∣e^(−jωt_0)∣ = 1, তাই ম্যাগনিটিউড অপরিবর্তিত থাকে এবং ফেজে −ωt_0 যোগ হয় ⇒ ==Adding a linear phase term −ωt_0 while keeping magnitude unchanged==।"
+        },
+        {
+          "q": "If x(t) ↔ X(ω) and y(t) ↔ Y(ω), the Fourier transform of the product x(t) y(t) in angular frequency ω is:",
+          "options": [
+            "X(ω) Y(ω)",
+            "X(ω) * Y(ω)",
+            "(1/2π) [X(ω) * Y(ω)]",
+            "2π [X(ω) * Y(ω)]"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "Modulation / Multiplication Property:\nটাইমে কনভোলিউশন ↔ ফ্রিকোয়েন্সিতে গুণ, এবং টাইমে গুণ ↔ ==(1/2π) [X(ω) * Y(ω)]==।"
+        },
+        {
+          "q": "Which theorem states that the Power Spectral Density (PSD) and the Autocorrelation function R_xx(τ) form a Fourier transform pair?",
+          "options": [
+            "Parseval Theorem",
+            "Wiener-Khinchin Theorem",
+            "Nyquist Theorem",
+            "Dirichlet Theorem"
+          ],
+          "ans": 1,
+          "tag": "BTCL AE",
+          "exp": "R_xx(τ) ↔ S_xx(ω) (পাওয়ার সিগন্যাল) এবং R_xx(τ) ↔ ∣X(ω)∣² (এনার্জি সিগন্যাল) — এই মৌলিক সম্পর্কটি ==Wiener-Khinchin Theorem== নামে পরিচিত।"
+        },
+        {
+          "q": "The Nyquist sampling rate for x(t) = 10 cos(2000πt) + 5 sin(5000πt) is:",
+          "options": [
+            "2500 Hz",
+            "5000 Hz",
+            "7000 Hz",
+            "10000 Hz"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "f_1 = [[2000π|2π]] = 1000 Hz,  f_2 = [[5000π|2π]] = 2500 Hz\nf_m = max(1000, 2500) = 2500 Hz\nNyquist Rate: f_N = 2 f_m = 2 × 2500 = ==5000 Hz=="
+        },
+        {
+          "q": "A 4 kHz sinusoidal signal is sampled at 6 kHz. What aliased frequency appears after an ideal LPF with cutoff 3 kHz?",
+          "options": [
+            "1 kHz",
+            "2 kHz",
+            "3 kHz",
+            "4 kHz"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE",
+          "exp": "Formula: f_alias = ∣f − f_s∣\nf_alias = ∣4 − 6∣ = ==2 kHz== (যেহেতু 2 kHz ≤ f_s/2 = 3 kHz)"
+        },
+        {
+          "q": "If a signal x(t) is bandlimited to 5 kHz, the Nyquist sampling rate of x²(t) is:",
+          "options": [
+            "5 kHz",
+            "10 kHz",
+            "20 kHz",
+            "25 kHz"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "টাইমে x²(t) = x(t)·x(t) ফ্রিকোয়েন্সিতে স্ব-কনভোলিউশন ঘটায়, তাই সর্বোচ্চ ফ্রিকোয়েন্সি দ্বিগুণ হয়: f_m(x²) = 2 × 5 = 10 kHz।\nNyquist Rate: f_N = 2 × 10 = ==20 kHz=="
+        },
+        {
+          "q": "The frequency spectrum X(e^jΩ) of the Discrete-Time Fourier Transform (DTFT) is always:",
+          "options": [
+            "Aperiodic and discrete",
+            "Periodic with period 2π and continuous",
+            "Periodic with period π and discrete",
+            "Aperiodic and continuous"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "টাইম-ডোমেইনে ডিসক্রিট (স্যাম্পলড) সিগন্যালের স্পেকট্রাম ফ্রিকোয়েন্সি-ডোমেইনে সর্বদা 2π পর্যায়বৃত্ত ও নিরবচ্ছিন্ন হয় ⇒ ==Periodic with period 2π and continuous==।"
+        },
+        {
+          "q": "A 256-point DFT is computed for a signal sampled at 5120 Hz. What is the frequency spacing Δf between adjacent DFT bins?",
+          "options": [
+            "5 Hz",
+            "10 Hz",
+            "20 Hz",
+            "40 Hz"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE",
+          "exp": "Formula: Δf = [[f_s|N]]\nΔf = [[5120|256]] = ==20 Hz=="
+        },
+        {
+          "q": "How many complex multiplications are required to compute a 64-point Radix-2 FFT compared to a direct 64-point DFT?",
+          "options": [
+            "192 vs 4096",
+            "384 vs 4096",
+            "64 vs 4096",
+            "128 vs 2048"
+          ],
+          "ans": 0,
+          "tag": "BTCL AE",
+          "exp": "N = 64 = 2^6 ⇒ log₂ N = 6\nDirect DFT: N² = 64² = ==4096==\nRadix-2 FFT: [[N|2]] log₂ N = 32 × 6 = ==192==\nসঠিক উত্তর: ==192 vs 4096== (21.33× speedup!)"
+        },
+        {
+          "q": "The standard sampling rate used in digital PSTN telephone voice systems (for 300–3400 Hz speech) is:",
+          "options": [
+            "4 kHz",
+            "8 kHz",
+            "16 kHz",
+            "44.1 kHz"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "ভয়েস ব্যান্ডউইথ 4 kHz (গার্ড ব্যান্ডসহ) হওয়ায় Nyquist রেট 2 × 4 = ==8 kHz==; প্রতিটি স্যাম্পল 8-bit হলে বিটরেট 8 kHz × 8 = 64 kbps (DS0 চ্যানেল)।"
+        },
+        {
+          "q": "Which statement about the Region of Convergence (ROC) of a Laplace transform is ALWAYS true?",
+          "options": [
+            "The ROC always includes the jω-axis",
+            "The ROC can contain simple poles but not double poles",
+            "The ROC never contains any poles",
+            "The ROC is a circle centered at the origin"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "পোল বিন্দুতে X(s) অসীম (∞) হয়ে যায় বলে কনভার্জেন্স অসম্ভব। তাই s-প্লেন বা z-প্লেনে ==The ROC never contains any poles==।"
+        },
+        {
+          "q": "A causal rational continuous-time LTI system is BIBO stable if and only if all its poles lie in the:",
+          "options": [
+            "Right half of the s-plane",
+            "Open left half of the s-plane (Re(s) < 0)",
+            "On the jω-axis",
+            "Inside the unit circle"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "Causal সিস্টেমের ROC হলো সবচেয়ে ডানদিকের পোলের ডান পাশে (Re(s) > σ_max)। BIBO স্থিতিশীলতার জন্য jω-অক্ষ ROC-তে থাকতে হলে σ_max < 0 অর্থাৎ সব পোল ==Open left half of the s-plane (Re(s) < 0)==-এ থাকতে হবে।"
+        },
+        {
+          "q": "The Laplace transform of x(t) = e^(−4t) u(t) along with its ROC is:",
+          "options": [
+            "1/(s − 4), Re(s) > 4",
+            "1/(s + 4), Re(s) > −4",
+            "1/(s + 4), Re(s) < −4",
+            "s/(s + 4), Re(s) > −4"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "Standard pair: e^(−at) u(t) ↔ [[1|s + a]] with right-sided ROC: Re(s) > −a।\nএখানে a = 4 ⇒ ==1/(s + 4), Re(s) > −4==।"
+        },
+        {
+          "q": "If X(s) = 1 / (s + 5) has ROC Re(s) < −5, then the corresponding time-domain signal x(t) is:",
+          "options": [
+            "e^(−5t) u(t)",
+            "−e^(−5t) u(t)",
+            "−e^(−5t) u(−t)",
+            "e^(5t) u(−t)"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "বাম-পাশের ROC (Re(s) < −5) মানেই এটি Anti-causal (u(−t)) সিগন্যাল।\nStandard twin pair: −e^(−at) u(−t) ↔ [[1|s + a]], Re(s) < −a ⇒ ==−e^(−5t) u(−t)==।"
+        },
+        {
+          "q": "The continuous-time Fourier transform X(ω) can be obtained directly as X(s) evaluated at s = jω if and only if:",
+          "options": [
+            "All zeros are in the LHP",
+            "The signal is causal",
+            "The jω-axis is included inside the ROC",
+            "The system is minimum-phase"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE",
+          "exp": "s = σ + jω তে σ = 0 বসালেই CTFT পাওয়া যায়; তাই সিস্টেম কনভার্জ করার জন্য অবশ্যই ==The jω-axis is included inside the ROC== হতে হবে।"
+        },
+        {
+          "q": "Using the Initial Value Theorem, what is x(0⁺) for X(s) = (4s + 10) / [s² + 6s + 8]?",
+          "options": [
+            "0",
+            "1.25",
+            "4",
+            "10"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "Strictly proper check: লবের ঘাত (1) < হরের ঘাত (2) ✓\nFormula: x(0⁺) = lim_(s→∞) [s X(s)] = lim_(s→∞) [[4s² + 10s|s² + 6s + 8]] = ==4=="
+        },
+        {
+          "q": "For X(s) = (3s + 12) / [s(s² + 3s + 6)], the final value x(∞) is:",
+          "options": [
+            "0",
+            "2",
+            "3",
+            "Does not exist"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "s X(s) = [[3s + 12|s² + 3s + 6]]।\nহর s² + 3s + 6 = 0 ⇒ সব পোল LHP-তে (Re(s) = −1.5 < 0), তাই FVT বৈধ!\nx(∞) = lim_(s→0) [[3s + 12|s² + 3s + 6]] = [[12|6]] = ==2=="
+        },
+        {
+          "q": "The Final Value Theorem CANNOT be applied to which of the following Laplace transforms?",
+          "options": [
+            "5 / [s(s + 2)]",
+            "1 / (s + 3)²",
+            "1 / (s² + 4)",
+            "(s + 1) / [s(s² + 2s + 5)]"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "1/(s² + 4)-এর পোল s = ±j2 (কাল্পনিক jω-অক্ষের ওপর!)। তাই এর বিপরীত ল্যাপ্লাস 0.5 sin(2t) চিরকাল দুলতে থাকে এবং FVT প্রয়োগ করা যায় না ⇒ ==1 / (s² + 4)==।"
+        },
+        {
+          "q": "What is the unilateral Laplace transform of d²y(t)/dt²?",
+          "options": [
+            "s² Y(s)",
+            "s² Y(s) − s y(0⁻) − y′(0⁻)",
+            "s² Y(s) + s y(0⁻) + y′(0⁻)",
+            "s² Y(s) − y(0⁻)"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "প্রথম ডেরিভেটিভ: s Y(s) − y(0⁻)। পুনরায় প্রয়োগে:\nL{d²y/dt²} = ==s² Y(s) − s y(0⁻) − y′(0⁻)==।"
+        },
+        {
+          "q": "The Laplace transform of t e^(−3t) u(t) is:",
+          "options": [
+            "1 / (s + 3)",
+            "1 / (s + 3)²",
+            "3 / (s + 3)²",
+            "s / (s + 3)²"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE",
+          "exp": "s-Differentiation Rule: t x(t) ↔ −[[dX(s)|ds]]\nX(s) = (s + 3)^(−1) ⇒ −[[d|ds]](s + 3)^(−1) = ==1 / (s + 3)²=="
+        },
+        {
+          "q": "A causal discrete-time LTI system with system function H(z) is BIBO stable if and only if:",
+          "options": [
+            "All zeros lie inside ∣z∣ < 1",
+            "All poles lie strictly inside the unit circle ∣z∣ < 1",
+            "All poles lie on the unit circle ∣z∣ = 1",
+            "All poles lie in Re(z) < 0"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "z = e^(sT_s) ম্যাপিংয়ে s-প্লেনের LHP রূপান্তরিত হয় z-প্লেনের ইউনিট সার্কেলের ভেতরে (∣z∣ < 1)। তাই Causal + Stable শর্ত: ==All poles lie strictly inside the unit circle ∣z∣ < 1==।"
+        },
+        {
+          "q": "Which of the following discrete-time poles corresponds to a STABLE causal system?",
+          "options": [
+            "z = −0.8",
+            "z = 1.0",
+            "z = −1.2",
+            "z = 0.8 + j0.8"
+          ],
+          "ans": 0,
+          "tag": "BUET AE",
+          "exp": "প্রতিটি পোলের ম্যাগনিটিউড পরীক্ষা করো:\n• ∣−0.8∣ = 0.8 < 1 (Stable! ✓)\n• ∣1.0∣ = 1.0 (Marginal)\n• ∣−1.2∣ = 1.2 > 1 (Unstable)\n• ∣0.8 + j0.8∣ = √(0.64 + 0.64) = 1.131 > 1 (Unstable)\nসঠিক উত্তর: z = ==−0.8==।"
+        },
+        {
+          "q": "The Z-transform of x[n] = (0.5)^n u[n] with its ROC is:",
+          "options": [
+            "1 / (1 − 0.5 z^(−1)), ∣z∣ > 0.5",
+            "1 / (1 − 0.5 z^(−1)), ∣z∣ < 0.5",
+            "1 / (1 + 0.5 z^(−1)), ∣z∣ > 0.5",
+            "z / (z − 0.5), ∣z∣ < 0.5"
+          ],
+          "ans": 0,
+          "tag": "BCS Tech EEE",
+          "exp": "Standard pair: a^n u[n] ↔ [[1|1 − a z^(−1)]], ROC: ∣z∣ > ∣a∣।\na = 0.5 ⇒ ==1 / (1 − 0.5 z^(−1)), ∣z∣ > 0.5==।"
+        },
+        {
+          "q": "The sequence x[n] = −(3)^n u[−n − 1] has Z-transform and ROC:",
+          "options": [
+            "1 / (1 − 3 z^(−1)), ∣z∣ > 3",
+            "1 / (1 − 3 z^(−1)), ∣z∣ < 3",
+            "−1 / (1 − 3 z^(−1)), ∣z∣ < 3",
+            "1 / (1 + 3 z^(−1)), ∣z∣ < 3"
+          ],
+          "ans": 1,
+          "tag": "BTCL AE",
+          "exp": "Anti-causal twin pair: −a^n u[−n − 1] ↔ [[1|1 − a z^(−1)]], ROC: ∣z∣ < ∣a∣।\na = 3 ⇒ ==1 / (1 − 3 z^(−1)), ∣z∣ < 3==।"
+        },
+        {
+          "q": "A non-causal discrete-time system has poles at z = 0.4 and z = 2.5. For the system to be BIBO stable, its ROC must be:",
+          "options": [
+            "∣z∣ > 2.5",
+            "∣z∣ < 0.4",
+            "0.4 < ∣z∣ < 2.5",
+            "∣z∣ > 0.4"
+          ],
+          "ans": 2,
+          "tag": "PGCB AE",
+          "exp": "BIBO স্থিতিশীলতার জন্য Unit Circle (∣z∣ = 1) অবশ্যই ROC-তে থাকতে হবে।\nযেহেতু 0.4 < 1 < 2.5, তাই একমাত্র স্থিতিশীল ROC হলো ==0.4 < ∣z∣ < 2.5==।"
+        },
+        {
+          "q": "Under the s-to-z mapping z = e^(sT_s), the left half of the s-plane maps to which region of the z-plane?",
+          "options": [
+            "Outside the unit circle (∣z∣ > 1)",
+            "On the unit circle (∣z∣ = 1)",
+            "Inside the unit circle (∣z∣ < 1)",
+            "Left half of the z-plane"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "∣z∣ = e^(σT_s)। বাম অর্ধ-তলে σ < 0 হওয়ায় e^(σT_s) < 1 ⇒ ==Inside the unit circle (∣z∣ < 1)==।"
+        },
+        {
+          "q": "What is the unilateral Z-transform of the delayed sequence y[n − 1]?",
+          "options": [
+            "z^(−1) Y_+(z)",
+            "z^(−1) Y_+(z) − y[−1]",
+            "z^(−1) Y_+(z) + y[−1]",
+            "z Y_+(z) − y[0]"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "Σ_(n=0)^∞ y[n−1] z^(−n) = y[−1] + Σ_(m=0)^∞ y[m] z^(−(m+1)) = ==z^(−1) Y_+(z) + y[−1]==।"
+        },
+        {
+          "q": "Using the Z-transform Initial Value Theorem, what is x[0] for X(z) = (2z² + 3z) / (z² − 0.5z + 0.1)?",
+          "options": [
+            "0",
+            "2",
+            "3",
+            "5"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "Formula: x[0] = lim_(z→∞) X(z)\nlim_(z→∞) [[2z² + 3z|z² − 0.5z + 0.1]] = [[2|1]] = ==2=="
+        },
+        {
+          "q": "What is the Z-transform of the causal unit ramp sequence x[n] = n u[n]?",
+          "options": [
+            "1 / (1 − z^(−1))",
+            "z^(−1) / (1 − z^(−1))²",
+            "z / (z − 1)",
+            "1 / (z − 1)²"
+          ],
+          "ans": 1,
+          "tag": "DESCO AE",
+          "exp": "Differentiation property: n x[n] ↔ −z [[dX(z)|dz]]\nএখানে u[n] ↔ z/(z−1) ⇒ −z × [[−1|(z−1)²]] = [[z|(z−1)²]] = ==z^(−1) / (1 − z^(−1))²=="
+        },
+        {
+          "q": "For a causal system with H(z) = 1 / (1 − 0.5 z^(−1)), the DC gain (at Ω = 0, i.e. z = 1) is:",
+          "options": [
+            "0.5",
+            "1",
+            "2",
+            "∞"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "DC কম্পাঙ্ক Ω = 0 মানে z = e^(j0) = 1।\nH(1) = [[1|1 − 0.5(1)]] = [[1|0.5]] = ==2=="
+        },
+        {
+          "q": "The approximate energy band gap (E_g) of Silicon (Si) and Germanium (Ge) at 300 K are respectively:",
+          "options": [
+            "0.67 eV and 1.12 eV",
+            "1.12 eV and 0.67 eV",
+            "1.42 eV and 1.12 eV",
+            "3.26 eV and 1.42 eV"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "300 K তাপমাত্রায় Silicon (Si) = ==1.12 eV== এবং Germanium (Ge) = ==0.67 eV== (GaAs = 1.42 eV, SiC = 3.26 eV)।"
+        },
+        {
+          "q": "Which wide-bandgap semiconductor is most widely replacing Silicon in high-voltage EV traction inverters?",
+          "options": [
+            "Germanium (Ge)",
+            "Selenium (Se)",
+            "Silicon Carbide (SiC)",
+            "Indium Antimonide (InSb)"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "SiC-এর ব্যান্ডগ্যাপ ~3.26 eV (Si-এর প্রায় ৩ গুণ), ব্রেকডাউন ফিল্ড ~10 গুণ বেশি ও তাপ পরিবাহিতা অনেক উচ্চ। তাই EV ইনভার্টারে ==Silicon Carbide (SiC)== ব্যবহৃত হয়।"
+        },
+        {
+          "q": "Which material is preferred for precision standard resistors and meter shunts because of its near-zero temperature coefficient of resistance?",
+          "options": [
+            "Copper",
+            "Aluminium",
+            "Manganin",
+            "Tungsten"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "Manganin (Cu-Mn-Ni অ্যালয়)-এর রোধের তাপমাত্রা সহগ α ≈ 0.00001 /°C (প্রায় শূন্য) এবং কপারের সাথে থার্মাল EMF অতি ক্ষুদ্র ⇒ ==Manganin==।"
+        },
+        {
+          "q": "Which dielectric polarization mechanism remains active even at optical frequencies (~10¹⁵ Hz) and is independent of temperature?",
+          "options": [
+            "Electronic polarization",
+            "Ionic polarization",
+            "Orientational (dipolar) polarization",
+            "Interfacial polarization"
+          ],
+          "ans": 0,
+          "tag": "PGCB AE",
+          "exp": "ইলেকট্রন ক্লাউডের ভর অতি নগণ্য হওয়ায় ==Electronic polarization== ~10¹⁵ Hz পর্যন্ত কাজ করে এবং তাপমাত্রার ওপর নির্ভর করে না।"
+        },
+        {
+          "q": "If the lamination thickness of a transformer core is reduced to half (t/2), the eddy current loss becomes:",
+          "options": [
+            "Half (1/2)",
+            "One-fourth (1/4)",
+            "One-eighth (1/8)",
+            "Unchanged"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "Formula: P_e = K_e B_m² f² t² V\nপুরুত্ব t → t/2 হলে (1/2)² = ==One-fourth (1/4)== হয়ে যায়!"
+        },
+        {
+          "q": "Why are Ferrite cores preferred over CRGO silicon steel in high-frequency SMPS transformers (50 kHz – 500 kHz)?",
+          "options": [
+            "Higher saturation flux density",
+            "Extremely high electrical resistivity minimizing eddy loss",
+            "Higher Curie temperature",
+            "Lower mechanical brittleness"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "উচ্চ ফ্রিকোয়েন্সিতে P_e ∝ f²/ρ হওয়ায় লৌহ কোরে বিপুল লস হয়। Ferrites-এর রোধাঙ্ক 10⁶–10⁸ Ω·m ⇒ ==Extremely high electrical resistivity minimizing eddy loss==।"
+        },
+        {
+          "q": "Above the Curie temperature (T_c), a ferromagnetic material like Iron (770°C) behaves as a:",
+          "options": [
+            "Diamagnetic material",
+            "Paramagnetic material",
+            "Superconductor",
+            "Ferrimagnetic material"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "তাপীয় কম্পন ডোমেইন বিন্যাস ভেঙে দেয়, ফলে Curie তাপমাত্রার ওপরে ফেরোম্যাগনেটিক পদার্থ ==Paramagnetic material==-এ রূপান্তরিত হয়।"
+        },
+        {
+          "q": "A material with negative magnetic susceptibility (χ_m = −1) and zero internal magnetic flux density (B = 0) exhibits the:",
+          "options": [
+            "Curie Effect",
+            "Hall Effect",
+            "Meissner Effect",
+            "Seebeck Effect"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "T < T_c তাপমাত্রায় সুপারকন্ডাক্টরের ভেতর থেকে সম্পূর্ণ চৌম্বক ফ্লাক্স বিতাড়িত হওয়াকে ==Meissner Effect== (আদর্শ ডায়াম্যাগনেটিজম, χ_m = −1) বলে।"
+        },
+        {
+          "q": "Which of the following is piezoelectric but NOT ferroelectric (no spontaneous P-E hysteresis loop)?",
+          "options": [
+            "Barium Titanate (BaTiO₃)",
+            "PZT",
+            "Quartz (SiO₂)",
+            "Rochelle Salt"
+          ],
+          "ans": 2,
+          "tag": "BTCL AE",
+          "exp": "সব Ferroelectric পদার্থ পিজোইলেকট্রিক, কিন্তু ==Quartz (SiO₂)== কেবল পিজোইলেকট্রিক — এটি ফেরোইলেকট্রিক নয়!"
+        },
+        {
+          "q": "According to IEC insulation classes, Class F insulation can safely withstand a maximum hot-spot temperature of:",
+          "options": [
+            "105°C",
+            "130°C",
+            "155°C",
+            "180°C"
+          ],
+          "ans": 2,
+          "tag": "DESCO AE",
+          "exp": "ক্রমটি মুখস্থ রাখো: Y(90°C) – A(105°C) – E(120°C) – B(130°C) – ==F(155°C)== – H(180°C) – C(>180°C)।"
+        },
+        {
+          "q": "A dielectric operates at 10 kV (rms), 50 Hz, with capacitance C = 5 μF and loss tangent tan δ = 0.002. The approximate dielectric power loss is:",
+          "options": [
+            "31.4 W",
+            "314.2 W",
+            "628.3 W",
+            "1570.8 W"
+          ],
+          "ans": 1,
+          "tag": "DPDC AE",
+          "exp": "Formula: P_loss = V² ω C tan δ\nω = 2π(50) = 314.16 rad/s\nP_loss = (10⁴)² × 314.16 × 5 × 10⁻⁶ × 0.002 = 10⁸ × 3.1416 × 10⁻⁶ = ==314.2 W=="
+        },
+        {
+          "q": "In a transformer core, if maximum flux density B_m increases from 1.2 T to 1.5 T and frequency increases from 50 Hz to 60 Hz, the eddy current loss increases by a factor of:",
+          "options": [
+            "1.50",
+            "1.71",
+            "2.25",
+            "2.50"
+          ],
+          "ans": 2,
+          "tag": "BUET AE",
+          "exp": "Formula: P_e ∝ B_m² f² = (B_m f)²\n[[P_e2|P_e1]] = ([[1.5 × 60|1.2 × 50]])² = ([[90|60]])² = (1.5)² = ==2.25=="
+        },
+        {
+          "q": "Which type of superconductor can tolerate extremely high magnetic fields (10–30 T) and is therefore used in MRI magnets?",
+          "options": [
+            "Type-I (pure Lead)",
+            "Type-I (pure Mercury)",
+            "Type-II (NbTi / Nb₃Sn / YBCO)",
+            "Diamagnetic Copper"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "দুটি ক্রিটিক্যাল ফিল্ড (H_c1 ও H_c2) থাকার কারণে ==Type-II (NbTi / Nb₃Sn / YBCO)== অতি উচ্চ চৌম্বক ক্ষেত্রেও সুপারকন্ডাক্টিং থাকে (MRI, LHC)।"
+        },
+        {
+          "q": "[Book 1 Vault] In a series RLC circuit with R = 10 Ω, L = 100 mH, and C = 10 μF, the resonant frequency f_0 is approximately:",
+          "options": [
+            "50 Hz",
+            "159.2 Hz",
+            "318.3 Hz",
+            "1000 Hz"
+          ],
+          "ans": 1,
+          "tag": "BCS Tech EEE",
+          "exp": "ω_0 = [[1|√(LC)]] = [[1|√(0.1 × 10⁻⁵)]] = [[1|10⁻³]] = 1000 rad/s\nf_0 = [[ω_0|2π]] = [[1000|2π]] = ==159.2 Hz=="
+        },
+        {
+          "q": "[Book 2 Vault] A 4-pole, 50 Hz three-phase induction motor runs at 1440 RPM. Its percentage slip is:",
+          "options": [
+            "2%",
+            "4%",
+            "5%",
+            "6%"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "N_s = [[120 f|P]] = [[120 × 50|4]] = 1500 RPM\n%s = [[N_s − N|N_s]] × 100% = [[1500 − 1440|1500]] × 100% = [[60|1500]] × 100% = ==4%=="
+        },
+        {
+          "q": "[Book 3 Vault] For an overhead transmission line of length L = 200 m, conductor weight w = 10 N/m, and horizontal tension T = 20,000 N, the sag is:",
+          "options": [
+            "1.0 m",
+            "2.5 m",
+            "5.0 m",
+            "10.0 m"
+          ],
+          "ans": 1,
+          "tag": "BPDB AE",
+          "exp": "Formula: S = [[w L²|8 T]]\nS = [[10 × 200²|8 × 20,000]] = [[400,000|160,000]] = ==2.5 m=="
+        },
+        {
+          "q": "[Book 4 Vault] An ideal DC-DC Buck converter with input 48 V operates at duty cycle D = 0.25 (continuous conduction). The output voltage is:",
+          "options": [
+            "12 V",
+            "36 V",
+            "64 V",
+            "192 V"
+          ],
+          "ans": 0,
+          "tag": "DESCO AE",
+          "exp": "Formula: V_o = D V_s (Buck)\nV_o = 0.25 × 48 = ==12 V==\n(তুলনা: Boost হলে V_o = 48/(1−0.25) = 64 V!)"
+        },
+        {
+          "q": "[Book 5 Vault] According to Shannon’s channel capacity theorem, a 4 kHz channel with SNR = 31 (linear) can support a maximum error-free bit rate of:",
+          "options": [
+            "12 kbps",
+            "16 kbps",
+            "20 kbps",
+            "24 kbps"
+          ],
+          "ans": 2,
+          "tag": "BTCL AE",
+          "exp": "Formula: C = B log₂(1 + SNR)\nC = 4000 × log₂(1 + 31) = 4000 × log₂(32) = 4000 × 5 = ==20 kbps=="
+        },
+        {
+          "q": "[Book 6 Vault] Why must the secondary of a Current Transformer (CT) NEVER be left open-circuited while the primary carries load current?",
+          "options": [
+            "Primary fuse will immediately blow",
+            "Extremely high induced voltage and severe core saturation/heating occur",
+            "Secondary current becomes infinite",
+            "Power factor drops to zero"
+          ],
+          "ans": 1,
+          "tag": "PGCB AE",
+          "exp": "CT সেকেন্ডারি ওপেন থাকলে counter-MMF শূন্য হয়; ফলে পুরো প্রাইমারি কারেন্ট ম্যাগনেটাইজিং কারেন্ট হয়ে কোরকে মারাত্মকভাবে স্যাচুরেট করে এবং সেকেন্ডারিতে হাজার ভোল্টের বিপজ্জনক ভোল্টেজ তৈরি হয় ⇒ ==Extremely high induced voltage and severe core saturation/heating occur==।"
+        },
+        {
+          "q": "In the BCS Technical EEE 200 Written exam, what is the highest standard nominal voltage level of Bangladesh’s PGCB national transmission grid backbone?",
+          "options": [
+            "132 kV",
+            "230 kV",
+            "400 kV",
+            "765 kV"
+          ],
+          "ans": 2,
+          "tag": "BCS Tech EEE",
+          "exp": "বাংলাদেশের জাতীয় গ্রিড PGCB-এর সর্বোচ্চ চালু ট্রান্সমিশন ভোল্টেজ স্তর হলো ==400 kV== (পায়রা/মাতারবাড়ী/রামপাল/রূপপুর ইভাকুয়েশন লাইন; প্রচলিত ব্যাকবোন 400/230/132 kV, 50 Hz)।"
         }
       ]
     },
