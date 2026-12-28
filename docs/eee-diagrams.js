@@ -4402,6 +4402,239 @@
         <text x="416" y="137" class="svg-lbl" text-anchor="middle">Handshakes = n(n − 1) / 2 = ⁿC₂</text>
         <text x="416" y="155" class="svg-lbl-muted" text-anchor="middle">Circular Arr: (n−1)!  |  Necklace: (n−1)!/2</text>
       </svg>`
+    },
+
+    // =========================================================================
+    // BANK & IBA BOOK 2: IBA & BANK ANALYTICAL ABILITY — ENGLISH (8 SVGs)
+    // =========================================================================
+    'fig-iba-ds-grid': {
+      caption: 'Fig. IB1.1: GMAT/IBA Data Sufficiency AD/BCE Decision Grid & Yes/No Rule ("Definite NO" Is 100% Sufficient!)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="GMAT Data Sufficiency AD BCE Grid">
+        <text x="150" y="18" class="svg-fig-sub" text-anchor="middle">(a) AD / BCE Elimination Grid</text>
+        <rect x="24" y="30" width="252" height="58" rx="6" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="150" y="50" class="svg-lbl-accent" text-anchor="middle">Test Statement (1) ALONE</text>
+        <text x="88" y="72" class="svg-lbl-accent" text-anchor="middle">YES ⇒ Keep A, D</text>
+        <text x="212" y="72" class="svg-lbl-red" text-anchor="middle">NO ⇒ Keep B, C, E</text>
+
+        <rect x="24" y="98" width="122" height="68" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="85" y="118" class="svg-lbl-accent" text-anchor="middle">Then (2) alone:</text>
+        <text x="85" y="137" class="svg-lbl" text-anchor="middle">YES ⇒ D (Both)</text>
+        <text x="85" y="154" class="svg-lbl-muted" text-anchor="middle">NO ⇒ A ((1) only)</text>
+
+        <rect x="154" y="98" width="122" height="68" rx="6" class="svg-comp" stroke="var(--red)"/>
+        <text x="215" y="118" class="svg-lbl-red" text-anchor="middle">Then (2) alone:</text>
+        <text x="215" y="137" class="svg-lbl" text-anchor="middle">YES ⇒ B ((2) only)</text>
+        <text x="215" y="154" class="svg-lbl-muted" text-anchor="middle">NO ⇒ Test (1)+(2)→C/E</text>
+
+        <line x1="294" y1="14" x2="294" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="424" y="18" class="svg-fig-sub" text-anchor="middle">(b) Golden DS Rules &amp; Traps</text>
+        <rect x="310" y="30" width="228" height="44" rx="6" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="424" y="49" class="svg-lbl-red" text-anchor="middle">Yes/No DS: Definite "NO" = SUFFICIENT!</text>
+        <text x="424" y="65" class="svg-lbl-muted" text-anchor="middle">Only "Maybe (Yes &amp; No)" is Insufficient</text>
+
+        <rect x="310" y="82" width="228" height="42" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="424" y="100" class="svg-lbl-accent" text-anchor="middle">Forget (1) when testing (2)!</text>
+        <text x="424" y="116" class="svg-lbl-muted" text-anchor="middle">Avoid the famous C-Trap</text>
+
+        <rect x="310" y="132" width="228" height="36" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="424" y="154" class="svg-lbl-muted" text-anchor="middle">Test: 0, 1, −1, 1/2, −1/2, Non-integers!</text>
+      </svg>`
+    },
+
+    'fig-iba-linear-circular': {
+      caption: 'Fig. IB2.1: Linear Slot Ordering vs Circular Seating (Facing Center vs Facing Outward Left/Right Flip)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Linear and Circular Seating Puzzle Layouts">
+        <text x="148" y="18" class="svg-fig-sub" text-anchor="middle">(a) Linear Slots (Left → Right)</text>
+        <rect x="24" y="44" width="44" height="36" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="46" y="66" class="svg-lbl-accent" text-anchor="middle">1</text>
+        <rect x="72" y="44" width="44" height="36" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="94" y="66" class="svg-lbl" text-anchor="middle">2</text>
+        <rect x="120" y="44" width="44" height="36" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="142" y="66" class="svg-lbl" text-anchor="middle">3</text>
+        <rect x="168" y="44" width="44" height="36" rx="4" class="svg-comp" stroke="var(--red)"/><text x="190" y="66" class="svg-lbl-red" text-anchor="middle">4</text>
+        <rect x="216" y="44" width="44" height="36" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="238" y="66" class="svg-lbl-accent" text-anchor="middle">5</text>
+        <text x="142" y="100" class="svg-lbl-muted" text-anchor="middle">Rank from Left + Rank from Right − 1 = N</text>
+        <rect x="24" y="114" width="236" height="54" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="142" y="135" class="svg-lbl-accent" text-anchor="middle">Start with FIXED Anchor Clues!</text>
+        <text x="142" y="154" class="svg-lbl-muted" text-anchor="middle">Chain "next to" / "between" blocks second</text>
+
+        <line x1="280" y1="14" x2="280" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Circular Table Orientation</text>
+        <circle cx="418" cy="86" r="46" fill="var(--primary)" opacity="0.08" stroke="var(--primary)" stroke-width="2.2"/>
+        <circle cx="418" cy="40" r="9" fill="var(--red)"/><text x="418" y="29" class="svg-lbl-red" text-anchor="middle">A</text>
+        <text x="352" y="76" class="svg-lbl-accent" text-anchor="middle">CW = Left*</text>
+        <text x="484" y="76" class="svg-lbl-accent" text-anchor="middle">CCW = Right*</text>
+        <text x="418" y="88" class="svg-lbl-muted" text-anchor="middle">*Facing</text>
+        <text x="418" y="102" class="svg-lbl-muted" text-anchor="middle">CENTER</text>
+        <rect x="298" y="140" width="240" height="32" rx="5" class="svg-tri-fill" stroke="var(--red)"/>
+        <text x="418" y="160" class="svg-lbl-red" text-anchor="middle">Facing OUTWARD ⇒ Swap Left &amp; Right!</text>
+      </svg>`
+    },
+
+    'fig-iba-grouping-sched': {
+      caption: 'Fig. IB3.1: Grouping Logic Rules (Contrapositive P → Q ≡ ¬Q → ¬P, Mutual Exclusion) & Scheduling Chains',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Grouping Contrapositive and Scheduling Rules">
+        <rect x="22" y="24" width="248" height="142" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="146" y="46" class="svg-fig-sub" text-anchor="middle">(a) Grouping Symbol Shorthand</text>
+        <text x="40" y="72" class="svg-lbl-accent">• If A, then B:    A → B   ≡   ¬B → ¬A</text>
+        <text x="40" y="96" class="svg-lbl-red">• Neither / Nor:   A ↔ ¬B  (1 in, 1 out)</text>
+        <text x="40" y="120" class="svg-lbl">• Together:        [A = B]  (block pair)</text>
+        <text x="40" y="144" class="svg-lbl-muted">• Only if A, B:    B → A   (NOT A → B!)</text>
+
+        <rect x="290" y="24" width="248" height="142" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="414" y="46" class="svg-fig-sub" text-anchor="middle">(b) Split / Chain Strategy</text>
+        <rect x="314" y="64" width="60" height="28" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="344" y="82" class="svg-lbl-accent" text-anchor="middle">In Group</text>
+        <text x="414" y="82" class="svg-lbl-red" text-anchor="middle">vs</text>
+        <rect x="454" y="64" width="60" height="28" rx="4" class="svg-comp" stroke="var(--red)"/><text x="484" y="82" class="svg-lbl-red" text-anchor="middle">Out</text>
+        <text x="414" y="114" class="svg-lbl" text-anchor="middle">Count Minimums FIRST (k In, n−k Out)</text>
+        <text x="414" y="135" class="svg-lbl-muted" text-anchor="middle">Build contrapositive of EVERY rule</text>
+        <text x="414" y="153" class="svg-lbl-muted" text-anchor="middle">Check floaters (unrestricted items) last</text>
+      </svg>`
+    },
+
+    'fig-iba-cr-structure': {
+      caption: 'Fig. IB4.1: Critical Reasoning Argument Anatomy (Premise + Hidden Assumption → Conclusion) & Negation Test',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Critical Reasoning Argument Anatomy">
+        <rect x="24" y="34" width="144" height="58" rx="7" class="svg-comp" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="96" y="58" class="svg-fig-sub" text-anchor="middle">Premise(s)</text>
+        <text x="96" y="76" class="svg-lbl-muted" text-anchor="middle">Facts / Evidence</text>
+
+        <text x="184" y="68" class="svg-lbl-accent" text-anchor="middle">+</text>
+
+        <rect x="200" y="34" width="156" height="58" rx="7" class="svg-tri-fill" stroke="var(--red)" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="278" y="58" class="svg-lbl-red" text-anchor="middle">Assumption (Gap)</text>
+        <text x="278" y="76" class="svg-lbl-muted" text-anchor="middle">Unstated Necessary Link</text>
+
+        <line x1="356" y1="63" x2="390" y2="63" class="svg-wire-accent" stroke-width="2.4"/>
+        <polygon points="390,58 398,63 390,68" fill="var(--primary)"/>
+
+        <rect x="398" y="34" width="138" height="58" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="2"/>
+        <text x="467" y="58" class="svg-fig-sub" text-anchor="middle">Conclusion</text>
+        <text x="467" y="76" class="svg-lbl-muted" text-anchor="middle">Author’s Main Claim</text>
+
+        <rect x="24" y="108" width="164" height="60" rx="6" class="svg-comp" stroke="var(--red)"/>
+        <text x="106" y="128" class="svg-lbl-red" text-anchor="middle">Negation Test</text>
+        <text x="106" y="145" class="svg-lbl-muted" text-anchor="middle">Negate option → if</text>
+        <text x="106" y="159" class="svg-lbl-muted" text-anchor="middle">conclusion breaks ⇒ ANS!</text>
+
+        <rect x="198" y="108" width="164" height="60" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="280" y="128" class="svg-lbl-accent" text-anchor="middle">Weaken Attack</text>
+        <text x="280" y="145" class="svg-lbl-muted" text-anchor="middle">Alt cause • Reverse cause</text>
+        <text x="280" y="159" class="svg-lbl-muted" text-anchor="middle">Biased sample • No baseline</text>
+
+        <rect x="372" y="108" width="164" height="60" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="454" y="128" class="svg-lbl-accent" text-anchor="middle">Strengthen</text>
+        <text x="454" y="145" class="svg-lbl-muted" text-anchor="middle">Eliminate alt cause</text>
+        <text x="454" y="159" class="svg-lbl-muted" text-anchor="middle">Add control group / data</text>
+      </svg>`
+    },
+
+    'fig-iba-logic-syllogism': {
+      caption: 'Fig. IB6.1: Categorical Syllogism Venn Diagrams (All A are B + Some B are C ≠ Some A are C!) & Propositional Logic',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Syllogism Venn Diagram and Propositional Logic">
+        <text x="148" y="18" class="svg-fig-sub" text-anchor="middle">(a) Classic "All + Some" Trap</text>
+        <circle cx="110" cy="86" r="46" fill="var(--primary)" opacity="0.12" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="96" cy="86" r="24" fill="var(--primary)" opacity="0.24" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="176" cy="86" r="34" fill="var(--red)" opacity="0.18" stroke="var(--red)" stroke-width="2"/>
+        <text x="96" y="90" class="svg-lbl-accent" text-anchor="middle">A</text>
+        <text x="132" y="64" class="svg-lbl-accent" text-anchor="middle">B</text>
+        <text x="184" y="90" class="svg-lbl-red" text-anchor="middle">C</text>
+        <text x="148" y="152" class="svg-lbl-red" text-anchor="middle">No definite A–C link!</text>
+        <text x="148" y="168" class="svg-lbl-muted" text-anchor="middle">Minimum-overlap Venn defeats false traps</text>
+
+        <line x1="278" y1="14" x2="278" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Formal Logic Equivalences</text>
+        <rect x="296" y="30" width="244" height="138" rx="7" class="svg-tri-fill" stroke="var(--primary)"/>
+        <text x="312" y="54" class="svg-lbl-accent">• P only if Q      ≡   P → Q</text>
+        <text x="312" y="76" class="svg-lbl-accent">• P unless Q       ≡   ¬Q → P</text>
+        <text x="312" y="98" class="svg-lbl-red">• Contrapositive:  P → Q ≡ ¬Q → ¬P</text>
+        <text x="312" y="120" class="svg-lbl">• ¬(P ∧ Q)         ≡   ¬P ∨ ¬Q</text>
+        <text x="312" y="142" class="svg-lbl">• ¬(P ∨ Q)         ≡   ¬P ∧ ¬Q</text>
+        <text x="312" y="160" class="svg-lbl-muted">Converse (Q→P) is NOT always valid!</text>
+      </svg>`
+    },
+
+    'fig-iba-blood-direction': {
+      caption: 'Fig. IB7.1: 8-Point Compass Direction & Pythagoras Distance + Family Tree Blood-Relation Notations (□ Male, ○ Female)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Compass Direction Sense and Blood Relation Tree">
+        <!-- Compass -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) Compass &amp; Shadow Rule</text>
+        <line x1="140" y1="36" x2="140" y2="136" class="svg-wire-accent" stroke-width="2"/>
+        <line x1="88" y1="86" x2="192" y2="86" class="svg-wire-accent" stroke-width="2"/>
+        <line x1="104" y1="50" x2="176" y2="122" class="svg-wire" stroke-dasharray="3 2"/>
+        <line x1="176" y1="50" x2="104" y2="122" class="svg-wire" stroke-dasharray="3 2"/>
+        <text x="140" y="32" class="svg-lbl-red" text-anchor="middle">N</text>
+        <text x="140" y="149" class="svg-lbl-accent" text-anchor="middle">S</text>
+        <text x="200" y="90" class="svg-lbl-accent">E</text>
+        <text x="76" y="90" class="svg-lbl-accent" text-anchor="end">W</text>
+        <text x="184" y="48" class="svg-lbl-muted">NE</text><text x="90" y="48" class="svg-lbl-muted" text-anchor="end">NW</text>
+        <text x="140" y="168" class="svg-lbl-muted" text-anchor="middle">Morning shadow → W | Evening shadow → E</text>
+
+        <line x1="274" y1="14" x2="274" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Family Tree -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Family Tree Shorthand</text>
+        <rect x="348" y="36" width="38" height="32" rx="3" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.8"/><text x="367" y="57" class="svg-lbl-accent" text-anchor="middle">□ M</text>
+        <line x1="386" y1="49" x2="438" y2="49" stroke="var(--red)" stroke-width="1.6"/>
+        <line x1="386" y1="55" x2="438" y2="55" stroke="var(--red)" stroke-width="1.6"/>
+        <circle cx="458" cy="52" r="18" class="svg-comp" stroke="var(--red)" stroke-width="1.8"/><text x="458" y="57" class="svg-lbl-red" text-anchor="middle">○ F</text>
+        <line x1="412" y1="55" x2="412" y2="92" class="svg-wire-accent" stroke-width="1.8"/>
+        <line x1="368" y1="92" x2="458" y2="92" class="svg-wire-accent" stroke-width="1.8"/>
+        <rect x="350" y="100" width="36" height="28" rx="3" class="svg-tri-fill" stroke="var(--primary)"/><text x="368" y="118" class="svg-lbl" text-anchor="middle">Son</text>
+        <circle cx="458" cy="114" r="16" class="svg-comp" stroke="var(--red)"/><text x="458" y="118" class="svg-lbl" text-anchor="middle">Dau</text>
+        <text x="418" y="152" class="svg-lbl-accent" text-anchor="middle">═ Married  •  ─ Sibling  •  │ Next Gen</text>
+        <text x="418" y="168" class="svg-lbl-muted" text-anchor="middle">Reverse A↔Z sum = 27 (e.g. C=3, X=24)</text>
+      </svg>`
+    },
+
+    'fig-iba-clock-calendar': {
+      caption: 'Fig. IB8.1: Clock Hand Angle (θ = ∣30H − 5.5M∣) & Calendar Century Odd-Days (400-Yr = 0 Odd Days)',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Clock Angle Formula and Calendar Odd Days">
+        <!-- Clock -->
+        <text x="140" y="18" class="svg-fig-sub" text-anchor="middle">(a) Clock Angle Formula</text>
+        <circle cx="140" cy="84" r="48" class="svg-comp" stroke="var(--primary)" stroke-width="2.2"/>
+        <text x="140" y="50" class="svg-lbl-muted" text-anchor="middle">12</text>
+        <text x="178" y="88" class="svg-lbl-muted" text-anchor="middle">3</text>
+        <text x="140" y="124" class="svg-lbl-muted" text-anchor="middle">6</text>
+        <text x="102" y="88" class="svg-lbl-muted" text-anchor="middle">9</text>
+        <line x1="140" y1="84" x2="140" y2="54" stroke="var(--red)" stroke-width="2.6"/>
+        <line x1="140" y1="84" x2="170" y2="92" class="svg-wire-accent" stroke-width="2.2"/>
+        <text x="140" y="150" class="svg-lbl-red" text-anchor="middle">θ = ∣30H − 5.5M∣  (min(θ, 360°−θ))</text>
+        <text x="140" y="168" class="svg-lbl-muted" text-anchor="middle">12h: 11×0° • 11×180° • 22×90°</text>
+
+        <line x1="274" y1="14" x2="274" y2="178" class="svg-wire" stroke-dasharray="4 3" opacity="0.5"/>
+
+        <!-- Calendar Odd Days -->
+        <text x="418" y="18" class="svg-fig-sub" text-anchor="middle">(b) Century Odd Days</text>
+        <rect x="296" y="30" width="114" height="36" rx="5" class="svg-tri-fill" stroke="var(--primary)"/><text x="353" y="52" class="svg-lbl-accent" text-anchor="middle">100 yrs = 5 odd</text>
+        <rect x="424" y="30" width="114" height="36" rx="5" class="svg-comp" stroke="var(--primary)"/><text x="481" y="52" class="svg-lbl" text-anchor="middle">200 yrs = 3 odd</text>
+        <rect x="296" y="74" width="114" height="36" rx="5" class="svg-comp" stroke="var(--red)"/><text x="353" y="96" class="svg-lbl-red" text-anchor="middle">300 yrs = 1 odd</text>
+        <rect x="424" y="74" width="114" height="36" rx="5" class="svg-tri-fill" stroke="var(--red)"/><text x="481" y="96" class="svg-lbl-red" text-anchor="middle">400 yrs = 0 odd</text>
+
+        <rect x="296" y="120" width="242" height="48" rx="6" class="svg-comp" stroke="var(--primary)"/>
+        <text x="417" y="140" class="svg-lbl-accent" text-anchor="middle">Painted Cube (n×n×n):</text>
+        <text x="417" y="157" class="svg-lbl-muted" text-anchor="middle">3-face=8 • 2=12(n−2) • 1=6(n−2)² • 0=(n−2)³</text>
+      </svg>`
+    },
+
+    'fig-iba-rc-sc-map': {
+      caption: 'Fig. IB9.1: GMAT/IBA Sentence Correction 5-Error Checklist & Reading Comprehension Passage Map',
+      svg: `<svg viewBox="0 0 560 185" class="eee-svg" role="img" aria-label="Sentence Correction Checklist and Reading Comprehension Map">
+        <rect x="22" y="24" width="248" height="142" rx="7" class="svg-tri-fill" stroke="var(--primary)" stroke-width="1.6"/>
+        <text x="146" y="46" class="svg-fig-sub" text-anchor="middle">(a) SC 5-Point Scan Order</text>
+        <text x="40" y="72" class="svg-lbl-accent">1. Subject–Verb Agreement (SVA)</text>
+        <text x="40" y="94" class="svg-lbl">2. Modifiers (No Dangling Opening!)</text>
+        <text x="40" y="116" class="svg-lbl-red">3. Parallelism (not only X but also Y)</text>
+        <text x="40" y="138" class="svg-lbl">4. Pronoun Clarity &amp; Tense</text>
+        <text x="40" y="158" class="svg-lbl-muted">5. Comparisons (like vs as, that of)</text>
+
+        <rect x="290" y="24" width="248" height="142" rx="7" class="svg-comp" stroke="var(--red)" stroke-width="1.6"/>
+        <text x="414" y="46" class="svg-fig-sub" text-anchor="middle">(b) RC Active Passage Map</text>
+        <rect x="308" y="60" width="212" height="24" rx="4" class="svg-tri-fill" stroke="var(--primary)"/><text x="414" y="76" class="svg-lbl-accent" text-anchor="middle">¶1: Topic + Author’s Thesis/View</text>
+        <rect x="308" y="90" width="212" height="24" rx="4" class="svg-comp" stroke="var(--primary)"/><text x="414" y="106" class="svg-lbl" text-anchor="middle">¶2–3: Evidence / Contrast Pivot</text>
+        <rect x="308" y="120" width="212" height="24" rx="4" class="svg-tri-fill" stroke="var(--red)"/><text x="414" y="136" class="svg-lbl-red" text-anchor="middle">¶4: Conclusion &amp; Tone (Measured!)</text>
+        <text x="414" y="159" class="svg-lbl-muted" text-anchor="middle">Eliminate extreme ("always/never") traps</text>
+      </svg>`
     }
   };
 
