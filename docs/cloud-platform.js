@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v60';
+  const ASSET_VER = '20261229v61';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -3911,9 +3911,9 @@
           return {
             label: m.question_text,
             segments: [
-              { text: m.question_text, display: `❓ ${String(m.question_text || '').slice(0, 120)}`, pauseAfterMs: 1300 },
-              { text: `সঠিক উত্তর: ${ansText}`, display: `✅ (${lettersBn[m.correct_ans] || 'A'}) ${ansText}`, pauseAfterMs: 650 },
-              ...(m.explanation ? [{ text: m.explanation, display: `💡 ${String(m.explanation).slice(0, 140)}`, pauseAfterMs: 900 }] : [])
+              { text: m.question_text, display: `❓ ${String(m.question_text || '').slice(0, 120)}`, pauseAfterMs: 1700 },
+              { text: `সঠিক উত্তর: ${ansText}`, display: `✅ (${lettersBn[m.correct_ans] || 'A'}) ${ansText}`, pauseAfterMs: 850 },
+              ...(m.explanation ? [{ text: m.explanation, display: `💡 ${String(m.explanation).slice(0, 140)}`, pauseAfterMs: 1100 }] : [])
             ]
           };
         })

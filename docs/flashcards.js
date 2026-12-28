@@ -3,7 +3,7 @@
 
 (function () {
   const FC_KEY = 'oddhoboshay_flashcards_v1';
-  const ASSET_VER = '20261229v60';
+  const ASSET_VER = '20261229v61';
 
   const DECKS = [
     { id: 'constitution', label: '⚖️ সংবিধানের অনুচ্ছেদ', desc: 'গুরুত্বপূর্ণ অনুচ্ছেদ ও মূল বিষয়বস্তু' },
@@ -408,8 +408,8 @@
         items: slice.map(c => ({
           label: c.front,
           segments: [
-            { text: String(c.front || '').replace(/\[\[.*?\]\]/g, ''), display: `❓ ${String(c.front || '').slice(0, 120)}`, pauseAfterMs: 1300 },
-            { text: String(c.back || '').replace(/\[\[.*?\]\]/g, ''), display: `✅ ${String(c.back || '').slice(0, 140)}`, pauseAfterMs: 900 }
+            { text: String(c.front || '').replace(/\[\[.*?\]\]/g, ''), display: `❓ ${String(c.front || '').slice(0, 120)}`, pauseAfterMs: 1700 },
+            { text: String(c.back || '').replace(/\[\[.*?\]\]/g, ''), display: `✅ ${String(c.back || '').slice(0, 140)}`, pauseAfterMs: 1100 }
           ]
         }))
       });

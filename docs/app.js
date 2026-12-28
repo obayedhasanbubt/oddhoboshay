@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v60', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v60', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v60', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v60', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v60', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v61', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v61', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v61', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v61', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v61', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1516,9 +1516,9 @@ $('#btnVocabAudioPlay')?.addEventListener('click', () => {
     items: list.map(v => ({
       label: v.word,
       segments: [
-        { text: v.word, lang: 'en', display: `🔤 ${v.word}${v.uccharon ? ' (' + v.uccharon + ')' : ''}`, pauseAfterMs: 650 },
-        { text: v.bn || v.en || '', lang: /[\u0980-\u09FF]/.test(v.bn || '') ? 'bn' : 'en', display: `🇧🇩 ${v.bn || v.en || ''}`, pauseAfterMs: 550 },
-        ...((v.synonyms && v.synonyms.length) ? [{ text: 'Synonyms: ' + v.synonyms.slice(0, 3).join(', '), lang: 'en', display: `Syn: ${v.synonyms.slice(0, 3).join(', ')}`, pauseAfterMs: 900 }] : [])
+        { text: v.word, lang: 'en', display: `🔤 ${v.word}${v.uccharon ? ' (' + v.uccharon + ')' : ''}`, pauseAfterMs: 800 },
+        { text: v.bn || v.en || '', lang: /[\u0980-\u09FF]/.test(v.bn || '') ? 'bn' : 'en', display: `🇧🇩 ${v.bn || v.en || ''}`, pauseAfterMs: 750 },
+        ...((v.synonyms && v.synonyms.length) ? [{ text: 'Synonyms: ' + v.synonyms.slice(0, 3).join(', '), lang: 'en', display: `Syn: ${v.synonyms.slice(0, 3).join(', ')}`, pauseAfterMs: 1100 }] : [])
       ]
     }))
   });

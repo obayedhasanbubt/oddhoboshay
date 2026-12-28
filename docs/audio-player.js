@@ -1,11 +1,25 @@
-/* অধ্যবসায় — Free Bilingual Audio Revision / Podcast Mode (Web Speech API)
- * Supports Bangla + English TTS, active-recall pauses, speed control & loop.
- * 100% free & client-side (zero API keys, zero server cost).
+/* অধ্যবসায় — Studio-Clear Bilingual Audio Revision / Podcast Player
+ * Features:
+ *  - Calm teacher pacing (0.88x default: 0.75x / 0.88x / 1.0x / 1.15x)
+ *  - Real punctuation pauses after commas (350ms), colons/dashes (460ms) & sentences (640ms)
+ *  - Smart 3-tier voice ranking: Online Natural/Neural (Edge Nabanita/Pradeep/Aria) > Google/Enhanced > Online Neural MP3 fallback
+ *  - 1-click Voice Engine switcher (Auto / Neural Web / Browser) + monotonic playToken guard
  */
 (function () {
   'use strict';
 
-  const SPEEDS = [0.85, 1.0, 1.2, 1.4];
+  const SPEEDS = [0.75, 0.88, 1.0, 1.15];
+  const ENGINE_MODES = [
+    { id: 'auto',    label: 'Auto',    title: 'Auto (সেরা ন্যাচারাল ভয়েস)' },
+    { id: 'web',     label: 'Neural',  title: 'Online Neural বাংলা/ইংরেজি ভয়েস' },
+    { id: 'browser', label: 'Browser', title: 'ব্রাউজারের বিল্ট-ইন ভয়েস' }
+  ];
+  const ENGINE_PREF_KEY = 'oddhoboshay_audio_engine_v1';
+  const SPEED_PREF_KEY = 'oddhoboshay_audio_speed_v1';
+  const MAX_CLAUSE_LEN = 115;
+
+  const savedEngine = localStorage.getItem(ENGINE_PREF_KEY) || 'auto';
+  const savedSpeedIdx = Number(localStorage.getItem(SPEED_PREF_KEY));
 
   const arState = {
     open: false,
@@ -13,13 +27,19 @@
     title: 'Audio Revision',
     items: [],
     idx: 0,
-    segIdx: 0,
-    speedIdx: 1, // 1.0x
+    clauses: [],
+    clauseIdx: 0,
+    speedIdx: Number.isInteger(savedSpeedIdx) && savedSpeedIdx >= 0 && savedSpeedIdx < SPEEDS.length ? savedSpeedIdx : 1, // 0.88x default
+    engineMode: ENGINE_MODES.some(m => m.id === savedEngine) ? savedEngine : 'auto',
+    activeVoiceLabel: 'Auto',
     loop: false,
     caption: '',
     pauseTimer: null,
+    activeAudio: null,
+    playToken: 0,
     barEl: null,
-    voices: []
+    voices: [],
+    voicesReady: false
   };
 
   function esc(str) {
@@ -37,12 +57,38 @@
     el._arToastT = setTimeout(() => el.classList.add('hidden'), 2600);
   }
 
+  // ==================== SMART 3-TIER NATURAL VOICE RANKING ====================
   function refreshVoices() {
     try {
       if ('speechSynthesis' in window) {
-        arState.voices = window.speechSynthesis.getVoices() || [];
+        const list = window.speechSynthesis.getVoices() || [];
+        if (list.length) {
+          arState.voices = list;
+          arState.voicesReady = true;
+        }
       }
     } catch {}
+    return arState.voices;
+  }
+
+  function waitForVoices(timeoutMs = 450) {
+    const existing = refreshVoices();
+    if (existing.length || !('speechSynthesis' in window)) return Promise.resolve(existing);
+    return new Promise((resolve) => {
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        resolve(refreshVoices());
+      };
+      const t = setTimeout(finish, timeoutMs);
+      const prev = window.speechSynthesis.onvoiceschanged;
+      window.speechSynthesis.onvoiceschanged = () => {
+        clearTimeout(t);
+        if (typeof prev === 'function') { try { prev(); } catch {} }
+        finish();
+      };
+    });
   }
 
   if ('speechSynthesis' in window) {
@@ -50,39 +96,178 @@
     try { window.speechSynthesis.onvoiceschanged = refreshVoices; } catch {}
   }
 
-  function cleanForSpeech(raw) {
-    return String(raw || '')
+  function scoreVoice(v, langHint) {
+    const lang = String(v.lang || '').toLowerCase();
+    const name = String(v.name || '').toLowerCase();
+
+    if (langHint === 'bn') {
+      if (!lang.startsWith('bn') && !/bangla|bengali|nabanita|pradeep|tanishaa|bashkar/.test(name)) return -999;
+    } else {
+      if (!lang.startsWith('en')) return -999;
+    }
+
+    let score = 0;
+    // Tier A: Microsoft Edge / Cloud Studio Neural voices (sound remarkably human!)
+    if (/natural|neural|online/.test(name)) score += 110;
+    if (/nabanita|pradeep|tanishaa|bashkar|aria|jenny|guy|sonia|ryan/.test(name)) score += 90;
+    // Tier B: Google / Apple Enhanced / Premium / Siri voices
+    if (/google|enhanced|premium|siri|wavenet/.test(name)) score += 62;
+    // Region preferences
+    if (langHint === 'bn') {
+      if (/bn[-_]bd/.test(lang)) score += 30;
+      else if (/bn[-_]in/.test(lang)) score += 15;
+    } else {
+      if (/en[-_]us/.test(lang)) score += 22;
+      else if (/en[-_]gb/.test(lang)) score += 20;
+    }
+    // Penalize legacy robotic SAPI/eSpeak voices
+    if (/espeak|festival|mbrola|kalpana|david desktop|zira desktop/.test(name)) score -= 60;
+    return score;
+  }
+
+  function pickBestBrowserVoice(langHint) {
+    const list = arState.voices.length ? arState.voices : refreshVoices();
+    if (!list.length) return { voice: null, score: -999 };
+    let best = null;
+    let bestScore = -999;
+    for (const v of list) {
+      const sc = scoreVoice(v, langHint);
+      if (sc > bestScore) {
+        bestScore = sc;
+        best = v;
+      }
+    }
+    return { voice: best, score: bestScore };
+  }
+
+  function shortVoiceName(v) {
+    if (!v) return 'Neural Web';
+    const raw = String(v.name || '');
+    const m = raw.match(/(Nabanita|Pradeep|Tanishaa|Bashkar|Aria|Jenny|Guy|Sonia|Ryan|Google|Samantha|Zira|David)/i);
+    if (m) return m[1];
+    return raw.replace(/microsoft|online|\(natural\)|bengali|bangladesh|india|english/gi, '').trim().slice(0, 14) || 'Browser';
+  }
+
+  // ==================== CLEAN TEXT & PUNCTUATION-AWARE CLAUSE SPLITTER ====================
+  function cleanForSpeech(raw, langHint) {
+    let s = String(raw || '')
       .replace(/<[^>]+>/g, ' ')
       .replace(/\[\[.*?\]\]/g, ' ')
-      .replace(/[✓✗•►→←↑↓⭐🏆🎯🧠📖❌✅🔥🎧🔁⏭⏮⏸▶💡📌]/g, ' ')
-      .replace(/\s+/g, ' ')
-      .trim()
-      .slice(0, 460);
-  }
+      .replace(/[✓✗•►→←↑↓⭐🏆🎯🧠📖❌✅🔥🎧🔁⏭⏮⏸▶💡📌🤔🎲🛡️📅🔔⏳💎🥇🥈🥉⚡🏅🌱📘]/g, ' ');
 
-  function pickVoice(langHint) {
-    const list = arState.voices.length ? arState.voices : (window.speechSynthesis?.getVoices?.() || []);
-    if (!list.length) return null;
     if (langHint === 'bn') {
-      return list.find(v => /bn[-_]?bd/i.test(v.lang))
-        || list.find(v => /bn[-_]?in/i.test(v.lang))
-        || list.find(v => /^bn/i.test(v.lang))
-        || null;
+      s = s
+        .replace(/%/g, ' শতাংশ')
+        .replace(/\+/g, ' যোগ ')
+        .replace(/=/g, ' সমান ')
+        .replace(/\s*&\s*/g, ' এবং ')
+        .replace(/\s*\/\s*/g, ' অথবা ');
+    } else {
+      s = s
+        .replace(/%/g, ' percent')
+        .replace(/\+/g, ' plus ')
+        .replace(/=/g, ' equals ')
+        .replace(/\s*&\s*/g, ' and ');
     }
-    return list.find(v => /en[-_]?us/i.test(v.lang))
-      || list.find(v => /en[-_]?gb/i.test(v.lang))
-      || list.find(v => /^en/i.test(v.lang))
-      || null;
+
+    return s
+      .replace(/\s*\(\s*\)\s*/g, ' ')
+      .replace(/["'“”‘’]/g, '')
+      .replace(/\s+([,;:।.?!])/g, '$1')
+      .replace(/\s+/g, ' ')
+      .trim();
   }
 
+  function splitLongChunk(text, maxLen) {
+    if (text.length <= maxLen) return [text];
+    const words = text.split(' ');
+    const out = [];
+    let cur = '';
+    for (const w of words) {
+      if ((cur + ' ' + w).trim().length <= maxLen) {
+        cur = (cur + ' ' + w).trim();
+      } else {
+        if (cur) out.push(cur);
+        cur = w;
+      }
+    }
+    if (cur) out.push(cur);
+    return out;
+  }
+
+  function splitIntoNaturalClauses(rawText, langHint, finalPauseMs) {
+    const cleaned = cleanForSpeech(rawText, langHint);
+    if (!cleaned) return [];
+
+    // Split keeping trailing punctuation so we know the exact pause length!
+    const parts = cleaned.match(/[^,;:\u0964.?!\n\u2014\u2013]+[,;:\u0964.?!\n\u2014\u2013]*/g) || [cleaned];
+    const clauses = [];
+
+    parts.forEach((rawPart) => {
+      const part = rawPart.trim();
+      if (!part) return;
+      const lastChar = part.slice(-1);
+      let pause = 300;
+      if (lastChar === ',' || lastChar === '、') pause = 350;
+      else if (lastChar === ':' || lastChar === ';' || lastChar === '—' || lastChar === '–' || lastChar === '\n') pause = 460;
+      else if (lastChar === '।' || lastChar === '.' || lastChar === '?' || lastChar === '!') pause = 640;
+
+      const subChunks = splitLongChunk(part, MAX_CLAUSE_LEN);
+      subChunks.forEach((sub, si) => {
+        clauses.push({
+          text: sub,
+          lang: langHint,
+          pauseAfterMs: si === subChunks.length - 1 ? pause : 220
+        });
+      });
+    });
+
+    if (clauses.length) {
+      clauses[clauses.length - 1].pauseAfterMs = Math.max(clauses[clauses.length - 1].pauseAfterMs, Number(finalPauseMs || 700));
+    }
+    return clauses;
+  }
+
+  function buildItemClauses(item) {
+    const out = [];
+    const segs = Array.isArray(item?.segments) ? item.segments : [];
+    segs.forEach((seg, si) => {
+      const raw = String(seg?.text || '').trim();
+      if (!raw) return;
+      const isBn = seg.lang === 'bn' || (!seg.lang && /[\u0980-\u09FF]/.test(raw));
+      const langHint = isBn ? 'bn' : 'en';
+      // Ensure generous breathing & thinking gap between Question and Answer
+      const defaultPause = si === 0 && segs.length >= 2 ? 1500 : 750;
+      const segPause = Math.max(Number(seg.pauseAfterMs || defaultPause), si === 0 && segs.length >= 2 ? 1300 : 500);
+      const cls = splitIntoNaturalClauses(raw, langHint, segPause);
+      cls.forEach((c, ci) => {
+        c.display = ci === 0 && seg.display ? seg.display : c.text;
+        out.push(c);
+      });
+    });
+    return out;
+  }
+
+  // ==================== SAFE CANCELLATION (TOKEN GUARD) ====================
   function cancelSpeech() {
+    arState.playToken++;
     clearTimeout(arState.pauseTimer);
     arState.pauseTimer = null;
+    if (arState.activeAudio) {
+      try {
+        arState.activeAudio.onended = null;
+        arState.activeAudio.onerror = null;
+        arState.activeAudio.pause();
+        arState.activeAudio.src = '';
+      } catch {}
+      arState.activeAudio = null;
+    }
     try {
       if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     } catch {}
   }
 
+  // ==================== FLOATING PODCAST BAR UI ====================
   function ensureBar() {
     if (arState.barEl) return arState.barEl;
     const el = document.createElement('aside');
@@ -105,6 +290,7 @@
     const cur = Math.min(total, arState.idx + 1);
     const pct = total > 0 ? Math.round((cur / total) * 100) : 0;
     const speed = SPEEDS[arState.speedIdx];
+    const modeObj = ENGINE_MODES.find(m => m.id === arState.engineMode) || ENGINE_MODES[0];
 
     el.innerHTML = `
       <div class="ar-top">
@@ -121,7 +307,8 @@
         <button type="button" class="ar-btn" id="btnArPrev" title="আগেরটি">⏮</button>
         <button type="button" class="ar-btn ar-play-btn" id="btnArPlayPause" title="${arState.playing ? 'বিরতি' : 'চালু করুন'}">${arState.playing ? '⏸ Pause' : '▶ Play'}</button>
         <button type="button" class="ar-btn" id="btnArNext" title="পরেরটি">⏭</button>
-        <button type="button" class="ar-btn ar-pill" id="btnArSpeed" title="গতি পরিবর্তন">${speed}×</button>
+        <button type="button" class="ar-btn ar-pill" id="btnArSpeed" title="গতি পরিবর্তন (${speed}×)">${speed}×</button>
+        <button type="button" class="ar-btn ar-pill" id="btnArVoice" title="${esc(modeObj.title)}">🎙️ ${esc(arState.activeVoiceLabel || modeObj.label)}</button>
         <button type="button" class="ar-btn ar-pill ${arState.loop ? 'is-on' : ''}" id="btnArLoop" title="লুপ চালু/বন্ধ">🔁</button>
       </div>
     `;
@@ -132,9 +319,24 @@
     el.querySelector('#btnArPlayPause')?.addEventListener('click', togglePlayPause);
     el.querySelector('#btnArSpeed')?.addEventListener('click', () => {
       arState.speedIdx = (arState.speedIdx + 1) % SPEEDS.length;
+      try { localStorage.setItem(SPEED_PREF_KEY, String(arState.speedIdx)); } catch {}
       if (arState.playing) {
         cancelSpeech();
-        speakCurrentSegment();
+        playCurrentClause(arState.playToken);
+      } else {
+        renderBar();
+      }
+    });
+    el.querySelector('#btnArVoice')?.addEventListener('click', () => {
+      const i = ENGINE_MODES.findIndex(m => m.id === arState.engineMode);
+      arState.engineMode = ENGINE_MODES[(i + 1) % ENGINE_MODES.length].id;
+      try { localStorage.setItem(ENGINE_PREF_KEY, arState.engineMode); } catch {}
+      const nextMode = ENGINE_MODES.find(m => m.id === arState.engineMode);
+      arState.activeVoiceLabel = nextMode.label;
+      toast(`🎙️ ভয়েস মোড: ${nextMode.title}`);
+      if (arState.playing) {
+        cancelSpeech();
+        playCurrentClause(arState.playToken);
       } else {
         renderBar();
       }
@@ -145,85 +347,128 @@
     });
   }
 
-  function speakCurrentSegment() {
-    if (!arState.open || !arState.playing) return;
+  // ==================== PLAYBACK ENGINE (NEURAL WEB + STUDIO BROWSER FALLBACK) ====================
+  function scheduleNextClause(token, pauseMs) {
+    if (token !== arState.playToken || !arState.open || !arState.playing) return;
+    arState.pauseTimer = setTimeout(() => {
+      if (token !== arState.playToken || !arState.open || !arState.playing) return;
+      arState.clauseIdx++;
+      playCurrentClause(token);
+    }, Math.max(120, Number(pauseMs || 300)));
+  }
+
+  function playViaBrowserTts(clause, token, bestVoiceObj) {
+    if (token !== arState.playToken || !arState.open || !arState.playing) return;
     if (!('speechSynthesis' in window)) {
-      toast('আপনার ব্রাউজারে অডিও স্পিচ সাপোর্ট করছে না।');
-      closePlayer();
+      scheduleNextClause(token, 260);
       return;
     }
-
-    const item = arState.items[arState.idx];
-    if (!item || !Array.isArray(item.segments) || !item.segments.length) {
-      advanceItem();
-      return;
+    const u = new SpeechSynthesisUtterance(clause.text);
+    u.lang = clause.lang === 'bn' ? 'bn-BD' : 'en-US';
+    u.rate = SPEEDS[arState.speedIdx];
+    u.pitch = 1.0;
+    if (bestVoiceObj?.voice) {
+      u.voice = bestVoiceObj.voice;
+      arState.activeVoiceLabel = shortVoiceName(bestVoiceObj.voice);
+    } else {
+      arState.activeVoiceLabel = 'Browser';
     }
-    if (arState.segIdx >= item.segments.length) {
-      advanceItem();
-      return;
-    }
-
-    const seg = item.segments[arState.segIdx];
-    const text = cleanForSpeech(seg?.text);
-    if (!text) {
-      arState.segIdx++;
-      speakCurrentSegment();
-      return;
-    }
-
-    arState.caption = seg.display || text;
     renderBar();
 
-    const isBn = seg.lang === 'bn' || (!seg.lang && /[\u0980-\u09FF]/.test(text));
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = isBn ? 'bn-BD' : 'en-US';
-    u.rate = SPEEDS[arState.speedIdx];
-    const voice = pickVoice(isBn ? 'bn' : 'en');
-    if (voice) u.voice = voice;
-
-    const myIdx = arState.idx;
-    const mySeg = arState.segIdx;
-
-    u.onend = () => {
-      if (!arState.open || !arState.playing) return;
-      if (arState.idx !== myIdx || arState.segIdx !== mySeg) return;
-      const waitMs = Number(seg.pauseAfterMs || 350);
-      arState.pauseTimer = setTimeout(() => {
-        if (!arState.open || !arState.playing) return;
-        arState.segIdx++;
-        speakCurrentSegment();
-      }, waitMs);
-    };
-
-    u.onerror = () => {
-      if (!arState.open || !arState.playing) return;
-      arState.pauseTimer = setTimeout(() => {
-        if (!arState.open || !arState.playing) return;
-        arState.segIdx++;
-        speakCurrentSegment();
-      }, 280);
-    };
-
+    u.onend = () => scheduleNextClause(token, clause.pauseAfterMs);
+    u.onerror = () => scheduleNextClause(token, 250);
     try {
       window.speechSynthesis.speak(u);
     } catch {
-      advanceItem();
+      scheduleNextClause(token, 250);
     }
   }
 
-  function advanceItem() {
+  function playViaNeuralWeb(clause, token, fallbackVoiceObj) {
+    if (token !== arState.playToken || !arState.open || !arState.playing) return;
+    const tl = clause.lang === 'bn' ? 'bn' : 'en';
+    const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${tl}&q=${encodeURIComponent(clause.text)}`;
+    const audio = new Audio();
+    audio.referrerPolicy = 'no-referrer';
+    audio.preload = 'auto';
+    audio.playbackRate = SPEEDS[arState.speedIdx];
+    audio.src = url;
+    arState.activeAudio = audio;
+    arState.activeVoiceLabel = 'Neural';
+    renderBar();
+
+    let fellBack = false;
+    const doFallback = () => {
+      if (fellBack || token !== arState.playToken || !arState.open || !arState.playing) return;
+      fellBack = true;
+      arState.activeAudio = null;
+      playViaBrowserTts(clause, token, fallbackVoiceObj);
+    };
+
+    audio.onended = () => {
+      if (token !== arState.playToken) return;
+      arState.activeAudio = null;
+      scheduleNextClause(token, clause.pauseAfterMs);
+    };
+    audio.onerror = doFallback;
+
+    const p = audio.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(doFallback);
+    }
+  }
+
+  function playCurrentClause(token) {
+    if (token !== arState.playToken || !arState.open || !arState.playing) return;
+
+    if (arState.clauseIdx >= arState.clauses.length) {
+      advanceItem(token);
+      return;
+    }
+
+    const clause = arState.clauses[arState.clauseIdx];
+    arState.caption = clause.display || clause.text;
+
+    const best = pickBestBrowserVoice(clause.lang);
+    const hasStudioVoice = best.voice && best.score >= 70;
+
+    if (arState.engineMode === 'web') {
+      playViaNeuralWeb(clause, token, best);
+    } else if (arState.engineMode === 'browser') {
+      playViaBrowserTts(clause, token, best);
+    } else {
+      // Auto mode: prefer Edge Natural/Neural or Google Enhanced voice; otherwise stream crisp Online Neural MP3!
+      if (hasStudioVoice) {
+        playViaBrowserTts(clause, token, best);
+      } else {
+        playViaNeuralWeb(clause, token, best);
+      }
+    }
+  }
+
+  function loadAndPlayItem(idx) {
+    cancelSpeech();
+    const token = arState.playToken;
+    arState.idx = idx;
+    arState.clauses = buildItemClauses(arState.items[idx]);
+    arState.clauseIdx = 0;
+    if (!arState.clauses.length) {
+      advanceItem(token);
+      return;
+    }
+    playCurrentClause(token);
+  }
+
+  function advanceItem(token) {
+    if (token !== arState.playToken || !arState.open) return;
     if (!arState.items.length) {
       closePlayer();
       return;
     }
     if (arState.idx + 1 < arState.items.length) {
-      arState.idx++;
-      arState.segIdx = 0;
-      speakCurrentSegment();
+      loadAndPlayItem(arState.idx + 1);
     } else if (arState.loop) {
-      arState.idx = 0;
-      arState.segIdx = 0;
-      speakCurrentSegment();
+      loadAndPlayItem(0);
     } else {
       arState.playing = false;
       arState.caption = '✅ অডিও রিভিশন শেষ হয়েছে!';
@@ -233,12 +478,9 @@
 
   function jumpTo(targetIdx) {
     if (!arState.items.length) return;
-    cancelSpeech();
     const len = arState.items.length;
-    arState.idx = ((targetIdx % len) + len) % len;
-    arState.segIdx = 0;
     arState.playing = true;
-    speakCurrentSegment();
+    loadAndPlayItem(((targetIdx % len) + len) % len);
   }
 
   function togglePlayPause() {
@@ -249,33 +491,34 @@
       renderBar();
     } else {
       arState.playing = true;
-      if (arState.segIdx >= (arState.items[arState.idx]?.segments?.length || 1)) {
-        arState.segIdx = 0;
+      cancelSpeech();
+      if (!arState.clauses.length || arState.clauseIdx >= arState.clauses.length) {
+        arState.clauses = buildItemClauses(arState.items[arState.idx]);
+        arState.clauseIdx = 0;
       }
-      speakCurrentSegment();
+      playCurrentClause(arState.playToken);
     }
   }
 
-  function startQueue({ title = 'Audio Revision', items = [], startIndex = 0 } = {}) {
-    if (!('speechSynthesis' in window)) {
-      toast('আপনার ব্রাউজারে অডিও রিভিশন (TTS) সাপোর্ট করছে না।');
-      return;
-    }
-    const cleanItems = (items || []).filter(it => it && Array.isArray(it.segments) && it.segments.some(s => cleanForSpeech(s?.text)));
+  async function startQueue({ title = 'Audio Revision', items = [], startIndex = 0 } = {}) {
+    const cleanItems = (items || []).filter(it => it && Array.isArray(it.segments) && it.segments.some(s => cleanForSpeech(s?.text, s?.lang || 'bn')));
     if (!cleanItems.length) {
       toast('শোনার মতো কোনো আইটেম পাওয়া যায়নি!');
       return;
     }
     cancelSpeech();
-    refreshVoices();
     arState.title = title;
     arState.items = cleanItems;
     arState.idx = Math.max(0, Math.min(cleanItems.length - 1, Number(startIndex || 0)));
-    arState.segIdx = 0;
     arState.open = true;
     arState.playing = true;
-    toast(`🎧 ${title} চালু হয়েছে (${cleanItems.length}টি আইটেম)`);
-    speakCurrentSegment();
+    arState.caption = '🎧 ন্যাচারাল ভয়েস প্রস্তুত হচ্ছে...';
+    renderBar();
+
+    const myTok = arState.playToken;
+    await waitForVoices(450);
+    if (myTok !== arState.playToken || !arState.open || !arState.playing) return;
+    loadAndPlayItem(arState.idx);
   }
 
   function closePlayer() {
