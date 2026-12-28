@@ -1994,7 +1994,7 @@
           "body": "বাস্তব IC Op-Amp-এ অভ্যন্তরীণ ট্রানজিস্টর মিসম্যাচ ও ক্যাপাসিট্যান্সের কারণে DC এরর, নয়েজ অনুপ্রবেশ এবং উচ্চ-ফ্রিকোয়েন্সি বিকৃতি দেখা দেয়। পরীক্ষায় CMRR, Slew Rate ও GBW থেকে সবচেয়ে বেশি গাণিতিক প্রশ্ন আসে।",
           "bullets": [
             "Input Offset Voltage (V_io) ও Bias Current (I_ib): ইনপুট শর্ট করলেও আউটপুটে যে ক্ষুদ্র DC ভোল্টেজ আসে তা দূর করতে সমান DC ইনপুট ভোল্টেজ **V_io** লাগে। ইনপুট বায়াস কারেন্টের ভারসাম্য রাখতে Non-inverting টার্মিনালে **R_comp = R_1 ∥ R_f** যুক্ত করা হয়!",
-            "Common-Mode Rejection Ratio (CMRR): Differential gain (A_d) ও Common-mode gain (A_cm)-এর অনুপাত — **CMRR = [[|A_d||A_cm|]]** এবং ডেসিবেলে **CMRR (dB) = 20 log₁₀([[|A_d||A_cm|]])**। আউটপুট সমীকরণ: **V_o = A_d V_d + A_cm V_cm**, যেখানে V_d = V_1 − V_2 ও V_cm = [[V_1 + V_2|2]]।",
+            "Common-Mode Rejection Ratio (CMRR): Differential gain (A_d) ও Common-mode gain (A_cm)-এর অনুপাত — **CMRR = [[∣A_d∣|∣A_cm∣]]** এবং ডেসিবেলে **CMRR (dB) = 20 log₁₀([[∣A_d∣|∣A_cm∣]])**। আউটপুট সমীকরণ: **V_o = A_d V_d + A_cm V_cm**, যেখানে V_d = V_1 − V_2 ও V_cm = [[V_1 + V_2|2]]।",
             "Slew Rate (SR): আউটপুট ভোল্টেজের সর্বোচ্চ পরিবর্তনের হার — **SR = ([[dV_o|dt]])_max** (একক: **V/μs**)। সাইন ওয়েভ V_o = V_m sin(ωt)-এর সর্বোচ্চ ঢাল ω V_m = 2π f V_m; তাই বিকৃতি-মুক্ত সর্বোচ্চ ফ্রিকোয়েন্সি **f_max = [[SR|2π V_m]]**!",
             "Gain-Bandwidth Product (GBW / f_T): ইন্টারনালি কম্পেনসেটেড Op-Amp-এ (যেমন 741) ক্লোজড-লুপ গেইন ও ব্যান্ডউইথের গুণফল ধ্রুব থাকে — **GBW = |A_cl| × BW = f_T**। অর্থাৎ গেইন ১০ গুণ বাড়ালে ব্যান্ডউইথ ১/১০ অংশে নেমে যায়!",
             "Slew Rate বনাম GBW পার্থক্য: **GBW** ছোট সিগন্যালের ফ্রিকোয়েন্সি সীমা নির্ধারণ করে; আর **Slew Rate** বড়-সিগন্যাল (Full-power) রেসপন্স সীমা নির্ধারণ করে (অতিক্রম করলে সাইন ওয়েভ ত্রিভুজাকার/Triangle হয়ে যায়!)।",
@@ -2285,7 +2285,7 @@
         }
       ],
       "formulas": [
-        "CMRR & Differential Output: V_o = A_d V_d + A_cm V_cm  |  CMRR (dB) = 20 log₁₀([[|A_d||A_cm|]])",
+        "CMRR & Differential Output: V_o = A_d V_d + A_cm V_cm  |  CMRR (dB) = 20 log₁₀([[∣A_d∣|∣A_cm∣]])",
         "Slew Rate & Full-Power Bandwidth: SR = ([[dV_o|dt]])_max  |  f_max = [[SR|2π V_m]]",
         "Gain-Bandwidth Product (GBW): GBW = f_T = Noise Gain × BW = (1 + [[R_f|R_1]]) × BW",
         "Inverting & Non-Inverting Amplifiers: A_v(inv) = −[[R_f|R_1]]  |  A_v(non-inv) = 1 + [[R_f|R_1]]",

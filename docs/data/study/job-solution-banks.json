@@ -6882,7 +6882,7 @@
           ],
           "ans": 2,
           "tag": "BCS Technical EEE & DESCO AE",
-          "exp": "Given Data: N_s = 8, N_r = 6\nFormula: θ_s = [[|N_s − N_r||N_s N_r]] × 360°\nθ_s = [[2|48]] × 360° = ==15°==."
+          "exp": "Given Data: N_s = 8, N_r = 6\nFormula: θ_s = [[∣N_s − N_r∣|N_s N_r]] × 360°\nθ_s = [[2|48]] × 360° = ==15°==."
         },
         {
           "q": "A stepper motor with a step angle of 1.8° is driven by a pulse train of frequency f = 600 pulses/second. What is its shaft speed in RPM?",
@@ -12882,7 +12882,7 @@
           ],
           "ans": 1,
           "tag": "BPDB AE",
-          "exp": "Formula:\n• [[θ(s)|V_a(s)]] = [[K_t|s[R_a Js + (R_a B + K_t K_b)]]]\n• হরে s-এর ঘাত 2 এবং মূলবিন্দুতে 1টি পোল → ==২য় ক্রম, Type-1==।"
+          "exp": "Formula:\n• [[θ(s)|V_a(s)]] = [[K_t|s{R_a Js + (R_a B + K_t K_b)}]]\n• হরে s-এর ঘাত 2 এবং মূলবিন্দুতে 1টি পোল → ==২য় ক্রম, Type-1==।"
         },
         {
           "q": "দুটি শ্যাফটের গিয়ার ট্রেনে মোটর শ্যাফটে N₁ = 20 ও লোড শ্যাফটে N₂ = 60 দাঁত। লোডের জড়তা J₂ = 9 kg·m² হলে মোটর শ্যাফটে প্রতিফলিত জড়তা কত?",

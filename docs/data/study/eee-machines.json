@@ -6033,7 +6033,7 @@
         },
         {
           "name": "Stepper Motor Step Angle — Differential-Pole VR Stepper",
-          "eq": "θ_s = [[|N_s − N_r||N_s N_r]] × 360°   (N_s = stator poles, N_r = rotor teeth)"
+          "eq": "θ_s = [[∣N_s − N_r∣|N_s N_r]] × 360°   (N_s = stator poles, N_r = rotor teeth)"
         },
         {
           "name": "Stepper Motor Resolution & Shaft Speed (RPM)",
@@ -6064,7 +6064,7 @@
         {
           "title": "Stepper Motor Design — VR & Hybrid Step Angle, Resolution, Stepping Rate & Shaft RPM",
           "problem": "(a) A 4-phase variable-reluctance (VR) stepper motor has 8 stator poles and 6 rotor teeth. Find its step angle θ_s and resolution. (b) A 4-phase hybrid stepper motor has 50 rotor teeth. Calculate its full-step angle, half-step angle, resolution (full-step), shaft RPM at a stepping rate of f = 1000 pulses/s, and the number of pulses required to rotate the shaft by exactly 90°.",
-          "steps": "Part (a) — Variable-Reluctance (VR) Stepper Motor:\nGiven Data: N_s = 8 stator poles,  N_r = 6 rotor teeth\n\nStep 1 (Step Angle & Resolution of VR Stepper):\nFormula: θ_s = [[|N_s − N_r||N_s N_r]] × 360°\nθ_s = [[|8 − 6||8 × 6]] × 360° = [[2|48]] × 360° = ==15°==\nResolution = [[360°|θ_s]] = [[360°|15°]] = ==24 steps/rev==\n\nPart (b) — Hybrid Stepper Motor:\nGiven Data: m = 4 phases,  N_r = 50 rotor teeth,  f = 1000 pulses/s\n\nStep 2 (Full-Step Angle, Half-Step Angle & Resolution):\nFormula: θ_s = [[360°|m N_r]]\nFull-step angle: θ_s = [[360°|4 × 50]] = [[360°|200]] = ==1.8°==\nHalf-step angle: θ_half = [[θ_s|2]] = [[1.8°|2]] = ==0.9°==\nFull-step resolution = [[360°|1.8°]] = ==200 steps/rev==\n\nStep 3 (Shaft Speed in RPM at f = 1000 pulses/s):\nFormula: N = [[60 f|Resolution]] = [[f θ_s|6]]\nN = [[60 × 1000|200]] = ==300 RPM==\n\nStep 4 (Pulses Required for Exact 90° Rotation):\nPulses = [[Desired Angle|θ_s]] = [[90°|1.8°]] = ==50 pulses==\n\nAnswer: (a) θ_s = ==15°==, ==24 steps/rev==; (b) θ_s = ==1.8°== (half = ==0.9°==), ==200 steps/rev==, N = ==300 RPM==, ==50 pulses== for 90°.",
+          "steps": "Part (a) — Variable-Reluctance (VR) Stepper Motor:\nGiven Data: N_s = 8 stator poles,  N_r = 6 rotor teeth\n\nStep 1 (Step Angle & Resolution of VR Stepper):\nFormula: θ_s = [[∣N_s − N_r∣|N_s N_r]] × 360°\nθ_s = [[∣8 − 6∣|8 × 6]] × 360° = [[2|48]] × 360° = ==15°==\nResolution = [[360°|θ_s]] = [[360°|15°]] = ==24 steps/rev==\n\nPart (b) — Hybrid Stepper Motor:\nGiven Data: m = 4 phases,  N_r = 50 rotor teeth,  f = 1000 pulses/s\n\nStep 2 (Full-Step Angle, Half-Step Angle & Resolution):\nFormula: θ_s = [[360°|m N_r]]\nFull-step angle: θ_s = [[360°|4 × 50]] = [[360°|200]] = ==1.8°==\nHalf-step angle: θ_half = [[θ_s|2]] = [[1.8°|2]] = ==0.9°==\nFull-step resolution = [[360°|1.8°]] = ==200 steps/rev==\n\nStep 3 (Shaft Speed in RPM at f = 1000 pulses/s):\nFormula: N = [[60 f|Resolution]] = [[f θ_s|6]]\nN = [[60 × 1000|200]] = ==300 RPM==\n\nStep 4 (Pulses Required for Exact 90° Rotation):\nPulses = [[Desired Angle|θ_s]] = [[90°|1.8°]] = ==50 pulses==\n\nAnswer: (a) θ_s = ==15°==, ==24 steps/rev==; (b) θ_s = ==1.8°== (half = ==0.9°==), ==200 steps/rev==, N = ==300 RPM==, ==50 pulses== for 90°.",
           "shortcut": "স্টেপার স্পিডের সেরা শর্টকাট: `N (RPM) = [[f θ_s|6]]`! `f = 1000, θ_s = 1.8°` বসালেই `[[1800|6]] = 300 RPM`!"
         },
         {
@@ -6244,7 +6244,7 @@
           "ans": 2,
           "examTag": "BCS Technical EEE & DESCO AE",
           "tag": "BCS Technical EEE & DESCO AE",
-          "exp": "Given Data: N_s = 8, N_r = 6\nFormula: θ_s = [[|N_s − N_r||N_s N_r]] × 360°\nθ_s = [[2|48]] × 360° = ==15°==."
+          "exp": "Given Data: N_s = 8, N_r = 6\nFormula: θ_s = [[∣N_s − N_r∣|N_s N_r]] × 360°\nθ_s = [[2|48]] × 360° = ==15°==."
         },
         {
           "q": "A stepper motor with a step angle of 1.8° is driven by a pulse train of frequency f = 600 pulses/second. What is its shaft speed in RPM?",
