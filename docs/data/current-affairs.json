@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-28T07:54:19.312Z",
+  "updatedAt": "2026-12-29T00:33:50.561Z",
   "count": 32,
   "items": [
+    {
+      "id": "ca-bd-bn-68df96c816",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-24",
+      "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
+      "summary": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZFRYNU5maGRoamxZUlFhUUlDLWR0YzdfTVBuNTlLM0tBb2RwZGtLckVJc09ackpCXzVjTElJYjE2aEFvdUNDUGQtUFI0dnMyQTJobmF1QlB2c3F6VG9z0gFkQVVfeXFMUERrSV93ZVRTUHdJcjZoYkdCV0pEUldhU21NbzRxeVVoWHZwRUpxYkVob1A4amZwa1c4eE1aSTNhRi02dkhNNDJTYnQyZE1VdlpGaHZoWGZqU3NpRjJmTUZwdVh6ZQ?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs"
+      ]
+    },
     {
       "id": "ca-bd-bn-0ee9a0afab",
       "scope": "Bangladesh",
@@ -18,24 +31,11 @@
       ]
     },
     {
-      "id": "ca-bd-bn-68df96c816",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-24",
-      "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
-      "summary": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZFRYNU5maGRoamxZUlFhUUlDLWR0YzdfTVBuNTlLM0tBb2RwZGtLckVJc09ackpCXzVjTElJYjE2aEFvdUNDUGQtUFI0dnMyQTJobmF1QlB2c3F6VG9z0gFkQVVfeXFMUERrSV93ZVRTUHdJcjZoYkdCV0pEUldhU21NbzRxeVVoWHZwRUpxYkVob1A4amZwa1c4eE1aSTNhRi02dkhNNDJTYnQyZE1VdlpGaHZoWGZqU3NpRjJmTUZwdVh6ZQ?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs"
-      ]
-    },
-    {
       "id": "ca-bd-bn-5059c30e8c",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-28",
+      "date": "2026-12-24",
       "title": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে",
       "summary": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে The Business Standard",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X2wzcWdIZWVOdHh4emhHbjgxVjIyNDhMOUFDbmVocFlUVUFFak5yMXpLVTN2aXNCTk5MVFRQZ2dXdUY2VXEtM1hVMFJpNkVfUDlRbll3M2Fwc0lLRlI3eHhlcUxFeU1welVrWFBB?oc=5",
@@ -104,17 +104,31 @@
       ]
     },
     {
-      "id": "ca-bd-bn-66fb90afa8",
+      "id": "ca-bd-bn-64f2de5538",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-24",
-      "title": "নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক",
-      "summary": "নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক প্রথম আলো",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZi1pSV9fOG1oRld1UXM5SnVJY2JDdmVFbHBrTS1CbDc3eVA5WEVlMERKV0d3U2xwN01MekhOQ0MybVBXZU5DRzQ3MFhoRklUX3NZNzBoY08tWHVMdHlhU9IBbkFVX3lxTE1DSUg0NTNzelJUcGtUaEwwTGVkZ3l3M3J1U2ZfTzJ1SndUaVBuSF85NDZENUg2Y2N2VlItRnI2WWJMbUxuOW1FdWlyQ2k4bm5kdV9Gd0xTR2Q3bjZuYVpIemE3UlQ0ajcxS3hvclpn?oc=5",
+      "date": "2026-12-23",
+      "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক",
+      "summary": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক SAMAKAL",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNQW44RjFKOWdXbjMyeVhoZ0lRX2xpYVNWcXlCSFhaZG1aTTFwMlVyNU9UVjBJM3U0TDd3c3RvLWpFNEVGeGRCbzF4TW10Y2V1TlNsT1ByeFB5TFRQNVcwd3ZmX3V1X0ZONWpxTm8wRHYtV1dUZExNMzdPakNyMkxjajhkR3NKN2FGU1dieUdqRnFZNTZZOHpDaEZETTFUc21ES1dwb3pnSjhZLXVlYlBFN0FSMUFTSHdmWnBnWUJQZ2xoV2VtSnd0by10V0xpMnZYTWtxMUdtZ2w1V3VMVWlnS1ZWNl91alNPN3hpbDJfNXVrT0p6SEVhYk5KZlp2Y05aaGIzVW9aZk9PSkhUaC1qMkdvU1dlTzlhVWU1TkFEbUhUWEFxdWI1cG05b0NtaVktWkotTFB2bmYyc2hqd3RQTm05NWpiYnZ0YUo1NV9lSnRmUmxvM1d5YUw3X0FmdVZ4WW5OcXJUTFFxdHZRb19KZzFiNElQQXc3cjFtSlJOR1RzVzBCNmhnNnVRMy1uV0pmTEt5OENNWnM2WWtpcWlwQXRsV1VGYWdjb0tvSHEzT3ZoT2hXRXZFWjU3eE9IdC1ham1XOXlOUEhRSVgwdU1Kb0ludTlkZ1hsZ0h6NnlUMkFZSFpycHdoOFJvQTFnLWs1dWF0amFzYjQzWTBnNWZ5NUpRWXpHVTJiUzdfYktSMFNrR0tsMHp1NGx0MkV3UXFPaDBOQXBrdjd6Zw?oc=5",
       "bcsTags": [
         "Economy & Banking",
-        "Science & ICT",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-2945795128",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-28",
+      "title": "Bangladesh orders J-10CE in export success for China",
+      "summary": "Bangladesh orders J-10CE in export success for China FlightGlobal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMV9EODlhekE0VkRMSUhRNWhlR3JuWEZJWUVtd3Y3d2F5emtLUkRqYlhUSnZ3UnJBYjNWb003aklPUzF1QXZiekxOVW9nS3l2YVRmc0ppUE9Cc05NWngzaWZNMXRtT09NOHZhZ1pFMVYwQ05MSXFZSVNyOGRRRktDcmMyZnVRSkN4Njl0Si1MQlA4MkM3bGcxLWxjMlAzdGs?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "International Affairs",
         "Bangladesh Affairs"
       ]
     },
@@ -149,28 +163,14 @@
       ]
     },
     {
-      "id": "ca-bd-en-f3c11d2b7f",
+      "id": "ca-bd-en-6135e3d9b9",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
       "language": "en",
-      "date": "2026-12-26",
-      "title": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda",
-      "summary": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGJDUmNXNE5RWUsyTDhzVlJJY3FBNldELWdTMl8xZTk4QTJjQ1BLeEJQQmhmRjFxeHVZMjdvS3NVMUQ1NEpEcGQ5eHB5TkJTNzhqQlNKamFvLWN2c3FlSFh2dG41bFVXekxPbU9NVGVHVnhnMGlTRGRBQWVzdXFiVnM1YWt3M1FWNGdNdVlvMHUxWFI3dl9hUWJlV05kb3hBUWZZOW1pMA?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-4b1f03ccb1",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-25",
-      "title": "Bangladesh central bank cuts policy rate to 9% to revive private credit",
-      "summary": "Bangladesh central bank cuts policy rate to 9% to revive private credit International Business Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PT2N0Y1QzaVZKSERQaHVWZEJqQ0ZmeTZDMURLUk1zV1VmZXVZbENLSy1ZR0lRc1Q2LUF3YXVIVFNab3R1RUlVdVluSlNQd3MwcmVwRUxGbTJDM3VoVHdFUVlJLTZNLUdIbGFlNnlR?oc=5",
+      "date": "2026-12-28",
+      "title": "Bangladesh's Growing Foreign Debt : Averting a Crisis, Securing Our Future",
+      "summary": "Bangladesh's Growing Foreign Debt : Averting a Crisis, Securing Our Future CADTM",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEJhUEFPeVIyaXMxbFVsRmVFNXlkTTcyZ3ZEX1JZNmNWcE5lc1VzOVVrbzJfYkRWNTFFNzBWQVk3Q2xJYmlRdXh5WjFNZmdzaVpPdWM2Q1d4TElPenFaY3Bpalc3U3JNMWUyTDRtM0Q0SXBPdFN4TVUwakdXUXpGRTdoRm9jY2NfWkFPV25ENVN6RG95a2xNSw?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
@@ -191,17 +191,16 @@
       ]
     },
     {
-      "id": "ca-bd-en-2945795128",
+      "id": "ca-bd-en-f3c11d2b7f",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
       "language": "en",
-      "date": "2026-12-28",
-      "title": "Bangladesh orders J-10CE in export success for China",
-      "summary": "Bangladesh orders J-10CE in export success for China FlightGlobal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMV9EODlhekE0VkRMSUhRNWhlR3JuWEZJWUVtd3Y3d2F5emtLUkRqYlhUSnZ3UnJBYjNWb003aklPUzF1QXZiekxOVW9nS3l2YVRmc0ppUE9Cc05NWngzaWZNMXRtT09NOHZhZ1pFMVYwQ05MSXFZSVNyOGRRRktDcmMyZnVRSkN4Njl0Si1MQlA4MkM3bGcxLWxjMlAzdGs?oc=5",
+      "date": "2026-12-26",
+      "title": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda",
+      "summary": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGJDUmNXNE5RWUsyTDhzVlJJY3FBNldELWdTMl8xZTk4QTJjQ1BLeEJQQmhmRjFxeHVZMjdvS3NVMUQ1NEpEcGQ5eHB5TkJTNzhqQlNKamFvLWN2c3FlSFh2dG41bFVXekxPbU9NVGVHVnhnMGlTRGRBQWVzdXFiVnM1YWt3M1FWNGdNdVlvMHUxWFI3dl9hUWJlV05kb3hBUWZZOW1pMA?oc=5",
       "bcsTags": [
         "Economy & Banking",
-        "International Affairs",
         "Bangladesh Affairs"
       ]
     },
@@ -278,6 +277,21 @@
       ]
     },
     {
+      "id": "ca-world-un-4214196578",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-23",
+      "title": "5 Wins for Climate and Environment in 2026",
+      "summary": "5 Wins for Climate and Environment in 2026 UNU | United Nations University",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43Y1JNMTNLMnoxR2FBZ28xbzhBbFZ5WWFhQzNUOTRfd25iYzd5QmNyY1lXeWxHYmJsQTJWd2QxQlJMdzZ6Zk9PR1I2NEVGNzBoM0FFVlpBZEZtWi1fZXJUWDJrTUFVdkVHbFFiRHhlSFo?oc=5",
+      "bcsTags": [
+        "International Affairs",
+        "Environment & Climate",
+        "Society & Education"
+      ]
+    },
+    {
       "id": "ca-world-un-6bea0c66ae",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -302,21 +316,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
       "bcsTags": [
         "Economy & Banking"
-      ]
-    },
-    {
-      "id": "ca-world-un-4214196578",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "5 Wins for Climate and Environment in 2026",
-      "summary": "5 Wins for Climate and Environment in 2026 UNU | United Nations University",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43Y1JNMTNLMnoxR2FBZ28xbzhBbFZ5WWFhQzNUOTRfd25iYzd5QmNyY1lXeWxHYmJsQTJWd2QxQlJMdzZ6Zk9PR1I2NEVGNzBoM0FFVlpBZEZtWi1fZXJUWDJrTUFVdkVHbFFiRHhlSFo?oc=5",
-      "bcsTags": [
-        "International Affairs",
-        "Environment & Climate",
-        "Society & Education"
       ]
     },
     {
@@ -354,33 +353,6 @@
       "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
       "summary": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled ABC News - Breaking News, Latest News and Videos",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-      "bcsTags": [
-        "Science & ICT"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-271a083af0",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-21",
-      "title": "More than 80 experts to convene at Frontiers Science House in Davos on real solutions for planetary challenges",
-      "summary": "More than 80 experts to convene at Frontiers Science House in Davos on real solutions for planetary challenges Frontiers",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSlNXQWxDdXphZlppN1ZXUVBTMjBtbW1RekJVd01rOXpYUGJNd3MwaFNpcUpKRXBsS3dqSFB2R09NQklGbU9VUzlPTUxMN3Z0Sy1wOGFtMzdXR1hDa0szM29JdlBKWXRVX3h6aHgzRTNOajBzeEVCLU51VjJ5Rll1YkxXSTZoWXdHcDNyWFo3Tk1WVXJud3pQcTBOMHk0UzctMjE2LUJwNWRvOHNGOGY5eEtMaFRaZThJYXFJX0dtRGRiR2pYLW9kTUtaWmhMMXlWYlkwRm16VVJ0RWstUUJSUWI5azYwcHh2OEE?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-9b8104123a",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "What nuclear arms control teaches us about setting verifiable limits on AI development",
-      "summary": "What nuclear arms control teaches us about setting verifiable limits on AI development Fortune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb1VLWEwwYXFtREh6ay1ZYm54WTBEX3A0NnUyRy1ZTkxQMG4xSk0wa1FlYTU5T1YtNkM1ZS1MakF5YzhudDMyaEhKdmpOS0hPd0EtUDBNNHA4SzZMRkxmcVp6aHBGbW9pRkEtWjdma1ExTVhzYllvYm9aOXpOTk5fSlZZWUR4MlRHSWlZemhqMms?oc=5",
       "bcsTags": [
         "Science & ICT"
       ]
@@ -426,6 +398,20 @@
       ]
     },
     {
+      "id": "ca-sci-sports-c97a5df679",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-28",
+      "title": "'You're telling me the FIFA Peace Prize winner started another war?': Donald Trump mocked after Cuba strikes",
+      "summary": "'You're telling me the FIFA Peace Prize winner started another war?': Donald Trump mocked after Cuba strikes thecomeback.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0kzbktHMW1zanJObGJrX2c2VlNYREh4QXMzM0VfaFl0QjRzN0hlaXlETTd0dDU3YUEteGl4YmlpMTZkZThPNFNSeklLdm1LOXVjNWlJNGJWWXVpUzdmRVNtcFhXcDVwNmxhWmtWeFFKNm5RNHZXSzhtMU9lZGlfY2hLWE40ZjlLeFZreGstOUtiWDNsei1VeGpIN1lSVkR1RS1XUEk2UzQ3YzdwODlpbUVfalZDU08yanFkLWVuWHExR0lQaUZvaGhwT1k2Q2NrS2V3eQ?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
       "id": "ca-sci-sports-2bf5658e9c",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -450,6 +436,19 @@
       "bcsTags": [
         "Science & ICT",
         "Society & Education"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-cb88c8b514",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-24",
+      "title": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención'",
+      "summary": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención' 懂球帝",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZM2JiUHhqR2hWVVlYNGlJcjNXS1Vpb2p3OEJmNkxsSzcyQ0E1cFpXQ3lBa0k5WU9lTUloQzc2NmRFNUlCcHpNWlBpWVdTYVU?oc=5",
+      "bcsTags": [
+        "International Affairs"
       ]
     }
   ]

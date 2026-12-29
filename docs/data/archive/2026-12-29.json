@@ -1,0 +1,125 @@
+[
+  {
+    "id": "tbs-thoughts-2a38564bc2",
+    "date": "2026-12-29",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Can AI bridge the gap between the internet's dark population and meaningful connectivity?",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 00:11:03 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWXRxTlIwY25lMnpDUTAtb0FHVHJXQnpnUDVjWkZKbGYyUG9lNXY3Y2hmMmo5TUVjVF9VT2p5YjhSTFl3YlFTOTBlVWw0cFY2bUZ5TDFEakY4bUpFaGZQQ0t0SkRETXpwelRmeG5UM3JPUmVxSjRHamIxemoydVl6MDAycDdiUG9EM21BY1JKVVhVeWpWcV93LS1qQVZzY1JONHRkYUktNF9sQVIyaGhSWHoySmtlTVpKcU93aA?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Can AI bridge the gap between the internet's dark population and meaningful connectivity? The Business Standard",
+        "bn": "AI কি ইন্টারনেটের অন্ধকার জনসংখ্যা এবং অর্থপূর্ণ সংযোগের মধ্যে ব্যবধান পূরণ করতে পারে? বিজনেস স্ট্যান্ডার্ড"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Can AI bridge the gap between the internet's dark population and meaningful connectivity?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Can AI bridge the gap between the internet's dark population and meaningful connectivity?\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Can AI bridge the gap between the internet's dark population and meaningful connectivity?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Can AI bridge the gap between the internet's dark population and meaningful connectivity?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Can AI bridge the gap between the internet's dark population and meaningful connectivity? The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-d4d7883a75",
+    "date": "2026-12-29",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 00:02:30 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "bn": "হাসিনার ব্যর্থ স্বদেশ প্রত্যাবর্তন আওয়ামী লীগের প্রতি ভারতের ঝুঁকিপূর্ণ বাজির বহিঃপ্রকাশ ঘটিয়েছে এবং ঢাকার সাথে সম্পর্কের অবনতি ঘটায়।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Hasina's foiled homecoming tests India's gamble on Bangladesh\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Hasina's foiled homecoming tests India's gamble on Bangladesh\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Hasina's foiled homecoming tests India's gamble on Bangladesh\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

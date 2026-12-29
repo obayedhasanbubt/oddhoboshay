@@ -1,0 +1,63 @@
+[
+  {
+    "id": "financial-express-4c2a40ba77",
+    "date": "2026-12-19",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Repeat cadre selection in BCS must be banned",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 19 Dec 2026 18:03:16 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTc2WXhzeXdYWWJ0cGFmQVZIenFFSU9qem03cUVSTjlMUmVyQUIwcFV3b2JpMVd1WHJMYzVZYUhoV0swVUhjdHJyY3hwVm5CUUdOZ0ExVXU5c2N1MWdOR2R6RHZJc3hEQ3R4SWdHUTNfYjU5QTBzLXFlZ05RV2VBRXBsdVFyWEZkMDdsTWhIbzdtLWZCeG5halN5bXMtWVNYZ3hPdnBmMzYwZ9IBtgFBVV95cUxNNzdkblhTMXE0VW5mRnFjZERnZnM2WE4yb3lDdkdIRTRDY2hnUnA2eWN3c1BuYjVkVktuUlR5V3laZ1BZRUFTZEtwdUstdHBUMm1YWkRrUlBTeVFHZ3o5UG1IZmE5dmVFc0pzQW00OXd3ZnZ4ajlKMllKdUFlNW9Za0ZBdm5xSVUtTXV6YWpYZUNqZ2htYlBzOGdnV2U0UFB5LW0xY05EMV9QbUZMc0VQaHB0T0RCZw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Repeat cadre selection in BCS must be banned The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Repeat cadre selection in BCS must be banned The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Repeat cadre selection in BCS must be banned\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Repeat cadre selection in BCS must be banned\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Repeat cadre selection in BCS must be banned\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Repeat cadre selection in BCS must be banned The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]
