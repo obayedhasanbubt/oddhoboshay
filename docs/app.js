@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v65', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v65', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v65', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v65', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v65', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v66', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v66', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v66', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v66', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v66', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1389,6 +1389,7 @@ function switchView(viewName, opts = {}) {
   if (viewName === 'written-archive' && window.CareerVivaWritten?.renderWritten) window.CareerVivaWritten.renderWritten();
   if (viewName === 'higher-study' && window.HigherStudyHub?.render) window.HigherStudyHub.render();
   if (viewName === 'exam-archive' && window.ExamArchiveHub?.render) window.ExamArchiveHub.render();
+  if (viewName === 'pdf-vault' && window.PdfVaultHub?.render) window.PdfVaultHub.render();
 
   if (window.StudyTools?.syncMobileBottomActive) window.StudyTools.syncMobileBottomActive(viewName);
 
@@ -1440,6 +1441,8 @@ window.addEventListener('popstate', (e) => {
     window.HigherStudyHub.restoreFromHistory(st);
   } else if (targetView === 'exam-archive' && window.ExamArchiveHub?.restoreFromHistory) {
     window.ExamArchiveHub.restoreFromHistory(st);
+  } else if (targetView === 'pdf-vault' && window.PdfVaultHub?.restoreFromHistory) {
+    window.PdfVaultHub.restoreFromHistory(st);
   }
 });
 
@@ -1704,6 +1707,10 @@ init();
 
 // Refresh & Logo Click always land cleanly on 👤 My Profile & Stats with all sidebar groups collapsed
 window.addEventListener('DOMContentLoaded', () => {
+  const pvBadge = document.getElementById('navPdfVaultCount');
+  if (pvBadge && window.PdfVaultHub?.getVaultSummary) {
+    pvBadge.textContent = String(window.PdfVaultHub.getVaultSummary().count || 0);
+  }
   const navEntry = performance.getEntriesByType?.('navigation')?.[0];
   const isReload = navEntry?.type === 'reload' || (performance.navigation && performance.navigation.type === 1);
   let forceProfile = false;

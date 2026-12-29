@@ -11,7 +11,7 @@
 (function () {
   'use strict';
 
-  const ASSET_VER = '20261229v65';
+  const ASSET_VER = '20261229v66';
   const PAGE_SIZE = 30;
 
   const BCS_YEAR_MAP = {

@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v65';
+  const ASSET_VER = '20261229v66';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -2201,6 +2201,11 @@
             <span class="small muted">১০০% ফ্রি • ১ ক্লিকে চালু</span>
           </div>
           <div class="prof-discover-grid">
+            <button type="button" class="prof-discover-card" data-jump-view="pdf-vault">
+              <span class="pd-ico">📄</span>
+              <strong>My Personal PDF Vault</strong>
+              <span class="small muted">${(window.PdfVaultHub?.getVaultSummary?.().count || 0)}টি PDF সেভ করা • পড়ুন ও কাস্টম এক্সাম দিন</span>
+            </button>
             <button type="button" class="prof-discover-card" data-jump-view="subject-care">
               <span class="pd-ico">🖍️</span>
               <strong>বই দাগিয়ে পড়ুন (২৫টি বই)</strong>
