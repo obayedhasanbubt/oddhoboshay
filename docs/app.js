@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v66', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v66', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v66', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v66', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v66', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v67', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v67', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v67', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v67', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v67', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1609,7 +1609,10 @@ $('#importBackupInput').addEventListener('change', async (e) => {
     return;
   }
   try {
-    const imported = JSON.parse(await file.text());
+    const imported = JSON.parse(await file.text(), (k, v) => {
+      if (k === '__proto__' || k === 'constructor' || k === 'prototype') return undefined;
+      return v;
+    });
     if (Array.isArray(imported.bookmarks)) {
       state.userState.bookmarks = imported.bookmarks
         .filter(id => typeof id === 'string' && id.length <= 120)
