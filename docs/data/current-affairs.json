@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-29T00:33:50.561Z",
+  "updatedAt": "2026-12-29T07:59:06.798Z",
   "count": 32,
   "items": [
-    {
-      "id": "ca-bd-bn-68df96c816",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-24",
-      "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
-      "summary": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZFRYNU5maGRoamxZUlFhUUlDLWR0YzdfTVBuNTlLM0tBb2RwZGtLckVJc09ackpCXzVjTElJYjE2aEFvdUNDUGQtUFI0dnMyQTJobmF1QlB2c3F6VG9z0gFkQVVfeXFMUERrSV93ZVRTUHdJcjZoYkdCV0pEUldhU21NbzRxeVVoWHZwRUpxYkVob1A4amZwa1c4eE1aSTNhRi02dkhNNDJTYnQyZE1VdlpGaHZoWGZqU3NpRjJmTUZwdVh6ZQ?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs"
-      ]
-    },
     {
       "id": "ca-bd-bn-0ee9a0afab",
       "scope": "Bangladesh",
@@ -71,6 +58,20 @@
       "bcsTags": [
         "Economy & Banking",
         "Science & ICT",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-bn-c81281c52d",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-28",
+      "title": "ব্যাংক ও মানি চেঞ্জার থেকে কেনার পরামর্শ বাংলাদেশ ব্যাংকের",
+      "summary": "ব্যাংক ও মানি চেঞ্জার থেকে কেনার পরামর্শ বাংলাদেশ ব্যাংকের Banglanews24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Xa0plcFlYSGtxSksteW9VV3I2UkhTN1RlVUx0QXhBNU4wc19hMzdiWTJlTGNIdnRqVXF5Tk0yNFhzNUZFUG8zS1pNb2swNEJpdXlUaXFZWW5zM2xPVVZDd0ZYeTZ1amFDZ2NkTFkxTHpYUkZURDFzZWwycw?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
@@ -177,20 +178,6 @@
       ]
     },
     {
-      "id": "ca-bd-en-e958aa8c44",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "Bangladesh Bank finds server flaws at 13 banks after attacks",
-      "summary": "Bangladesh Bank finds server flaws at 13 banks after attacks The Paypers",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG85U0w2SVA2Qldqa3VGV1IybVVsczVkNzFPVTVpRjZPQXZfMHFxUHNXb2VNWnVITzh6YnRhb1lCcjlTTTdESDhJQXFVOGl0SUJVQVR1VS1lNTNXaWpWc3BlOEJIMDFPcG0tSDZJd2lkcXVNWXVhNG1SdEdlTktsR1cxWlE3U05IWnBHeTQ1UG5NdTNOZjh0cUZFdGZfTzhqZjZQVHg4TGlpX3dzbFF4aDZn?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "Economy & Banking"
-      ]
-    },
-    {
       "id": "ca-bd-en-f3c11d2b7f",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
@@ -219,18 +206,33 @@
       ]
     },
     {
-      "id": "ca-bd-en-49d8e40e19",
+      "id": "ca-bd-en-83b772781a",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
       "language": "en",
-      "date": "2026-12-22",
-      "title": "12 banks targeted in cyberattacks, Bangladesh Bank to assess financial losses: Spokesperson",
-      "summary": "12 banks targeted in cyberattacks, Bangladesh Bank to assess financial losses: Spokesperson The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWdxWmtlNUhuajF2OTkyTlNzc2R1WDJMakNnckx2M01lWGFaaFBaUmE0azdvb3VtSm5MdWQ0Smw3MG5OMzNCSzhtVTNGdVY2eFI5S29EUEZVSjF0bWd1c292T3FJTEpzUUFJX3JuUG5CY2QwU3FUR21XakNJUVJRX1gzbTZsaXB4RldvZG9vcU9fb2RuQkFsMkMzcE1rdW9aTHlZMTBKTGlfVkNIYkhDWTg5QVd3MGRiRHU2dzBzTTQ?oc=5",
+      "date": "2026-12-28",
+      "title": "Bangladesh becomes third export customer for China’s J-10CE fighter",
+      "summary": "Bangladesh becomes third export customer for China’s J-10CE fighter Air Data News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQjA2V29IWlBrSEVFc0lxQVZVUWliVk9tZDJkbnB4cUFOOEtMVHNqbnZoZ0txLXB3NkEwSjBBQjJ6T0hHbWliTkU5bzhSLTR5ZGRMeV9zRVdsbFBwSEdrV2Y3TTNHRW9uVFVtTmxNREdDRkJqUWtUc1VtcTA3YnkyWnMza2R0dURua0g5ZUFhZ3lRZHFWQWh2YUFaanc?oc=5",
       "bcsTags": [
-        "Bangladesh Affairs",
         "Economy & Banking",
-        "Science & ICT"
+        "International Affairs",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-022e54f048",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-24",
+      "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+      "summary": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports South China Morning Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0dqbDRRaDdESkVWWlg4Vmp2S2U4dFlDOVpPb3ZJMGNLWXpXVlNmWWtmSEIxM2YwdUpDRzlseFBmS1hNaUlaNUNCTU9ESC12a3ZacHZVUnBFNFoxOVYyM2txM1c1VXdWSVNnXzZrSTM3aEQyRUpfSldfMDlQVHFCdnplSXFmRGkxVEtfVkNSYlJQUWtPVk9SLTNCSGRGekZRTmtjYnBtcE5XR1ZpN2wtQ1NIUjhjekNaN1E5ODFmNGhzV1JFYXfSAcYBQVVfeXFMTXBxdlZtLV9NRVQxaUhFWGZWX1VwcjBhbERYeWlBejhmMjkxVW9senBpbEtPMUlaN0NkUFluUDhWZWN2dE8wZGMyUUh3WkhpZ2NBX002UlJsb1FqTFBLYnYxa2NfYjZESlN3aUJ3dFlmcENmMEdKZWRjYzM1QUxWRHBZcEhIdE9ZcWptSmQ4ekp0TmpHRVhfZ2N2YTVHbFh1a3BGX2Y0OV9KZlVLU1FITHRETnJ6bGNDTlMxOWlyZTEwODZmMm1B?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "International Affairs",
+        "Bangladesh Affairs"
       ]
     },
     {
@@ -292,20 +294,6 @@
       ]
     },
     {
-      "id": "ca-world-un-6bea0c66ae",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-22",
-      "title": "West Bank and Gaza Strip: 2027 emergency and resilience requirements",
-      "summary": "West Bank and Gaza Strip: 2027 emergency and resilience requirements ReliefWeb",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEMyRG8xRmVRSVQzMzFqNm5aZHlfS1RKYnNZNXlJQWI2UFdYNnlLdml5czlaeUR2X1hSWXVSamNwaDVjalVUWUR1bFJ5dC0xNjZOTzRqcDd2MGtwNUR4SEFLRVV0YmxOM0lZUnpreUxlWVdCQ1BHbk9kVHFWSnNoaVZXUFlkV1lEdmo2YVRTcmJETFlhNHR6ejJCcHM0dmY4SGk0YUJpODAxOFhrZk9kTFBHS3ItUkNKbHdPNkFfZEtwcURwSEE?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "International Affairs"
-      ]
-    },
-    {
       "id": "ca-world-un-cde09fd0c3",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -345,6 +333,20 @@
       ]
     },
     {
+      "id": "ca-world-un-baed59ceeb",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-22",
+      "title": "Today’s top news: Occupied Palestinian Territory, Yemen, Democratic Republic of the Congo, South Sudan, Zambia, 2026 Humanitarian Response",
+      "summary": "Today’s top news: Occupied Palestinian Territory, Yemen, Democratic Republic of the Congo, South Sudan, Zambia, 2026 Humanitarian Response OCHA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGxGY0FVLW9razZURFZQY3dEQ3JrN25GQl9RZkpRQl9kU0JuS1oxQnh0bzFNVFMtR0lESjRGSEl6R043Yy0wdFhUelA0V1RMU2pqaUFkUi1BX01HblNNZ1p6SHlFV1VVTkRmSExHemFxaWk3YkVYMjgyb0FET1JDcFkwbXYtOVR5MDdjaUlhQTg2blJua0lWNnladzFmWTU1QklVZ1BlSXBzdDJoaHB3TXlrS2VaQ1pnUEE?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
       "id": "ca-sci-sports-04a1acb619",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -371,30 +373,44 @@
       ]
     },
     {
-      "id": "ca-sci-sports-14c1877d85",
+      "id": "ca-sci-sports-f864b427aa",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-23",
-      "title": "Claudia Sheinbaum | Education, Policies, & Biography",
-      "summary": "Claudia Sheinbaum | Education, Policies, & Biography Britannica",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWTJnTjdBajhlODR0bC1mMWd5dTAyUDVkSGVIRTI4T01SaVNmdVFreFJyY19oUGR0UWJTT3g1N0ZSM1IzWWgydW1aR2dHdzU1SDRnX2N3blNlNldNSFQ2SUdVS2Y?oc=5",
+      "date": "2026-12-29",
+      "title": "A search for seed 42 data flags a Nobel laureate’s paper; AI’s role remains unproven",
+      "summary": "A search for seed 42 data flags a Nobel laureate’s paper; AI’s role remains unproven dukagjini.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmhWZExHc0tDUXlLbVVoLWxLRk9ENlNaZ3ZxMkJJQkwwMHcyYV8xT1VpR1hJZzVMQjdJS0VmUkJlZ3l2VVRfU2tEZzJkT3hrbWxsN051YjRxYmk3R29RajVLQ2daZjd3VEIzYjgzUm11bzBuYTlpdlBtRmV1TS1qN0x0WTFZS0tId2o3NjVPSUtkdnlyTy1nOTFSZWJEQ21HRFVkZ0pOQ2Z3UQ?oc=5",
       "bcsTags": [
-        "Society & Education"
+        "Bangladesh Affairs",
+        "International Affairs"
       ]
     },
     {
-      "id": "ca-sci-sports-a27b2d2b7b",
+      "id": "ca-sci-sports-91c61f6c56",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-25",
-      "title": "Floods kill over a hundred in Congo, health ministry report shows",
-      "summary": "Floods kill over a hundred in Congo, health ministry report shows Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVXzFJNHhXV2tYd3d6Vk1zS2daMHFKZGxKekRmVUNyWjZJZkg4WDIzdnlUbWR6SlRKWEVZSjE5eENtVklaZnNJeU9PSXNTNmZuVXVXcHBhbmtUbk9MeDNIeWJoVFRNUUE?oc=5",
+      "date": "2026-12-22",
+      "title": "Pulitzer Prize",
+      "summary": "Pulitzer Prize Britannica",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tOGx4cnRwWXZ3U1NBbWNhNjBtMU1vMXFVWUdVWmhBdktIZ2N0S1NwelJSbGs4VG9rM1kxeGFrbDBrblczWGZiVXFZSTVCNWNiMnhIOHVsM0J3VmM?oc=5",
       "bcsTags": [
-        "Environment & Climate",
-        "Society & Education"
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-0c48bf7e3e",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-26",
+      "title": "At least 5 killed in coal mine blast in India, local media reports",
+      "summary": "At least 5 killed in coal mine blast in India, local media reports Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RMVNrR2ZWN1BmWllqdjFPUV92czNzQTRVbUhEZ2dUMWtWeE9yb1hpb2VwRFdQMWtyNFZFWDdMeFlFdXpjMGhRVjg5dDh1WkNtak1EZlBoaldiQXpqN2lDQmJza3prelE?oc=5",
+      "bcsTags": [
+        "International Affairs"
       ]
     },
     {
@@ -436,19 +452,6 @@
       "bcsTags": [
         "Science & ICT",
         "Society & Education"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-cb88c8b514",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-24",
-      "title": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención'",
-      "summary": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención' 懂球帝",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZM2JiUHhqR2hWVVlYNGlJcjNXS1Vpb2p3OEJmNkxsSzcyQ0E1cFpXQ3lBa0k5WU9lTUloQzc2NmRFNUlCcHpNWlBpWVdTYVU?oc=5",
-      "bcsTags": [
-        "International Affairs"
       ]
     }
   ]

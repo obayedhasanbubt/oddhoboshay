@@ -1,5 +1,64 @@
 [
   {
+    "id": "jugantor-bn-f0a8d1b4b3",
+    "date": "2026-12-27",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "সোমবার ৬ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 16:18:58 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoV1ZJaUEyTFRZS1B3cmIxTlFTdUdWV3BRREN0ajA1ME45cloxNmpEcUdRU2N4d2VQUFVzcjdLNkNDZG1tUUl6TUlMd0ZZMmh0RmFUbXhGaHdBU2xm?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সোমবার ৬ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না Jugantor",
+        "bn": "সোমবার ৬ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): সোমবার ৬ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সোমবার ৬ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সোমবার ৬ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সোমবার ৬ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "new-age-bd-08679edb6f",
     "date": "2026-12-27",
     "newspaperId": "new-age-bd",

@@ -1,5 +1,1421 @@
 [
   {
+    "id": "new-age-bd-b92cfafd4f",
+    "date": "2026-12-29",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "New Age | The Outspoken Daily",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 05:29:19 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNb29XWndzVGJXaGtsRlM5aGRyZkNfLS1zWlV6Ml96RlN6ZS1FX19Xc0hMeFpJRVVFTzhiTHVkV2hnaTRpY3ZyVVEtWmxVaTlBby04?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "New Age | The Outspoken Daily New Age BD",
+        "bn": "নতুন যুগ | স্পষ্টভাষী দৈনিক নিউ এইজ বিডি"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "New Age | The Outspoken Daily New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"New Age | The Outspoken Daily\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"New Age | The Outspoken Daily\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"New Age | The Outspoken Daily\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "New Age | The Outspoken Daily New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-ca8c16e4db",
+    "date": "2026-12-29",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Modi’s ambitions",
+    "author": "none@none.com (Khizar Niazi)",
+    "publishedAt": "Tue, 29 Dec 2026 06:32:49 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054497/modis-ambitions",
+    "readingMinutes": 3,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "PRIME Minister Narendra Modi is the longest serving PM of India after Jawaharlal Nehru and Indira Gandhi. He is a charismatic, populist leader, with a strong nationalist appeal, espoused by religion and an assertive vision of India’s place in the world.",
+        "bn": "জওহরলাল নেহেরু এবং ইন্দিরা গান্ধীর পর প্রধানমন্ত্রী নরেন্দ্র মোদি ভারতের সবচেয়ে দীর্ঘ সময় ধরে দায়িত্ব পালনকারী প্রধানমন্ত্রী। তিনি একজন ক্যারিশম্যাটিক, জনতাবাদী নেতা, একটি শক্তিশালী জাতীয়তাবাদী আবেদনের সাথে, ধর্মের দ্বারা অনুপ্রাণিত এবং বিশ্বে ভারতের অবস্থানের একটি দৃঢ় দৃষ্টিভঙ্গি।"
+      },
+      {
+        "original": "He nurtures grand ambitions to see India as a global power, with eyes eagerly set on the UNSC. Yet, his ambitious dreams remain elusive for a number of reasons: China and Pakistan, as well as India’s policy choices — strategic hedging between the US, Russia and China.",
+        "bn": "তিনি ভারতকে একটি বৈশ্বিক শক্তি হিসাবে দেখার মহান উচ্চাকাঙ্ক্ষা লালন করেন, আগ্রহের সাথে UNSC-তে চোখ রেখে। তবুও, তার উচ্চাভিলাষী স্বপ্নগুলি অনেক কারণে অধরা থেকে যায়: চীন এবং পাকিস্তান, সেইসাথে ভারতের নীতি পছন্দ - মার্কিন যুক্তরাষ্ট্র, রাশিয়া এবং চীনের মধ্যে কৌশলগত হেজিং।"
+      },
+      {
+        "original": "Multi-alignment, being pursued by him, is a double-edged sword which cuts both ways. Non-alignment is moribund. Today’s mantra is: ‘you are either with us or against us.’",
+        "bn": "বহু-সারিবদ্ধতা, তার দ্বারা অনুসরণ করা হচ্ছে, একটি দ্বি-ধারী তলোয়ার যা উভয় দিকেই কাটে। নন-এলাইনমেন্ট মরিবন্ড। আজকের মন্ত্র হল: ‘তুমি হয় আমাদের সাথে না হয় আমাদের বিপক্ষে’।"
+      },
+      {
+        "original": "China is India’s first and perhaps most enduring challenge. The confrontation, which started in 1962, culminated at Galwan in 2020.",
+        "bn": "চীন ভারতের প্রথম এবং সম্ভবত সবচেয়ে স্থায়ী চ্যালেঞ্জ। 1962 সালে শুরু হওয়া দ্বন্দ্বটি 2020 সালে গালওয়ানে শেষ হয়েছিল।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "PRIME Minister Narendra Modi is the longest serving PM of India after Jawaharlal Nehru and Indira Gandhi.",
+      "He is a charismatic, populist leader, with a strong nationalist appeal, espoused by religion and an assertive vision of India’s place in the world.",
+      "He nurtures grand ambitions to see India as a global power, with eyes eagerly set on the UNSC."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Modi’s ambitions\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "structural",
+        "uccharon": "স্ট্রাকচারাল (STRUK-cher-uhl)",
+        "pos": "adjective",
+        "bn": "কাঠামোগত",
+        "en": "Relating to the fundamental underlying system of an economy.",
+        "synonyms": [
+          "systemic",
+          "fundamental",
+          "institutional"
+        ],
+        "antonyms": [
+          "superficial",
+          "cosmetic",
+          "temporary"
+        ],
+        "bcsRef": "41st–46th BCS Written",
+        "example": "Without structural tax reforms, Bangladesh’s tax-to-GDP ratio stays low."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "He nurtures grand ambitions to see India as a global power, with eyes eagerly set on the UNSC."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The confrontation, which started in 1962, culminated at Galwan in 2020."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Modi sensed this soon and made conciliatory overtures, culminating in his surprise visit to Lahore on then prime minister Nawaz Sharif’s birthday in 2015, and attended his granddaughter’s wedding ceremony."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "And, significantly, it reminded Modi of Xi Jinping’s October 2019 unheeded suggestion that regional disputes needed trilateral engagement between China, India and Pakistan."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Modi’s ambitions\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Modi’s ambitions\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "PRIME Minister Narendra Modi is the longest serving PM of India after Jawaharlal Nehru and Indira Gandhi. He is a charismatic, populist leader, with a strong nationalist appeal, espoused by religion and an assertive vision of India’s place in the world.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-82efdd6c6d",
+    "date": "2026-12-29",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "The year of the sparrow",
+    "author": "none@none.com (Jawed Naqvi)",
+    "publishedAt": "Tue, 29 Dec 2026 08:54:42 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054498/the-year-of-the-sparrow",
+    "readingMinutes": 5,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "THIS is a name one has invented for 2026, an eventful and decisive outgoing year. It’s applause for the sparrow’s spunk, spurred by the vicious US attack launched against a tiny country that Harper Lee might have called a mockingbird in the neighbourhood — the widely admired, musical and fun-loving island nation of Cuba.",
+        "bn": "এটি এমন একটি নাম যা 2026-এর জন্য উদ্ভাবন করেছে, একটি ঘটনাবহুল এবং নির্ণায়ক বহির্গামী বছর। এটি চড়ুইয়ের স্পঙ্কের জন্য সাধুবাদ, একটি ক্ষুদ্র দেশের বিরুদ্ধে মার্কিন যুক্তরাষ্ট্রের আক্রমণের দ্বারা উদ্বুদ্ধ যা হার্পার লি হয়তো আশেপাশে একটি মকিংবার্ড বলে ডাকতেন - কিউবার ব্যাপকভাবে প্রশংসিত, বাদ্যযন্ত্র এবং মজাদার-প্রেমময় দ্বীপ রাষ্ট্র।"
+      },
+      {
+        "original": "Its medical system is so legendary that doctors parachuted aid to bail out distant countries from terrible fortunes. Even Pakistan, which, unlike Cuba, was never part of the Soviet orbit, benefited from its munificence. Cuba sent large-scale humanitarian and medical aid in October 2005, following the devastating Kashmir earthquake.",
+        "bn": "এর চিকিৎসা ব্যবস্থা এতটাই কিংবদন্তি যে ডাক্তাররা দূরবর্তী দেশগুলিকে ভয়ানক ভাগ্য থেকে বাঁচাতে প্যারাশুট সাহায্য করে। এমনকি পাকিস্তান, যেটি কিউবার মতন, কখনোই সোভিয়েত কক্ষপথের অংশ ছিল না, তার দানশীলতা থেকে উপকৃত হয়েছিল। কিউবা 2005 সালের অক্টোবরে কাশ্মীরের বিধ্বংসী ভূমিকম্পের পর বড় আকারের মানবিক ও চিকিৎসা সহায়তা পাঠায়।"
+      },
+      {
+        "original": "It’s a faded memory today, but the first group of doctors from Cuba’s Henry Reeve International Contingent arrived after a personal call between president Pervez Musharraf and Cuban president Fidel Castro. During the mission, more than 2,400 doctors and paramedical staff set up 32 field hospitals and two aid camps across northern Pakistan and Azad Kashmir, and sent hundreds of tonnes of medicine and surgical equipment.",
+        "bn": "এটি আজ একটি বিবর্ণ স্মৃতি, কিন্তু কিউবার হেনরি রিভ ইন্টারন্যাশনাল কন্টিনজেন্টের ডাক্তারদের প্রথম দল প্রেসিডেন্ট পারভেজ মোশাররফ এবং কিউবার প্রেসিডেন্ট ফিদেল কাস্ত্রোর মধ্যে একটি ব্যক্তিগত কলের পরে এসেছিলেন। মিশনের সময়, 2,400 এরও বেশি ডাক্তার এবং প্যারামেডিক্যাল স্টাফ উত্তর পাকিস্তান এবং আজাদ কাশ্মীর জুড়ে 32টি ফিল্ড হাসপাতাল এবং দুটি সাহায্য শিবির স্থাপন করেছিল এবং কয়েকশ টন ওষুধ ও অস্ত্রোপচারের সরঞ্জাম পাঠিয়েছিল।"
+      },
+      {
+        "original": "They treated more than 1.7 million patients and performed over 14,500 surgeries. Today, in the wake of a heartless US siege imposed since the start of the Trump presidency, Cuban doctors are performing critical surgeries under mobile phone lights.",
+        "bn": "তারা 1.7 মিলিয়নেরও বেশি রোগীদের চিকিত্সা করেছে এবং 14,500 টিরও বেশি অস্ত্রোপচার করেছে। আজ, ট্রাম্পের প্রেসিডেন্সি শুরু হওয়ার পর থেকে আরোপিত হৃদয়হীন মার্কিন অবরোধের পরিপ্রেক্ষিতে, কিউবার ডাক্তাররা মোবাইল ফোনের আলোতে গুরুতর অস্ত্রোপচার করছেন।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Governance & Law",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "THIS is a name one has invented for 2026, an eventful and decisive outgoing year.",
+      "It’s applause for the sparrow’s spunk, spurred by the vicious US attack launched against a tiny country that Harper Lee might have called a mockingbird in the neighbourhood — the widely admired, musical and fun-loving island nation of Cuba.",
+      "Its medical system is so legendary that doctors parachuted aid to bail out distant countries from terrible fortunes."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"The year of the sparrow\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Governance & Law, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "contingent",
+        "uccharon": "কনটিনজেন্ট (kuhn-TIN-juhnt)",
+        "pos": "adjective",
+        "bn": "শর্তসাপেক্ষ / নির্ভরশীল",
+        "en": "Subject to chance; occurring only if certain conditions are met.",
+        "synonyms": [
+          "dependent",
+          "conditional",
+          "reliant",
+          "provisional"
+        ],
+        "antonyms": [
+          "independent",
+          "unconditional",
+          "certain"
+        ],
+        "bcsRef": "Oxford C2 / BB / IBA",
+        "example": "IMF loan tranches are contingent upon meeting fiscal reform targets."
+      },
+      {
+        "word": "exemplary",
+        "uccharon": "এগজেম্পলারি (ig-ZEM-pluh-ree)",
+        "pos": "adjective",
+        "bn": "অনুকরণীয় / দৃষ্টান্তমূলক",
+        "en": "Serving as a desirable model; very good.",
+        "synonyms": [
+          "model",
+          "admirable",
+          "commendable",
+          "ideal"
+        ],
+        "antonyms": [
+          "deplorable",
+          "unworthy",
+          "flawed"
+        ],
+        "bcsRef": "Oxford C1 / IELTS / BCS",
+        "example": "Exemplary punishment deters highway traffic violations."
+      },
+      {
+        "word": "sovereignty",
+        "uccharon": "সভরেন্টি (SOV-rin-tee)",
+        "pos": "noun",
+        "bn": "সার্বভৌমত্ব",
+        "en": "Supreme independent authority of a state to govern itself.",
+        "synonyms": [
+          "autonomy",
+          "independence",
+          "self-rule"
+        ],
+        "antonyms": [
+          "subjugation",
+          "dependence"
+        ],
+        "bcsRef": "10th–45th BCS Constitution",
+        "example": "UN Charter Article 2 upholds the sovereign equality of all states."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "THIS is a name one has invented for 2026, an eventful and decisive outgoing year."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Its medical system is so legendary that doctors parachuted aid to bail out distant countries from terrible fortunes."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Even Pakistan, which, unlike Cuba, was never part of the Soviet orbit, benefited from its munificence."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Cuba sent large-scale humanitarian and medical aid in October 2005, following the devastating Kashmir earthquake."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "During the mission, more than 2,400 doctors and paramedical staff set up 32 field hospitals and two aid camps across northern Pakistan and Azad Kashmir, and sent hundreds of tonnes of medicine and surgical equipment."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The year of the sparrow\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The year of the sparrow\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "THIS is a name one has invented for 2026, an eventful and decisive outgoing year. It’s applause for the sparrow’s spunk, spurred by the vicious US attack launched against a tiny country that Harper Lee might have called a mockingbird in the neighbourhood — the widely admired, musical and fun-loving island nation of Cuba.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-29d3592acf",
+    "date": "2026-12-29",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Our founder, our image",
+    "author": "none@none.com (Arifa Noor)",
+    "publishedAt": "Tue, 29 Dec 2026 08:49:48 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054499/our-founder-our-image",
+    "readingMinutes": 6,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "THIS last week of 2026 has not been short of events — domestic, regional, and international. Nevertheless, many on TV and in print made time and space to talk about Quaid-i-Azam Mohammad Ali Jinnah, as this year also marked his 150th birth anniversary.",
+        "bn": "2026-এর শেষ সপ্তাহে কিছু ঘটনা ঘটেনি — দেশীয়, আঞ্চলিক এবং আন্তর্জাতিক। তবুও, টিভিতে এবং ছাপায় অনেকেই কায়েদ-ই-আজম মোহাম্মদ আলী জিন্নাহ সম্পর্কে কথা বলার জন্য সময় এবং স্থান তৈরি করেছেন, কারণ এই বছরও তার 150 তম জন্মবার্ষিকী ছিল।"
+      },
+      {
+        "original": "The government held a celebratory event , despite the tragic attack in KP. As that didn’t seem sufficient homage, the cabinet then flew to Karachi and held a meeting in front of the mausoleum of the father of the nation. One can only wonder if the grand gesture would have impressed the man whose presumed views about the current state of Pakistan we never stop pontificating about.",
+        "bn": "কেপিতে মর্মান্তিক হামলা সত্ত্বেও সরকার একটি উদযাপন অনুষ্ঠানের আয়োজন করেছে। এটি পর্যাপ্ত শ্রদ্ধা নিবেদন না হওয়ায়, মন্ত্রিসভা তারপর করাচিতে উড়ে যায় এবং জাতির পিতার সমাধির সামনে একটি সভা করে। কেউ কেবল আশ্চর্য হতে পারে যে এই মহান অঙ্গভঙ্গিটি সেই ব্যক্তিকে মুগ্ধ করতে পারে যার পাকিস্তানের বর্তমান অবস্থা সম্পর্কে ধারণা করা দৃষ্টিভঙ্গি সম্পর্কে আমরা কখনই কথা বলা বন্ধ করি না।"
+      },
+      {
+        "original": "Indeed, any occasion to discuss the founder of the nation inevitably leads to a discussion of Pakistan today and how he perhaps would not have approved. This is about as eternal a debate as the one on his many qualities: his incorruptible nature, his speaking skills, his success as a lawyer. The list is not short. Thirty years in journalism and the focus of this debate has changed little, punctuated only occasionally by discussion on the actual history. But I speak of journalism or the media; in this field, history is second to current events.",
+        "bn": "প্রকৃতপক্ষে, জাতির প্রতিষ্ঠাতাকে নিয়ে আলোচনা করার যে কোনো উপলক্ষ অনিবার্যভাবে আজকের পাকিস্তানের আলোচনার দিকে নিয়ে যায় এবং তিনি কীভাবে অনুমোদন করতেন না। এটি তার অনেক গুণাবলীর মতোই একটি চিরন্তন বিতর্ক: তার অক্ষয় প্রকৃতি, তার কথা বলার দক্ষতা, আইনজীবী হিসাবে তার সাফল্য। তালিকা ছোট নয়। সাংবাদিকতায় ত্রিশ বছর এবং এই বিতর্কের কেন্দ্রবিন্দু সামান্য পরিবর্তিত হয়েছে, শুধুমাত্র প্রকৃত ইতিহাস নিয়ে আলোচনার মাধ্যমে মাঝে মাঝে বিরামচিহ্নিত। কিন্তু আমি সাংবাদিকতা বা মিডিয়ার কথা বলি; এই ক্ষেত্রে, ইতিহাস বর্তমান ঘটনা দ্বিতীয়."
+      },
+      {
+        "original": "While the discussions in my field have remained rather unimaginative and even static, the image of Jinnah has not. If I glance back at my school days, the Jinnah projected was the Quaid-i-Azam, an austere, ascetic personality dressed in a sherwani and cap. This image was ubiquitous, and little else was on display. Admittedly, the tender years meant one knew little history beyond what school and PTV chose to tell us; perhaps more precocious youngsters were aware then of Stanley Wolpert’s biography, which was banned in Pakistan at the time. Of course, now it is mandatory reading for anyone interested in the country and its founder.",
+        "bn": "যদিও আমার ক্ষেত্রের আলোচনাগুলি বরং অকল্পনীয় এবং এমনকি স্থির থেকেছে, জিন্নাহর ইমেজ নেই। আমি যদি আমার স্কুলের দিনগুলিতে ফিরে তাকাই, জিন্নাহ যে কায়েদে আজমকে প্রজেক্ট করেছিলেন, তিনি ছিলেন শেরওয়ানি এবং টুপি পরিহিত একজন কঠোর, তপস্বী ব্যক্তিত্ব। এই চিত্রটি সর্বব্যাপী ছিল এবং অন্য কিছু প্রদর্শনে ছিল। স্বীকার্য, কোমল বছর মানে স্কুল এবং পিটিভি আমাদের যা বলতে বেছে নিয়েছে তার বাইরে কেউ খুব কম ইতিহাস জানত; তখন সম্ভবত আরও অকাল যুবকরা স্ট্যানলি ওলপার্টের জীবনী সম্পর্কে সচেতন ছিল, যা সেই সময়ে পাকিস্তানে নিষিদ্ধ ছিল। অবশ্যই, এখন এটি দেশ এবং এর প্রতিষ্ঠাতা সম্পর্কে আগ্রহী যে কেউ পড়া বাধ্যতামূলক।"
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law",
+      "Economy & Banking",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "THIS last week of 2026 has not been short of events — domestic, regional, and international.",
+      "Nevertheless, many on TV and in print made time and space to talk about Quaid-i-Azam Mohammad Ali Jinnah, as this year also marked his 150th birth anniversary.",
+      "The government held a celebratory event , despite the tragic attack in KP."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Our founder, our image\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law, Economy & Banking, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "austere",
+        "uccharon": "অস্টিয়ার (aw-STEER)",
+        "pos": "adjective",
+        "bn": "কঠোর / অনাড়ম্বর / কৃচ্ছ্রসাধনমূলক",
+        "en": "Severe or strict in manner; having no comforts or luxuries.",
+        "synonyms": [
+          "strict",
+          "severe",
+          "frugal",
+          "spartan"
+        ],
+        "antonyms": [
+          "lavish",
+          "luxurious",
+          "ornate",
+          "indulgent"
+        ],
+        "bcsRef": "35th & 43rd BCS",
+        "example": "Governments adopt austere budgets to contain sovereign debt."
+      },
+      {
+        "word": "ubiquitous",
+        "uccharon": "ইউবিকুইটাস (yoo-BIK-wi-tuhs)",
+        "pos": "adjective",
+        "bn": "সর্বব্যাপী / সব জায়গায় বিদ্যমান",
+        "en": "Present, appearing, or found everywhere.",
+        "synonyms": [
+          "omnipresent",
+          "pervasive",
+          "universal",
+          "all-pervading"
+        ],
+        "antonyms": [
+          "rare",
+          "scarce",
+          "uncommon"
+        ],
+        "bcsRef": "36th & 44th BCS",
+        "example": "Mobile financial services have become ubiquitous across rural Bangladesh."
+      },
+      {
+        "word": "fastidious",
+        "uccharon": "ফাস্টিডিয়াস (fa-STID-ee-uhs)",
+        "pos": "adjective",
+        "bn": "অত্যন্ত খুঁতখুঁতে / রুচিশীল",
+        "en": "Very attentive to and concerned about accuracy and detail.",
+        "synonyms": [
+          "meticulous",
+          "scrupulous",
+          "fussy",
+          "particular"
+        ],
+        "antonyms": [
+          "careless",
+          "sloppy",
+          "indifferent"
+        ],
+        "bcsRef": "34th & 41st BCS",
+        "example": "Pharmaceutical exports demand fastidious quality control."
+      },
+      {
+        "word": "consensus",
+        "uccharon": "কনসেনসাস (kuhn-SEN-suhs)",
+        "pos": "noun",
+        "bn": "সর্বসম্মতি / ঐকমত্য",
+        "en": "General agreement among stakeholders or nations.",
+        "synonyms": [
+          "accord",
+          "harmony",
+          "unanimity",
+          "concurrence"
+        ],
+        "antonyms": [
+          "discord",
+          "dissent",
+          "conflict"
+        ],
+        "bcsRef": "34th & 44th BCS",
+        "example": "National consensus is essential for enduring constitutional reforms."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "THIS last week of 2026 has not been short of events — domestic, regional, and international."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Indeed, any occasion to discuss the founder of the nation inevitably leads to a discussion of Pakistan today and how he perhaps would not have approved."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Thirty years in journalism and the focus of this debate has changed little, punctuated only occasionally by discussion on the actual history."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "While the discussions in my field have remained rather unimaginative and even static, the image of Jinnah has not."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Admittedly, the tender years meant one knew little history beyond what school and PTV chose to tell us; perhaps more precocious youngsters were aware then of Stanley Wolpert’s biography, which was banned in Pakistan at the time."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Our founder, our image\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Our founder, our image\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "THIS last week of 2026 has not been short of events — domestic, regional, and international. Nevertheless, many on TV and in print made time and space to talk about Quaid-i-Azam Mohammad Ali Jinnah, as this year also marked his 150th birth anniversary.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "daily-sun-bd-34b7755dd8",
+    "date": "2026-12-29",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 06:20:14 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnFzNDZmd19lemRxQnUtLXRqdWh5Zk1KdVRJZ3VIaWw4Y2lSaDZYWTJjaWtuX3RfX29uaUc4UHNnRmFFVnhaellXd1hHQmZ3dWVsdEdqTnhXckdyQ1A1NEhrVEpVU3RWa3Zud3RwdGl6bmh4SS1EVjBrQWUyaTU3amcwZkZuR1pvcmtYbmVYRFBTb0xKbXlJcFpyRE1OUVNk?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary Daily Sun",
+        "bn": "এনএসআই-এর 54তম প্রতিষ্ঠাবার্ষিকী ডেইলি সান-এ তিনি বলেছেন, বহিষ্কৃত ফ্যাসিবাদের পুনঃপ্রতিষ্ঠার অনুমতি দেওয়া হবে না"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary Daily Sun"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary Daily Sun"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The reinstatement of expelled fascism will not be permitted, he says at NSI's 54th founding anniversary Daily Sun",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "samakal-bn-d1613acd0f",
+    "date": "2026-12-29",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "বিশৃঙ্খলাই নেতানিয়াহুর ভরসা",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 01:26:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxQOThHV0pxYTVRUW1WMmExRV9Oa1JNcWVJM3RqTFZCUnJ6MHNlQ0JISnQtMExLMzRuX19tTUs1SDB5c0ZmX09IZldrVXM5eXRFLVdzeVFPc3BkUzNqSHFpcm91T3VWUEN5NEJxdFhMRXJNU1RadkRLZllDYTZpbTVxNU1HVDZObXpzMVo3NnZDa1lIbTlUcGlUQ05zeUVUSEtyVWhuNHJxQVBseHgyQlBhdDRzRzhmVmRTRzVIZGc2eDg1QkRZZVBaX2d3SmdnMHNKYzlYWnZKNkx5TGMzal81TEZZVE9UWXFEYTZYb1RNcE9JcVA0ekNaYVZKR2ptSFhkNTJ5UjZ4TGVnZFluRG9zaHV0WnF4MlRRNnpJaE1PNHFzX1ZJLTBKTnNtVmk4QmdicGJmVmFEcEd2U3ZfWWFTVE5VTC0wWnV2OUZ0b21XaVhEUVB3TkhVOEVuUVVWa0pNUkhXQ2lNS0R1OXZPY0ZzTkMxMGwxY0hDbWlJb0R0SWlQd21weHQwUGl5R1lkaVV4?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বিশৃঙ্খলাই নেতানিয়াহুর ভরসা SAMAKAL",
+        "bn": "বিশৃঙ্খলাই নেতানিয়াহুর ভরসা SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): বিশৃঙ্খলাই নেতানিয়াহুর ভরসা",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বিশৃঙ্খলাই নেতানিয়াহুর ভরসা SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বিশৃঙ্খলাই নেতানিয়াহুর ভরসা\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বিশৃঙ্খলাই নেতানিয়াহুর ভরসা\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-7f18f6ba50",
+    "date": "2026-12-29",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "আত্মঘাতী আয়োজন পরিহার্য",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 01:29:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNQWxTWDRlVmtnREp5NWx1TTZNNTdWVlZiWXFlYVd3bVlkd3p5UzE4alNkWFJCY0RTUGo2bzI5cGlTRGpITk9yaXdlYzVnWTV3elFQOE9KNjFrRWx2QzB0ckxMVWZybkJYNm1KQnVicDdWSVdhVUNzZk91cUpHM2tISzd4Q2lvSXJfQWRZaGhlblhmSWpIVXdrUUtxSktqU3RjcDEtcUEzSUhQa0RKSzJFMG9TYktERlVieDZRelczekhBcjZBTXNQdkZFMG5FZFdaYlRCRGNDQU4yN3VEQzFPSWpQQ0phQ1p5YnJKdk56eG1LQ0lUdG5pc2dIdXlOSG1ZdkxqeUZjbVplX3llRXBtbVZEZFdhRHgzMjE2NVNOUlhyel9tTDBoVGhuTXU2akFFZnZVMVNibmx3djI0dEtlbEpBYXRUWFM2Sks3QWszWE45Y09r?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "আত্মঘাতী আয়োজন পরিহার্য SAMAKAL",
+        "bn": "আত্মঘাতী আয়োজন পরিহার্য SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): আত্মঘাতী আয়োজন পরিহার্য",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "আত্মঘাতী আয়োজন পরিহার্য SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"আত্মঘাতী আয়োজন পরিহার্য\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"আত্মঘাতী আয়োজন পরিহার্য\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "tbs-thoughts-2cbbb8cea0",
+    "date": "2026-12-29",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Deal on J-10CEs rattles nerves, not strategic balance",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 04:45:47 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1o5dVJHZ0xzbk5MckVLMXpBdGlMU1pKZzZwT2VDcUpLbVd2dlIxbFhwbkZ2YzR1aTZ1YlQzZ1pMdi01SUdQWXBSRVc2U1ByR19hSmZzcjlNVXJ2M2gyM0NVYjVjNDlQaDMwSm4xcHRVcnNveFVDQkJpT1FpcmdmTm1tNlJ5cnczb1NPOG5fcGNEOU1p?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Deal on J-10CEs rattles nerves, not strategic balance The Business Standard",
+        "bn": "J-10CEs-এর ডিল স্নায়ুকে বিচলিত করে, কৌশলগত ভারসাম্য নয় দ্য বিজনেস স্ট্যান্ডার্ড"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Deal on J-10CEs rattles nerves, not strategic balance The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Deal on J-10CEs rattles nerves, not strategic balance\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Deal on J-10CEs rattles nerves, not strategic balance\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Deal on J-10CEs rattles nerves, not strategic balance\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Deal on J-10CEs rattles nerves, not strategic balance The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bangla-tribune-bn-ab15414afe",
+    "date": "2026-12-29",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 06:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOM2xWWmxfSEU1NFpIeEFUbGdwN2NrTllHYkR6eHN4dklxODBFc21DMHdYaHlQVXFVZTZkLXNiYVYxVXE2NFotMW9kRk5CQlV2OTEzX2E3cmtBaUpod3FZcW1iTExkaG9nRFVVRjNpbUZ1NTB5RU5iZm5KMHU3d0hicEJwSHhmbVh3dk8yVnA4U0pBeUVjSVNNdXBwSlFXMmdKN1ZLWWdocWtsWUMzTnNUYmhJZmMyaWhqaVFYNHNpZ0pXcTJwTVotZ0FJOGQzbDhoSWFURVZhYlNlelhJei1LOXh5QzRlOVZoc2QxQ2J5eFBtTW9vZFdMbTNBTFZia2xnV2ljLWlqcnpKOHZmUzREeHZPWi1hcm9Cank3bHk1cFF6eEZ5elFTX1otU0VWTl9oNlM5LTl2VlQwbm1aWkhfcFJiZlFMcTRYOEdjX2NOaGZFREJPMkE2UE1ianE0WDQtb3pWSlA5UERUNE9IMGIxR2t2YjI3MjlKb3gtM2UwdVp3d0t1aHJzamdZVmdNVjczbzNvQTVfeFNSaGEySDlxQ2t6aDZDUUZFVzFXQWc1NkVxNkVlZUk1M3U1WnRZWkNTNWsyV3FTTW9qNlhxdzBRLXN0S2xkaTlEdlN5UE9idUFxMEp5SHduUHVNUnEtYVFLcmltQ3VBdU5kcFNhNXRhRU5mT1FhdnNmRHdLT0ptZ3oxYTJNelprdW1EYW5UUGN5dFhudjRYc9IBrARBVV95cUxQMTdvYW5kSlJETzl1SjhPTXNoSlRiRTkxdC1DT2tVTnlDZHFMT24wQWlfUmtnNVhORW5tbk5VSV93VGtVUW1kU3lXTTJpZHhhN3RTSXVZQWxBa2tReXpWTEEzcDd6SENmbU16NlpTUHBhWHdPWHBVOWVxMkxuYnlJT2NRQTRRcGJ5ZGRBYmRZcVYzMGxzWjYyeGMwTG5tWWRfZ1h2aWwwQ2Z0bkwxbnAwZ01QSXg5MkVfVmtaaEdBWE5kTVJYUzZsVlFRVWx6MXFHUEhtUnBvZ3l1Z1dXamFRb1E4bTNmRlVFTExTc0lVZ0dTb3VPSG9NNzNGczhicjBaall2Vmwtam5FbC1XLWJKSnF5UWZONXloRGRKLWJkQTNNbmhqT1AxaGwzSVhTS0o0T3lqdGdCdUxSMGRqdVZkNWItV1dreERvUU8yeG45cXdyRG5hVzZSZzlNRHc5WUpwMjJxNEx2MWNJbDY5OHp4MExjU0lZSG9jUHRXRG9TaTdQdW5oNVlmbFZvNzVhUzZ5UkI2UTlvRk56eGxvMDVzY1UtZHJtYkpVSzlGMXZFa2UzaHNuT2NZLUhpMXYzUzF0eUVlWEhYSGpYTmQzbUNycHZfV0NKSWg1MGpGZC1UdWk5bzVwak5OTjRJbXFiYzBTNUthZnBIUEVjNjlWZmNLaGJsQUlxUFJRUEJscUIyNV9kcXlacGJnYjQ5aTVLQk5pdko5VllaUmQydndu?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি Bangla Tribune",
+        "bn": "শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি",
+      "Relevant for BCS Bangladesh Affairs preparation."
+    ],
+    "summaryBn": [
+      "শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি Bangla Tribune"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি Bangla Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"শেখ হাসিনাকে আশ্রয়, বাংলাদেশের সার্বভৌমত্ব ও ভারতের দ্বিমুখী নীতি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "nyt-opinion-b150e8a09f",
+    "date": "2026-12-29",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "‘Here We Go Again’: Anger After a U.S. Attack on Cuba",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 05:57:05 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.",
+        "bn": "পাঠকরা কিউবার উপর আমেরিকান আক্রমণের প্রতিক্রিয়া জানান, এটিকে ঐতিহাসিক প্রেক্ষাপটে রেখে। এছাড়াও: কীভাবে \"দ্য গিল্ডেড এজ\" কালো অভিজ্ঞতাকে প্রতিফলিত করে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Readers react to the American attack on Cuba, putting it in a historical context.",
+      "Also: How “The Gilded Age” reflects the Black experience."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"‘Here We Go Again’: Anger After a U.S. Attack on Cuba\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"‘Here We Go Again’: Anger After a U.S. Attack on Cuba\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"‘Here We Go Again’: Anger After a U.S. Attack on Cuba\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-e5773f5ab1",
+    "date": "2026-12-29",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Trump Attacked Cuba. What Now?",
+    "author": "Michael J. Bustamante, Lydia Polgreen, Daniel J. Wakin, Derek Arthur and Vishakha Darbha",
+    "publishedAt": "Tue, 29 Dec 2026 00:56:10 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.",
+        "bn": "একটি লাইভ কথোপকথনে, তিনজন মতামত প্রদানকারী কিউবার উপর মার্কিন হামলা এবং পরবর্তীতে কী হতে পারে তা বোঝান।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "In a live conversation, three Opinion contributors make sense of the U.S.",
+      "strikes on Cuba and what could come next."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Trump Attacked Cuba. What Now?\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Trump Attacked Cuba. What Now?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Trump Attacked Cuba. What Now?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-12f8b99566",
+    "date": "2026-12-29",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Mark Kelly: Time to Stop This Reckless President",
+    "author": "Mark Kelly",
+    "publishedAt": "Tue, 29 Dec 2026 06:00:04 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.",
+        "bn": "আমেরিকানরা কিউবার আক্রমণের জন্য ট্রাম্পের অর্ধ-বেকড যুক্তির চেয়েও বেশি প্রাপ্য।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Mark Kelly: Time to Stop This Reckless President\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Mark Kelly: Time to Stop This Reckless President\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Mark Kelly: Time to Stop This Reckless President\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-aae8e0008e",
+    "date": "2026-12-29",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 01:41:10 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+        "bn": "শীর্ষস্থানীয় ডেমোক্র্যাটরা বলছেন যে তারা স্ট্রাইকের জন্য ট্রাম্প প্রশাসনের ন্যায্যতা নিয়ে অসন্তুষ্ট এবং সামরিক তহবিল রোধ করার হুমকি দিয়েছেন।"
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Democrats push war powers measure after Trump's strikes on Cuba\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Democrats push war powers measure after Trump's strikes on Cuba\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Democrats push war powers measure after Trump's strikes on Cuba\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-9bcbeef0e2",
+    "date": "2026-12-29",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin",
+    "author": "Chris Mullin",
+    "publishedAt": "Tue, 29 Dec 2026 07:00:43 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/29/best-year-mp-diaries-parliament-2010",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "To my pleasant surprise, not only were they a publishing hit, but they allowed me to speak to audiences far greater than when I was in parliament",
+        "bn": "আমার আনন্দদায়ক বিস্ময়ের জন্য, তারা শুধুমাত্র একটি প্রকাশনা হিট ছিল না, কিন্তু তারা আমাকে শ্রোতাদের সাথে কথা বলার অনুমতি দিয়েছিল যখন আমি সংসদে ছিলাম তার চেয়ে অনেক বেশি"
+      },
+      {
+        "original": "Chris Mullin was Labour MP for Sunderland South from 1987 to 2010",
+        "bn": "ক্রিস মুলিন 1987 থেকে 2010 সাল পর্যন্ত সান্ডারল্যান্ড সাউথের লেবার এমপি ছিলেন"
+      },
+      {
+        "original": "There are other years I might have chosen. My election to parliament in 1987; the success in 1988 of the TV version of my first novel, A Very British Coup, which subsequently won four Baftas and an Emmy; the release of the Birmingham Six in 1991 – but those are all a bit predictable. Instead, I have chosen 2010, the year I retired from parliament.",
+        "bn": "আমি বেছে নিতে পারে অন্য বছর আছে. 1987 সালে সংসদে আমার নির্বাচন; 1988 সালে আমার প্রথম উপন্যাস A Very British Coup-এর টিভি সংস্করণের সাফল্য, যা পরবর্তীকালে চারটি বাফটা এবং একটি এমি জিতেছিল; 1991 সালে বার্মিংহাম সিক্সের মুক্তি - তবে সেগুলি কিছুটা অনুমানযোগ্য। পরিবর্তে, আমি 2010 নির্বাচন করেছি, যে বছর আমি সংসদ থেকে অবসর নিয়েছিলাম।"
+      },
+      {
+        "original": "As readers of Decline & Fall, the second of my four volumes of diaries, may recall, my decision to retire from parliament was accompanied by a great deal of angst. I had been an MP for 23 years. Outside my family, it was my whole life. Of course, I was well aware that there is a life outside parliament, but I wasn’t sure there would be any demand for my services. Besides, I still had two dependent children.",
+        "bn": "আমার চারটি খণ্ডের ডায়েরির দ্বিতীয়টি ডিক্লাইন অ্যান্ড ফল-এর পাঠকদের মনে হতে পারে, পার্লামেন্ট থেকে আমার অবসর নেওয়ার সিদ্ধান্তের সাথে অনেক ক্ষোভ ছিল। আমি 23 বছর এমপি ছিলাম। আমার পরিবারের বাইরে, এটি আমার পুরো জীবন ছিল। অবশ্যই, আমি ভাল করেই জানতাম যে সংসদের বাইরে একটি জীবন আছে, কিন্তু আমি নিশ্চিত ছিলাম না যে আমার পরিষেবাগুলির জন্য কোনও চাহিদা থাকবে। তাছাড়া, আমার তখনও দুটি নির্ভরশীল সন্তান ছিল।"
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "To my pleasant surprise, not only were they a publishing hit, but they allowed me to speak to audiences far greater than when I was in parliament Chris Mullin was Labour MP for Sunderland South from 1987 to 2010 There are other years I might have chosen.",
+      "My election to parliament in 1987; the success in 1988 of the TV version of my first novel, A Very British Coup, which subsequently won four Baftas and an Emmy; the release of the Birmingham Six in 1991 – but those are all a bit predictable.",
+      "Instead, I have chosen 2010, the year I retired from parliament."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Instead, I have chosen 2010, the year I retired from parliament."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Chris Mullin was Labour MP for Sunderland South from 1987 to 2010."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "To my pleasant surprise, not only were they a publishing hit, but they allowed me to speak to audiences far greater than when I was in parliament",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-6cd72d1833",
+    "date": "2026-12-29",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
+    "author": "Polly Toynbee",
+    "publishedAt": "Tue, 29 Dec 2026 06:00:43 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "We had it all – and we made sure we kept it. My peers became wealthier and healthier, but never gave a thought to those coming after us",
+        "bn": "আমাদের কাছে এটি ছিল - এবং আমরা নিশ্চিত করেছি যে আমরা এটি রেখেছি। আমার সহকর্মীরা ধনী এবং স্বাস্থ্যবান হয়ে উঠল, কিন্তু আমাদের পরে যারা আসছে তাদের নিয়ে কখনও চিন্তা করেনি"
+      },
+      {
+        "original": "I briefly considered begging or bribing the Guardian’s birthday column to keep my name out, but why be coy about turning 80? I will spare you my commonplace thoughts about time, age or the blessings of grandparenthood. Instead, I’m talking about my generation, who didn’t die before we got old.",
+        "bn": "আমি সংক্ষেপে আমার নাম বাদ দেওয়ার জন্য গার্ডিয়ানের জন্মদিনের কলামে ভিক্ষা বা ঘুষ দেওয়ার কথা বিবেচনা করেছি, কিন্তু কেন 80 বছর বয়সে উদ্বিগ্ন হবেন? আমি আপনাকে সময়, বয়স বা দাদা-দাদির আশীর্বাদ সম্পর্কে আমার সাধারণ চিন্তাভাবনাকে রেহাই দেব। পরিবর্তে, আমি আমার প্রজন্মের কথা বলছি, যারা বৃদ্ধ হওয়ার আগে মারা যায়নি।"
+      },
+      {
+        "original": "We are the luckiest, born into Labour’s great reforming welfare state, with the NHS created for us, universal secondary schooling, new universities, 30 new polytechnics and the Open University. Amid a social-housing boom came new towns, thriving public libraries, swimming pools, parks (with park keepers), a babyhood of free milk and orange juice, more health visitors and busy baby clinics. Jobs were plentiful, and a boom in white-collar work lifted the children of workers into a new middle class with less credentialism, where it was easier to work your way up from tea boy (and it was mostly boys) to the boardroom with talent, not certificates.",
+        "bn": "আমরা সবচেয়ে ভাগ্যবান, শ্রমের মহান সংস্কারমূলক কল্যাণ রাষ্ট্রে জন্মগ্রহণ করেছি, আমাদের জন্য তৈরি NHS, সর্বজনীন মাধ্যমিক বিদ্যালয়, নতুন বিশ্ববিদ্যালয়, 30টি নতুন পলিটেকনিক এবং উন্মুক্ত বিশ্ববিদ্যালয়। সামাজিক-আবাসন বৃদ্ধির মধ্যে নতুন শহর, সমৃদ্ধ পাবলিক লাইব্রেরি, সুইমিং পুল, পার্ক (পার্ক কিপারদের সাথে), বিনামূল্যে দুধ এবং কমলার রসের শৈশব, আরও স্বাস্থ্য দর্শক এবং ব্যস্ত শিশু ক্লিনিক এসেছে। চাকরি প্রচুর ছিল, এবং হোয়াইট-কলার কাজের বৃদ্ধি শ্রমিকদের সন্তানদেরকে একটি নতুন মধ্যবিত্ত শ্রেণিতে নিয়ে যায় যেখানে কম প্রমাণপত্রের সাথে, যেখানে চা বয় থেকে (এবং এটি বেশিরভাগই ছেলেদের) থেকে বোর্ডরুমে প্রতিভা নিয়ে কাজ করা সহজ ছিল, সার্টিফিকেট নয়।"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education",
+      "Governance & Law",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "We had it all – and we made sure we kept it.",
+      "My peers became wealthier and healthier, but never gave a thought to those coming after us I briefly considered begging or bribing the Guardian’s birthday column to keep my name out, but why be coy about turning 80?",
+      "I will spare you my commonplace thoughts about time, age or the blessings of grandparenthood."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education, Governance & Law, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "We are the luckiest, born into Labour’s great reforming welfare state, with the NHS created for us, universal secondary schooling, new universities, 30 new polytechnics and the Open University."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "We had it all – and we made sure we kept it. My peers became wealthier and healthier, but never gave a thought to those coming after us",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-70b9ff6b3c",
+    "date": "2026-12-29",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 06:37:58 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+        "bn": "নাকিলাত হরমুজ প্রণালীতে বু সামরা গ্যাস ক্যারিয়ারের আঘাতের পর কোনো ক্রু আহত হয়নি বলে জানিয়েছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Qatari gas carrier struck by unidentified objects in Strait of Hormuz\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Qatari gas carrier struck by unidentified objects in Strait of Hormuz\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Qatari gas carrier struck by unidentified objects in Strait of Hormuz\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-814956b94b",
+    "date": "2026-12-29",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 07:05:12 +0000",
+    "sourceUrl": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+        "bn": "বিশ্বব্যাপী বিক্ষোভকারীরা মার্কিন দূতাবাসের বাইরে জড়ো হয়েছে, কিউবার পতাকা নেড়েছে এবং ওয়াশিংটনের সামরিক পদক্ষেপের নিন্দা করছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Photos: Protests erupt worldwide in solidarity with Cuba against US strikes\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Photos: Protests erupt worldwide in solidarity with Cuba against US strikes\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Photos: Protests erupt worldwide in solidarity with Cuba against US strikes\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-a705421937",
+    "date": "2026-12-29",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 07:39:20 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+        "bn": "পশ্চিম তীর এবং গাজার মাটিতে, বাস্তবতা ইতিমধ্যেই নতুন ইসরায়েলি সরকারের বক্তৃতা থেকে সরে যাচ্ছে।"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "rhetoric",
+        "uccharon": "রেটোরিক (RET-er-ik)",
+        "pos": "noun",
+        "bn": "বাকচাতুর্য / কাজবিহীন বাগাড়ম্বর",
+        "en": "Persuasive language often lacking concrete action.",
+        "synonyms": [
+          "oratory",
+          "eloquence",
+          "empty talk"
+        ],
+        "antonyms": [
+          "action",
+          "substance",
+          "implementation"
+        ],
+        "bcsRef": "40th & 45th BCS / Guardian",
+        "example": "Climate-vulnerable countries demand grants, not empty summit rhetoric."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "tbs-thoughts-2a38564bc2",
     "date": "2026-12-29",
     "newspaperId": "tbs-thoughts",
