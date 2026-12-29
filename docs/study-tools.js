@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v67';
+  const ASSET_VER = '20261229v68';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -366,6 +366,7 @@
       'quick-notes': 'syllabus-tracker',
       'flashcards': 'syllabus-tracker',
       'pdf-vault': 'syllabus-tracker',
+      'typing-office': 'syllabus-tracker',
       'profile': 'account',
       'admin': 'account'
     };
