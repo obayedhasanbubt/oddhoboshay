@@ -1,5 +1,64 @@
 [
   {
+    "id": "inqilab-bn-22efcf3b67",
+    "date": "2026-12-27",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "সন্ত্রাসী-দেশদ্রোহীদের বিরুদ্ধে জিরো টলারেন্স দেখাতে হবে",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 27 Dec 2026 18:00:40 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcmhVU0YwbWY0Rm9ubDJidm0xRm94eDVxSlAzWW5DdjZKajdqVUktUURZcEE1dnNaNHg1QTFCbm03anZYLWhMUlFPQjFXd1ZlMll1ZU8zTHdWNE04NGc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সন্ত্রাসী-দেশদ্রোহীদের বিরুদ্ধে জিরো টলারেন্স দেখাতে হবে দৈনিক ইনকিলাব",
+        "bn": "সন্ত্রাসী-দেশদ্রোহীদের বিরুদ্ধে জিরো টলারেন্স দেখাতে হবে দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): সন্ত্রাসী-দেশদ্রোহীদের বিরুদ্ধে জিরো টলারেন্স দেখাতে হবে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সন্ত্রাসী-দেশদ্রোহীদের বিরুদ্ধে জিরো টলারেন্স দেখাতে হবে দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সন্ত্রাসী-দেশদ্রোহীদের বিরুদ্ধে জিরো টলারেন্স দেখাতে হবে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সন্ত্রাসী-দেশদ্রোহীদের বিরুদ্ধে জিরো টলারেন্স দেখাতে হবে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "jugantor-bn-f0a8d1b4b3",
     "date": "2026-12-27",
     "newspaperId": "jugantor-bn",

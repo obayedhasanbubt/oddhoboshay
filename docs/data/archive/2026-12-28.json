@@ -1,5 +1,64 @@
 [
   {
+    "id": "manabzamin-bn-d98ec1fbce",
+    "date": "2026-12-28",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "মুগ্ধতা ছড়ালেন...",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 28 Dec 2026 22:17:24 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2MkxudzVHRkdNTnNzWHJOM1hPOFRmQXZNcnRKMTJtanY3T1dYQlFpa1pzMDZKWHBpMFpfS3pmWEFwV0ltMTc0ZmxDV3M?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "মুগ্ধতা ছড়ালেন... Manab Zamin",
+        "bn": "মুগ্ধতা ছড়ালেন... Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): মুগ্ধতা ছড়ালেন...",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "মুগ্ধতা ছড়ালেন..."
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"মুগ্ধতা ছড়ালেন...\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"মুগ্ধতা ছড়ালেন...\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "ittefaq-bn-1ae2a7c6c7",
     "date": "2026-12-28",
     "newspaperId": "ittefaq-bn",
@@ -2617,7 +2676,7 @@
     "paragraphs": [
       {
         "original": "Looking back at 2026: A year from possibility to conflict Dhaka Tribune",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "2026-এর দিকে ফিরে তাকাই: ঢাকা ট্রিবিউনের সংঘর্ষের সম্ভাবনা থেকে এক বছর"
       }
     ],
     "bcsTags": [
@@ -2921,7 +2980,7 @@
       },
       {
         "original": "This has been a dire year for social democratic parties in Europe. They lost power in Spain and Slovenia, failed to get back into government in Sweden and were completely wiped out in Hungary. Even where social democrats did hold on to power, as in Denmark and Malta, they did so after suffering electoral losses.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "ইউরোপের সোশ্যাল ডেমোক্রেটিক দলগুলোর জন্য এটি একটি ভয়ঙ্কর বছর। তারা স্পেন এবং স্লোভেনিয়ায় ক্ষমতা হারায়, সুইডেনে সরকারে ফিরে আসতে ব্যর্থ হয় এবং হাঙ্গেরিতে সম্পূর্ণরূপে নিশ্চিহ্ন হয়ে যায়। এমনকি যেখানে সোশ্যাল ডেমোক্র্যাটরা ক্ষমতা ধরে রেখেছে, যেমন ডেনমার্ক এবং মাল্টায়, তারা নির্বাচনী পরাজয়ের পরেও তা করেছিল।"
       },
       {
         "original": "But while the situation for the centre-left is bad, it is neither new nor entirely without hope. And, paradoxically, the best source of hope is an unlikely one: not the often-cited survival of Mette Frederiksen, the Danish PM, but the resilience of newly defeated Pedro Sánchez in Spain.",
@@ -2929,7 +2988,7 @@
       },
       {
         "original": "Cas Mudde is the Stanley Wade Shelton UGAF professor of international affairs at the University of Georgia, and author of The Far Right Today",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "Cas Mudde হলেন জর্জিয়া বিশ্ববিদ্যালয়ের আন্তর্জাতিক বিষয়ক স্ট্যানলি ওয়েড শেলটন ইউজিএএফ অধ্যাপক এবং দ্য ফার রাইট টুডে-এর লেখক"
       }
     ],
     "bcsTags": [
@@ -3026,7 +3085,7 @@
       },
       {
         "original": "“Everyone knows rock attained perfection in 1974 – it’s a scientific fact.” So declared that behemoth of cultural criticism Homer Simpson. But was he – for once – right?",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "\"সবাই জানে শিলা 1974 সালে পরিপূর্ণতা অর্জন করেছিল - এটি একটি বৈজ্ঞানিক সত্য।\" তাই ঘোষণা করেছেন যে সাংস্কৃতিক সমালোচনার বেহেমথ হোমার সিম্পসন। কিন্তু তিনি কি - একবারের জন্য - ঠিক?"
       },
       {
         "original": "Pick any year from the past century and you can find a wealth of extraordinary, engaging and at times world-changing pop music, from Ma Rainey in 1926 to Charli xcx more recently. But choosing which is best, the toppermost of the poppermost, is not so easy, given how subjective it is.",

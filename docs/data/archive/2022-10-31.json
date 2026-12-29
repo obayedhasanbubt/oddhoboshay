@@ -1,0 +1,61 @@
+[
+  {
+    "id": "janakantha-bn-c3a54c6d9c",
+    "date": "2022-10-31",
+    "newspaperId": "janakantha-bn",
+    "newspaper": "Daily Janakantha (জনকণ্ঠ)",
+    "shortName": "জনকণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#4338ca",
+    "paywall": false,
+    "title": "দৈনিক জনকণ্ঠ । Janakantha e-paper",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 31 Oct 2022 14:06:15 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ETHBEUm5YYUlTQV83N21iN1FKb2V2MEQ3M0dhbklZNmdkcVBnN2M1aE9SNU1Jb1FoRHNoV25MQldKTG15VHI3Q0hicw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দৈনিক জনকণ্ঠ । Janakantha e-paper Janakantha ePaper",
+        "bn": "দৈনিক জনকণ্ঠ । Janakantha e-paper Janakantha ePaper"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Janakantha (জনকণ্ঠ): দৈনিক জনকণ্ঠ । Janakantha e-paper",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "Janakantha e-paper Janakantha ePaper"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দৈনিক জনকণ্ঠ । Janakantha e-paper\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Janakantha (জনকণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দৈনিক জনকণ্ঠ । Janakantha e-paper\"?"
+      }
+    ],
+    "translationPractice": null
+  }
+]

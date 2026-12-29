@@ -1,5 +1,1428 @@
 [
   {
+    "id": "daily-star-editorial-19c4b25d60",
+    "date": "2026-12-29",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "The absurd theatre of waiting for Hasina",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 02:00:50 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONy1FMXNUV2hBTjBYc2lqRk1laUpFZjZUVk41RDRYWHNpMU9zcFFWM3hBSlhjRjRTd3JLNmlZY2QzWW9FYUhGb1RGVk51T2pCak51dDNDT2pCaWhJVzVDeHNLRGhLWm1iX1pXR2lMVTIwM1NrWnRsalJaZVFBNGdDWGJPTm5VeEhTazU0YmJhcWFacTA?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The absurd theatre of waiting for Hasina The Daily Star",
+        "bn": "হাসিনার জন্য অপেক্ষমাণ থিয়েটার দ্য ডেইলি স্টার"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The absurd theatre of waiting for Hasina The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"The absurd theatre of waiting for Hasina\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The absurd theatre of waiting for Hasina\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The absurd theatre of waiting for Hasina\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The absurd theatre of waiting for Hasina The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "daily-star-editorial-cee6e481ef",
+    "date": "2026-12-29",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 18:53:53 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSlJRWlB1R2ZJWGNGTzlQVUNRTVVQbVJOT1l4VlRwNTlOZXhwSEd4SU5rYjJtNkJZcmpZenhQbi1FZ0xVR0QwWkI4Z2NrMXluTUJ3aXZsSkJYMXJoQ0VfRlUzeS1iQU00VHRRZ1Q1TVJESnl4SWF1UjlNMV9tSlpsT2ZSb09EanphUC11V2J3ZDdVUmI4a0s5MWswN3RqVXVIcnJLcg?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead The Daily Star",
+        "bn": "বাংলাদেশ ব্যাংকিং সেক্টর ক্রাইসিস 2026 | ব্যাঙ্কিংয়ের জন্য একটি উত্তাল বছর, এবং সামনে উদ্বেগ ডেইলি স্টার"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead The Daily Star"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh Banking Sector Crisis 2026 | A tumultuous year for banking, and the concerns ahead The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "ittefaq-bn-1279aa306c",
+    "date": "2026-12-29",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "দেশের বীর জনগণকে অভিনন্দন জানালেন প্রধানমন্ত্রী",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 11:41:06 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiyARBVV95cUxNTVpMQkJNUmU3d05UeER3SmlRQTNFX2MydzF2cU0xZWw3QWZzNnZQaTVxek9FdEk2NnVUQWdoZXcyWU42OUI4VU1OMUx0aGo3Znh2bHdtUk1IbWticDVHMVdfY3B5ME0xUzUzYXpXbE1ydlVEUHBDWE9YMWVqZHo3aUtRbkhkUUtuckdYb194MDhFbVg2N3dEeDJjbWQycDBHb2tvLXdtZzZmVGV1TUFEYWJ0azJvS2pQOVR3ZndPVDBvWGZZRkNySnlrWkhTOE40UVpuMlljYUFEb2pCb1RMRUNsWWtWYVJ0Z3Faa3EwcFJMUHB2cThXaE5zUnFzY1BudkFtVWVRaFpaNzlwb3Rkekd3OWY0QlBGbzVBeDVRTEJVY3JoUU15YTc0ZklqVkg1eXp3bUZtTUU5WnZZWVlmOUtrNlZ1Rk1KQmxqbEVDNVhXN3AtdHdnOE03cFlsdzM2V09STktYQXE5VFF0WDd1WVlna19MUEFXcTdLZFdnaE4zWDAyR0plWVVzejIxTmprOVZhNUxMM3drcmRJcGtMSmk3RmpYR2h4ZS00Skg0TnZCamkyWXhnQnFfU09LVjgwQ3pWaDZnUGJCYWpUTnZXQUppdkpWOHZ6eEV5Rld0N3R5amlabGJxcG1uTDI3Z0FURVVXVWx0UTc1cG5Jd0J4cjhweHc0SlR1c2ZHT1R6VWt6MmtLNFdna0E0Q0liYWJCTnZtTlFmZDFRR1VQR3E2b05fNWtGbk1nMXR4cWIwMkNWU3JSOHpuetIBzgRBVV95cUxPdWRUUl9DOVlLb093NDlEQzRoOTRTNHZ0UzVlR184SUg1ejlZT1FLbDhjLXBsejFyZGREVHVZT0FzZnc4bThLRlJCWGxvLUpxX2FiaXplOW11TmYxMWtwd21LTG9tdU5UQlRkLTlqcUp4dVdZN0R0OGRKaTJYbEdXZEo0VnBMRG4wUHdGeExKLThVdmZQd29jZXVSYjhRdHJtUE1lM2Z4Skp2UG5Jb0lIclh5RHdJQnVwM0tFZ3hwcWJTeWp5WEowOVE2Nk9SeGtfYjVral9vbi14WnRzaVlXanNBeDcwQTF6RmhqVUItRHR2c3psdzdNWUt5Z0hrdEc4QkNCZFlvaUFaMTJZVkJsbDVXLXpLeFVHYUZvZ1VPM2o2aFNobFgwNWEtbmZGcWJkMjBoU09uOEhTRDljMGRRT1ZublU3ZlhlU29OQmxmdGFtWXFiNDd5RFZYbEkwTkxCUy0zYlZjdzVWRG9ZTkxmbFpHQVJRUUczODhWVXpqRGVqNE5sMWhVWlF6UDY5SEx2Zjk1b2RKamNPbURRNHhIWjJLdFNUSVNmRnV2Z1lJOGZOSW5HdEs2MFdpSHplbG4yV1BQUGs5WFNhdjQ0aWlIME9vRW83d2E3MkZfMnF4VjcxeEJteGRDUkRhLXprUXJDTkxEbmd4NFlaU0pPNkpxZXNydm85RlJSYlJNUWhVTlF1aDRzWC1RSmlsU2ZXWmtYRHVBaFktV1RaSFEtaUlhTzVYcmVKSFF0bmFyaEs5ZTExOUsxSVAya1NabVVrdw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দেশের বীর জনগণকে অভিনন্দন জানালেন প্রধানমন্ত্রী The Daily Ittefaq",
+        "bn": "দেশের বীর জনগণকে অভিনন্দন জানালেন প্রধানমন্ত্রী The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): দেশের বীর জনগণকে অভিনন্দন জানালেন প্রধানমন্ত্রী",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দেশের বীর জনগণকে অভিনন্দন জানালেন প্রধানমন্ত্রী The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দেশের বীর জনগণকে অভিনন্দন জানালেন প্রধানমন্ত্রী\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দেশের বীর জনগণকে অভিনন্দন জানালেন প্রধানমন্ত্রী\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-2bf4bece2d",
+    "date": "2026-12-29",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 12:13:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JWE1jMVNyZllncU9KSjNWU24xWkwySTczbElyRk1ZUEpOeGJlbkZubnU0ZlhMTTJVbTl6Y1ViVnBpbENkdlctZmZCdFJ5UUE3czBsa0lYTjVqeXZ5VkNPVA?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ Daily Naya Diganta",
+        "bn": "বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ",
+      "Relevant for BCS Economy & Banking preparation."
+    ],
+    "summaryBn": [
+      "বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-f06b4b0d99",
+    "date": "2026-12-29",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "ভারতের মণিপুরে সশস্ত্র হামলায় নিহত ৭",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 00:30:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtTzNObzcwbzBqeDA4c2Z5TUhSSFhaQkJXTDdYZWpLNTZsZHJGZU9EMVF0aThkZUZtQXJIdkhzOHA5eHBwTi1fX0tMZDNMWlBVRjVIekZuTGhRSVRGMnpHT3dB?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ভারতের মণিপুরে সশস্ত্র হামলায় নিহত ৭ Daily Naya Diganta",
+        "bn": "ভারতের মণিপুরে সশস্ত্র হামলায় নিহত ৭ Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): ভারতের মণিপুরে সশস্ত্র হামলায় নিহত ৭",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ভারতের মণিপুরে সশস্ত্র হামলায় নিহত ৭ Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ভারতের মণিপুরে সশস্ত্র হামলায় নিহত ৭\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ভারতের মণিপুরে সশস্ত্র হামলায় নিহত ৭\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-63e58233dd",
+    "date": "2026-12-29",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "আওয়ামী লীগের রাজনীতি কি শেষের পথে, শফিকুল আলমের বিশ্লেষণ",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 04:37:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96SzdiZmJLU2VUTDdpWGVleHNlY3ZidjVBY3dLaW1fd29JRnBpWWRyX3ZYNFl5UlNVMThFdm9RM1hGVHNPRXNMajVCemlWRkl1R3FLOUdmQ0I3T0tDNEc0?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "আওয়ামী লীগের রাজনীতি কি শেষের পথে, শফিকুল আলমের বিশ্লেষণ Daily Naya Diganta",
+        "bn": "আওয়ামী লীগের রাজনীতি কি শেষের পথে, শফিকুল আলমের বিশ্লেষণ Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): আওয়ামী লীগের রাজনীতি কি শেষের পথে, শফিকুল আলমের বিশ্লেষণ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "আওয়ামী লীগের রাজনীতি কি শেষের পথে, শফিকুল আলমের বিশ্লেষণ Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"আওয়ামী লীগের রাজনীতি কি শেষের পথে, শফিকুল আলমের বিশ্লেষণ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"আওয়ামী লীগের রাজনীতি কি শেষের পথে, শফিকুল আলমের বিশ্লেষণ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "the-hindu-editorial-a400b4a800",
+    "date": "2026-12-29",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Taken by storm: On Jammu and Kashmir and climate change",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 14:26:50 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/taken-by-storm-on-jammu-and-kashmir-and-climate-change/article71865301.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "J&K should prepare for cascading risks due to climate change",
+        "bn": "জলবায়ু পরিবর্তনের কারণে জম্মু ও কাশ্মীরের ক্যাসকেডিং ঝুঁকির জন্য প্রস্তুত হওয়া উচিত"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "J&K should prepare for cascading risks due to climate change"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Taken by storm: On Jammu and Kashmir and climate change\" — এই সম্পাদকীয়টি বিসিএস-এর Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Taken by storm: On Jammu and Kashmir and climate change\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Taken by storm: On Jammu and Kashmir and climate change\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "J&K should prepare for cascading risks due to climate change",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-3d09d57911",
+    "date": "2026-12-29",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Coming of age: on the three GST amendment Bills",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 00:11:49 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The three amendment Bills help transform GST into what it was meant to be",
+        "bn": "তিনটি সংশোধনী বিল জিএসটিকে যা বোঝানো হয়েছিল তা রূপান্তর করতে সহায়তা করে"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The three amendment Bills help transform GST into what it was meant to be"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Coming of age: on the three GST amendment Bills\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Coming of age: on the three GST amendment Bills\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Coming of age: on the three GST amendment Bills\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The three amendment Bills help transform GST into what it was meant to be",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-1f7818e9ab",
+    "date": "2026-12-29",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 00:12:25 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "India should not be seen as helping Hasina’s political agenda in Bangladesh",
+        "bn": "ভারতকে বাংলাদেশে হাসিনার রাজনৈতিক এজেন্ডাকে সাহায্যকারী হিসেবে দেখা উচিত নয়"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "India should not be seen as helping Hasina’s political agenda in Bangladesh"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Back from the border: on Sheikh Hasina’s bid to return to Bangladesh\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Back from the border: on Sheikh Hasina’s bid to return to Bangladesh\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Back from the border: on Sheikh Hasina’s bid to return to Bangladesh\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "India should not be seen as helping Hasina’s political agenda in Bangladesh",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-d2a02db9a5",
+    "date": "2026-12-29",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "মৃত্যুঞ্জয়ী",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 18:09:45 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nS2w5Q0xCQXRsSFVINFdPSnRsemN4Ymd1dlY3endjUlZ2LU8wRm0xOTVYb2VpSXZ1Y05zY2dMc2FFRjcwLVZQSGhqOUY?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "মৃত্যুঞ্জয়ী Manab Zamin",
+        "bn": "মৃত্যুঞ্জয়ী Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): মৃত্যুঞ্জয়ী",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "মৃত্যুঞ্জয়ী"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"মৃত্যুঞ্জয়ী\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"মৃত্যুঞ্জয়ী\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "al-jazeera-c199450c0d",
+    "date": "2026-12-29",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "UN Security Council members spar over US strike on Cuba, international law",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 19:15:05 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+        "bn": "কিউবা হামলার মাধ্যমে যুক্তরাষ্ট্র আন্তর্জাতিক শৃঙ্খলা অস্থিতিশীল করছে বলে সতর্ককারী সদস্যদের মধ্যে চীন ও রাশিয়া ছিল।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"UN Security Council members spar over US strike on Cuba, international law\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "UN Security Council members spar over US strike on Cuba, international law."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"UN Security Council members spar over US strike on Cuba, international law\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"UN Security Council members spar over US strike on Cuba, international law\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-538f03b12c",
+    "date": "2026-12-29",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 20:10:37 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+        "bn": "প্রোগ্রাম $350,000 থেকে $500,000 মূল্য বৃদ্ধি করে এবং দেশে বসবাসের জন্য নতুন প্রয়োজনীয়তা যোগ করে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Argentina raises price of ‘golden passport’ offering investors citizenship\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Argentina raises price of ‘golden passport’ offering investors citizenship\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Argentina raises price of ‘golden passport’ offering investors citizenship\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-517b81cfe7",
+    "date": "2026-12-29",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Driver rescued alive after four days buried under snow in Kashmir",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 21:17:55 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+        "bn": "ভারত-শাসিত দ্রাসের এক চালককে চার দিন তুষারধসের ধ্বংসস্তূপের নিচে আটকে থাকার পর জীবিত উদ্ধার করা হয়েছে।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Driver rescued alive after four days buried under snow in Kashmir\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Driver rescued alive after four days buried under snow in Kashmir."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Driver rescued alive after four days buried under snow in Kashmir\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Driver rescued alive after four days buried under snow in Kashmir\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-22da779c81",
+    "date": "2026-12-29",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "What ‘Dune: Part Three’ Forgets About ‘Dune’",
+    "author": "Junot Díaz",
+    "publishedAt": "Tue, 29 Dec 2026 17:02:26 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.",
+        "bn": "\"Dune\" একটি উপন্যাস (এবং একটি সিরিজ) হিসাবে সবচেয়ে ভালোভাবে বোঝা যায় যা সর্বদা ফিরে আসার হুমকি দেয় এমন ছদ্মবেশে আচ্ছন্ন।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"What ‘Dune: Part Three’ Forgets About ‘Dune’\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "What ‘Dune: Part Three’ Forgets About ‘Dune’."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"What ‘Dune: Part Three’ Forgets About ‘Dune’\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"What ‘Dune: Part Three’ Forgets About ‘Dune’\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-9df08d645a",
+    "date": "2026-12-29",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "I Backed the Cuban Revolution. It Betrayed Us.",
+    "author": "Dimas Castellanos",
+    "publishedAt": "Tue, 29 Dec 2026 19:09:27 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "How a revolutionary turned into a dissident.",
+        "bn": "একজন বিপ্লবী কীভাবে ভিন্নমতাবলম্বী হয়ে উঠলেন।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "How a revolutionary turned into a dissident."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"I Backed the Cuban Revolution. It Betrayed Us.\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"I Backed the Cuban Revolution. It Betrayed Us.\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"I Backed the Cuban Revolution. It Betrayed Us.\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "How a revolutionary turned into a dissident.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-44b0c3f55e",
+    "date": "2026-12-29",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "How to Best Help Homeless Drug Users",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 19:42:02 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/29/opinion/homeless-drug-use-programs.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Readers respond to a guest essay about the dangers of supportive housing for drug users. Also: Why pollution by corporations is morally wrong.",
+        "bn": "পাঠকরা মাদক ব্যবহারকারীদের জন্য সহায়ক আবাসনের বিপদ সম্পর্কে একটি অতিথি প্রবন্ধের প্রতিক্রিয়া জানান। এছাড়াও: কর্পোরেশন দ্বারা দূষণ কেন নৈতিকভাবে ভুল।"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Readers respond to a guest essay about the dangers of supportive housing for drug users.",
+      "Also: Why pollution by corporations is morally wrong."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"How to Best Help Homeless Drug Users\" — এই সম্পাদকীয়টি বিসিএস-এর Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"How to Best Help Homeless Drug Users\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"How to Best Help Homeless Drug Users\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Readers respond to a guest essay about the dangers of supportive housing for drug users. Also: Why pollution by corporations is morally wrong.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-9b0cdd14bb",
+    "date": "2026-12-29",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi",
+    "author": "Valerii Zaluzhnyi",
+    "publishedAt": "Tue, 29 Dec 2026 10:00:46 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "As drones and other technology changed the battlefield, we were forced to go through a complete military transformation while facing the enemy",
+        "bn": "যেহেতু ড্রোন এবং অন্যান্য প্রযুক্তি যুদ্ধক্ষেত্রে পরিবর্তন এনেছে, তাই শত্রুর মুখোমুখি হওয়ার সময় আমরা একটি সম্পূর্ণ সামরিক রূপান্তরের মধ্য দিয়ে যেতে বাধ্য হয়েছিলাম।"
+      },
+      {
+        "original": "Valerii Zaluzhnyi was commander-in-chief of the armed forces of Ukraine from 2021 to 2024",
+        "bn": "ভ্যালেরি জালুঝনি 2021 থেকে 2024 সাল পর্যন্ত ইউক্রেনের সশস্ত্র বাহিনীর কমান্ডার-ইন-চিফ ছিলেন"
+      },
+      {
+        "original": "On 6 December 2026, the armed forces of Ukraine marked their 35th anniversary. I joined up as a 20-year-old in the summer of 1993 and spent the next 31 years serving. As of today, the armed forces have been at war for almost 13 years.",
+        "bn": "6 ডিসেম্বর 2026-এ, ইউক্রেনের সশস্ত্র বাহিনী তাদের 35 তম বার্ষিকী চিহ্নিত করেছে। আমি 1993 সালের গ্রীষ্মে 20 বছর বয়সী হিসাবে যোগদান করি এবং পরবর্তী 31 বছর সেবা করে কাটিয়েছি। আজ অবধি, সশস্ত্র বাহিনী প্রায় 13 বছর ধরে যুদ্ধ করছে।"
+      },
+      {
+        "original": "In 2014, Russia attacked us , killed thousands of people and occupied Crimea and parts of the Donetsk and Luhansk regions. I went to war on 9 July of that year. Ukraine entered the conflict with what was a very small, poorly armed and demoralised army. Body armour, helmets, even food and vehicles were bought by volunteers and ordinary people. Almost nothing was left of the Soviet army’s might of 23 years earlier. As a result, Ukraine was forced to negotiate.",
+        "bn": "2014 সালে, রাশিয়া আমাদের আক্রমণ করেছিল, হাজার হাজার লোককে হত্যা করেছিল এবং ক্রিমিয়া এবং ডোনেটস্ক এবং লুহানস্ক অঞ্চলের কিছু অংশ দখল করেছিল। ওই বছরের ৯ জুলাই যুদ্ধে যাই। ইউক্রেন একটি খুব ছোট, দুর্বল সশস্ত্র এবং হতাশ সেনাবাহিনীর সাথে সংঘর্ষে প্রবেশ করেছিল। বডি বর্ম, হেলমেট, এমনকি খাবার এবং যানবাহন স্বেচ্ছাসেবক এবং সাধারণ মানুষ কিনেছিলেন। 23 বছর আগে সোভিয়েত সেনাবাহিনীর শক্তির প্রায় কিছুই অবশিষ্ট ছিল না। ফলে ইউক্রেন আলোচনায় বসতে বাধ্য হয়।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "As drones and other technology changed the battlefield, we were forced to go through a complete military transformation while facing the enemy Valerii Zaluzhnyi was commander-in-chief of the armed forces of Ukraine from 2021 to 2024 On 6 December 2026, the armed forces of Ukraine marked their 35th anniversary.",
+      "I joined up as a 20-year-old in the summer of 1993 and spent the next 31 years serving.",
+      "As of today, the armed forces have been at war for almost 13 years."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "I joined up as a 20-year-old in the summer of 1993 and spent the next 31 years serving."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "In 2014, Russia attacked us , killed thousands of people and occupied Crimea and parts of the Donetsk and Luhansk regions."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Body armour, helmets, even food and vehicles were bought by volunteers and ordinary people."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Valerii Zaluzhnyi was commander-in-chief of the armed forces of Ukraine from 2021 to 2024, and ambassador to the UK from 2024 to 2026"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "As drones and other technology changed the battlefield, we were forced to go through a complete military transformation while facing the enemy",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-fd165acb77",
+    "date": "2026-12-29",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
+    "author": "Gaby Hinsliff",
+    "publishedAt": "Tue, 29 Dec 2026 16:00:04 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic. But it’s the loneliness and monotony we really need to prepare for",
+        "bn": "যেহেতু ব্রিটেন যুদ্ধের পূর্বের দিকে এগিয়ে যাচ্ছে, আমরা হিস্টিরিয়া এবং আতঙ্কের জন্য নিজেদের প্রস্তুত করতে পারি। তবে এটি একাকীত্ব এবং একঘেয়েমি যার জন্য আমাদের সত্যিই প্রস্তুত করা দরকার"
+      },
+      {
+        "original": "We found the letters buried at the back of a cupboard, behind my mother’s stash of Christmas wrapping paper. Wadded up small and stuffed into impossibly tiny envelopes – for this was 1940, and paper was rationed – they are all that now remains of my grandparents’ wartime romance: his letters to her, in the months before they married. It took a while to realise that the colour of the ink changing halfway down the page meant an air-raid siren had gone off, forcing him to drop the pen and run for shelter.",
+        "bn": "আমরা চিঠিগুলিকে আলমারির পিছনে, আমার মায়ের ক্রিসমাস র‌্যাপিং পেপারের লুকিয়ে রাখার পিছনে পুঁতে পেয়েছি। ছোট ছোট এবং অসম্ভব ছোট খামে স্টাফ করা হয়েছিল - এটি ছিল 1940, এবং কাগজ রেশন করা হয়েছিল - সেগুলিই এখন আমার দাদা-দাদির যুদ্ধকালীন রোম্যান্সের রয়ে গেছে: তার চিঠিগুলি, তাদের বিয়ের কয়েক মাস আগে। এটা বুঝতে একটু সময় লেগেছিল যে পৃষ্ঠার অর্ধেক নিচের কালির রঙ পরিবর্তন হওয়ার অর্থ হল একটি বিমান হামলার সাইরেন বন্ধ হয়ে গেছে, তাকে কলমটি ফেলে দিতে এবং আশ্রয়ের জন্য দৌড়াতে বাধ্য করেছে।"
+      },
+      {
+        "original": "I knew the family story: that my granny had lost her adored first husband at sea in 1939, and that surprisingly quickly afterwards she remarried an old family friend. What I hadn’t understood before was the agonising involved both for her – a young war widow with a small child, worried both about being seen to move on too fast and about how they would manage financially if she didn’t – and perhaps more privately for him. Though my grandparents were contentedly married for more than 40 years, it was the first husband killed heroically and young who was arguably enshrined for ever on a pedestal.",
+        "bn": "আমি পারিবারিক গল্প জানতাম: যে আমার নানী 1939 সালে সমুদ্রে তার প্রিয় প্রথম স্বামীকে হারিয়েছিলেন এবং আশ্চর্যজনকভাবে দ্রুত পরে তিনি একটি পুরানো পারিবারিক বন্ধুকে পুনরায় বিয়ে করেছিলেন। আমি আগে যা বুঝতে পারিনি তা হল তার উভয়ের জন্য বেদনাদায়ক - একটি ছোট সন্তানের সাথে একজন যুবক যুদ্ধ বিধবা, খুব দ্রুত এগিয়ে যেতে দেখা এবং সে না থাকলে তারা কীভাবে আর্থিকভাবে পরিচালনা করবে তা নিয়ে উভয়ই চিন্তিত - এবং সম্ভবত তার জন্য আরও ব্যক্তিগতভাবে। যদিও আমার দাদা-দাদি 40 বছরেরও বেশি সময় ধরে সন্তুষ্টভাবে বিবাহিত ছিলেন, এটি ছিল প্রথম স্বামী যিনি বীরত্বের সাথে এবং যুবককে হত্যা করেছিলেন যাকে তর্কযোগ্যভাবে চিরকালের জন্য একটি পাদদেশে স্থাপন করা হয়েছিল।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic.",
+      "But it’s the loneliness and monotony we really need to prepare for We found the letters buried at the back of a cupboard, behind my mother’s stash of Christmas wrapping paper.",
+      "Wadded up small and stuffed into impossibly tiny envelopes – for this was 1940, and paper was rationed – they are all that now remains of my grandparents’ wartime romance: his letters to her, in the months before they married."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "resilience",
+        "uccharon": "রেজিলিয়েন্স (ri-ZIL-yuhns)",
+        "pos": "noun",
+        "bn": "সহনশীলতা / ঘুরে দাঁড়ানোর ক্ষমতা",
+        "en": "Capacity to withstand or recover quickly from difficulties.",
+        "synonyms": [
+          "adaptability",
+          "toughness",
+          "buoyancy",
+          "elasticity"
+        ],
+        "antonyms": [
+          "fragility",
+          "vulnerability",
+          "brittleness"
+        ],
+        "bcsRef": "43rd–46th BCS Trend",
+        "example": "Climate resilience must be embedded into coastal infrastructure."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "But it’s the loneliness and monotony we really need to prepare for We found the letters buried at the back of a cupboard, behind my mother’s stash of Christmas wrapping paper."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Wadded up small and stuffed into impossibly tiny envelopes – for this was 1940, and paper was rationed – they are all that now remains of my grandparents’ wartime romance: his letters to her, in the months before they married."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "It took a while to realise that the colour of the ink changing halfway down the page meant an air-raid siren had gone off, forcing him to drop the pen and run for shelter."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "I knew the family story: that my granny had lost her adored first husband at sea in 1939, and that surprisingly quickly afterwards she remarried an old family friend."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic. But it’s the loneliness and monotony we really need to prepare for",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-f8b2e83952",
+    "date": "2026-12-29",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 21:34:32 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+        "bn": "হাভানা শিপইয়ার্ডে মার্কিন হামলা কিউবানদের পরবর্তী কী হবে তা নিয়ে অনিশ্চিত বোধ করেছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Cubans tell of anxiety and fears over what could follow US strikes\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Cubans tell of anxiety and fears over what could follow US strikes\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Cubans tell of anxiety and fears over what could follow US strikes\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-998c455c60",
+    "date": "2026-12-29",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 20:40:58 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+        "bn": "জাতিসংঘ মহাসচিব আন্তোনিও গুতেরেস যুক্তরাষ্ট্রের বিরুদ্ধে আন্তর্জাতিক আইন লঙ্ঘনের অভিযোগ করেছেন।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bangla-tribune-bn-5129b8d66e",
+    "date": "2026-12-29",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "যাদের নামে সংলাপ, তাদের সময় দুই মিনিট",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 08:26:54 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNeUlqRlBaUGtVdVRVWGZkeG5uLXprbkxpTWdXazNxUkJ4WlpvVzhUS1BWR0d2ZTliemtiVVlEd0p0cVdHLXZFWlVDOUgtdWJsbUt1TURjUWZyMk42a1NfTlpUYkY2Mm9uOWtENzJsLXVyZVc5eGppTGhJV1dJbGZCclpzeGlJdWFuUTJVUEluYnZTWVdkam9jdkJ0emR2RTUySG9RaEk3bEJVTkVlM3BKYnctRmJuN3Nial9kcktkOG1DMUdOaURQeWt2VF9LMldUNUFnNHBabjJkbXJvcG1vbWtxNHM3ZnRuUkwzVFlNNHotYkI3cGFiTWF3WnpvbEd0MnJYaGJ6S0ZkS1d3dV9EdG1PSFlpYkdPRFlvQllYdWl5TEttMDhrcGtLNlZmWnhYQU1mdk9PanNKQV90cGNsLXJiMldfQVdFVmxkNWFwNGM3djA3SkY5UkNLSmdCN0ZCSWFuNVZmRmpXNk1WWmdwZDlXT3ZHUElYYnhuWlJCQkwzY1o2clpzcVE0RmJBeW5vejZLNVJSSmtuU05RUk5NQm84aXJVSDIyU0d4UVBybEhDMkdtbUZ2a0FROFk0bEtUcFpsOGxoNGVrNG80aGpKZdIB1gNBVV95cUxNWTMxbkwydXlNU1VDbkNxTTBBUTJIc3RjYXNBWnBJa1ZzLWo5d2FiVVdISEhIWng5R1JDY0RGN3VEY1kzYW9ORkJJSTlrUlNSVnJQR3doeXV2aDRmUHQxbWNUN1BWM1JhQlBsSk4xQTFzMjZOcjhKc2VtSWl5Umg1ZUNjM21NZk9yeHg4d3dYQlpzcW9DMFBobkdMbUFuLVd1aWxXbXcxZTlrNWktTW5jYkowcnN3Rm54VmhNdl9XVEpSVkljUGNjUWdrRXlSUDlucGJrMU5UVEh4WjY2bS1YRHZPcW1TWnYyaVIyazZlOXJ5SC1HYnFfRzI3d19RUUNPWHZLZURERlE1MG4zVG95ZC1IdkNrUVFVM0lncG9waXhXVVlpV0N4VHNNQ2g4TVpVUl90OVBOUW1Kd1VGRXlNRWhXVWJFTFRHRkRlZlUtOExSRElFalJUZjlYMXZQT1FKSmVlZ1p0MkJXQXYtQ1FUbktYOFhNRVA4d01IeXNRX09yNFZ0QndwZ3RXbDBjLUFSQ3hnajRTZ2JIeHdFcm1uc1RaMEdVTE56VkFpVzV5MXBHT1h4WV9aVlZ1ZlRnQnl5UFgyZXJ6ejNwd0pVVjBCdzYtUDJydw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "যাদের নামে সংলাপ, তাদের সময় দুই মিনিট Bangla Tribune",
+        "bn": "যাদের নামে সংলাপ, তাদের সময় দুই মিনিট Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): যাদের নামে সংলাপ, তাদের সময় দুই মিনিট",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "যাদের নামে সংলাপ, তাদের সময় দুই মিনিট Bangla Tribune"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "যাদের নামে সংলাপ, তাদের সময় দুই মিনিট Bangla Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"যাদের নামে সংলাপ, তাদের সময় দুই মিনিট\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"যাদের নামে সংলাপ, তাদের সময় দুই মিনিট\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "kaler-kantho-bn-c9e291dc98",
+    "date": "2026-12-29",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "তাঁর আদর্শকে এগিয়ে নিতে হবে",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51RFRLVmVsU2JyV2IwMkM0T0NoMVUxck9vb2NyM2Rqd0ZEenB3c0RmdE40aVhKTEJvYUx4SnNVV0lpSVc0VzMtY2pOUkVicUJXa0dNN1RuQWswdldqaDh5RXpQekotYlBHS0FDM0JhRkhyNHFyaW0tLWpn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "তাঁর আদর্শকে এগিয়ে নিতে হবে কালের কণ্ঠ",
+        "bn": "তাঁর আদর্শকে এগিয়ে নিতে হবে কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): তাঁর আদর্শকে এগিয়ে নিতে হবে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "তাঁর আদর্শকে এগিয়ে নিতে হবে কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"তাঁর আদর্শকে এগিয়ে নিতে হবে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"তাঁর আদর্শকে এগিয়ে নিতে হবে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "new-age-bd-b92cfafd4f",
     "date": "2026-12-29",
     "newspaperId": "new-age-bd",
