@@ -5,7 +5,7 @@
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
   const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v2';
-  const ASSET_VER = '20261229v68';
+  const ASSET_VER = '20261229v69';
 
   // 1. Clean URL immediately: capture ?ref=... then strip ?v=... / ?ref=... so address bar stays spotless!
   (function cleanAddressBar() {
@@ -132,6 +132,7 @@
     { view: 'exam-archive', label: '🗂️ BCS 10th–50th & Multi-Filter Exam Archive', desc: '১০ম–৫০তম বিসিএস, NSI, ব্যাংক, সাল (২০২০–২০২৬) ও ৯ম/১৬তম গ্রেড মাল্টি-ফিল্টার OMR এক্সাম', kw: 'bcs 10th 35th 40th 43rd 44th 45th 46th 50th archive multi filter year 2020 2023 2024 grade 9th 16th nsi bank omr বিসিএস আর্কাইভ গ্রেড সাল' },
     { view: 'pdf-vault', label: '📄 Personal PDF-to-Exam Vault', desc: 'নিজের PDF বা নোট আপলোড করে প্রশ্ন যাচাই, রিডিং ও কাস্টম OMR এক্সাম দিন (১০০% প্রাইভেট)', kw: 'pdf upload exam vault personal note parser ocr mcq pdfjs পিডিএফ আপলোড এক্সাম ভল্ট' },
     { view: 'typing-office', label: '⌨️ Live Typing Lab & MS Office Academy', desc: 'English, বাংলা Avro/Bijoy টাইপিং + ৬০ সে. Shortcut Game + Excel ৩০, Word ১৫, PowerPoint ১০ লেসন', kw: 'typing avro bijoy bangla english wpm excel word powerpoint ms office shortcut computer operator steno টাইপিং অভ্র বিজয় এক্সেল ওয়ার্ড পাওয়ারপয়েন্ট' },
+    { view: 'ielts-hub', label: '🌍 IELTS Complete Hub (Band 9)', desc: '৬টি ফুল সিরিজ — Reading, Listening Audio, Writing Rubric, Speaking Cue Card ও ৩২৬টি Band-9 Vocab', kw: 'ielts academic general reading listening writing speaking cue card viva band 9 vocabulary cambridge আইইএলটিএস' },
     { view: 'flashcards', label: '🃏 3D Flashcards & 60s Drill', desc: 'সংবিধান, সূত্র, ভোকাবুলারি ও ভুল প্রশ্নের ফ্ল্যাশকার্ড', kw: 'flashcard drill game rapid fire sprint কার্ড' },
     { view: 'custom-exam', label: '🎯 Custom Model Test', desc: 'নিজের মতো সাবজেক্ট ও OMR Sheet নির্বাচন করে পরীক্ষা দিন', kw: 'exam test model omr custom পরীক্ষা' },
     { view: 'job-solution', label: '💼 Job Solution Banks', desc: '৮,৭০১টি যাচাইকৃত প্রশ্ন — ৬টি আলাদা দ্রুত ব্যাংক', kw: 'job solution bank mcq question ব্যাংক প্রশ্ন' },

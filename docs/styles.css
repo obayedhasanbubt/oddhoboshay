@@ -7956,3 +7956,232 @@ mark.user-hl.hl-pulse { animation: hlPulseAnim 1.8s ease; }
   .sc-opt-grid { grid-template-columns: 1fr; }
   .office-lesson-head { flex-wrap: wrap; }
 }
+
+/* ==================== PHASE 6: IELTS COMPLETE HUB (v69) ==================== */
+.ielts-calc-box {
+  background: linear-gradient(135deg, var(--primary-soft), var(--surface));
+  border: 1.5px solid rgba(13, 148, 136, 0.32);
+}
+.ielts-overall-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+.ielts-overall-badge strong { font-size: 17px; }
+.form-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.ielts-series-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 14px;
+}
+.ielts-series-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--primary);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+.ielts-series-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.35;
+}
+.ielts-band-pill {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  background: rgba(245, 158, 11, 0.16);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+.ielts-skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ielts-skill-pills span {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+}
+.ielts-skill-pills span.is-done {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #047857;
+}
+.ielts-card-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: auto;
+}
+.ielts-reading-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+.ielts-passage-pane {
+  position: sticky;
+  top: 76px;
+  max-height: calc(100vh - 105px);
+  overflow-y: auto;
+}
+.ielts-passage-p {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--ink);
+  margin: 0 0 13px;
+}
+.ielts-transcript-box {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.ielts-transcript-line {
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  transition: background-color 0.2s ease;
+}
+.ielts-transcript-line.is-active {
+  background: rgba(13, 148, 136, 0.18);
+  border-left: 3px solid var(--primary);
+  font-weight: 600;
+}
+.ielts-writing-editor {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--navy);
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.75;
+  resize: vertical;
+  outline: none;
+}
+.ielts-writing-editor:focus {
+  border-color: var(--primary);
+  background: var(--surface);
+}
+.ielts-word-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+  background: rgba(245, 158, 11, 0.15);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+.ielts-word-pill.is-ok {
+  background: rgba(16, 185, 129, 0.15);
+  color: #047857;
+  border-color: rgba(16, 185, 129, 0.35);
+}
+.ielts-rubric-box {
+  margin-top: 12px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  border: 1.5px solid rgba(13, 148, 136, 0.3);
+}
+.ielts-rubric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.ielts-rubric-grid > div {
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+.ielts-rubric-grid span { display: block; font-size: 11px; color: var(--ink-muted); font-weight: 700; }
+.ielts-rubric-grid strong { display: block; font-size: 20px; color: var(--primary); }
+.ielts-rubric-grid small { font-size: 10.5px; color: var(--ink-muted); }
+.ielts-cue-card {
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: linear-gradient(160deg, #fffdf7, #f5efe0);
+  border: 2px solid #d6c8a5;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+  color: #1e293b;
+}
+[data-theme="dark"] .ielts-cue-card {
+  background: linear-gradient(160deg, #1e293b, #0f172a);
+  border-color: rgba(245, 158, 11, 0.45);
+  color: #e2e8f0;
+}
+.ielts-vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 11px;
+}
+.ielts-vocab-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+}
+.ielts-vocab-card.is-done {
+  border-left: 4px solid #10b981;
+}
+.ielts-vw {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--navy);
+  margin-top: 2px;
+}
+.ielts-vbn {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--primary);
+}
+[data-theme="dark"] .ielts-band-pill,
+[data-theme="dark"] .ielts-word-pill { color: #fcd34d; }
+[data-theme="dark"] .ielts-skill-pills span.is-done,
+[data-theme="dark"] .ielts-word-pill.is-ok { color: #6ee7b7; }
+@media (max-width: 960px) {
+  .ielts-reading-split { grid-template-columns: 1fr; }
+  .ielts-passage-pane { position: static; max-height: none; }
+}
+@media (max-width: 680px) {
+  .form-grid-4, .ielts-rubric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ielts-series-grid, .ielts-vocab-grid { grid-template-columns: 1fr; }
+}

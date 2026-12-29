@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v68';
+  const ASSET_VER = '20261229v69';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -2201,6 +2201,11 @@
             <span class="small muted">১০০% ফ্রি • ১ ক্লিকে চালু</span>
           </div>
           <div class="prof-discover-grid">
+            <button type="button" class="prof-discover-card" data-jump-view="ielts-hub">
+              <span class="pd-ico">🌍</span>
+              <strong>IELTS Complete Hub</strong>
+              <span class="small muted">৬ সিরিজ • R/L/W/S ও ৩২৬টি Band-9 Vocab</span>
+            </button>
             <button type="button" class="prof-discover-card" data-jump-view="typing-office">
               <span class="pd-ico">⌨️</span>
               <strong>Typing Lab &amp; MS Office</strong>
