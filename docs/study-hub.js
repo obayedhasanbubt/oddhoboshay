@@ -30,12 +30,20 @@
     activeTopicTab: savedNav.activeTopicTab || 'guide',
     activeRefHighlight: null, // In-memory only: clears automatically when going back
     topicMcqMode: 'read', // 'read', 'self' (answer hidden until toggle/option click), or 'practice'
+    topicMcqPage: 1,
+    topicMcqPageSize: 30,
     topicPracticeAnswers: {},
     topicSelfAnswers: {},
     activeBankId: savedNav.activeBankId || 'eee-power-tech',
     banksIndex: null,
     loadedBanks: {},
     bankMode: 'read', // 'read', 'self' (answer hidden until toggle/option click), or 'omr'
+    bankPage: 1,
+    bankPageSize: 30,
+    bankOmrCount: 30, // 30 = current page's 30 Qs; 50/100/200 = random exam slice
+    bankOmrPool: [],
+    bankOmrReviewPage: 1,
+    bankSearchTimer: null,
     bankSelfAnswers: {},
     bankViewStyle: 'cards', // 'cards' or 'sheet' (BPSC OMR bubble sheet)
     strictOmrLock: false,
@@ -47,6 +55,33 @@
     omrConfidence: null,
     progress: loadProgress()
   };
+
+  function shuffleArr(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function buildPagerHtml(page, totalPages, totalItems, startIdx, endIdx, prefix) {
+    if (totalItems <= 30) return '';
+    const opts = [];
+    for (let p = 1; p <= totalPages; p++) {
+      opts.push(`<option value="${p}" ${p === page ? 'selected' : ''}>পেজ ${p}</option>`);
+    }
+    return `
+      <div class="smart-pager-bar bn-text" data-pager-wrap="${prefix}">
+        <button type="button" class="pager-btn" data-pager-prev="${prefix}" ${page <= 1 ? 'disabled' : ''}>← আগের ৩০টি</button>
+        <div class="pager-center">
+          <span class="pager-info">পেজ ${page} / ${totalPages} • প্রশ্ন ${startIdx + 1}–${endIdx} / মোট ${totalItems}</span>
+          <select class="pager-select" data-pager-jump="${prefix}" aria-label="Jump to page">${opts.join('')}</select>
+        </div>
+        <button type="button" class="pager-btn" data-pager-next="${prefix}" ${page >= totalPages ? 'disabled' : ''}>পরের ৩০টি →</button>
+      </div>
+    `;
+  }
 
   function esc(str = '') {
     return String(str)
@@ -104,7 +139,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v63', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v64', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -112,7 +147,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v63', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v64', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -123,7 +158,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v63`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v64`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -131,7 +166,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v63`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v64`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -261,7 +296,9 @@
         hub.activeSubjectId = card.dataset.subjid;
         hub.activeTopicIdx = 0;
         hub.activeTopicTab = 'guide';
+        hub.topicMcqPage = 1;
         hub.topicPracticeAnswers = {};
+        hub.topicSelfAnswers = {};
         saveNavState();
         try {
           history.pushState({ view: 'subject-care', sub: 'subject-book', subjectId: hub.activeSubjectId, topicIdx: 0 }, '', '#subject-care');
@@ -407,7 +444,9 @@
       btn.addEventListener('click', () => {
         hub.activeTopicIdx = Number(btn.dataset.tidx);
         hub.activeRefHighlight = null;
+        hub.topicMcqPage = 1;
         hub.topicPracticeAnswers = {};
+        hub.topicSelfAnswers = {};
         saveNavState();
         renderSubjectCare();
       });
@@ -563,6 +602,15 @@
       const isRead = hub.topicMcqMode === 'read';
       const isSelf = hub.topicMcqMode === 'self';
       const isPractice = hub.topicMcqMode === 'practice';
+      const allMcqs = topic.mcqs || [];
+      const pageSize = hub.topicMcqPageSize || 30;
+      const totalPages = Math.max(1, Math.ceil(allMcqs.length / pageSize));
+      hub.topicMcqPage = Math.min(Math.max(1, hub.topicMcqPage || 1), totalPages);
+      const startIdx = (hub.topicMcqPage - 1) * pageSize;
+      const endIdx = Math.min(allMcqs.length, startIdx + pageSize);
+      const pageSlice = allMcqs.slice(startIdx, endIdx);
+      const pagerHtml = buildPagerHtml(hub.topicMcqPage, totalPages, allMcqs.length, startIdx, endIdx, 'topic');
+
       return `
         <div class="row-gap" style="justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
           <div class="chip-group" style="margin:0;">
@@ -576,7 +624,10 @@
 
         ${isSelf ? `<div class="self-check-banner bn-text">🧠 <strong>নিজে যাচাই মোড:</strong> আগে মনে মনে উত্তর ভাবুন বা অপশনে ক্লিক করুন — এরপর নিচের <strong>✅ উত্তর ও ব্যাখ্যা দেখুন</strong> বাটনে ক্লিক করে মিলিয়ে নিন!</div>` : ''}
 
-        ${(topic.mcqs || []).map((m, i) => {
+        ${pagerHtml}
+
+        ${pageSlice.map((m, localI) => {
+          const i = startIdx + localI;
           const chosen = isSelf ? hub.topicSelfAnswers[i] : hub.topicPracticeAnswers[i];
           const showAns = isRead || chosen !== undefined;
           const showActionBar = isRead || isSelf || chosen !== undefined;
@@ -613,6 +664,8 @@
             </div>
           `;
         }).join('')}
+
+        ${pagerHtml}
       `;
     }
 
@@ -647,15 +700,34 @@
     const rBtn = el.querySelector('#btnTopicMcqRead');
     const sBtn = el.querySelector('#btnTopicMcqSelf');
     const pBtn = el.querySelector('#btnTopicMcqPractice');
-    if (rBtn) rBtn.addEventListener('click', () => { hub.topicMcqMode = 'read'; renderSubjectCare(); });
-    if (sBtn) sBtn.addEventListener('click', () => { hub.topicMcqMode = 'self'; hub.topicSelfAnswers = {}; renderSubjectCare(); });
+    if (rBtn) rBtn.addEventListener('click', () => { hub.topicMcqMode = 'read'; hub.topicMcqPage = 1; renderSubjectCare(); });
+    if (sBtn) sBtn.addEventListener('click', () => { hub.topicMcqMode = 'self'; hub.topicMcqPage = 1; hub.topicSelfAnswers = {}; renderSubjectCare(); });
     if (pBtn) pBtn.addEventListener('click', () => {
-      if (window.BCSCloud && !window.BCSCloud.requireAuth(() => { hub.topicMcqMode = 'practice'; hub.topicPracticeAnswers = {}; renderSubjectCare(); }, 'টপিক প্র্যাকটিস টেস্ট ও ভুল প্রশ্ন সেভ করতে অনুগ্রহ করে ফ্রি লগইন করুন!')) {
+      if (window.BCSCloud && !window.BCSCloud.requireAuth(() => { hub.topicMcqMode = 'practice'; hub.topicMcqPage = 1; hub.topicPracticeAnswers = {}; renderSubjectCare(); }, 'টপিক প্র্যাকটিস টেস্ট ও ভুল প্রশ্ন সেভ করতে অনুগ্রহ করে ফ্রি লগইন করুন!')) {
         return;
       }
       hub.topicMcqMode = 'practice';
+      hub.topicMcqPage = 1;
       hub.topicPracticeAnswers = {};
       renderSubjectCare();
+    });
+    const scrollTopicPanel = () => {
+      el.querySelector('#topicStudyPanel')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    el.querySelectorAll('[data-pager-prev="topic"]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (hub.topicMcqPage > 1) { hub.topicMcqPage--; renderSubjectCare(); scrollTopicPanel(); }
+      });
+    });
+    el.querySelectorAll('[data-pager-next="topic"]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        hub.topicMcqPage++; renderSubjectCare(); scrollTopicPanel();
+      });
+    });
+    el.querySelectorAll('[data-pager-jump="topic"]').forEach(sel => {
+      sel.addEventListener('change', (e) => {
+        hub.topicMcqPage = Number(e.target.value) || 1; renderSubjectCare(); scrollTopicPanel();
+      });
     });
     const resetBtn = el.querySelector('#btnResetTopicPractice');
     if (resetBtn) resetBtn.addEventListener('click', () => { hub.topicPracticeAnswers = {}; renderSubjectCare(); });
@@ -725,183 +797,345 @@
     if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(el);
   }
 
-  // ==================== VIEW 9: MULTI-EXAM JOB SOLUTION BANKS ====================
-  async function renderJobSolution() {
-    const el = document.getElementById('jobSolutionContainer');
-    const idx = await ensureBanksIndexLoaded();
-    const activeMeta = idx.banks.find(b => b.id === hub.activeBankId) || idx.banks[0];
-    if (!hub.loadedBanks[activeMeta.id]) {
-      el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>${esc(activeMeta.name)} প্রস্তুত হচ্ছে...</span></div>`;
-    }
-    const bank = await loadSingleBank(activeMeta.id);
-    if (!bank) {
-      el.innerHTML = `<div class="trap-card">প্রশ্নব্যাংক লোড করতে সমস্যা হয়েছে। অনুগ্রহ করে রিফ্রেশ করুন।</div>`;
-      return;
-    }
+  // ==================== VIEW 9: MULTI-EXAM JOB SOLUTION BANKS (ZERO-LAG 30 Q/PAGE) ====================
+  function getFilteredBankQs(bank) {
+    const ql = String(hub.bankSearch || '').toLowerCase().trim();
+    if (!ql) return bank.questions || [];
+    return (bank.questions || []).filter(q =>
+      `${q.q} ${q.exp} ${q.tag} ${(q.options || []).join(' ')}`.toLowerCase().includes(ql)
+    );
+  }
 
-    const filteredQs = bank.questions.filter(q => {
-      if (!hub.bankSearch) return true;
-      return `${q.q} ${q.exp} ${q.tag} ${q.options.join(' ')}`.toLowerCase().includes(hub.bankSearch.toLowerCase());
-    });
+  function renderBankListHost(el, bank) {
+    const host = el.querySelector('#bankListHost');
+    if (!host) return;
 
+    const filteredQs = getFilteredBankQs(bank);
     const letters = ['A', 'B', 'C', 'D'];
     const bnLetters = ['ক', 'খ', 'গ', 'ঘ'];
     const isBanglaBank = /[\u0980-\u09FF]/.test(bank.questions[0]?.q || '');
     const omrLabels = isBanglaBank ? bnLetters : letters;
-    let scoreHtml = '';
-    if (hub.bankMode === 'omr' && hub.omrSubmitted) {
-      let right = 0, wrong = 0, skipped = 0;
-      filteredQs.forEach((q, qIdx) => {
-        const ans = hub.omrAnswers[qIdx];
-        if (ans === undefined) skipped++;
-        else if (ans === q.ans) right++;
-        else wrong++;
-      });
-      const negCut = wrong * (bank.negMark || 0.25);
-      const netScore = Math.max(0, right - negCut).toFixed(2);
-      const accNum = (right + wrong) > 0 ? Number(((right / (right + wrong)) * 100).toFixed(1)) : 0;
-      const acc = accNum.toFixed(1);
-      const tier = accNum >= 80
-        ? { icon: '🏆', label: 'মাস্টারি জোন', msg: 'অসাধারণ পারফরম্যান্স! এই ধারাবাহিকতা ধরে রাখলে সাফল্য নিশ্চিত।' }
-        : accNum >= 60
-          ? { icon: '🚀', label: 'দারুণ অগ্রগতি', msg: 'চমৎকার গতি! যে কয়েকটি প্রশ্ন বাদ পড়েছে সেগুলো দেখলেই স্কোর আরও বাড়বে।' }
-          : accNum >= 35
-            ? { icon: '📈', label: 'গড়ে উঠছে', msg: 'ভালো চেষ্টা! ব্যাখ্যাগুলো একবার মনোযোগ দিয়ে পড়লেই পরের বারে দারুণ করবেন।' }
-            : { icon: '🌱', label: 'ফাউন্ডেশন ধাপ', msg: 'সাহসী শুরু! প্রতিটি অনুশীলনই আপনাকে ১ ধাপ এগিয়ে নিচ্ছে — আজকের শেখাই আগামীর শক্তি!' };
-      scoreHtml = `
-        <div class="score-banner bn-text">
-          <div class="row-gap" style="justify-content:space-between;margin-bottom:8px;flex-wrap:wrap;">
-            <div>
-              <span class="growth-banner-pill">${tier.icon} ${tier.label}</span>
-              <h3 style="margin:6px 0 2px;color:#fff;">✨ OMR রেজাল্ট প্রকাশিত — ${esc(bank.name)}</h3>
-              <p class="small" style="margin:0;opacity:0.95;">${tier.msg}</p>
+    const pageSize = hub.bankPageSize || 30;
+
+    // Update search clear button visibility
+    const clrBtn = el.querySelector('#btnBankSearchClear');
+    if (clrBtn) clrBtn.style.display = hub.bankSearch ? '' : 'none';
+
+    if (hub.bankMode === 'omr') {
+      const omrQs = hub.bankOmrPool.length ? hub.bankOmrPool : filteredQs.slice(0, 30);
+      const isLive = !hub.omrSubmitted;
+      let scoreHtml = '';
+      if (hub.omrSubmitted) {
+        let right = 0, wrong = 0, skipped = 0;
+        omrQs.forEach((q, qIdx) => {
+          const ans = hub.omrAnswers[qIdx];
+          if (ans === undefined) skipped++;
+          else if (ans === q.ans) right++;
+          else wrong++;
+        });
+        const negCut = wrong * (bank.negMark || 0.25);
+        const netScore = Math.max(0, right - negCut).toFixed(2);
+        const accNum = (right + wrong) > 0 ? Number(((right / (right + wrong)) * 100).toFixed(1)) : 0;
+        const acc = accNum.toFixed(1);
+        const tier = accNum >= 80
+          ? { icon: '🏆', label: 'মাস্টারি জোন', msg: 'অসাধারণ পারফরম্যান্স! এই ধারাবাহিকতা ধরে রাখলে সাফল্য নিশ্চিত।' }
+          : accNum >= 60
+            ? { icon: '🚀', label: 'দারুণ অগ্রগতি', msg: 'চমৎকার গতি! যে কয়েকটি প্রশ্ন বাদ পড়েছে সেগুলো দেখলেই স্কোর আরও বাড়বে।' }
+            : accNum >= 35
+              ? { icon: '📈', label: 'গড়ে উঠছে', msg: 'ভালো চেষ্টা! ব্যাখ্যাগুলো একবার মনোযোগ দিয়ে পড়লেই পরের বারে দারুণ করবেন।' }
+              : { icon: '🌱', label: 'ফাউন্ডেশন ধাপ', msg: 'সাহসী শুরু! প্রতিটি অনুশীলনই আপনাকে ১ ধাপ এগিয়ে নিচ্ছে — আজকের শেখাই আগামীর শক্তি!' };
+        scoreHtml = `
+          <div class="score-banner bn-text">
+            <div class="row-gap" style="justify-content:space-between;margin-bottom:8px;flex-wrap:wrap;">
+              <div>
+                <span class="growth-banner-pill">${tier.icon} ${tier.label}</span>
+                <h3 style="margin:6px 0 2px;color:#fff;">✨ OMR রেজাল্ট প্রকাশিত — ${esc(bank.name)} (${omrQs.length} Q)</h3>
+                <p class="small" style="margin:0;opacity:0.95;">${tier.msg}</p>
+              </div>
+              <button type="button" class="btn btn-sm btn-light-ghost" id="btnBankExitOmr">← Read মোডে ফিরুন</button>
+            </div>
+            <div class="scorecard-stats">
+              <div><span>Net Score</span><strong>${netScore} / ${omrQs.length}</strong></div>
+              <div><span>সঠিক ✅</span><strong>${right}</strong></div>
+              <div><span>রিভিশনযোগ্য 📖</span><strong>${wrong}</strong></div>
+              <div><span>স্কিপ ⏭</span><strong>${skipped}</strong></div>
+              <div><span>নেগেটিভ (-${bank.negMark})</span><strong>-${negCut.toFixed(2)}</strong></div>
+              <div><span>Accuracy</span><strong>${acc}%</strong></div>
+            </div>
+            <div class="small" style="opacity:0.92;margin-top:8px;">💡 শেখার বাকি প্রশ্নগুলো স্বয়ংক্রিয়ভাবে আপনার <strong>Mistake-to-Mastery Bank</strong>-এ সংরক্ষিত হয়েছে!</div>
+          </div>
+          ${window.BCSCloud?.renderPostExamCoachHtml ? window.BCSCloud.renderPostExamCoachHtml(bank.name, right, wrong, skipped) : ''}
+          ${window.BCSCloud?.renderConfidenceInsightsHtml ? window.BCSCloud.renderConfidenceInsightsHtml(omrQs, hub.omrAnswers, hub.omrConfidence, 'bankConfBox') : ''}
+        `;
+      }
+
+      const bankConfAnalysis = (hub.omrSubmitted && window.BCSCloud?.analyzeExamConfidence)
+        ? window.BCSCloud.analyzeExamConfidence(omrQs, hub.omrAnswers, hub.omrConfidence)
+        : null;
+
+      const showOmrSheet = isLive && hub.bankViewStyle === 'sheet';
+      const omrSheetHtml = showOmrSheet ? `
+        <aside class="omr-sheet-panel" aria-label="BPSC OMR Bubble Sheet">
+          <div class="omr-sheet-head">
+            <strong>📄 OMR উত্তরপত্র (Bubble Sheet)</strong>
+            <span class="small muted" id="bankSheetFilledCount">${Object.keys(hub.omrAnswers).length}/${omrQs.length} Filled</span>
+          </div>
+          <div class="omr-sheet-grid">
+            ${omrQs.map((q, qIdx) => {
+              const chosen = hub.omrAnswers[qIdx];
+              const isLocked = hub.strictOmrLock && chosen !== undefined;
+              const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
+              return `
+                <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}" data-omr-row="${qIdx}">
+                  <button type="button" class="omr-qnum" data-scroll-q="bank-q-${qIdx}" title="Jump to Q${qIdx + 1}">${qIdx + 1}</button>
+                  <div class="omr-bubbles">
+                    ${[0, 1, 2, 3].map(oi => `
+                      <button type="button" class="omr-bubble ${chosen === oi ? 'filled' : ''}" data-bqi="${qIdx}" data-boi="${oi}" ${isLocked ? 'disabled' : ''} aria-label="Q${qIdx + 1} option ${rowLbls[oi]}">${rowLbls[oi]}</button>
+                    `).join('')}
+                  </div>
+                  ${isLocked ? '<span class="omr-lock-ico" title="Locked (Strict OMR)">🔒</span>' : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </aside>
+      ` : '';
+
+      // Paginate review view when submitted and > 30 Qs
+      let displayStart = 0;
+      let displayEnd = omrQs.length;
+      let reviewPagerHtml = '';
+      if (hub.omrSubmitted && omrQs.length > pageSize) {
+        const revPages = Math.max(1, Math.ceil(omrQs.length / pageSize));
+        hub.bankOmrReviewPage = Math.min(Math.max(1, hub.bankOmrReviewPage || 1), revPages);
+        displayStart = (hub.bankOmrReviewPage - 1) * pageSize;
+        displayEnd = Math.min(omrQs.length, displayStart + pageSize);
+        reviewPagerHtml = buildPagerHtml(hub.bankOmrReviewPage, revPages, omrQs.length, displayStart, displayEnd, 'bankrev');
+      }
+      const displaySlice = omrQs.slice(displayStart, displayEnd);
+
+      host.innerHTML = `
+        ${isLive ? `
+          <div class="omr-bar">
+            <div>⏱ <strong>OMR Live Exam (${omrQs.length} Q)</strong> • Neg: <strong>-${bank.negMark}</strong> • Answered: <strong id="bankOmrAnsweredCount">${Object.keys(hub.omrAnswers).length}/${omrQs.length}</strong></div>
+            <div class="row-gap">
+              <div class="chip-group" style="margin:0;">
+                <button type="button" class="chip ${hub.bankViewStyle === 'cards' ? 'active' : ''}" id="btnBankStyleCards">📝 Cards</button>
+                <button type="button" class="chip ${hub.bankViewStyle === 'sheet' ? 'active' : ''}" id="btnBankStyleSheet">📄 OMR Sheet</button>
+              </div>
+              <label class="omr-lock-toggle" title="একবার বৃত্ত ভরাট করলে আর পরিবর্তন করা যাবে না">
+                <input type="checkbox" id="cbBankStrictLock" ${hub.strictOmrLock ? 'checked' : ''} />
+                <span>🔒 Lock</span>
+              </label>
+              <span id="omrTimerDisplay" style="font-weight:800;font-size:15px;">⏱ ${formatTime(hub.omrTimerSec)}</span>
+              <button class="btn btn-sm btn-primary" id="btnSubmitOmr">✓ Submit Exam</button>
             </div>
           </div>
-          <div class="scorecard-stats">
-            <div><span>Net Score</span><strong>${netScore} / ${filteredQs.length}</strong></div>
-            <div><span>সঠিক ✅</span><strong>${right}</strong></div>
-            <div><span>রিভিশনযোগ্য 📖</span><strong>${wrong}</strong></div>
-            <div><span>স্কিপ ⏭</span><strong>${skipped}</strong></div>
-            <div><span>নেগেটিভ (-${bank.negMark})</span><strong>-${negCut.toFixed(2)}</strong></div>
-            <div><span>Accuracy</span><strong>${acc}%</strong></div>
-          </div>
-          <div class="small" style="opacity:0.92;margin-top:8px;">💡 শেখার বাকি প্রশ্নগুলো স্বয়ংক্রিয়ভাবে আপনার <strong>Mistake-to-Mastery Bank</strong>-এ সংরক্ষিত হয়েছে!</div>
-        </div>
-        ${window.BCSCloud?.renderPostExamCoachHtml ? window.BCSCloud.renderPostExamCoachHtml(bank.name, right, wrong, skipped) : ''}
-        ${window.BCSCloud?.renderConfidenceInsightsHtml ? window.BCSCloud.renderConfidenceInsightsHtml(filteredQs, hub.omrAnswers, hub.omrConfidence, 'bankConfBox') : ''}
-      `;
-    }
-    const bankConfAnalysis = (hub.bankMode === 'omr' && hub.omrSubmitted && window.BCSCloud?.analyzeExamConfidence)
-      ? window.BCSCloud.analyzeExamConfidence(filteredQs, hub.omrAnswers, hub.omrConfidence)
-      : null;
+        ` : scoreHtml}
 
-    const showOmrSheet = hub.bankMode === 'omr' && !hub.omrSubmitted && hub.bankViewStyle === 'sheet';
-    const omrSheetHtml = showOmrSheet ? `
-      <aside class="omr-sheet-panel" aria-label="BPSC OMR Bubble Sheet">
-        <div class="omr-sheet-head">
-          <strong>📄 OMR উত্তরপত্র (Bubble Sheet)</strong>
-          <span class="small muted">${Object.keys(hub.omrAnswers).length}/${filteredQs.length} Filled</span>
-        </div>
-        <div class="omr-sheet-grid">
-          ${filteredQs.map((q, qIdx) => {
-            const chosen = hub.omrAnswers[qIdx];
-            const isLocked = hub.strictOmrLock && chosen !== undefined;
-            const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
-            return `
-              <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}" data-omr-row="${qIdx}">
-                <button type="button" class="omr-qnum" data-scroll-q="bank-q-${qIdx}" title="Jump to Q${qIdx + 1}">${qIdx + 1}</button>
-                <div class="omr-bubbles">
-                  ${[0, 1, 2, 3].map(oi => `
-                    <button type="button" class="omr-bubble ${chosen === oi ? 'filled' : ''}" data-bqi="${qIdx}" data-boi="${oi}" ${isLocked ? 'disabled' : ''} aria-label="Q${qIdx + 1} option ${rowLbls[oi]}">${rowLbls[oi]}</button>
-                  `).join('')}
+        ${reviewPagerHtml}
+
+        <div class="${showOmrSheet ? 'omr-exam-layout' : ''}">
+          <div class="omr-questions-col">
+            ${displaySlice.map((q, localIdx) => {
+              const qIdx = displayStart + localIdx;
+              const chosen = hub.omrAnswers[qIdx];
+              const reveal = hub.omrSubmitted;
+              const showActionBar = !isLive;
+              const isLocked = isLive && hub.strictOmrLock && chosen !== undefined;
+              const optDisabled = reveal || isLocked;
+              const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
+              return `
+                <div class="mcq-card" id="bank-q-${qIdx}">
+                  <div class="card-meta-top">
+                    <div class="row-gap" style="gap:6px;">
+                      <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.tag)}</span>
+                      ${reveal && bankConfAnalysis?.uncertainByIdx?.[qIdx] ? `<span class="lucky-guess-badge" title="${esc(bankConfAnalysis.uncertainByIdx[qIdx])}">🎲 দ্বিধায় সঠিক</span>` : ''}
+                    </div>
+                    <div class="row-gap" style="gap:6px;">
+                      ${isLive ? `<button type="button" class="doubt-flag-btn ${hub.omrConfidence?.flags?.[qIdx] ? 'is-flagged' : ''}" data-bdoubt="${qIdx}" title="ঐচ্ছিক: দ্বিধা বা আন্দাজ হলে মার্ক করুন">🤔 দ্বিধা</button>` : ''}
+                      ${isLive ? `<span class="small bank-q-status" style="color:var(--primary);font-weight:700;">${chosen !== undefined ? (isLocked ? '🔒 Locked' : '● Filled') : ''}</span>` : ''}
+                      ${showActionBar ? `<button class="report-btn-inline btn-report-bank-mcq" data-bridx="${qIdx}" title="Report issue">🚩</button>` : ''}
+                    </div>
+                  </div>
+                  <div class="mcq-question">${esc(q.q)}</div>
+                  <div class="mcq-options">
+                    ${q.options.map((opt, oi) => {
+                      let cls = 'mcq-opt';
+                      if (reveal) {
+                        if (oi === q.ans) cls += ' is-correct';
+                        else if (chosen === oi) cls += ' is-wrong';
+                      } else if (chosen === oi) {
+                        cls += ' is-selected';
+                      }
+                      return `<button class="${cls}" data-bqi="${qIdx}" data-boi="${oi}" ${optDisabled ? 'disabled' : ''}>
+                        <strong>${rowLbls[oi] || omrLabels[oi]}.</strong> ${esc(opt)}${reveal && oi === q.ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
+                      </button>`;
+                    }).join('')}
+                  </div>
+                  ${showActionBar ? `<div class="mcq-exp"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
+                  ${showActionBar && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(q, {
+                    sourceLabel: bank.name,
+                    fallbackSrc: q.src || null,
+                    idxKey: `bankomr_${bank.id}_${qIdx}`,
+                    alreadyOpen: true
+                  }) : ''}
                 </div>
-                ${isLocked ? '<span class="omr-lock-ico" title="Locked (Strict OMR)">🔒</span>' : ''}
-              </div>
-            `;
-          }).join('')}
+              `;
+            }).join('')}
+          </div>
+          ${omrSheetHtml}
         </div>
-      </aside>
-    ` : '';
 
-    el.innerHTML = `
-      <div class="page-header-row">
-        <div>
-          <h2>💼 Multi-Exam Job Solution Question Banks</h2>
-          <p class="muted bn-text">⚡ আল্ট্রা-ফাস্ট স্প্লিট ব্যাংক (${idx.totalQuestions} যাচাইকৃত প্রশ্ন • ${Math.round(((idx.totalWithSrc || 0) / Math.max(1, idx.totalQuestions)) * 100)}% সরাসরি বইয়ের উৎসে লিংকড) — Read মোড, OMR Card বা আসল OMR Bubble Sheet!</p>
-        </div>
-      </div>
+        ${reviewPagerHtml}
 
-      <div class="topic-pills-row" style="margin-top:4px;">
-        ${idx.banks.map(b => `
-          <button class="topic-pill-btn ${b.id === bank.id ? 'active' : ''}" data-bankid="${esc(b.id)}">
-            ${esc(b.name)} (${b.count})
-          </button>
-        `).join('')}
-      </div>
+        ${isLive ? `
+          <div style="text-align:center;margin:20px 0;">
+            <button type="button" class="btn btn-primary" id="btnSubmitOmrBottom" style="padding:12px 28px;font-size:15px;">✓ Submit Exam &amp; Publish Result →</button>
+          </div>
+        ` : ''}
+      `;
 
-      <div class="reader-toolbar" style="justify-content:space-between;flex-wrap:wrap;gap:10px;">
-        <div class="row-gap" style="flex-wrap:wrap;">
-          <button class="btn btn-sm ${hub.bankMode === 'read' ? 'btn-primary' : 'btn-outline'}" id="btnBankReadMode">📖 Read Mode</button>
-          <button class="btn btn-sm ${hub.bankMode === 'self' ? 'btn-primary' : 'btn-outline'}" id="btnBankSelfMode">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
-          <button class="btn btn-sm ${hub.bankMode === 'omr' ? 'btn-primary' : 'btn-outline'}" id="btnBankOmrMode">⏱ Start OMR Exam (-${bank.negMark} Neg)</button>
-        </div>
-        <input type="text" id="bankSearchInput" class="text-input" style="max-width:260px;" value="${esc(hub.bankSearch)}" placeholder="Search questions in this bank..." />
-      </div>
+      host.querySelector('#btnBankExitOmr')?.addEventListener('click', () => {
+        stopOmrTimer();
+        hub.bankMode = 'read';
+        hub.bankOmrPool = [];
+        hub.omrSubmitted = false;
+        hub.omrAnswers = {};
+        renderJobSolution();
+      });
+      host.querySelector('#btnBankStyleCards')?.addEventListener('click', () => { hub.bankViewStyle = 'cards'; renderBankListHost(el, bank); });
+      host.querySelector('#btnBankStyleSheet')?.addEventListener('click', () => { hub.bankViewStyle = 'sheet'; renderBankListHost(el, bank); });
+      host.querySelector('#cbBankStrictLock')?.addEventListener('change', (e) => { hub.strictOmrLock = e.target.checked; renderBankListHost(el, bank); });
+      host.querySelectorAll('.omr-qnum[data-scroll-q]').forEach(btn => {
+        btn.addEventListener('click', () => document.getElementById(btn.dataset.scrollQ)?.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+      });
+      host.querySelectorAll('[data-bdoubt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (!window.BCSCloud?.toggleConfidenceDoubt) return;
+          const on = window.BCSCloud.toggleConfidenceDoubt(hub.omrConfidence, Number(btn.dataset.bdoubt));
+          btn.classList.toggle('is-flagged', on);
+        });
+      });
+      host.querySelector('.btn-save-lucky-guesses[data-conf-target="bankConfBox"]')?.addEventListener('click', async (e) => {
+        if (!bankConfAnalysis?.luckyGuesses?.length || !window.BCSCloud?.saveLuckyGuessesToBank) return;
+        e.currentTarget.disabled = true;
+        await window.BCSCloud.saveLuckyGuessesToBank(bankConfAnalysis.luckyGuesses, bank.name);
+        e.currentTarget.textContent = '✓ Mistake Lab-এ সেভ হয়েছে!';
+      });
 
-      ${hub.bankMode === 'self' ? `
+      // Zero-lag in-place OMR click updates (0ms DOM rebuild!)
+      host.querySelectorAll('[data-bqi]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (hub.omrSubmitted) return;
+          const qIdx = Number(btn.dataset.bqi);
+          const oIdx = Number(btn.dataset.boi);
+          if (hub.strictOmrLock && hub.omrAnswers[qIdx] !== undefined) return;
+          if (window.BCSCloud?.recordConfidenceAnswer) window.BCSCloud.recordConfidenceAnswer(hub.omrConfidence, qIdx, hub.omrAnswers[qIdx], oIdx);
+          hub.omrAnswers[qIdx] = oIdx;
+
+          const card = document.getElementById(`bank-q-${qIdx}`);
+          if (card) {
+            card.querySelectorAll('.mcq-options .mcq-opt').forEach(ob => {
+              const isSel = Number(ob.dataset.boi) === oIdx;
+              ob.classList.toggle('is-selected', isSel);
+              if (hub.strictOmrLock) ob.disabled = true;
+            });
+            const statusEl = card.querySelector('.bank-q-status');
+            if (statusEl) statusEl.textContent = hub.strictOmrLock ? '🔒 Locked' : '● Filled';
+          }
+          const row = host.querySelector(`.omr-row[data-omr-row="${qIdx}"]`);
+          if (row) {
+            row.classList.add('is-filled');
+            if (hub.strictOmrLock) row.classList.add('is-locked');
+            row.querySelectorAll('.omr-bubble').forEach(bb => {
+              bb.classList.toggle('filled', Number(bb.dataset.boi) === oIdx);
+              if (hub.strictOmrLock) bb.disabled = true;
+            });
+            if (hub.strictOmrLock && !row.querySelector('.omr-lock-ico')) {
+              const ico = document.createElement('span');
+              ico.className = 'omr-lock-ico';
+              ico.title = 'Locked (Strict OMR)';
+              ico.textContent = '🔒';
+              row.appendChild(ico);
+            }
+          }
+          const ansCount = Object.keys(hub.omrAnswers).length;
+          const barCnt = host.querySelector('#bankOmrAnsweredCount');
+          if (barCnt) barCnt.textContent = `${ansCount}/${omrQs.length}`;
+          const sheetCnt = host.querySelector('#bankSheetFilledCount');
+          if (sheetCnt) sheetCnt.textContent = `${ansCount}/${omrQs.length} Filled`;
+        });
+      });
+
+      const promptSubmit = () => {
+        if (window.BCSCloud?.openExamSubmitConfirm) {
+          window.BCSCloud.openExamSubmitConfirm({
+            title: bank.name,
+            total: omrQs.length,
+            answers: hub.omrAnswers,
+            doubtFlags: hub.omrConfidence?.flags,
+            qIdPrefix: 'bank-q-',
+            onConfirm: () => submitOmrExam(bank, omrQs)
+          });
+        } else {
+          submitOmrExam(bank, omrQs);
+        }
+      };
+      host.querySelector('#btnSubmitOmr')?.addEventListener('click', promptSubmit);
+      host.querySelector('#btnSubmitOmrBottom')?.addEventListener('click', promptSubmit);
+
+      host.querySelectorAll('.btn-report-bank-mcq').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qObj = omrQs[Number(btn.dataset.bridx)];
+          if (qObj && window.BCSCloud) window.BCSCloud.reportQuestion(bank.name, qObj.q);
+        });
+      });
+
+      const scrollHost = () => host.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      host.querySelectorAll('[data-pager-prev="bankrev"]').forEach(btn => {
+        btn.addEventListener('click', () => { if (hub.bankOmrReviewPage > 1) { hub.bankOmrReviewPage--; renderBankListHost(el, bank); scrollHost(); } });
+      });
+      host.querySelectorAll('[data-pager-next="bankrev"]').forEach(btn => {
+        btn.addEventListener('click', () => { hub.bankOmrReviewPage++; renderBankListHost(el, bank); scrollHost(); });
+      });
+      host.querySelectorAll('[data-pager-jump="bankrev"]').forEach(sel => {
+        sel.addEventListener('change', (e) => { hub.bankOmrReviewPage = Number(e.target.value) || 1; renderBankListHost(el, bank); scrollHost(); });
+      });
+      if (hub.omrSubmitted && window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(host);
+      return;
+    }
+
+    // READ & SELF-CHECK MODES (30 Q/page Zero-Lag Smart Pagination)
+    const isSelf = hub.bankMode === 'self';
+    const totalPages = Math.max(1, Math.ceil(filteredQs.length / pageSize));
+    hub.bankPage = Math.min(Math.max(1, hub.bankPage || 1), totalPages);
+    const startIdx = (hub.bankPage - 1) * pageSize;
+    const endIdx = Math.min(filteredQs.length, startIdx + pageSize);
+    const pageSlice = filteredQs.slice(startIdx, endIdx);
+    const pagerHtml = buildPagerHtml(hub.bankPage, totalPages, filteredQs.length, startIdx, endIdx, 'bank');
+
+    host.innerHTML = `
+      ${hub.bankSearch.trim() ? `<div class="search-result-badge bn-text">🔍 "${esc(hub.bankSearch.trim())}" — মোট ${filteredQs.length}টি প্রশ্ন পাওয়া গেছে</div>` : ''}
+      ${isSelf ? `
         <div class="self-check-banner bn-text" style="margin-bottom:12px;">
           🧠 <strong>নিজে যাচাই মোড:</strong> আগে মনে মনে উত্তর ভাবুন বা অপশনে ক্লিক করুন — এরপর নিচের <strong>✅ উত্তর ও ব্যাখ্যা দেখুন</strong> বাটনে ক্লিক করে মিলিয়ে নিন! (সব প্রশ্নের সাথে <strong>📖 বইয়ের উৎস</strong> লিংক করা আছে।)
         </div>
       ` : ''}
-
-      <div class="info-callout" style="margin-bottom:14px;">
-        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span> <span class="bcs-tag">✓ ${bank.questions.length}টি যাচাইকৃত প্রশ্ন</span> <span class="bcs-tag">📖 ১০০% বইয়ের উৎস লিংকড</span><br/>
-        <span class="small bn-text">${esc(bank.desc)}</span>
-      </div>
-
-      ${hub.bankMode === 'omr' && !hub.omrSubmitted ? `
-        <div class="omr-bar">
-          <div>⏱ <strong>OMR Live Exam</strong> • Neg: <strong>-${bank.negMark}</strong> • Answered: <strong>${Object.keys(hub.omrAnswers).length}/${filteredQs.length}</strong></div>
-          <div class="row-gap">
-            <div class="chip-group" style="margin:0;">
-              <button type="button" class="chip ${hub.bankViewStyle === 'cards' ? 'active' : ''}" id="btnBankStyleCards">📝 Cards</button>
-              <button type="button" class="chip ${hub.bankViewStyle === 'sheet' ? 'active' : ''}" id="btnBankStyleSheet">📄 OMR Sheet</button>
-            </div>
-            <label class="omr-lock-toggle" title="একবার বৃত্ত ভরাট করলে আর পরিবর্তন করা যাবে না">
-              <input type="checkbox" id="cbBankStrictLock" ${hub.strictOmrLock ? 'checked' : ''} />
-              <span>🔒 Lock</span>
-            </label>
-            <span id="omrTimerDisplay" style="font-weight:800;font-size:15px;">⏱ ${formatTime(hub.omrTimerSec)}</span>
-            <button class="btn btn-sm btn-primary" id="btnSubmitOmr">✓ Submit Exam</button>
-          </div>
-        </div>
-      ` : ''}
-
-      ${scoreHtml}
-
-      <div class="${showOmrSheet ? 'omr-exam-layout' : ''}">
+      ${filteredQs.length === 0 ? `<div class="empty-state bn-text">এই সার্চে কোনো প্রশ্ন পাওয়া যায়নি। অন্য কোনো শব্দ দিয়ে চেষ্টা করুন।</div>` : `
+        ${pagerHtml}
         <div class="omr-questions-col">
-          ${filteredQs.map((q, qIdx) => {
-            const isOmrLive = hub.bankMode === 'omr' && !hub.omrSubmitted;
-            const isSelf = hub.bankMode === 'self';
-            const chosen = isSelf ? hub.bankSelfAnswers[qIdx] : hub.omrAnswers[qIdx];
-            const reveal = hub.bankMode === 'read' || (isSelf && chosen !== undefined) || (hub.bankMode === 'omr' && hub.omrSubmitted);
-            const showActionBar = !isOmrLive;
-            const isLocked = isOmrLive && hub.strictOmrLock && chosen !== undefined;
-            const optDisabled = hub.bankMode === 'read' || (hub.bankMode === 'omr' && hub.omrSubmitted) || isLocked;
+          ${pageSlice.map((q, localIdx) => {
+            const qIdx = startIdx + localIdx;
+            const chosen = hub.bankSelfAnswers[qIdx];
+            const reveal = hub.bankMode === 'read' || (isSelf && chosen !== undefined);
+            const optDisabled = hub.bankMode === 'read';
             const rowLbls = /[\u0980-\u09FF]/.test(q.q || '') ? bnLetters : letters;
             return `
               <div class="mcq-card" id="bank-q-${qIdx}">
                 <div class="card-meta-top">
-                  <div class="row-gap" style="gap:6px;">
-                    <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.tag)}</span>
-                    ${hub.bankMode === 'omr' && hub.omrSubmitted && bankConfAnalysis?.uncertainByIdx?.[qIdx] ? `<span class="lucky-guess-badge" title="${esc(bankConfAnalysis.uncertainByIdx[qIdx])}">🎲 দ্বিধায় সঠিক</span>` : ''}
-                  </div>
-                  <div class="row-gap" style="gap:6px;">
-                    ${isOmrLive ? `<button type="button" class="doubt-flag-btn ${hub.omrConfidence?.flags?.[qIdx] ? 'is-flagged' : ''}" data-bdoubt="${qIdx}" title="ঐচ্ছিক: দ্বিধা বা আন্দাজ হলে মার্ক করুন">🤔 দ্বিধা</button>` : ''}
-                    ${isOmrLive && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
-                    ${showActionBar ? `<button class="report-btn-inline btn-report-bank-mcq" data-bridx="${qIdx}" title="Report issue">🚩</button>` : ''}
-                  </div>
+                  <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.tag)}</span>
+                  <button class="report-btn-inline btn-report-bank-mcq" data-bridx="${qIdx}" title="Report issue">🚩</button>
                 </div>
                 <div class="mcq-question">${esc(q.q)}</div>
                 <div class="mcq-options">
@@ -910,16 +1144,14 @@
                     if (reveal) {
                       if (oi === q.ans) cls += ' is-correct';
                       else if (chosen === oi) cls += ' is-wrong';
-                    } else if (isOmrLive && chosen === oi) {
-                      cls += ' is-selected';
                     }
                     return `<button class="${cls}" data-bqi="${qIdx}" data-boi="${oi}" ${optDisabled ? 'disabled' : ''}>
                       <strong>${rowLbls[oi] || omrLabels[oi]}.</strong> ${esc(opt)}${reveal && oi === q.ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
                     </button>`;
                   }).join('')}
                 </div>
-                ${showActionBar ? `<div class="mcq-exp${reveal ? '' : ' hidden'}"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>` : ''}
-                ${showActionBar && window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(q, {
+                <div class="mcq-exp${reveal ? '' : ' hidden'}"><strong>ব্যাখ্যা / Explanation:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(q.exp, { compact: true }) : esc(q.exp)}</div>
+                ${window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(q, {
                   sourceLabel: bank.name,
                   fallbackSrc: q.src || null,
                   idxKey: `bank_${bank.id}_${qIdx}`,
@@ -929,95 +1161,33 @@
             `;
           }).join('')}
         </div>
-        ${omrSheetHtml}
-      </div>
+        ${pagerHtml}
+      `}
     `;
 
-    el.querySelectorAll('.topic-pill-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        stopOmrTimer();
-        hub.activeBankId = btn.dataset.bankid;
-        hub.bankMode = 'read';
-        hub.bankSelfAnswers = {};
-        hub.omrAnswers = {};
-        hub.omrSubmitted = false;
-        saveNavState();
-        renderJobSolution();
-      });
+    const scrollTopHost = () => host.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    host.querySelectorAll('[data-pager-prev="bank"]').forEach(btn => {
+      btn.addEventListener('click', () => { if (hub.bankPage > 1) { hub.bankPage--; renderBankListHost(el, bank); scrollTopHost(); } });
+    });
+    host.querySelectorAll('[data-pager-next="bank"]').forEach(btn => {
+      btn.addEventListener('click', () => { hub.bankPage++; renderBankListHost(el, bank); scrollTopHost(); });
+    });
+    host.querySelectorAll('[data-pager-jump="bank"]').forEach(sel => {
+      sel.addEventListener('change', (e) => { hub.bankPage = Number(e.target.value) || 1; renderBankListHost(el, bank); scrollTopHost(); });
     });
 
-    el.querySelector('#btnBankReadMode').addEventListener('click', () => {
-      stopOmrTimer();
-      hub.bankMode = 'read';
-      renderJobSolution();
-    });
-
-    el.querySelector('#btnBankSelfMode')?.addEventListener('click', () => {
-      stopOmrTimer();
-      hub.bankMode = 'self';
-      hub.bankSelfAnswers = {};
-      renderJobSolution();
-    });
-
-    el.querySelector('#btnBankOmrMode').addEventListener('click', () => {
-      const startFn = () => {
-        hub.bankMode = 'omr';
-        hub.omrAnswers = {};
-        hub.omrSubmitted = false;
-        hub.omrStartTs = Date.now();
-        hub.omrTimerSec = Math.max(300, Math.min(7200, filteredQs.length * 45));
-        hub.omrConfidence = window.BCSCloud?.createConfidenceTracker ? window.BCSCloud.createConfidenceTracker() : null;
-        startOmrTimer(bank, filteredQs);
-        renderJobSolution();
-      };
-      if (window.BCSCloud && !window.BCSCloud.requireAuth(startFn, 'লাইভ OMR পরীক্ষা দিতে, রেজাল্ট পাবলিশ করতে ও লিডারবোর্ডে যুক্ত হতে ফ্রি লগইন করুন!')) {
-        return;
-      }
-      startFn();
-    });
-
-    el.querySelector('#btnBankStyleCards')?.addEventListener('click', () => { hub.bankViewStyle = 'cards'; renderJobSolution(); });
-    el.querySelector('#btnBankStyleSheet')?.addEventListener('click', () => { hub.bankViewStyle = 'sheet'; renderJobSolution(); });
-    el.querySelector('#cbBankStrictLock')?.addEventListener('change', (e) => { hub.strictOmrLock = e.target.checked; renderJobSolution(); });
-
-    el.querySelectorAll('.omr-qnum[data-scroll-q]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.getElementById(btn.dataset.scrollQ)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      });
-    });
-
-    el.querySelectorAll('.btn-report-bank-mcq').forEach(btn => {
+    host.querySelectorAll('.btn-report-bank-mcq').forEach(btn => {
       btn.addEventListener('click', () => {
         const qObj = filteredQs[Number(btn.dataset.bridx)];
         if (qObj && window.BCSCloud) window.BCSCloud.reportQuestion(bank.name, qObj.q);
       });
     });
 
-    el.querySelector('#bankSearchInput').addEventListener('input', (e) => {
-      hub.bankSearch = e.target.value;
-      renderJobSolution();
-    });
-
-    el.querySelectorAll('[data-bdoubt]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        if (!window.BCSCloud?.toggleConfidenceDoubt) return;
-        const on = window.BCSCloud.toggleConfidenceDoubt(hub.omrConfidence, Number(btn.dataset.bdoubt));
-        btn.classList.toggle('is-flagged', on);
-      });
-    });
-
-    el.querySelector('.btn-save-lucky-guesses[data-conf-target="bankConfBox"]')?.addEventListener('click', async (e) => {
-      if (!bankConfAnalysis?.luckyGuesses?.length || !window.BCSCloud?.saveLuckyGuessesToBank) return;
-      e.currentTarget.disabled = true;
-      await window.BCSCloud.saveLuckyGuessesToBank(bankConfAnalysis.luckyGuesses, bank.name);
-      e.currentTarget.textContent = '✓ Mistake Lab-এ সেভ হয়েছে!';
-    });
-
-    el.querySelectorAll('[data-bqi]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const qIdx = Number(btn.dataset.bqi);
-        const oIdx = Number(btn.dataset.boi);
-        if (hub.bankMode === 'self') {
+    if (isSelf) {
+      host.querySelectorAll('[data-bqi]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qIdx = Number(btn.dataset.bqi);
+          const oIdx = Number(btn.dataset.boi);
           const qObj = filteredQs[qIdx];
           if (!qObj) return;
           hub.bankSelfAnswers[qIdx] = oIdx;
@@ -1044,34 +1214,163 @@
               tBtn.textContent = '✅ উত্তর ও ব্যাখ্যা (লুকান)';
             }
           }
-          return;
-        }
-        if (hub.strictOmrLock && hub.omrAnswers[qIdx] !== undefined) return;
-        if (window.BCSCloud?.recordConfidenceAnswer) window.BCSCloud.recordConfidenceAnswer(hub.omrConfidence, qIdx, hub.omrAnswers[qIdx], oIdx);
-        hub.omrAnswers[qIdx] = oIdx;
+        });
+      });
+    }
+
+    if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(host);
+  }
+
+  async function renderJobSolution() {
+    const el = document.getElementById('jobSolutionContainer');
+    const idx = await ensureBanksIndexLoaded();
+    const activeMeta = idx.banks.find(b => b.id === hub.activeBankId) || idx.banks[0];
+    if (!hub.loadedBanks[activeMeta.id]) {
+      el.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>${esc(activeMeta.name)} প্রস্তুত হচ্ছে...</span></div>`;
+    }
+    const bank = await loadSingleBank(activeMeta.id);
+    if (!bank) {
+      el.innerHTML = `<div class="trap-card">প্রশ্নব্যাংক লোড করতে সমস্যা হয়েছে। অনুগ্রহ করে রিফ্রেশ করুন।</div>`;
+      return;
+    }
+
+    el.innerHTML = `
+      <div class="page-header-row">
+        <div>
+          <h2>💼 Multi-Exam Job Solution Question Banks</h2>
+          <p class="muted bn-text">⚡ জিরো-ল্যাগ স্প্লিট ব্যাংক (${idx.totalQuestions} যাচাইকৃত প্রশ্ন • প্রতি পেজে ৩০টি • ${Math.round(((idx.totalWithSrc || 0) / Math.max(1, idx.totalQuestions)) * 100)}% সরাসরি বইয়ের উৎসে লিংকড)!</p>
+        </div>
+      </div>
+
+      <div class="topic-pills-row" style="margin-top:4px;">
+        ${idx.banks.map(b => `
+          <button class="topic-pill-btn ${b.id === bank.id ? 'active' : ''}" data-bankid="${esc(b.id)}">
+            ${esc(b.name)} (${b.count})
+          </button>
+        `).join('')}
+      </div>
+
+      <div class="reader-toolbar" style="justify-content:space-between;flex-wrap:wrap;gap:10px;">
+        <div class="row-gap" style="flex-wrap:wrap;">
+          <button class="btn btn-sm ${hub.bankMode === 'read' ? 'btn-primary' : 'btn-outline'}" id="btnBankReadMode">📖 Read Mode</button>
+          <button class="btn btn-sm ${hub.bankMode === 'self' ? 'btn-primary' : 'btn-outline'}" id="btnBankSelfMode">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
+          <div class="bank-omr-picker">
+            <select id="bankOmrCountSel" class="pager-select" title="OMR পরীক্ষার প্রশ্ন সংখ্যা">
+              <option value="30" ${hub.bankOmrCount === 30 ? 'selected' : ''}>এই পেজের ৩০টি</option>
+              <option value="50" ${hub.bankOmrCount === 50 ? 'selected' : ''}>৫০টি (র‍্যান্ডম)</option>
+              <option value="100" ${hub.bankOmrCount === 100 ? 'selected' : ''}>১০০টি (র‍্যান্ডম)</option>
+              <option value="200" ${hub.bankOmrCount === 200 ? 'selected' : ''}>২০০টি (BCS ফুল)</option>
+            </select>
+            <button class="btn btn-sm ${hub.bankMode === 'omr' ? 'btn-primary' : 'btn-outline'}" id="btnBankOmrMode">⏱ Start OMR (-${bank.negMark} Neg)</button>
+          </div>
+        </div>
+        <div class="bank-search-wrap">
+          <input type="text" id="bankSearchInput" class="text-input" value="${esc(hub.bankSearch)}" placeholder="Search questions in this bank..." />
+          <button type="button" class="bank-search-clear" id="btnBankSearchClear" title="Clear search" style="${hub.bankSearch ? '' : 'display:none;'}">✕</button>
+        </div>
+      </div>
+
+      <div class="info-callout" style="margin-bottom:14px;">
+        <strong>${esc(bank.name)}</strong> — <span class="bcs-tag">${esc(bank.language)}</span> <span class="bcs-tag">✓ ${bank.questions.length}টি যাচাইকৃত প্রশ্ন</span> <span class="bcs-tag">⚡ ৩০ Q/পেজ</span> <span class="bcs-tag">📖 ১০০% বইয়ের উৎস লিংকড</span><br/>
+        <span class="small bn-text">${esc(bank.desc)}</span>
+      </div>
+
+      <div id="bankListHost"></div>
+    `;
+
+    el.querySelectorAll('.topic-pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        stopOmrTimer();
+        clearTimeout(hub.bankSearchTimer);
+        hub.activeBankId = btn.dataset.bankid;
+        hub.bankMode = 'read';
+        hub.bankPage = 1;
+        hub.bankSearch = '';
+        hub.bankOmrPool = [];
+        hub.bankSelfAnswers = {};
+        hub.omrAnswers = {};
+        hub.omrSubmitted = false;
+        saveNavState();
         renderJobSolution();
       });
     });
 
-    const subBtn = el.querySelector('#btnSubmitOmr');
-    if (subBtn) {
-      subBtn.addEventListener('click', () => {
-        if (window.BCSCloud?.openExamSubmitConfirm) {
-          window.BCSCloud.openExamSubmitConfirm({
-            title: bank.name,
-            total: filteredQs.length,
-            answers: hub.omrAnswers,
-            doubtFlags: hub.omrConfidence?.flags,
-            qIdPrefix: 'bank-q-',
-            onConfirm: () => submitOmrExam(bank, filteredQs)
-          });
+    el.querySelector('#btnBankReadMode').addEventListener('click', () => {
+      stopOmrTimer();
+      hub.bankMode = 'read';
+      hub.bankOmrPool = [];
+      renderJobSolution();
+    });
+
+    el.querySelector('#btnBankSelfMode')?.addEventListener('click', () => {
+      stopOmrTimer();
+      hub.bankMode = 'self';
+      hub.bankOmrPool = [];
+      hub.bankSelfAnswers = {};
+      renderJobSolution();
+    });
+
+    el.querySelector('#bankOmrCountSel')?.addEventListener('change', (e) => {
+      hub.bankOmrCount = Number(e.target.value) || 30;
+    });
+
+    el.querySelector('#btnBankOmrMode').addEventListener('click', () => {
+      const startFn = () => {
+        const filteredNow = getFilteredBankQs(bank);
+        if (!filteredNow.length) return;
+        const cnt = Number(hub.bankOmrCount || 30);
+        let pool;
+        if (cnt === 30) {
+          const s = (Math.max(1, hub.bankPage || 1) - 1) * (hub.bankPageSize || 30);
+          pool = filteredNow.slice(s, s + 30);
+          if (!pool.length) pool = filteredNow.slice(0, 30);
         } else {
-          submitOmrExam(bank, filteredQs);
+          pool = shuffleArr(filteredNow).slice(0, Math.min(cnt, filteredNow.length));
         }
+        hub.bankMode = 'omr';
+        hub.bankOmrPool = pool;
+        hub.bankOmrReviewPage = 1;
+        hub.omrAnswers = {};
+        hub.omrSubmitted = false;
+        hub.omrStartTs = Date.now();
+        hub.omrTimerSec = Math.max(300, Math.min(7200, pool.length * 45));
+        hub.omrConfidence = window.BCSCloud?.createConfidenceTracker ? window.BCSCloud.createConfidenceTracker() : null;
+        startOmrTimer(bank, pool);
+        renderJobSolution();
+      };
+      if (window.BCSCloud && !window.BCSCloud.requireAuth(startFn, 'লাইভ OMR পরীক্ষা দিতে, রেজাল্ট পাবলিশ করতে ও লিডারবোর্ডে যুক্ত হতে ফ্রি লগইন করুন!')) {
+        return;
+      }
+      startFn();
+    });
+
+    const searchInp = el.querySelector('#bankSearchInput');
+    if (searchInp) {
+      searchInp.addEventListener('input', (e) => {
+        const val = e.target.value;
+        clearTimeout(hub.bankSearchTimer);
+        const clr = el.querySelector('#btnBankSearchClear');
+        if (clr) clr.style.display = val ? '' : 'none';
+        hub.bankSearchTimer = setTimeout(() => {
+          hub.bankSearch = val;
+          hub.bankPage = 1;
+          hub.bankSelfAnswers = {};
+          if (hub.bankMode === 'omr') return;
+          renderBankListHost(el, bank);
+        }, 180);
       });
     }
 
-    if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(el);
+    el.querySelector('#btnBankSearchClear')?.addEventListener('click', () => {
+      clearTimeout(hub.bankSearchTimer);
+      hub.bankSearch = '';
+      hub.bankPage = 1;
+      hub.bankSelfAnswers = {};
+      if (searchInp) { searchInp.value = ''; searchInp.focus(); }
+      renderBankListHost(el, bank);
+    });
+
+    renderBankListHost(el, bank);
   }
 
   function formatTime(sec) {
@@ -1103,6 +1402,7 @@
     window.BCSCloud?.closeExamSubmitConfirm?.();
     stopOmrTimer();
     hub.omrSubmitted = true;
+    hub.bankOmrReviewPage = 1;
     qs.forEach((q, idx) => {
       const chosen = hub.omrAnswers[idx];
       if (chosen !== undefined && chosen !== q.ans) {

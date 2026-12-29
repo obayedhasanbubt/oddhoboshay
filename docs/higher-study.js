@@ -10,13 +10,19 @@
 (function () {
   'use strict';
 
-  const ASSET_VER = '20261229v63';
+  const ASSET_VER = '20261229v64';
 
   const hs = {
     index: null,
     tracksCache: {},
+    megaPoolsCache: {},
     activeTrackId: null,
     activeTab: 'guide', // 'guide' | 'mcq' | 'written' | 'mega'
+    mcqSource: 'special', // 'special' | 'unified'
+    mcqPage: 1,
+    mcqPageSize: 30,
+    omrReviewPage: 1,
+    searchTimer: null,
     sectionFilter: 'all',
     search: '',
     mcqMode: 'read', // 'read' | 'self' | 'omr'
@@ -36,6 +42,24 @@
     megaNeg: 0.25,
     megaTimeMin: 40
   };
+
+  function buildPagerHtml(page, totalPages, totalItems, startIdx, endIdx, prefix) {
+    if (totalItems <= 30) return '';
+    const opts = [];
+    for (let p = 1; p <= totalPages; p++) {
+      opts.push(`<option value="${p}" ${p === page ? 'selected' : ''}>পেজ ${p}</option>`);
+    }
+    return `
+      <div class="smart-pager-bar bn-text" data-pager-wrap="${prefix}">
+        <button type="button" class="pager-btn" data-pager-prev="${prefix}" ${page <= 1 ? 'disabled' : ''}>← আগের ৩০টি</button>
+        <div class="pager-center">
+          <span class="pager-info">পেজ ${page} / ${totalPages} • প্রশ্ন ${startIdx + 1}–${endIdx} / মোট ${totalItems}</span>
+          <select class="pager-select" data-pager-jump="${prefix}" aria-label="Jump to page">${opts.join('')}</select>
+        </div>
+        <button type="button" class="pager-btn" data-pager-next="${prefix}" ${page >= totalPages ? 'disabled' : ''}>পরের ৩০টি →</button>
+      </div>
+    `;
+  }
 
   function esc(str) {
     return String(str ?? '').replace(/[&<>"']/g, m => ({
@@ -94,6 +118,7 @@
   }
 
   async function loadMegaPool(track) {
+    if (hs.megaPoolsCache[track.id]) return hs.megaPoolsCache[track.id];
     const seen = new Set();
     const pool = [];
     const normKey = (q) => String(q || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 140);
@@ -130,6 +155,7 @@
         });
       } catch {}
     }));
+    hs.megaPoolsCache[track.id] = pool;
     return pool;
   }
 
@@ -143,6 +169,7 @@
       hs.omrIsMega = isMega;
       hs.omrAnswers = {};
       hs.omrSubmitted = false;
+      hs.omrReviewPage = 1;
       hs.omrStartTs = Date.now();
       hs.omrTimerSec = Math.max(180, Math.round(Number(timeMin || 40) * 60));
       hs.omrConfidence = window.BCSCloud?.createConfidenceTracker ? window.BCSCloud.createConfidenceTracker() : null;
@@ -170,6 +197,7 @@
     if (hs.omrSubmitted) return;
     stopTimer();
     hs.omrSubmitted = true;
+    hs.omrReviewPage = 1;
 
     const neg = Number(hs._activeNegMark ?? track.negMark ?? 0.25);
     if (window.BCSCloud?.isLoggedIn?.()) {
@@ -241,6 +269,9 @@
         stopTimer();
         hs.activeTrackId = card.dataset.hstrack;
         hs.activeTab = 'guide';
+        hs.mcqSource = 'special';
+        hs.mcqPage = 1;
+        hs.omrReviewPage = 1;
         hs.sectionFilter = 'all';
         hs.search = '';
         hs.mcqMode = 'read';
@@ -316,14 +347,14 @@
       <aside class="omr-sheet-panel" aria-label="OMR Bubble Sheet">
         <div class="omr-sheet-head">
           <strong>📄 OMR উত্তরপত্র</strong>
-          <span class="small muted">${Object.keys(hs.omrAnswers).length}/${qs.length} Filled</span>
+          <span class="small muted" id="hsSheetFilledCount">${Object.keys(hs.omrAnswers).length}/${qs.length} Filled</span>
         </div>
         <div class="omr-sheet-grid">
           ${qs.map((q, qIdx) => {
             const chosen = hs.omrAnswers[qIdx];
             const isLocked = hs.strictOmrLock && chosen !== undefined;
             return `
-              <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}">
+              <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}" data-omr-row="${qIdx}">
                 <button type="button" class="omr-qnum" data-scroll-q="hs-q-${qIdx}">${qIdx + 1}</button>
                 <div class="omr-bubbles">
                   ${[0, 1, 2, 3].map(oi => `<button type="button" class="omr-bubble ${chosen === oi ? 'filled' : ''}" data-hsqi="${qIdx}" data-hsoi="${oi}" ${isLocked ? 'disabled' : ''}>${letters[oi]}</button>`).join('')}
@@ -336,10 +367,24 @@
       </aside>
     ` : '';
 
+    // Paginate submitted review if > 30 Qs
+    const pageSize = hs.mcqPageSize || 30;
+    let displayStart = 0;
+    let displayEnd = qs.length;
+    let reviewPagerHtml = '';
+    if (hs.omrSubmitted && qs.length > pageSize) {
+      const revPages = Math.max(1, Math.ceil(qs.length / pageSize));
+      hs.omrReviewPage = Math.min(Math.max(1, hs.omrReviewPage || 1), revPages);
+      displayStart = (hs.omrReviewPage - 1) * pageSize;
+      displayEnd = Math.min(qs.length, displayStart + pageSize);
+      reviewPagerHtml = buildPagerHtml(hs.omrReviewPage, revPages, qs.length, displayStart, displayEnd, 'hsrev');
+    }
+    const displaySlice = qs.slice(displayStart, displayEnd);
+
     return `
       ${isLive ? `
         <div class="omr-bar">
-          <div>⏱ <strong>${esc(isMegaLabel)}</strong> • Neg: <strong>-${negMark}</strong> • Answered: <strong>${Object.keys(hs.omrAnswers).length}/${qs.length}</strong></div>
+          <div>⏱ <strong>${esc(isMegaLabel)}</strong> • Neg: <strong>-${negMark}</strong> • Answered: <strong id="hsOmrAnsweredCount">${Object.keys(hs.omrAnswers).length}/${qs.length}</strong></div>
           <div class="row-gap">
             <div class="chip-group" style="margin:0;">
               <button type="button" class="chip ${hs.omrViewStyle === 'cards' ? 'active' : ''}" id="btnHsStyleCards">📝 Cards</button>
@@ -352,9 +397,12 @@
         </div>
       ` : resultHtml}
 
+      ${reviewPagerHtml}
+
       <div class="${showOmrSheet ? 'omr-exam-layout' : ''}">
         <div class="omr-questions-col">
-          ${qs.map((q, qIdx) => {
+          ${displaySlice.map((q, localIdx) => {
+            const qIdx = displayStart + localIdx;
             const chosen = hs.omrAnswers[qIdx];
             const reveal = hs.omrSubmitted;
             const isLocked = isLive && hs.strictOmrLock && chosen !== undefined;
@@ -362,12 +410,12 @@
               <div class="mcq-card" id="hs-q-${qIdx}">
                 <div class="card-meta-top">
                   <div class="row-gap" style="gap:6px;">
-                    <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.section || q.tag || track.shortName)}</span>
+                    <span class="bcs-tag">Q${qIdx + 1} • ${esc(q.section || q.subjectName || q.tag || track.shortName)}</span>
                     ${reveal && confAnalysis?.uncertainByIdx?.[qIdx] ? `<span class="lucky-guess-badge" title="${esc(confAnalysis.uncertainByIdx[qIdx])}">🎲 দ্বিধায় সঠিক</span>` : ''}
                   </div>
                   <div class="row-gap" style="gap:6px;">
                     ${isLive ? `<button type="button" class="doubt-flag-btn ${hs.omrConfidence?.flags?.[qIdx] ? 'is-flagged' : ''}" data-hsdoubt="${qIdx}">🤔 দ্বিধা</button>` : ''}
-                    ${isLive && chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                    ${isLive ? `<span class="small hs-q-status" style="color:var(--primary);font-weight:700;">${chosen !== undefined ? (isLocked ? '🔒 Locked' : '● Filled') : ''}</span>` : ''}
                   </div>
                 </div>
                 <div class="mcq-question">${esc(q.q)}</div>
@@ -398,6 +446,8 @@
         </div>
         ${omrSheetHtml}
       </div>
+
+      ${reviewPagerHtml}
 
       ${isLive ? `
         <div style="text-align:center;margin:20px 0;">
@@ -454,17 +504,206 @@
       await window.BCSCloud.saveLuckyGuessesToBank(analysis.luckyGuesses, track.shortName);
       e.currentTarget.textContent = '✓ Mistake Lab-এ সেভ হয়েছে!';
     });
+    // Zero-lag in-place OMR click updates (0ms DOM rebuild!)
     el.querySelectorAll('[data-hsqi]').forEach(btn => {
       btn.addEventListener('click', () => {
+        if (hs.omrSubmitted) return;
         const qi = Number(btn.dataset.hsqi);
         const oi = Number(btn.dataset.hsoi);
         if (hs.strictOmrLock && hs.omrAnswers[qi] !== undefined) return;
         if (window.BCSCloud?.recordConfidenceAnswer) window.BCSCloud.recordConfidenceAnswer(hs.omrConfidence, qi, hs.omrAnswers[qi], oi);
         hs.omrAnswers[qi] = oi;
-        renderTrackWorkspace(track);
+
+        const card = document.getElementById(`hs-q-${qi}`);
+        if (card) {
+          card.querySelectorAll('.mcq-options .mcq-opt').forEach(ob => {
+            ob.classList.toggle('is-selected', Number(ob.dataset.hsoi) === oi);
+            if (hs.strictOmrLock) ob.disabled = true;
+          });
+          const statusEl = card.querySelector('.hs-q-status');
+          if (statusEl) statusEl.textContent = hs.strictOmrLock ? '🔒 Locked' : '● Filled';
+        }
+        const row = el.querySelector(`.omr-row[data-omr-row="${qi}"]`);
+        if (row) {
+          row.classList.add('is-filled');
+          if (hs.strictOmrLock) row.classList.add('is-locked');
+          row.querySelectorAll('.omr-bubble').forEach(bb => {
+            bb.classList.toggle('filled', Number(bb.dataset.hsoi) === oi);
+            if (hs.strictOmrLock) bb.disabled = true;
+          });
+          if (hs.strictOmrLock && !row.querySelector('.omr-lock-ico')) {
+            const ico = document.createElement('span');
+            ico.className = 'omr-lock-ico';
+            ico.textContent = '🔒';
+            row.appendChild(ico);
+          }
+        }
+        const ansCount = Object.keys(hs.omrAnswers).length;
+        const barCnt = el.querySelector('#hsOmrAnsweredCount');
+        if (barCnt) barCnt.textContent = `${ansCount}/${hs.omrPool.length}`;
+        const sheetCnt = el.querySelector('#hsSheetFilledCount');
+        if (sheetCnt) sheetCnt.textContent = `${ansCount}/${hs.omrPool.length} Filled`;
       });
     });
+    const scrollHsTop = () => el.querySelector('.smart-pager-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    el.querySelectorAll('[data-pager-prev="hsrev"]').forEach(btn => {
+      btn.addEventListener('click', () => { if (hs.omrReviewPage > 1) { hs.omrReviewPage--; renderTrackWorkspace(track); scrollHsTop(); } });
+    });
+    el.querySelectorAll('[data-pager-next="hsrev"]').forEach(btn => {
+      btn.addEventListener('click', () => { hs.omrReviewPage++; renderTrackWorkspace(track); scrollHsTop(); });
+    });
+    el.querySelectorAll('[data-pager-jump="hsrev"]').forEach(sel => {
+      sel.addEventListener('change', (e) => { hs.omrReviewPage = Number(e.target.value) || 1; renderTrackWorkspace(track); scrollHsTop(); });
+    });
     if (hs.omrSubmitted && window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(el);
+  }
+
+  function getHsRawMcqList(track) {
+    return hs.mcqSource === 'unified'
+      ? (hs.megaPoolsCache[track.id] || [])
+      : (track.mcqs || []);
+  }
+
+  function getHsFilteredMcqs(track) {
+    const raw = getHsRawMcqList(track);
+    const ql = String(hs.search || '').toLowerCase().trim();
+    return raw.filter(m => {
+      const secName = m.section || m.subjectName || '';
+      if (hs.sectionFilter !== 'all' && secName !== hs.sectionFilter) return false;
+      if (ql && !`${m.q} ${m.exp} ${secName} ${m.tag || ''} ${(m.options || []).join(' ')}`.toLowerCase().includes(ql)) return false;
+      return true;
+    });
+  }
+
+  function renderHsMcqListHost(el, track) {
+    const host = el.querySelector('#hsMcqListHost');
+    if (!host) return;
+    const rawList = getHsRawMcqList(track);
+    const sections = ['all', ...new Set(rawList.map(m => m.section || m.subjectName).filter(Boolean))];
+    if (hs.sectionFilter !== 'all' && !sections.includes(hs.sectionFilter)) hs.sectionFilter = 'all';
+
+    const filtered = getHsFilteredMcqs(track);
+    const isSelf = hs.mcqMode === 'self';
+    const letters = ['A', 'B', 'C', 'D'];
+    const pageSize = hs.mcqPageSize || 30;
+    const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    hs.mcqPage = Math.min(Math.max(1, hs.mcqPage || 1), totalPages);
+    const startIdx = (hs.mcqPage - 1) * pageSize;
+    const endIdx = Math.min(filtered.length, startIdx + pageSize);
+    const pageSlice = filtered.slice(startIdx, endIdx);
+    const pagerHtml = buildPagerHtml(hs.mcqPage, totalPages, filtered.length, startIdx, endIdx, 'hs');
+
+    const clrBtn = el.querySelector('#btnHsSearchClear');
+    if (clrBtn) clrBtn.style.display = hs.search ? '' : 'none';
+
+    const omrBtn = el.querySelector('#btnHsStartOmr');
+    if (omrBtn) omrBtn.textContent = `⏱ Live OMR (এই পেজের ${pageSlice.length}টি)`;
+
+    host.innerHTML = `
+      <div class="chip-group" style="margin-bottom:12px;">
+        ${sections.map(sec => `<button type="button" class="chip ${hs.sectionFilter === sec ? 'active' : ''}" data-hssec="${esc(sec)}">${sec === 'all' ? `সব (${rawList.length})` : esc(sec)}</button>`).join('')}
+      </div>
+
+      ${hs.search.trim() ? `<div class="search-result-badge bn-text">🔍 "${esc(hs.search.trim())}" — মোট ${filtered.length}টি প্রশ্ন পাওয়া গেছে</div>` : ''}
+      ${isSelf ? `<div class="self-check-banner bn-text">🧠 <strong>নিজে যাচাই মোড:</strong> আগে মনে মনে উত্তর ভাবুন বা অপশনে ক্লিক করুন — এরপর নিচের <strong>✅ উত্তর ও ব্যাখ্যা দেখুন</strong> বাটনে ক্লিক করে মিলিয়ে নিন!</div>` : ''}
+
+      ${filtered.length === 0 ? `<div class="empty-state bn-text">এই ফিল্টারে কোনো প্রশ্ন পাওয়া যায়নি।</div>` : `
+        ${pagerHtml}
+        <div class="omr-questions-col">
+          ${pageSlice.map((m, localIdx) => {
+            const i = startIdx + localIdx;
+            const selfChosen = hs.selfAnswers[i];
+            const reveal = !isSelf || selfChosen !== undefined;
+            return `
+              <div class="mcq-card" id="hsmcq-card-${i}">
+                <div class="card-meta-top">
+                  <span class="bcs-tag">Q${i + 1} • ${esc(m.section || m.subjectName || m.tag || track.shortName)}</span>
+                  <button type="button" class="report-btn-inline btn-hs-report" data-hsridx="${i}" title="Report issue">🚩</button>
+                </div>
+                <div class="mcq-question">${esc(m.q)}</div>
+                <div class="mcq-options">
+                  ${(m.options || []).map((opt, oi) => {
+                    let cls = 'mcq-opt';
+                    if (reveal) {
+                      if (oi === m.ans) cls += ' is-correct';
+                      else if (selfChosen === oi) cls += ' is-wrong';
+                    }
+                    return `<button type="button" class="${cls}" ${isSelf ? `data-hsself-i="${i}" data-hsself-oi="${oi}" data-hsself-ans="${m.ans}"` : 'disabled'}>
+                      <strong>${letters[oi]}.</strong> ${esc(opt)}${reveal && oi === m.ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
+                    </button>`;
+                  }).join('')}
+                </div>
+                <div class="mcq-exp${reveal ? '' : ' hidden'}"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.exp, { compact: true }) : esc(m.exp)}</div>
+                ${window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(m, {
+                  sourceLabel: track.name,
+                  fallbackSrc: m.src || null,
+                  idxKey: `hs_${track.id}_${hs.mcqSource}_${i}`,
+                  alreadyOpen: reveal
+                }) : ''}
+              </div>
+            `;
+          }).join('')}
+        </div>
+        ${pagerHtml}
+      `}
+    `;
+
+    const scrollHost = () => host.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    host.querySelectorAll('[data-pager-prev="hs"]').forEach(btn => {
+      btn.addEventListener('click', () => { if (hs.mcqPage > 1) { hs.mcqPage--; renderHsMcqListHost(el, track); scrollHost(); } });
+    });
+    host.querySelectorAll('[data-pager-next="hs"]').forEach(btn => {
+      btn.addEventListener('click', () => { hs.mcqPage++; renderHsMcqListHost(el, track); scrollHost(); });
+    });
+    host.querySelectorAll('[data-pager-jump="hs"]').forEach(sel => {
+      sel.addEventListener('change', (e) => { hs.mcqPage = Number(e.target.value) || 1; renderHsMcqListHost(el, track); scrollHost(); });
+    });
+    host.querySelectorAll('[data-hssec]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        hs.sectionFilter = btn.dataset.hssec;
+        hs.mcqPage = 1;
+        hs.selfAnswers = {};
+        renderHsMcqListHost(el, track);
+      });
+    });
+    host.querySelectorAll('[data-hsself-i]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const qi = Number(btn.dataset.hsselfI);
+        const oi = Number(btn.dataset.hsselfOi);
+        const ans = Number(btn.dataset.hsselfAns);
+        hs.selfAnswers[qi] = oi;
+        const card = document.getElementById(`hsmcq-card-${qi}`);
+        if (card) {
+          const opts = card.querySelectorAll('.mcq-options .mcq-opt');
+          opts.forEach((ob, idx) => {
+            ob.classList.remove('is-correct', 'is-wrong');
+            ob.querySelector('.mcq-tick-mark')?.remove();
+            if (idx === ans) {
+              ob.classList.add('is-correct');
+              const tk = document.createElement('span');
+              tk.className = 'mcq-tick-mark';
+              tk.textContent = ' ✓';
+              ob.appendChild(tk);
+            } else if (idx === oi) {
+              ob.classList.add('is-wrong');
+            }
+          });
+          card.querySelector('.mcq-exp')?.classList.remove('hidden');
+          const tBtn = card.querySelector('.btn-mcq-toggle-ans');
+          if (tBtn) {
+            tBtn.classList.add('is-on');
+            tBtn.textContent = '✅ উত্তর ও ব্যাখ্যা (লুকান)';
+          }
+        }
+      });
+    });
+    host.querySelectorAll('.btn-hs-report').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const q = filtered[Number(btn.dataset.hsridx)];
+        if (q && window.BCSCloud?.reportQuestion) window.BCSCloud.reportQuestion(track.name, q.q);
+      });
+    });
+    if (window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(host);
   }
 
   function renderTrackWorkspace(track) {
@@ -543,65 +782,30 @@
         </div>
       `;
     } else if (hs.activeTab === 'mcq') {
-      const sections = ['all', ...new Set((track.mcqs || []).map(m => m.section).filter(Boolean))];
-      const ql = hs.search.toLowerCase().trim();
-      const filtered = (track.mcqs || []).filter(m => {
-        if (hs.sectionFilter !== 'all' && m.section !== hs.sectionFilter) return false;
-        if (ql && !`${m.q} ${m.exp} ${m.section} ${(m.options || []).join(' ')}`.toLowerCase().includes(ql)) return false;
-        return true;
-      });
       const isSelf = hs.mcqMode === 'self';
-      const letters = ['A', 'B', 'C', 'D'];
+      const isUnified = hs.mcqSource === 'unified';
+      const unifiedCount = hs.megaPoolsCache[track.id]?.length || `${megaTotal}+`;
 
       tabBody = `
+        <div class="hs-source-switch bn-text">
+          <button type="button" class="hs-source-btn ${!isUnified ? 'active' : ''}" data-hssrc="special">⭐ স্পেশাল ভর্তি MCQ (${(track.mcqs || []).length})</button>
+          <button type="button" class="hs-source-btn ${isUnified ? 'active' : ''}" data-hssrc="unified">🔥 ফুল ইউনিফায়েড ব্যাংক (${unifiedCount} Q — সর্বোচ্চ কমন)</button>
+        </div>
+
         <div class="reader-toolbar" style="justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
           <div class="row-gap" style="flex-wrap:wrap;gap:7px;">
             <button type="button" class="btn btn-sm ${!isSelf ? 'btn-primary' : 'btn-outline'}" id="btnHsRead">📖 Read Mode</button>
             <button type="button" class="btn btn-sm ${isSelf ? 'btn-primary' : 'btn-outline'}" id="btnHsSelf">🧠 নিজে যাচাই (উত্তর লুকানো)</button>
-            <button type="button" class="btn btn-sm btn-outline" id="btnHsStartOmr">⏱ Live OMR (${Math.min(100, filtered.length)} Q)</button>
+            <button type="button" class="btn btn-sm btn-outline" id="btnHsStartOmr">⏱ Live OMR (এই পেজের ৩০টি)</button>
             <button type="button" class="btn btn-sm btn-outline" id="btnHsAudioPlay">🎧 অডিও শুনুন</button>
           </div>
-          <input type="text" id="hsSearchInput" class="text-input" style="max-width:240px;" value="${esc(hs.search)}" placeholder="Search MCQs..." />
+          <div class="bank-search-wrap">
+            <input type="text" id="hsSearchInput" class="text-input" value="${esc(hs.search)}" placeholder="Search MCQs..." />
+            <button type="button" class="bank-search-clear" id="btnHsSearchClear" title="Clear search" style="${hs.search ? '' : 'display:none;'}">✕</button>
+          </div>
         </div>
 
-        <div class="chip-group" style="margin-bottom:12px;">
-          ${sections.map(sec => `<button type="button" class="chip ${hs.sectionFilter === sec ? 'active' : ''}" data-hssec="${esc(sec)}">${sec === 'all' ? `সব (${(track.mcqs || []).length})` : esc(sec)}</button>`).join('')}
-        </div>
-
-        ${isSelf ? `<div class="self-check-banner bn-text">🧠 <strong>নিজে যাচাই মোড:</strong> আগে মনে মনে উত্তর ভাবুন বা অপশনে ক্লিক করুন — এরপর নিচের <strong>✅ উত্তর ও ব্যাখ্যা দেখুন</strong> বাটনে ক্লিক করে মিলিয়ে নিন!</div>` : ''}
-
-        ${filtered.length === 0 ? `<div class="empty-state">এই ফিল্টারে কোনো প্রশ্ন পাওয়া যায়নি।</div>` : filtered.map((m, i) => {
-          const selfChosen = hs.selfAnswers[i];
-          const reveal = !isSelf || selfChosen !== undefined;
-          return `
-            <div class="mcq-card" id="hsmcq-card-${i}">
-              <div class="card-meta-top">
-                <span class="bcs-tag">Q${i + 1} • ${esc(m.section || m.tag || track.shortName)}</span>
-                <button type="button" class="report-btn-inline btn-hs-report" data-hsridx="${i}" title="Report issue">🚩</button>
-              </div>
-              <div class="mcq-question">${esc(m.q)}</div>
-              <div class="mcq-options">
-                ${(m.options || []).map((opt, oi) => {
-                  let cls = 'mcq-opt';
-                  if (reveal) {
-                    if (oi === m.ans) cls += ' is-correct';
-                    else if (selfChosen === oi) cls += ' is-wrong';
-                  }
-                  return `<button type="button" class="${cls}" ${isSelf ? `data-hsself-i="${i}" data-hsself-oi="${oi}" data-hsself-ans="${m.ans}"` : 'disabled'}>
-                    <strong>${letters[oi]}.</strong> ${esc(opt)}${reveal && oi === m.ans ? '<span class="mcq-tick-mark"> ✓</span>' : ''}
-                  </button>`;
-                }).join('')}
-              </div>
-              <div class="mcq-exp${reveal ? '' : ' hidden'}"><strong>ব্যাখ্যা / Solution:</strong> ${window.MathRender ? window.MathRender.renderMathBlock(m.exp, { compact: true }) : esc(m.exp)}</div>
-              ${window.BCSCloud?.renderMcqActionBar ? window.BCSCloud.renderMcqActionBar(m, {
-                sourceLabel: track.name,
-                fallbackSrc: m.src || null,
-                idxKey: `hs_${track.id}_${i}`,
-                alreadyOpen: reveal
-              }) : ''}
-            </div>
-          `;
-        }).join('')}
+        <div id="hsMcqListHost"></div>
       `;
     } else if (hs.activeTab === 'written') {
       const mr = window.MathRender;
@@ -669,7 +873,7 @@
 
       <div class="study-tabs" style="margin-bottom:14px;">
         <button type="button" class="study-tab ${hs.activeTab === 'guide' ? 'active' : ''}" data-hstab="guide">📋 ভর্তি গাইড ও সিলেবাস</button>
-        <button type="button" class="study-tab ${hs.activeTab === 'mcq' ? 'active' : ''}" data-hstab="mcq">✅ স্পেশাল MCQ (${(track.mcqs || []).length})</button>
+        <button type="button" class="study-tab ${hs.activeTab === 'mcq' ? 'active' : ''}" data-hstab="mcq">✅ MCQ ব্যাংক (${megaTotal}+)</button>
         <button type="button" class="study-tab ${hs.activeTab === 'written' ? 'active' : ''}" data-hstab="written">✍️ লিখিত ও সমাধান (${(track.written || []).length})</button>
         <button type="button" class="study-tab ${hs.activeTab === 'mega' ? 'active' : ''}" data-hstab="mega">🚀 Mega Model Test (${megaTotal}+)</button>
       </div>
@@ -679,6 +883,7 @@
 
     el.querySelector('#btnHsBackDir')?.addEventListener('click', () => {
       stopTimer();
+      clearTimeout(hs.searchTimer);
       hs.activeTrackId = null;
       hs.mcqMode = 'read';
       renderDirectory();
@@ -687,88 +892,111 @@
     el.querySelectorAll('[data-hstab]').forEach(btn => {
       btn.addEventListener('click', () => {
         stopTimer();
+        clearTimeout(hs.searchTimer);
         hs.activeTab = btn.dataset.hstab;
         hs.mcqMode = 'read';
         renderTrackWorkspace(track);
       });
     });
 
-    // MCQ tab handlers
-    el.querySelector('#btnHsRead')?.addEventListener('click', () => { hs.mcqMode = 'read'; renderTrackWorkspace(track); });
-    el.querySelector('#btnHsSelf')?.addEventListener('click', () => { hs.mcqMode = 'self'; hs.selfAnswers = {}; renderTrackWorkspace(track); });
-    el.querySelector('#btnHsStartOmr')?.addEventListener('click', () => {
-      const ql = hs.search.toLowerCase().trim();
-      const filtered = (track.mcqs || []).filter(m => (hs.sectionFilter === 'all' || m.section === hs.sectionFilter) && (!ql || `${m.q} ${m.exp} ${m.section}`.toLowerCase().includes(ql)));
-      if (!filtered.length) return;
-      startOmr(track, filtered, `${track.shortName} Special Test (${filtered.length} Q)`, track.negMark || 0.25, Math.max(10, Math.round(filtered.length * 0.75)), false);
-    });
-    el.querySelector('#btnHsAudioPlay')?.addEventListener('click', () => {
-      const ql = hs.search.toLowerCase().trim();
-      const filtered = (track.mcqs || []).filter(m => (hs.sectionFilter === 'all' || m.section === hs.sectionFilter) && (!ql || `${m.q} ${m.exp}`.toLowerCase().includes(ql)));
-      if (!filtered.length || !window.AudioRevision?.startQueue) return;
-      window.AudioRevision.startQueue({
-        title: `${track.shortName} Audio`,
-        items: filtered.slice(0, 50).map(m => ({
-          label: m.q,
-          segments: [
-            { text: m.q, display: `❓ ${String(m.q).slice(0, 120)}`, pauseAfterMs: 1700 },
-            { text: `Correct answer: ${m.options?.[m.ans] || ''}`, display: `✅ ${m.options?.[m.ans] || ''}`, pauseAfterMs: 800 },
-            ...(m.exp ? [{ text: m.exp, display: `💡 ${String(m.exp).slice(0, 140)}`, pauseAfterMs: 1100 }] : [])
-          ]
-        }))
-      });
-    });
-    el.querySelector('#hsSearchInput')?.addEventListener('input', (e) => {
-      hs.search = e.target.value;
-      renderTrackWorkspace(track);
-    });
-    el.querySelectorAll('[data-hssec]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        hs.sectionFilter = btn.dataset.hssec;
-        hs.selfAnswers = {};
-        renderTrackWorkspace(track);
-      });
-    });
-    el.querySelectorAll('[data-hsself-i]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const qi = Number(btn.dataset.hsselfI);
-        const oi = Number(btn.dataset.hsselfOi);
-        const ans = Number(btn.dataset.hsselfAns);
-        hs.selfAnswers[qi] = oi;
-        const card = document.getElementById(`hsmcq-card-${qi}`);
-        if (card) {
-          const opts = card.querySelectorAll('.mcq-options .mcq-opt');
-          opts.forEach((ob, idx) => {
-            ob.classList.remove('is-correct', 'is-wrong');
-            ob.querySelector('.mcq-tick-mark')?.remove();
-            if (idx === ans) {
-              ob.classList.add('is-correct');
-              const tk = document.createElement('span');
-              tk.className = 'mcq-tick-mark';
-              tk.textContent = ' ✓';
-              ob.appendChild(tk);
-            } else if (idx === oi) {
-              ob.classList.add('is-wrong');
-            }
-          });
-          card.querySelector('.mcq-exp')?.classList.remove('hidden');
-          const tBtn = card.querySelector('.btn-mcq-toggle-ans');
-          if (tBtn) {
-            tBtn.classList.add('is-on');
-            tBtn.textContent = '✅ উত্তর ও ব্যাখ্যা (লুকান)';
+    // MCQ tab handlers (Zero-Lag 30 Q/page + Cached Unified Pool + Focus-Preserving Search)
+    if (hs.activeTab === 'mcq') {
+      el.querySelectorAll('[data-hssrc]').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const nextSrc = btn.dataset.hssrc;
+          if (hs.mcqSource === nextSrc) return;
+          hs.mcqSource = nextSrc;
+          hs.sectionFilter = 'all';
+          hs.mcqPage = 1;
+          hs.selfAnswers = {};
+          el.querySelectorAll('[data-hssrc]').forEach(b => b.classList.toggle('active', b.dataset.hssrc === nextSrc));
+          if (nextSrc === 'unified' && !hs.megaPoolsCache[track.id]) {
+            const host = el.querySelector('#hsMcqListHost');
+            if (host) host.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>🔥 ${megaTotal}+ যাচাইকৃত প্রশ্নের ইউনিফায়েড ব্যাংক তৈরি হচ্ছে...</span></div>`;
+            const pool = await loadMegaPool(track);
+            const uBtn = el.querySelector('[data-hssrc="unified"]');
+            if (uBtn) uBtn.textContent = `🔥 ফুল ইউনিফায়েড ব্যাংক (${pool.length} Q — সর্বোচ্চ কমন)`;
           }
-        }
+          renderHsMcqListHost(el, track);
+        });
       });
-    });
-    el.querySelectorAll('.btn-hs-report').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const ql = hs.search.toLowerCase().trim();
-        const filtered = (track.mcqs || []).filter(m => (hs.sectionFilter === 'all' || m.section === hs.sectionFilter) && (!ql || `${m.q} ${m.exp}`.toLowerCase().includes(ql)));
-        const q = filtered[Number(btn.dataset.hsridx)];
-        if (q && window.BCSCloud?.reportQuestion) window.BCSCloud.reportQuestion(track.name, q.q);
+      el.querySelector('#btnHsRead')?.addEventListener('click', () => {
+        hs.mcqMode = 'read';
+        el.querySelector('#btnHsRead')?.classList.replace('btn-outline', 'btn-primary');
+        el.querySelector('#btnHsSelf')?.classList.replace('btn-primary', 'btn-outline');
+        renderHsMcqListHost(el, track);
       });
-    });
-    if (hs.activeTab === 'mcq' && window.BCSCloud?.bindMcqActionBar) window.BCSCloud.bindMcqActionBar(el);
+      el.querySelector('#btnHsSelf')?.addEventListener('click', () => {
+        hs.mcqMode = 'self';
+        hs.selfAnswers = {};
+        el.querySelector('#btnHsSelf')?.classList.replace('btn-outline', 'btn-primary');
+        el.querySelector('#btnHsRead')?.classList.replace('btn-primary', 'btn-outline');
+        renderHsMcqListHost(el, track);
+      });
+      el.querySelector('#btnHsStartOmr')?.addEventListener('click', () => {
+        const filtered = getHsFilteredMcqs(track);
+        const startIdx = (Math.max(1, hs.mcqPage || 1) - 1) * (hs.mcqPageSize || 30);
+        const slice = filtered.slice(startIdx, startIdx + 30);
+        if (!slice.length) return;
+        const srcTag = hs.mcqSource === 'unified' ? 'Unified' : 'Special';
+        startOmr(track, slice, `${track.shortName} ${srcTag} Test (পেজ ${hs.mcqPage} • ${slice.length} Q)`, track.negMark || 0.25, Math.max(10, Math.round(slice.length * 0.75)), false);
+      });
+      el.querySelector('#btnHsAudioPlay')?.addEventListener('click', () => {
+        const filtered = getHsFilteredMcqs(track);
+        const startIdx = (Math.max(1, hs.mcqPage || 1) - 1) * (hs.mcqPageSize || 30);
+        const slice = filtered.slice(startIdx, startIdx + 30);
+        if (!slice.length || !window.AudioRevision?.startQueue) return;
+        window.AudioRevision.startQueue({
+          title: `${track.shortName} Audio (পেজ ${hs.mcqPage})`,
+          items: slice.map(m => ({
+            label: m.q,
+            segments: [
+              { text: m.q, display: `❓ ${String(m.q).slice(0, 120)}`, pauseAfterMs: 1700 },
+              { text: `Correct answer: ${m.options?.[m.ans] || ''}`, display: `✅ ${m.options?.[m.ans] || ''}`, pauseAfterMs: 800 },
+              ...(m.exp ? [{ text: m.exp, display: `💡 ${String(m.exp).slice(0, 140)}`, pauseAfterMs: 1100 }] : [])
+            ]
+          }))
+        });
+      });
+
+      const searchInp = el.querySelector('#hsSearchInput');
+      if (searchInp) {
+        searchInp.addEventListener('input', (e) => {
+          const val = e.target.value;
+          clearTimeout(hs.searchTimer);
+          const clr = el.querySelector('#btnHsSearchClear');
+          if (clr) clr.style.display = val ? '' : 'none';
+          hs.searchTimer = setTimeout(() => {
+            hs.search = val;
+            hs.mcqPage = 1;
+            hs.selfAnswers = {};
+            renderHsMcqListHost(el, track);
+          }, 180);
+        });
+      }
+      el.querySelector('#btnHsSearchClear')?.addEventListener('click', () => {
+        clearTimeout(hs.searchTimer);
+        hs.search = '';
+        hs.mcqPage = 1;
+        hs.selfAnswers = {};
+        if (searchInp) { searchInp.value = ''; searchInp.focus(); }
+        renderHsMcqListHost(el, track);
+      });
+
+      if (hs.mcqSource === 'unified' && !hs.megaPoolsCache[track.id]) {
+        const host = el.querySelector('#hsMcqListHost');
+        if (host) host.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>🔥 ${megaTotal}+ যাচাইকৃত প্রশ্নের ইউনিফায়েড ব্যাংক তৈরি হচ্ছে...</span></div>`;
+        loadMegaPool(track).then(pool => {
+          if (hs.activeTrackId === track.id && hs.activeTab === 'mcq' && hs.mcqSource === 'unified') {
+            const uBtn = el.querySelector('[data-hssrc="unified"]');
+            if (uBtn) uBtn.textContent = `🔥 ফুল ইউনিফায়েড ব্যাংক (${pool.length} Q — সর্বোচ্চ কমন)`;
+            renderHsMcqListHost(el, track);
+          }
+        });
+      } else {
+        renderHsMcqListHost(el, track);
+      }
+    }
 
     // Written tab handlers + Reading Highlighter
     el.querySelectorAll('.btn-hs-toggle-sol').forEach(btn => {

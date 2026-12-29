@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v63';
+  const ASSET_VER = '20261229v64';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -139,7 +139,8 @@
       examCount: 20,
       examNeg: 0,
       strict2x: false,
-      selfAnswers: {}
+      selfAnswers: {},
+      page: 1
     }
   };
 
@@ -3558,7 +3559,7 @@
         <aside class="omr-sheet-panel" aria-label="BPSC OMR Bubble Sheet">
           <div class="omr-sheet-head">
             <strong>📄 OMR উত্তরপত্র</strong>
-            <span class="small muted">${Object.keys(rt.answers).length}/${rt.questions.length} Filled</span>
+            <span class="small muted" id="mbSheetFilledCount">${Object.keys(rt.answers).length}/${rt.questions.length} Filled</span>
           </div>
           <div class="omr-sheet-grid">
             ${rt.questions.map((m, qIdx) => {
@@ -3566,7 +3567,7 @@
               const isLocked = rt.strictOmrLock && chosen !== undefined;
               const rowLbls = /[\u0980-\u09FF]/.test(m.question_text || '') ? bnLetters : letters;
               return `
-                <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}">
+                <div class="omr-row ${chosen !== undefined ? 'is-filled' : ''} ${isLocked ? 'is-locked' : ''}" data-omr-row="${qIdx}">
                   <button type="button" class="omr-qnum" data-scroll-q="mb-q-${qIdx}">${qIdx + 1}</button>
                   <div class="omr-bubbles">
                     ${[0, 1, 2, 3].map(oi => `
@@ -3589,7 +3590,7 @@
 
         ${isLive ? `
           <div class="omr-bar">
-            <div>🎯 <strong>Recovery Live Exam</strong> • Answered: <strong>${Object.keys(rt.answers).length}/${rt.questions.length}</strong>${ui.strict2x && rt.mode === 'active' ? ' • <span class="bcs-tag">🛡️ ২× Strict</span>' : ''}</div>
+            <div>🎯 <strong>Recovery Live Exam</strong> • Answered: <strong id="mbOmrAnsweredCount">${Object.keys(rt.answers).length}/${rt.questions.length}</strong>${ui.strict2x && rt.mode === 'active' ? ' • <span class="bcs-tag">🛡️ ২× Strict</span>' : ''}</div>
             <div class="row-gap">
               <div class="chip-group" style="margin:0;">
                 <button type="button" class="chip ${rt.viewStyle === 'cards' ? 'active' : ''}" id="btnMbStyleCards">📝 Cards</button>
@@ -3622,7 +3623,7 @@
                     ${isLive
                       ? `<div class="row-gap" style="gap:6px;">
                           <button type="button" class="doubt-flag-btn ${rt.confidence?.flags?.[idx] ? 'is-flagged' : ''}" data-mbdoubt="${idx}" title="ঐচ্ছিক: দ্বিধা বা আন্দাজ হলে মার্ক করুন">🤔 দ্বিধা</button>
-                          ${chosen !== undefined ? `<span class="small" style="color:var(--primary);font-weight:700;">${isLocked ? '🔒 Locked' : '● Filled'}</span>` : ''}
+                          <span class="small mb-q-status" style="color:var(--primary);font-weight:700;">${chosen !== undefined ? (isLocked ? '🔒 Locked' : '● Filled') : ''}</span>
                         </div>`
                       : ''}
                   </div>
@@ -3696,14 +3697,46 @@
         await saveLuckyGuessesToBank(mbConfAnalysis.luckyGuesses, 'Mistake Recovery');
         e.currentTarget.textContent = '✓ রিভিশন লিস্টে রাখা হয়েছে!';
       });
+      // Zero-lag in-place OMR click updates (0ms DOM rebuild!)
       el.querySelectorAll('[data-rqi]').forEach(btn => {
         btn.addEventListener('click', () => {
+          if (rt.submitted) return;
           const qi = Number(btn.dataset.rqi);
           const newOi = Number(btn.dataset.roi);
           if (rt.strictOmrLock && rt.answers[qi] !== undefined) return;
           recordConfidenceAnswer(rt.confidence, qi, rt.answers[qi], newOi);
           rt.answers[qi] = newOi;
-          renderCloudMistakeBank();
+
+          const card = document.getElementById(`mb-q-${qi}`);
+          if (card) {
+            card.querySelectorAll('.mcq-options .mcq-opt').forEach(ob => {
+              ob.classList.toggle('is-selected', Number(ob.dataset.roi) === newOi);
+              if (rt.strictOmrLock) ob.disabled = true;
+            });
+            const statusEl = card.querySelector('.mb-q-status');
+            if (statusEl) statusEl.textContent = rt.strictOmrLock ? '🔒 Locked' : '● Filled';
+          }
+          const row = el.querySelector(`.omr-row[data-omr-row="${qi}"]`);
+          if (row) {
+            row.classList.add('is-filled');
+            if (rt.strictOmrLock) row.classList.add('is-locked');
+            row.querySelectorAll('.omr-bubble').forEach(bb => {
+              bb.classList.toggle('filled', Number(bb.dataset.roi) === newOi);
+              if (rt.strictOmrLock) bb.disabled = true;
+            });
+            if (rt.strictOmrLock && !row.querySelector('.omr-lock-ico')) {
+              const ico = document.createElement('span');
+              ico.className = 'omr-lock-ico';
+              ico.title = 'Locked';
+              ico.textContent = '🔒';
+              row.appendChild(ico);
+            }
+          }
+          const ansCount = Object.keys(rt.answers).length;
+          const barCnt = el.querySelector('#mbOmrAnsweredCount');
+          if (barCnt) barCnt.textContent = `${ansCount}/${rt.questions.length}`;
+          const sheetCnt = el.querySelector('#mbSheetFilledCount');
+          if (sheetCnt) sheetCnt.textContent = `${ansCount}/${rt.questions.length} Filled`;
         });
       });
       if (rt.submitted) bindMcqActionBar(el);
@@ -3733,6 +3766,26 @@
       : tabSourceList.filter(m => String(m.subject_name || m.source_tag || 'General').trim() === ui.subjectFilter);
 
     const isSelf = ui.studyMode === 'self';
+    const MB_PAGE_SIZE = 30;
+    const mbTotalPages = Math.max(1, Math.ceil(filteredList.length / MB_PAGE_SIZE));
+    ui.page = Math.min(Math.max(1, ui.page || 1), mbTotalPages);
+    const mbStartIdx = (ui.page - 1) * MB_PAGE_SIZE;
+    const mbEndIdx = Math.min(filteredList.length, mbStartIdx + MB_PAGE_SIZE);
+    const mbPageSlice = filteredList.slice(mbStartIdx, mbEndIdx);
+    const mbPagerHtml = filteredList.length > MB_PAGE_SIZE ? (() => {
+      const opts = [];
+      for (let p = 1; p <= mbTotalPages; p++) opts.push(`<option value="${p}" ${p === ui.page ? 'selected' : ''}>পেজ ${p}</option>`);
+      return `
+        <div class="smart-pager-bar bn-text" data-pager-wrap="mb">
+          <button type="button" class="pager-btn" data-pager-prev="mb" ${ui.page <= 1 ? 'disabled' : ''}>← আগের ৩০টি</button>
+          <div class="pager-center">
+            <span class="pager-info">পেজ ${ui.page} / ${mbTotalPages} • প্রশ্ন ${mbStartIdx + 1}–${mbEndIdx} / মোট ${filteredList.length}</span>
+            <select class="pager-select" data-pager-jump="mb" aria-label="Jump to page">${opts.join('')}</select>
+          </div>
+          <button type="button" class="pager-btn" data-pager-next="mb" ${ui.page >= mbTotalPages ? 'disabled' : ''}>পরের ৩০টি →</button>
+        </div>
+      `;
+    })() : '';
 
     el.innerHTML = `
       <div class="hero-banner bn-text" style="margin-bottom:16px;">
@@ -3825,7 +3878,8 @@
             ? '🏆 এখনো কোনো প্রশ্ন জয় করা ভল্টে নেই। রিভিশনযোগ্য ভুলগুলোর ওপর <strong>🎯 Mistake Recovery Exam</strong> দিলেই সঠিক উত্তরগুলো এখানে জমতে থাকবে!'
             : '🎉 দারুণ! এই মুহূর্তে কোনো অমীমাংসিত ভুল প্রশ্ন নেই। <strong>🎯 Custom Model Test</strong> বা <strong>💼 Job Solution Banks</strong>-এ নতুন অনুশীলন শুরু করুন।'}
         </div>
-      ` : filteredList.map((m, idx) => {
+      ` : `${mbPagerHtml}${mbPageSlice.map((m, localIdx) => {
+        const idx = mbStartIdx + localIdx;
         const qHash = m.question_hash || hashQuestion(m.question_text);
         const mm = meta[qHash] || { missCount: 1, streak: 0 };
         const selfChosen = ui.selfAnswers[m.id];
@@ -3835,7 +3889,7 @@
           <div class="mcq-card" id="mb-card-${esc(m.id)}">
             <div class="card-meta-top" style="flex-wrap:wrap;gap:6px;">
               <div class="row-gap" style="flex-wrap:wrap;gap:6px;">
-                <span class="bcs-tag">${esc(m.subject_name || m.source_tag || 'Exam')}</span>
+                <span class="bcs-tag">Q${idx + 1} • ${esc(m.subject_name || m.source_tag || 'Exam')}</span>
                 ${!isMasteredTab && Number(mm.missCount || 1) >= 2 ? `<span class="mistake-repeat-pill">🔁 আবার রিভিশন (${mm.missCount}×)</span>` : ''}
                 ${!isMasteredTab && Number(mm.streak || 0) === 1 ? `<span class="mistake-streak-pill">⭐ ১/২ ধাপ পার</span>` : ''}
                 ${isMasteredTab ? `<span class="mistake-conquered-pill">🏆 পরীক্ষায় জয় করা হয়েছে</span>` : `<span class="mistake-auto-hint">🎯 পরীক্ষায় ঠিক করলেই অটো-ক্লিয়ার</span>`}
@@ -3861,15 +3915,27 @@
             ${renderMcqActionBar({ q: m.question_text, options: m.options, ans: m.correct_ans, exp: m.explanation }, { sourceLabel: m.subject_name || m.source_tag || 'Mistake Bank', fallbackSrc: resolveSubjectFallbackSrc(m.subject_name || m.source_tag, m.question_text), idxKey: `mb_${idx}`, alreadyOpen: reveal })}
           </div>
         `;
-      }).join('')}
+      }).join('')}${mbPagerHtml}`}
     `;
     bindMcqActionBar(el);
+
+    const scrollMbTop = () => el.querySelector('.smart-pager-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    el.querySelectorAll('[data-pager-prev="mb"]').forEach(btn => {
+      btn.addEventListener('click', () => { if (ui.page > 1) { ui.page--; renderCloudMistakeBank(); scrollMbTop(); } });
+    });
+    el.querySelectorAll('[data-pager-next="mb"]').forEach(btn => {
+      btn.addEventListener('click', () => { ui.page++; renderCloudMistakeBank(); scrollMbTop(); });
+    });
+    el.querySelectorAll('[data-pager-jump="mb"]').forEach(sel => {
+      sel.addEventListener('change', (e) => { ui.page = Number(e.target.value) || 1; renderCloudMistakeBank(); scrollMbTop(); });
+    });
 
     el.querySelectorAll('[data-mtab]').forEach(btn => {
       btn.addEventListener('click', () => {
         ui.tab = btn.dataset.mtab;
         ui.subjectFilter = 'all';
         ui.selfAnswers = {};
+        ui.page = 1;
         renderCloudMistakeBank();
       });
     });
@@ -3878,12 +3944,14 @@
       btn.addEventListener('click', () => {
         ui.studyMode = btn.dataset.mmode;
         ui.selfAnswers = {};
+        ui.page = 1;
         renderCloudMistakeBank();
       });
     });
 
     el.querySelector('#mbSubjFilter')?.addEventListener('change', (e) => {
       ui.subjectFilter = e.target.value;
+      ui.page = 1;
       renderCloudMistakeBank();
     });
     el.querySelector('#mbExamCount')?.addEventListener('change', (e) => {
