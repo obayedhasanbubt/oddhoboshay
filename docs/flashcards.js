@@ -3,7 +3,7 @@
 
 (function () {
   const FC_KEY = 'oddhoboshay_flashcards_v1';
-  const ASSET_VER = '20261229v69';
+  const ASSET_VER = '20261229v70';
 
   const DECKS = [
     { id: 'constitution', label: '⚖️ সংবিধানের অনুচ্ছেদ', desc: 'গুরুত্বপূর্ণ অনুচ্ছেদ ও মূল বিষয়বস্তু' },

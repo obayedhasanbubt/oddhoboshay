@@ -8,7 +8,7 @@
   const SESSION_KEY = 'bcs_hub_supabase_session_v1';
   const DISMISSED_NOTICE_KEY = 'bcs_hub_dismissed_notice_v1';
   const PENDING_REF_KEY = 'oddhoboshay_pending_ref';
-  const ASSET_VER = '20261229v69';
+  const ASSET_VER = '20261229v70';
 
   // 100% Free Merit-Based Cadre Rank Ladder (Zero Paywall — purely motivational!)
   const CADRE_RANKS = [
@@ -1820,7 +1820,10 @@
     const subjStats = computeWeakSubjects();
     const rk = getRankForXp(p.xp_points || 50);
     const mot = pickMotivation();
-    const refLink = `https://obayedhasanbubt.github.io/oddhoboshay/?ref=${p.referral_code || ''}`;
+    const baseShareUrl = (window.location.origin && window.location.origin !== 'null')
+      ? `${window.location.origin}${window.location.pathname.replace(/index\.html$/i, '')}`
+      : 'https://oddhoboshay.pages.dev/';
+    const refLink = `${baseShareUrl}${baseShareUrl.endsWith('/') ? '' : '/'}?ref=${p.referral_code || ''}`;
     const weakest = subjStats.slice(0, 3);
 
     // SVG circular accuracy ring math (radius = 52)

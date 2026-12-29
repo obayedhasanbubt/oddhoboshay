@@ -4,7 +4,7 @@
 // 3) View 21: Segregated Written Exam Archive (BCS 34th–46th + Specialized Tracks + Live Sync to 896 Subject Care Written Problems)
 
 (function () {
-  const ASSET_VER = '20261229v69';
+  const ASSET_VER = '20261229v70';
 
   const st = {
     // Lazy caches

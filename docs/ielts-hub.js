@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  const ASSET_VER = '20261229v69';
+  const ASSET_VER = '20261229v70';
   const PROGRESS_KEY = 'oddhoboshay_ielts_progress_v1';
   const VOCAB_MASTERED_KEY = 'oddhoboshay_ielts_vocab_done_v1';
   const PAGE_SIZE = 30;
