@@ -139,7 +139,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261229v64', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261229v65', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -147,7 +147,7 @@
 
   async function ensureBanksIndexLoaded() {
     if (hub.banksIndex) return hub.banksIndex;
-    const res = await fetch('./data/study/banks-index.json?v=20261229v64', { cache: 'no-cache' });
+    const res = await fetch('./data/study/banks-index.json?v=20261229v65', { cache: 'no-cache' });
     hub.banksIndex = await res.json();
     updateBadges();
     return hub.banksIndex;
@@ -158,7 +158,7 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v64`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${meta.file}?v=20261229v65`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedBanks[meta.id] = data;
     return data;
@@ -166,7 +166,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v64`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261229v65`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -1235,11 +1235,12 @@
     }
 
     el.innerHTML = `
-      <div class="page-header-row">
+      <div class="page-header-row" style="flex-wrap:wrap;gap:10px;">
         <div>
           <h2>💼 Multi-Exam Job Solution Question Banks</h2>
           <p class="muted bn-text">⚡ জিরো-ল্যাগ স্প্লিট ব্যাংক (${idx.totalQuestions} যাচাইকৃত প্রশ্ন • প্রতি পেজে ৩০টি • ${Math.round(((idx.totalWithSrc || 0) / Math.max(1, idx.totalQuestions)) * 100)}% সরাসরি বইয়ের উৎসে লিংকড)!</p>
         </div>
+        <button type="button" class="btn btn-primary btn-sm" id="btnOpenExamArchiveShortcut">🗂️ BCS 10th–50th ও Multi-Filter Archive →</button>
       </div>
 
       <div class="topic-pills-row" style="margin-top:4px;">
@@ -1277,6 +1278,10 @@
 
       <div id="bankListHost"></div>
     `;
+
+    el.querySelector('#btnOpenExamArchiveShortcut')?.addEventListener('click', () => {
+      document.querySelector('.nav-item[data-view="exam-archive"]')?.click();
+    });
 
     el.querySelectorAll('.topic-pill-btn').forEach(btn => {
       btn.addEventListener('click', () => {

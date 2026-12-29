@@ -5,7 +5,7 @@
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
   const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v2';
-  const ASSET_VER = '20261229v64';
+  const ASSET_VER = '20261229v65';
 
   // 1. Clean URL immediately: capture ?ref=... then strip ?v=... / ?ref=... so address bar stays spotless!
   (function cleanAddressBar() {
@@ -129,6 +129,7 @@
     { view: 'viva-hub', label: '🎤 Viva Experience Hub', desc: '৬টি বোর্ডের ২০টি সম্ভাব্য ভাইভা সেশন ও Mock Drill', kw: 'viva interview bcs nsi bjs judge bpsc iba bank power ভাইভা' },
     { view: 'written-archive', label: '✍️ Written Exam Archive', desc: 'BCS ৩৪তম–৪৬তম ও স্পেশাল ট্র্যাকের ১০৬টি লিখিত সমাধান', kw: 'written archive 34th 35th 36th 37th 38th 40th 41st 43rd 44th 45th 46th লিখিত' },
     { view: 'higher-study', label: '🎓 MSc / MBA Admission Hub', desc: 'BUET IICT MSc, DU EMBA, DU IIT/ICT, DU InfoSec, MIST/BUP ও JU MSc CSE প্রশ্নব্যাংক', kw: 'buet iict msc cse infosec du emba iba fbs du ict mit mist bup ju jahangirnagar pmscs admission higher study ভর্তি' },
+    { view: 'exam-archive', label: '🗂️ BCS 10th–50th & Multi-Filter Exam Archive', desc: '১০ম–৫০তম বিসিএস, NSI, ব্যাংক, সাল (২০২০–২০২৬) ও ৯ম/১৬তম গ্রেড মাল্টি-ফিল্টার OMR এক্সাম', kw: 'bcs 10th 35th 40th 43rd 44th 45th 46th 50th archive multi filter year 2020 2023 2024 grade 9th 16th nsi bank omr বিসিএস আর্কাইভ গ্রেড সাল' },
     { view: 'flashcards', label: '🃏 3D Flashcards & 60s Drill', desc: 'সংবিধান, সূত্র, ভোকাবুলারি ও ভুল প্রশ্নের ফ্ল্যাশকার্ড', kw: 'flashcard drill game rapid fire sprint কার্ড' },
     { view: 'custom-exam', label: '🎯 Custom Model Test', desc: 'নিজের মতো সাবজেক্ট ও OMR Sheet নির্বাচন করে পরীক্ষা দিন', kw: 'exam test model omr custom পরীক্ষা' },
     { view: 'job-solution', label: '💼 Job Solution Banks', desc: '৮,৭০১টি যাচাইকৃত প্রশ্ন — ৬টি আলাদা দ্রুত ব্যাংক', kw: 'job solution bank mcq question ব্যাংক প্রশ্ন' },

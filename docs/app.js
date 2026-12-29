@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v64', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v64', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v64', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v64', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v64', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v65', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v65', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v65', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v65', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v65', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1388,6 +1388,7 @@ function switchView(viewName, opts = {}) {
   if (viewName === 'viva-hub' && window.CareerVivaWritten?.renderViva) window.CareerVivaWritten.renderViva();
   if (viewName === 'written-archive' && window.CareerVivaWritten?.renderWritten) window.CareerVivaWritten.renderWritten();
   if (viewName === 'higher-study' && window.HigherStudyHub?.render) window.HigherStudyHub.render();
+  if (viewName === 'exam-archive' && window.ExamArchiveHub?.render) window.ExamArchiveHub.render();
 
   if (window.StudyTools?.syncMobileBottomActive) window.StudyTools.syncMobileBottomActive(viewName);
 
@@ -1437,6 +1438,8 @@ window.addEventListener('popstate', (e) => {
     window.CareerVivaWritten.restoreFromHistory(st);
   } else if (targetView === 'higher-study' && window.HigherStudyHub?.restoreFromHistory) {
     window.HigherStudyHub.restoreFromHistory(st);
+  } else if (targetView === 'exam-archive' && window.ExamArchiveHub?.restoreFromHistory) {
+    window.ExamArchiveHub.restoreFromHistory(st);
   }
 });
 

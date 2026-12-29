@@ -1,27 +1,28 @@
 // অধ্যবসায় Service Worker — Network-First with Offline Cache Fallback (100% Free PWA)
-const CACHE_NAME = 'oddhoboshay-cache-20261229v64';
+const CACHE_NAME = 'oddhoboshay-cache-20261229v65';
 
 const CORE_SHELL = [
   './',
   './index.html',
-  './styles.css?v=20261229v64',
-  './app.js?v=20261229v64',
-  './math-render.js?v=20261229v64',
-  './cloud-platform.js?v=20261229v64',
-  './study-hub.js?v=20261229v64',
-  './smart-search.js?v=20261229v64',
-  './study-tools.js?v=20261229v64',
-  './study-highlighter.js?v=20261229v64',
-  './audio-player.js?v=20261229v64',
-  './flashcards.js?v=20261229v64',
-  './career-viva-written.js?v=20261229v64',
-  './higher-study.js?v=20261229v64',
+  './styles.css?v=20261229v65',
+  './app.js?v=20261229v65',
+  './math-render.js?v=20261229v65',
+  './cloud-platform.js?v=20261229v65',
+  './study-hub.js?v=20261229v65',
+  './smart-search.js?v=20261229v65',
+  './study-tools.js?v=20261229v65',
+  './study-highlighter.js?v=20261229v65',
+  './audio-player.js?v=20261229v65',
+  './flashcards.js?v=20261229v65',
+  './career-viva-written.js?v=20261229v65',
+  './higher-study.js?v=20261229v65',
+  './exam-archive.js?v=20261229v65',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
-  './data/study/catalog.json?v=20261229v64',
-  './data/study/banks-index.json?v=20261229v64',
-  './data/higher-study/index.json?v=20261229v64'
+  './data/study/catalog.json?v=20261229v65',
+  './data/study/banks-index.json?v=20261229v65',
+  './data/higher-study/index.json?v=20261229v65'
 ];
 
 self.addEventListener('install', (event) => {
