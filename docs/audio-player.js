@@ -149,33 +149,129 @@
   }
 
   // ==================== CLEAN TEXT & PUNCTUATION-AWARE CLAUSE SPLITTER ====================
+  const BN_DIGITS = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+  function toBnDigitsInPlainNumbers(str) {
+    // Convert ASCII digits to Bangla digits ONLY when not adjacent to Latin letters (keeps CO2, IPv4, H2O, 3G, kVA safe!)
+    return str.replace(/(?<![A-Za-z])[0-9]+(?![A-Za-z])/g, (num) =>
+      num.replace(/[0-9]/g, d => BN_DIGITS[Number(d)])
+    );
+  }
+
   function cleanForSpeech(raw, langHint) {
     let s = String(raw || '')
       .replace(/<[^>]+>/g, ' ')
       .replace(/\[\[.*?\]\]/g, ' ')
       .replace(/[✓✗•►→←↑↓⭐🏆🎯🧠📖❌✅🔥🎧🔁⏭⏮⏸▶💡📌🤔🎲🛡️📅🔔⏳💎🥇🥈🥉⚡🏅🌱📘]/g, ' ');
 
+    // Remove thousand-separator commas inside numbers so "৪৪,০০০" or "10,000" is never paused mid-number!
+    s = s.replace(/([0-9০-৯]),(?=[0-9০-৯]{3}(?![0-9০-৯]))/g, '$1');
+
+    // Protect & expand common abbreviations BEFORE punctuation splitting
     if (langHint === 'bn') {
       s = s
+        .replace(/খ্রি\.?\s*পূ\.?/g, 'খ্রিস্টপূর্ব ')
+        .replace(/খ্রি[:ঃ.]/g, 'খ্রিস্টাব্দ ')
+        .replace(/কি\.?\s*মি\.?/g, 'কিলোমিটার')
+        .replace(/ড\.(?=\s)/g, 'ডক্টর')
+        .replace(/মো[:ঃ.]+(?=\s)/g, 'মোহাম্মদ')
+        .replace(/অধ্যা\.?(?=\s)/g, 'অধ্যায়')
+        .replace(/অনু[:ঃ.]/g, 'অনুচ্ছেদ ')
+        .replace(/নং(?=$|[\s,।.;:?!])/g, 'নম্বর')
+        .replace(/\be\.g\./gi, 'যেমন ')
+        .replace(/\bi\.e\./gi, 'অর্থাৎ ')
+        .replace(/\bvs\.?(?=$|\s)/gi, 'বনাম')
+        .replace(/km\/h/gi, 'কিলোমিটার প্রতি ঘণ্টা')
+        .replace(/m\/s/gi, 'মিটার প্রতি সেকেন্ড');
+    } else {
+      s = s
+        .replace(/\be\.g\./gi, 'for example, ')
+        .replace(/\bi\.e\./gi, 'that is, ')
+        .replace(/\bvs\.?(?=$|\s)/gi, 'versus')
+        .replace(/km\/h/gi, 'kilometers per hour')
+        .replace(/m\/s/gi, 'meters per second');
+    }
+
+    // Protect acronyms with dots like U.S.A. / U.K. / V.K. by removing inner pauses
+    s = s.replace(/\b([A-Za-z])\.(?=[A-Za-z]\.)/g, '$1 ');
+    s = s.replace(/\b([A-Za-z]) ([A-Za-z])\./g, '$1 $2');
+
+    // Currency, units & math symbols
+    if (langHint === 'bn') {
+      s = toBnDigitsInPlainNumbers(s);
+      s = s
+        .replace(/৳\s*([০-৯0-9.]+)/g, '$1 টাকা')
+        .replace(/৳/g, 'টাকা ')
+        .replace(/\$\s*([০-৯0-9.]+)/g, '$1 ডলার')
+        .replace(/\$/g, 'ডলার ')
+        .replace(/°\s*C/gi, ' ডিগ্রি সেলসিয়াস')
+        .replace(/°/g, ' ডিগ্রি')
+        .replace(/Ω/g, ' ওহম')
+        .replace(/×/g, ' গুণ ')
+        .replace(/÷/g, ' ভাগ ')
+        .replace(/²/g, ' স্কয়ার')
+        .replace(/³/g, ' কিউব')
+        .replace(/√/g, 'বর্গমূল ')
+        .replace(/≈/g, ' প্রায় সমান ')
+        .replace(/≥/g, ' বড় বা সমান ')
+        .replace(/≤/g, ' ছোট বা সমান ')
         .replace(/%/g, ' শতাংশ')
         .replace(/\+/g, ' যোগ ')
         .replace(/=/g, ' সমান ')
         .replace(/\s*&\s*/g, ' এবং ')
-        .replace(/\s*\/\s*/g, ' অথবা ');
+        // Numeric fractions like ২/৩ -> ২ বাই ৩ (keep word slashes as বা)
+        .replace(/([০-৯]+)\s*\/\s*([০-৯]+)/g, '$1 বাই $2')
+        .replace(/\s*\/\s*/g, ' বা ');
+
+      // Convert numeric / ordinal / article ranges like "১-৭ক", "২৬–৪৭ক", "৯ম–২০তম", "১৯৫২-১৯৭১" -> "... থেকে ..."
+      // Careful: preserve unspaced word hyphens like "সু-শাসন" or negative numbers like " -০.২৫"
+      s = s.replace(/([০-৯]+(?:ম|তম|লা|রা|ঠা|ই|শে|য়|য়|র্থ|ষ্ঠ)?)\s*[-–—]\s*([০-৯]+(?:[কখগঘঙচছজ]|ম|তম|লা|রা|ঠা|ই|শে|য়|য়|র্থ|ষ্ঠ)?)/g, '$1 থেকে $2');
+      // Handle leading negative sign before number: "-০.২৫" -> "মাইনাস ০.২৫"
+      s = s.replace(/(^|[\s(,;:])-([০-৯]+(?:\.[০-৯]+)?)/g, '$1মাইনাস $2');
+
+      // Nested Constitution sub-clauses: "১৪২(১ক)" -> "১৪২ এর ১ এর ক", "১০২(২)" -> "১০২ এর ২"
+      s = s.replace(/([০-৯]+)\s*\(\s*([০-৯]+)\s*([কখগঘঙচছজ])\s*\)/g, '$1 এর $2 এর $3');
+      s = s.replace(/([০-৯]+)\s*\(\s*([০-৯]+)\s*\)/g, '$1 এর $2');
+
+      // Single-letter Bangla sub-clause attached to digit: "৭ক" -> "৭ এর ক", "৭(খ)" -> "৭ এর খ"
+      // Strict trailing boundary guarantees ordinals/counters (৭ম, ৭টি, ৭টা, ৭জন, ৭দিন, ৭বার, ১লা) are NEVER touched!
+      s = s.replace(/([০-৯]+)\s*\(\s*([কখগঘঙচছজ])\s*\)/g, '$1 এর $2');
+      s = s.replace(/([০-৯]+)([কখগঘঙচছজ])(?=$|[\s,।.;:?!—–\-\)])/g, '$1 এর $2');
     } else {
       s = s
+        .replace(/৳\s*([0-9.]+)/g, '$1 taka')
+        .replace(/\$\s*([0-9.]+)/g, '$1 dollars')
+        .replace(/°\s*C/gi, ' degrees Celsius')
+        .replace(/°/g, ' degrees')
+        .replace(/Ω/g, ' ohm')
+        .replace(/×/g, ' times ')
+        .replace(/÷/g, ' divided by ')
+        .replace(/²/g, ' squared')
+        .replace(/³/g, ' cubed')
+        .replace(/√/g, 'square root of ')
+        .replace(/≈/g, ' approximately equal to ')
+        .replace(/≥/g, ' greater than or equal to ')
+        .replace(/≤/g, ' less than or equal to ')
         .replace(/%/g, ' percent')
         .replace(/\+/g, ' plus ')
         .replace(/=/g, ' equals ')
-        .replace(/\s*&\s*/g, ' and ');
+        .replace(/\s*&\s*/g, ' and ')
+        .replace(/([0-9]+)\s*\/\s*([0-9]+)/g, '$1 over $2')
+        .replace(/([0-9]+)\s*[-–]\s*([0-9]+[a-zA-Z]?)/g, '$1 to $2')
+        .replace(/(^|[\s(,;:])-([0-9]+(?:\.[0-9]+)?)/g, '$1minus $2');
     }
 
-    return s
+    // Turn remaining parentheticals into gentle comma-paused asides
+    s = s
       .replace(/\s*\(\s*\)\s*/g, ' ')
+      .replace(/\(\s*([^)]+?)\s*\)/g, ', $1, ')
       .replace(/["'“”‘’]/g, '')
+      .replace(/,\s*,+/g, ',')
+      .replace(/^,\s*|\s*,$/g, '')
       .replace(/\s+([,;:।.?!])/g, '$1')
       .replace(/\s+/g, ' ')
       .trim();
+
+    return s;
   }
 
   function splitLongChunk(text, maxLen) {
@@ -199,25 +295,49 @@
     const cleaned = cleanForSpeech(rawText, langHint);
     if (!cleaned) return [];
 
-    // Split keeping trailing punctuation so we know the exact pause length!
-    const parts = cleaned.match(/[^,;:\u0964.?!\n\u2014\u2013]+[,;:\u0964.?!\n\u2014\u2013]*/g) || [cleaned];
+    // Safe tokenizer that NEVER splits decimals (3.14 / ৩.১৪) or unspaced word hyphens (সু-শাসন)!
+    const parts = [];
+    let buf = '';
+    for (let i = 0; i < cleaned.length; i++) {
+      const ch = cleaned[i];
+      const prev = cleaned[i - 1] || '';
+      const next = cleaned[i + 1] || '';
+      buf += ch;
+
+      let pause = 0;
+      if (ch === ',' || ch === '、') {
+        pause = 360;
+      } else if (ch === ':' || ch === ';' || ch === '\n') {
+        pause = 460;
+      } else if ((ch === '—' || ch === '–') && (prev === ' ' || next === ' ')) {
+        pause = 460;
+      } else if (ch === '।' || ch === '?' || ch === '!') {
+        pause = 640;
+      } else if (ch === '.') {
+        const isDecimal = /[0-9০-৯]/.test(prev) && /[0-9০-৯]/.test(next);
+        const isEndOrSpace = next === '' || next === ' ' || next === '\n';
+        if (!isDecimal && isEndOrSpace) {
+          pause = 640;
+        }
+      }
+
+      if (pause > 0) {
+        const trimmed = buf.trim();
+        if (trimmed) parts.push({ text: trimmed, pause });
+        buf = '';
+      }
+    }
+    const tail = buf.trim();
+    if (tail) parts.push({ text: tail, pause: 300 });
+
     const clauses = [];
-
-    parts.forEach((rawPart) => {
-      const part = rawPart.trim();
-      if (!part) return;
-      const lastChar = part.slice(-1);
-      let pause = 300;
-      if (lastChar === ',' || lastChar === '、') pause = 350;
-      else if (lastChar === ':' || lastChar === ';' || lastChar === '—' || lastChar === '–' || lastChar === '\n') pause = 460;
-      else if (lastChar === '।' || lastChar === '.' || lastChar === '?' || lastChar === '!') pause = 640;
-
-      const subChunks = splitLongChunk(part, MAX_CLAUSE_LEN);
+    parts.forEach((p) => {
+      const subChunks = splitLongChunk(p.text, MAX_CLAUSE_LEN);
       subChunks.forEach((sub, si) => {
         clauses.push({
           text: sub,
           lang: langHint,
-          pauseAfterMs: si === subChunks.length - 1 ? pause : 220
+          pauseAfterMs: si === subChunks.length - 1 ? p.pause : 220
         });
       });
     });
