@@ -135,8 +135,28 @@
     try { localStorage.setItem(SIDEBAR_GROUPS_KEY, JSON.stringify(openIds)); } catch {}
   }
 
+  // Slide between the real heights, so opening and closing look the same
+  function slideGroup(groupEl, isOpen) {
+    const items = groupEl.querySelector('.nav-group-items');
+    if (!items || !items.animate || groupEl.classList.contains('open') === isOpen) return;
+    if (document.readyState !== 'complete' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const read = () => {
+      const css = getComputedStyle(items);
+      return { height: `${items.getBoundingClientRect().height}px`, paddingTop: css.paddingTop, paddingBottom: css.paddingBottom, opacity: css.opacity };
+    };
+    const from = read(); // mid-animation values too, so a fast second click does not jump
+    items.getAnimations().forEach(a => a.cancel());
+    groupEl.classList.toggle('open', isOpen);
+    const to = read();
+    items.animate(
+      [{ ...from, maxHeight: 'none', transform: 'none' }, { ...to, maxHeight: 'none', transform: 'none' }],
+      { duration: 260, easing: 'ease' }
+    );
+  }
+
   function setGroupOpen(groupEl, isOpen) {
     if (!groupEl) return;
+    slideGroup(groupEl, isOpen);
     groupEl.classList.toggle('open', isOpen);
     const toggle = groupEl.querySelector('.nav-group-toggle');
     if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
