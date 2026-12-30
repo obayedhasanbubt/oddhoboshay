@@ -1,13 +1,13 @@
 // Builds & Verifies:
-// 1) Updated docs/data/dictionary.json (BCS + Oxford C1/C2 + Cambridge IELTS + GRE/IBA/BB ~295 words)
-// 2) Expanded docs/data/study/job-solution-banks.json (250+ Verified Exam Questions across all 6 Job Categories, with vertical math formatting!)
+// 1) Updated public/data/dictionary.json (BCS + Oxford C1/C2 + Cambridge IELTS + GRE/IBA/BB ~295 words)
+// 2) Expanded public/data/study/job-solution-banks.json (250+ Verified Exam Questions across all 6 Job Categories, with vertical math formatting!)
 // 3) Strict zero-error validation across ALL 15 Subject Care JSON modules + Job Solution Banks
 
 const fs = require('node:fs');
 const path = require('node:path');
 const { BUILTIN_DICTIONARY } = require('../lib/dictionary');
 
-const DOCS_DATA = path.join(__dirname, '..', 'docs', 'data');
+const DOCS_DATA = path.join(__dirname, '..', 'public', 'data');
 const STUDY_DIR = path.join(DOCS_DATA, 'study');
 
 // Extra brand-new high-yield verified questions (with vertical math formatting!) for each exam bank
@@ -83,9 +83,9 @@ const SUBJECT_TO_BANK_MAP = {
 };
 
 function main() {
-  // 1. Update docs/data/dictionary.json
+  // 1. Update public/data/dictionary.json
   fs.writeFileSync(path.join(DOCS_DATA, 'dictionary.json'), JSON.stringify(BUILTIN_DICTIONARY, null, 2), 'utf8');
-  console.log(`Updated docs/data/dictionary.json -> ${Object.keys(BUILTIN_DICTIONARY).length} total words!`);
+  console.log(`Updated public/data/dictionary.json -> ${Object.keys(BUILTIN_DICTIONARY).length} total words!`);
 
   // 2. Load base Job Solution Banks (prefer split banks-index.json + banks/*.json, fallback to legacy monolith)
   const jbPath = path.join(STUDY_DIR, 'job-solution-banks.json');
@@ -181,8 +181,8 @@ function main() {
   }
   const searchIndexPath = path.join(STUDY_DIR, 'search-index.json');
   fs.writeFileSync(searchIndexPath, JSON.stringify({ chapters: searchChapters, mcqs: searchMcqs }), 'utf8');
-  console.log(`Generated ${catalog.subjects.length} fast MCQ-only bundles -> docs/data/study/mcqs/*.json (${Math.round(totalMcqBundleBytes / 1024)} KB total!)`);
-  console.log(`Generated ultra-light search index -> docs/data/study/search-index.json (${Math.round(fs.statSync(searchIndexPath).size / 1024)} KB | ${searchChapters.length} chapters, ${searchMcqs.length} MCQs)`);
+  console.log(`Generated ${catalog.subjects.length} fast MCQ-only bundles -> public/data/study/mcqs/*.json (${Math.round(totalMcqBundleBytes / 1024)} KB total!)`);
+  console.log(`Generated ultra-light search index -> public/data/study/search-index.json (${Math.round(fs.statSync(searchIndexPath).size / 1024)} KB | ${searchChapters.length} chapters, ${searchMcqs.length} MCQs)`);
 
   let totalBankMcqs = 0;
   let totalWithSrc = 0;

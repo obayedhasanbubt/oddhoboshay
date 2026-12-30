@@ -8,7 +8,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const STUDY_DIR = path.join(__dirname, '..', 'docs', 'data', 'study');
+const STUDY_DIR = path.join(__dirname, '..', 'public', 'data', 'study');
 
 const TARGET_FILES = [
   'math-general.json',

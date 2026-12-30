@@ -8,6 +8,7 @@ const CORE_SHELL = [
   './ui-pro.css?v=20261229v69',
   './app.js?v=20261229v69',
   './sections.js?v=20261229v69',
+  './eee-diagrams.js?v=20261229v69',
   './math-render.js?v=20261229v69',
   './cloud-platform.js?v=20261229v69',
   './study-hub.js?v=20261229v69',
@@ -26,6 +27,11 @@ const CORE_SHELL = [
   './manifest.webmanifest',
   './icons/icon.svg?v=2',
   './icons/icon-192.png?v=2',
+  './data/manifest.json?v=20261229v69',
+  './data/blueprint.json?v=20261229v69',
+  './data/dictionary.json?v=20261229v69',
+  './data/spelling.json?v=20261229v69',
+  './data/current-affairs.json?v=20261229v69',
   './data/study/catalog.json?v=20261229v69',
   './data/study/banks-index.json?v=20261229v69',
   './data/higher-study/index.json?v=20261229v69'
@@ -91,11 +97,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Same-origin versioned JSON datasets & icons: Cache-First (instant 0ms repeat loads!)
-  // Because every release bumps ?v=, cached versioned JSONs stay safely immutable.
+  // Study datasets & icons only change with a release (?v= bump): Cache-First.
+  // News and other daily data change under the same ?v=, so they stay Network-First below.
   if (
     url.origin === self.location.origin &&
-    ((url.pathname.includes('/data/') && url.searchParams.has('v')) || url.pathname.includes('/icons/'))
+    ((/\/data\/(study|higher-study)\//.test(url.pathname) && url.searchParams.has('v')) || url.pathname.includes('/icons/'))
   ) {
     event.respondWith(
       caches.open(CACHE_NAME).then(async (cache) => {
@@ -124,7 +130,7 @@ self.addEventListener('fetch', (event) => {
         const cached = await caches.match(req);
         if (cached) return cached;
         if (req.mode === 'navigate') {
-          return caches.match('./index.html') || caches.match('./');
+          return (await caches.match('./index.html')) || caches.match('./');
         }
         // Fallback ignoring query string (?v=...) if offline
         return caches.match(req.url.split('?')[0]);

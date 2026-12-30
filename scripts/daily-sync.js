@@ -156,7 +156,7 @@ async function main() {
 
   pruneOldArchives();
   writeStaticBundleFiles(report, caData);
-  console.log('Static GitHub Pages data bundle updated in docs/data/.');
+  console.log('Static GitHub Pages data bundle updated in public/data/.');
 }
 
 main().catch(err => {

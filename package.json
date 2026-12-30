@@ -4,9 +4,19 @@
   "description": "Free Personal BCS & Job Prep Daily Editorial Study Hub (Bangla, BD English & World English)",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "dev": "next dev",
+    "build": "next build",
+    "postbuild": "node scripts/csp.mjs",
+    "start": "node scripts/serve.mjs",
+    "legacy": "node server.js"
   },
   "engines": {
     "node": ">=20.0.0"
+  },
+  "private": true,
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   }
 }

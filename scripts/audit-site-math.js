@@ -5,7 +5,7 @@ const vm = require('node:vm');
 const { execSync } = require('node:child_process');
 
 const ROOT = path.join(__dirname, '..');
-const STUDY_DIR = path.join(ROOT, 'docs', 'data', 'study');
+const STUDY_DIR = path.join(ROOT, 'public', 'data', 'study');
 
 const UPGRADED_FILES = [
   'math-general.json',
@@ -21,11 +21,11 @@ const UPGRADED_FILES = [
   'it-os-se.json'
 ];
 
-// Load real docs/math-render.js into Node vm sandbox
-const diagSrc = fs.readFileSync(path.join(ROOT, 'docs', 'eee-diagrams.js'), 'utf8');
+// Load real public/math-render.js into Node vm sandbox
+const diagSrc = fs.readFileSync(path.join(ROOT, 'public', 'eee-diagrams.js'), 'utf8');
 const validDiagrams = new Set([...diagSrc.matchAll(/'(fig-[a-z0-9-]+)'\s*:/g)].map(m => m[1]));
 
-const mrSrc = fs.readFileSync(path.join(ROOT, 'docs', 'math-render.js'), 'utf8');
+const mrSrc = fs.readFileSync(path.join(ROOT, 'public', 'math-render.js'), 'utf8');
 const sandbox = { window: {} };
 vm.createContext(sandbox);
 vm.runInContext(mrSrc, sandbox);
@@ -91,7 +91,7 @@ for (const file of UPGRADED_FILES) {
   const after = JSON.parse(fs.readFileSync(path.join(STUDY_DIR, file), 'utf8'));
   let before;
   try {
-    const rawBefore = execSync(`git show HEAD:docs/data/study/${file}`, { cwd: ROOT, maxBuffer: 20 * 1024 * 1024 }).toString('utf8');
+    const rawBefore = execSync(`git show HEAD:public/data/study/${file}`, { cwd: ROOT, maxBuffer: 20 * 1024 * 1024 }).toString('utf8');
     before = JSON.parse(rawBefore);
   } catch (e) {
     errors.push(`Failed git show for ${file}: ${e.message}`);

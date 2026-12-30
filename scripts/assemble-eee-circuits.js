@@ -1,4 +1,4 @@
-// Assembles and audits docs/data/study/eee-circuits.json from eee-cir-part1, part2, part3
+// Assembles and audits public/data/study/eee-circuits.json from eee-cir-part1, part2, part3
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -6,8 +6,8 @@ const p1 = require('./eee-cir-part1');
 const p2 = require('./eee-cir-part2');
 const p3 = require('./eee-cir-part3');
 
-// Load valid diagram IDs from docs/eee-diagrams.js
-const diagSrc = fs.readFileSync(path.join(__dirname, '..', 'docs', 'eee-diagrams.js'), 'utf8');
+// Load valid diagram IDs from public/eee-diagrams.js
+const diagSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'eee-diagrams.js'), 'utf8');
 const validDiagrams = new Set([...diagSrc.matchAll(/'(fig-[a-z0-9-]+)'\s*:/g)].map(m => m[1]));
 
 const topics = [...p1, ...p2, ...p3];
@@ -103,6 +103,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-const outPath = path.join(__dirname, '..', 'docs', 'data', 'study', 'eee-circuits.json');
+const outPath = path.join(__dirname, '..', 'public', 'data', 'study', 'eee-circuits.json');
 fs.writeFileSync(outPath, outStr, 'utf8');
 console.log(`EEE CIRCUITS BUILT -> SIZE: ${Buffer.byteLength(outStr, 'utf8')} CHAPTERS: ${topics.length} SECTIONS: ${sections} TABLES: ${tables} TABLE_ROWS: ${tableRows} FORMULAS: ${formulas} WORKED: ${worked} WRITTEN: ${written} MCQS: ${mcqs} DIAGRAM_REFS: ${diagramRefs}`);

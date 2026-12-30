@@ -1,4 +1,4 @@
-// Assembles and audits docs/data/study/eee-measurements-em-signals.json from eee-ms-part1, part2, part3
+// Assembles and audits public/data/study/eee-measurements-em-signals.json from eee-ms-part1, part2, part3
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -6,7 +6,7 @@ const p1 = require('./eee-ms-part1');
 const p2 = require('./eee-ms-part2');
 const p3 = require('./eee-ms-part3');
 
-const diagSrc = fs.readFileSync(path.join(__dirname, '..', 'docs', 'eee-diagrams.js'), 'utf8');
+const diagSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'eee-diagrams.js'), 'utf8');
 const validDiagrams = new Set([...diagSrc.matchAll(/'(fig-[a-z0-9-]+)'\s*:/g)].map(m => m[1]));
 
 const topics = [...p1, ...p2, ...p3];
@@ -182,6 +182,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-const outPath = path.join(__dirname, '..', 'docs', 'data', 'study', 'eee-measurements-em-signals.json');
+const outPath = path.join(__dirname, '..', 'public', 'data', 'study', 'eee-measurements-em-signals.json');
 fs.writeFileSync(outPath, outStr, 'utf8');
 console.log(`EEE MEAS-EM-SIGNALS BUILT -> SIZE: ${Buffer.byteLength(outStr, 'utf8')} CHAPTERS: ${topics.length} SECTIONS: ${sections} TABLES: ${tables} TABLE_ROWS: ${tableRows} FORMULAS: ${formulas} WORKED: ${worked} WRITTEN: ${written} MCQS: ${mcqs} DIAGRAM_REFS: ${diagramRefs}`);

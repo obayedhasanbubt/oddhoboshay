@@ -635,13 +635,13 @@ x-i[data-tone="pink"] { color: #be185d; }
 
 /* ---------- Floating controls: theme bottom-left, go-to-top bottom-right ---------- */
 #btnScrollBottom { display: none; }
-body > .theme-picker-wrap { position: fixed; left: 18px; bottom: 22px; z-index: 950; }
-body > .theme-picker-wrap .theme-picker-btn { width: 42px; height: 42px; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12); }
-body > .theme-picker-wrap .theme-picker-menu { top: auto; right: auto; left: 0; bottom: calc(100% + 8px); }
+body .theme-picker-wrap { position: fixed; left: 18px; bottom: 22px; z-index: 950; }
+body .theme-picker-wrap .theme-picker-btn { width: 42px; height: 42px; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12); }
+body .theme-picker-wrap .theme-picker-menu { top: auto; right: auto; left: 0; bottom: calc(100% + 8px); }
 @media (min-width: 1041px) { .sidebar { padding-bottom: 76px; } }
 @media (max-width: 1040px) {
-  body > .theme-picker-wrap { left: 12px; bottom: 78px; }
-  body > .theme-picker-wrap .theme-picker-btn { width: 38px; height: 38px; }
+  body .theme-picker-wrap { left: 12px; bottom: 78px; }
+  body .theme-picker-wrap .theme-picker-btn { width: 38px; height: 38px; }
 }
 /* keep toast messages clear of the go-to-top button */
 .toast { bottom: 76px; }
@@ -673,14 +673,14 @@ body.zen-mode .site-footer, body:has(#view-editorials.active) .site-footer { dis
 }
 
 /* ---------- Floating buttons: one matching pair in the theme accent ---------- */
-body > .theme-picker-wrap .theme-picker-btn,
+body .theme-picker-wrap .theme-picker-btn,
 .scroll-fab-btn, [data-theme="dark"] .scroll-fab-btn {
   width: 42px; height: 42px; padding: 0; border-radius: var(--radius);
   display: grid; place-items: center;
   background: var(--accent); border: 1px solid var(--accent); color: var(--on-accent);
   box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18); backdrop-filter: none;
 }
-body > .theme-picker-wrap .theme-picker-btn:hover,
+body .theme-picker-wrap .theme-picker-btn:hover,
 .scroll-fab-btn:hover, [data-theme="dark"] .scroll-fab-btn:hover {
   background: var(--accent); border-color: var(--on-accent); color: var(--on-accent);
   box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
@@ -693,10 +693,10 @@ body > .theme-picker-wrap .theme-picker-btn:hover,
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19V5M6 11l6-6 6 6'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 @media (max-width: 1040px) {
-  body > .theme-picker-wrap .theme-picker-btn,
+  body .theme-picker-wrap .theme-picker-btn,
   .scroll-fab-btn, [data-theme="dark"] .scroll-fab-btn { width: 38px; height: 38px; }
 }
-body > .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { display: flex; align-items: center; justify-content: center; }
+body .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { display: flex; align-items: center; justify-content: center; }
 .scroll-fab-btn.is-dim { opacity: 1; }
 
 /* ---------- Holder: one 1512px content width with side padding ----------
@@ -717,14 +717,14 @@ body > .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { display: flex; al
 }
 
 /* floating pair: icon dead centre, no shrink on hover or click */
-body > .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { gap: 0; line-height: 1; }
+body .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { gap: 0; line-height: 1; }
 #btnThemeToggle::before, #btnScrollTop::before { margin: 0; flex: none; }
-body > .theme-picker-wrap .theme-picker-btn:hover, body > .theme-picker-wrap .theme-picker-btn:active,
+body .theme-picker-wrap .theme-picker-btn:hover, body .theme-picker-wrap .theme-picker-btn:active,
 .scroll-fab-btn:hover, .scroll-fab-btn:active, [data-theme="dark"] .scroll-fab-btn:hover {
   transform: none; scale: none; padding: 0;
   background: #e9a32b; border-color: #e9a32b;
 }
-body > .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { transition: background-color 0.15s ease; }
+body .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { transition: background-color 0.15s ease; }
 
 /* logo mark */
 .brand-logo, [data-theme="dark"] .brand-logo { background: none; border: 0; box-shadow: none; padding: 0; overflow: visible; }
@@ -780,7 +780,7 @@ body > .theme-picker-wrap .theme-picker-btn, .scroll-fab-btn { transition: backg
   body:has(#view-editorials.active) .app-shell .sidebar { padding-block: 16px; }
 }
 /* keep the floating buttons off the open mobile menu */
-body.mobile-drawer-open > .theme-picker-wrap, body.mobile-drawer-open .scroll-fab-stack { display: none; }
+body.mobile-drawer-open .theme-picker-wrap, body.mobile-drawer-open .scroll-fab-stack { display: none; }
 
 /* sidebar as a panel: top and bottom line up with the content beside it */
 @media (min-width: 1041px) {
@@ -793,7 +793,13 @@ body.mobile-drawer-open > .theme-picker-wrap, body.mobile-drawer-open .scroll-fa
 /* sidebar menu uses the whole screen height; floating buttons sit in the page margin */
 @media (min-width: 1041px) {
   .sidebar-inner { max-height: calc(100vh - var(--topbar-h) - 32px); }
-  body > .theme-picker-wrap { left: 8px; }
+  body .theme-picker-wrap { left: 8px; }
   .scroll-fab-stack { right: 8px; }
 }
 .brand-sub { font-size: 10px; }
+
+/* notice: keep the close button on the first line on phones */
+@media (max-width: 700px) {
+  .notice-strip-inner { flex-wrap: wrap; position: relative; padding-right: 44px; }
+  .notice-strip-inner .close-btn { position: absolute; top: 6px; right: 8px; }
+}

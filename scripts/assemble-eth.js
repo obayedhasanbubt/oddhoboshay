@@ -1,4 +1,4 @@
-// Assembles and audits docs/data/study/ethics-governance.json from eth-part1, eth-part2, eth-part3
+// Assembles and audits public/data/study/ethics-governance.json from eth-part1, eth-part2, eth-part3
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -76,6 +76,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-const outPath = path.join(__dirname, '..', 'docs', 'data', 'study', 'ethics-governance.json');
+const outPath = path.join(__dirname, '..', 'public', 'data', 'study', 'ethics-governance.json');
 fs.writeFileSync(outPath, outStr, 'utf8');
 console.log(`ETHICS BUILT -> SIZE: ${Buffer.byteLength(outStr, 'utf8')} CHAPTERS: ${topics.length} SECTIONS: ${sections} TABLES: ${tables} TABLE_ROWS: ${tableRows} FORMULAS: ${formulas} WORKED: ${worked} MCQS: ${mcqs} WRITTEN: ${written}`);

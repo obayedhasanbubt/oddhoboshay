@@ -1,4 +1,4 @@
-// Assembles and audits docs/data/study/geo-environment.json from geo-part1, geo-part2, geo-part3
+// Assembles and audits public/data/study/geo-environment.json from geo-part1, geo-part2, geo-part3
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -76,6 +76,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-const outPath = path.join(__dirname, '..', 'docs', 'data', 'study', 'geo-environment.json');
+const outPath = path.join(__dirname, '..', 'public', 'data', 'study', 'geo-environment.json');
 fs.writeFileSync(outPath, outStr, 'utf8');
 console.log(`GEOGRAPHY BUILT -> SIZE: ${Buffer.byteLength(outStr, 'utf8')} CHAPTERS: ${topics.length} SECTIONS: ${sections} TABLES: ${tables} TABLE_ROWS: ${tableRows} FORMULAS: ${formulas} WORKED: ${worked} MCQS: ${mcqs} WRITTEN: ${written}`);

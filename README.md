@@ -1,6 +1,6 @@
 # BCS Editorial Hub — 24/7 Free Daily Newspaper Study Companion
 
-A **100% Free** personal BCS & Job Preparation daily newspaper editorial archive and study studio — covering **Bangladesh Bangla**, **Bangladesh English**, and **World Famous English** newspapers, automatically synced twice daily via **GitHub Actions** and hosted 24/7 on **GitHub Pages**.
+A **100% Free** personal BCS & Job Preparation daily newspaper editorial archive and study studio — covering **Bangladesh Bangla**, **Bangladesh English**, and **World Famous English** newspapers, automatically synced twice daily via **GitHub Actions** and published as a static site (see `MIGRATION-FEATURES.md` before deploying).
 
 ## Features
 - **Date-wise Editorial Archive** across 13 major newspapers (*The Daily Star, The Business Standard, Dhaka Tribune, The Financial Express, প্রথম আলো, বণিক বার্তা, ইত্তেফাক, The Guardian, Al Jazeera, BBC, Dawn, The Economist, NYT*).
@@ -13,9 +13,13 @@ A **100% Free** personal BCS & Job Preparation daily newspaper editorial archive
 - **Optional Free Gemini AI Key**: Add `GEMINI_API_KEY` (free from `aistudio.google.com`) either in GitHub Actions Secrets for automatic daily AI study notes, or privately inside the browser settings.
 
 ## Run Locally
+The site is a Next.js static export. The UI code and data live in `public/`, the page shell in `app/`.
 ```bash
-node server.js
-# Open http://localhost:3456
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # static site in ./out (deploy this folder)
+npm start        # preview the build on http://localhost:8001
+npm run legacy   # local API server on http://localhost:3456 (run build first)
 ```
 
 ## Run Manual Daily RSS Sync

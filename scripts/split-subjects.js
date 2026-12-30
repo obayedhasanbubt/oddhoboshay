@@ -4,7 +4,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const STUDY_DIR = path.join(__dirname, '..', 'docs', 'data', 'study');
+const STUDY_DIR = path.join(__dirname, '..', 'public', 'data', 'study');
 
 function readJson(name) {
   return JSON.parse(fs.readFileSync(path.join(STUDY_DIR, name), 'utf8'));

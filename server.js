@@ -23,7 +23,7 @@ const {
 const { SEED_ARCHIVES, BCS_NEWSPAPER_BLUEPRINT } = require('./lib/seed-data');
 
 const PORT = Number(process.env.PORT || 3456);
-const PUBLIC_DIR = path.join(__dirname, 'docs');
+const PUBLIC_DIR = path.join(__dirname, 'out'); // built by `npm run build`
 const DATA_DIR = path.join(__dirname, 'data');
 const USER_STATE_FILE = path.join(DATA_DIR, 'user-state.json');
 
@@ -118,6 +118,18 @@ function sendJson(res, status, data) {
   res.end(payload);
 }
 
+// Used in file names, so nothing but YYYY-MM-DD is accepted
+function safeDate(value) {
+  return /^\d{4}-\d{2}-\d{2}$/.test(value || '') ? value : null;
+}
+
+// Other websites open in the same browser must not be able to change local data
+function isForeignWrite(req) {
+  if (req.method === 'GET' || req.method === 'HEAD') return false;
+  const origin = req.headers.origin;
+  return Boolean(origin) && origin !== `http://${req.headers.host}`;
+}
+
 function readBody(req) {
   return new Promise((resolve, reject) => {
     let raw = '';
@@ -158,11 +170,11 @@ async function handleApi(req, res, urlObj) {
   if (req.method === 'GET' && pathname === '/api/bootstrap') {
     const dates = listAvailableDates();
     const dateCounts = dates.map(d => ({ date: d, count: loadDayArchive(d).length }));
-    const activeDate = urlObj.searchParams.get('date') || dates[0] || getTodayDateString();
+    const activeDate = safeDate(urlObj.searchParams.get('date')) || dates[0] || getTodayDateString();
     const articles = loadDayArchive(activeDate);
     const state = loadUserState();
     let currentAffairs = { updatedAt: null, count: 0, items: [] };
-    const caFile = path.join(__dirname, 'docs', 'data', 'current-affairs.json');
+    const caFile = path.join(__dirname, 'public', 'data', 'current-affairs.json');
     if (fs.existsSync(caFile)) {
       try { currentAffairs = JSON.parse(fs.readFileSync(caFile, 'utf8')); } catch {}
     }
@@ -189,7 +201,8 @@ async function handleApi(req, res, urlObj) {
 
   // GET /api/articles?date=YYYY-MM-DD (or date=all)
   if (req.method === 'GET' && pathname === '/api/articles') {
-    const dateParam = urlObj.searchParams.get('date') || listAvailableDates()[0] || getTodayDateString();
+    const asked = urlObj.searchParams.get('date');
+    const dateParam = (asked === 'all' ? 'all' : safeDate(asked)) || listAvailableDates()[0] || getTodayDateString();
     if (dateParam === 'all') {
       const all = [];
       for (const d of listAvailableDates()) {
@@ -363,7 +376,8 @@ const server = http.createServer(async (req, res) => {
   try {
     const urlObj = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
     if (urlObj.pathname.startsWith('/api/')) {
-      await handleApi(req, res, urlObj);
+      if (isForeignWrite(req)) sendJson(res, 403, { error: 'Cross-origin request refused' });
+      else await handleApi(req, res, urlObj);
     } else {
       serveStatic(req, res, urlObj);
     }

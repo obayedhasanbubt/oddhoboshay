@@ -1,4 +1,4 @@
-// Assembles and VM-audits docs/data/study/it-os-se.json from it-os-part1, part2, part3
+// Assembles and VM-audits public/data/study/it-os-se.json from it-os-part1, part2, part3
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
@@ -8,10 +8,10 @@ const p2 = require('./it-os-part2');
 const p3 = require('./it-os-part3');
 
 const ROOT = path.join(__dirname, '..');
-const diagSrc = fs.readFileSync(path.join(ROOT, 'docs', 'eee-diagrams.js'), 'utf8');
+const diagSrc = fs.readFileSync(path.join(ROOT, 'public', 'eee-diagrams.js'), 'utf8');
 const validDiagrams = new Set([...diagSrc.matchAll(/'(fig-[a-z0-9-]+)'\s*:/g)].map(m => m[1]));
 
-const mrSrc = fs.readFileSync(path.join(ROOT, 'docs', 'math-render.js'), 'utf8');
+const mrSrc = fs.readFileSync(path.join(ROOT, 'public', 'math-render.js'), 'utf8');
 const sb = { window: {} };
 vm.createContext(sb);
 vm.runInContext(mrSrc, sb);
@@ -164,6 +164,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-const outPath = path.join(ROOT, 'docs', 'data', 'study', 'it-os-se.json');
+const outPath = path.join(ROOT, 'public', 'data', 'study', 'it-os-se.json');
 fs.writeFileSync(outPath, outStr, 'utf8');
 console.log(`IT BOOK 4 (OS/ARCH/SE/WEB) BUILT -> SIZE: ${Buffer.byteLength(outStr, 'utf8')} CHAPTERS: ${topics.length} SECTIONS: ${sections} TABLES: ${tables} TABLE_ROWS: ${tableRows} FORMULAS: ${formulas} WORKED: ${worked} WRITTEN: ${written} MCQS: ${mcqs} DIAGRAM_REFS: ${diagramRefs}`);

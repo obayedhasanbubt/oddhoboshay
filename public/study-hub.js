@@ -158,10 +158,14 @@
     const meta = (idx.banks || []).find(b => b.id === bankId) || idx.banks[0];
     if (!meta) return null;
     if (hub.loadedBanks[meta.id]) return hub.loadedBanks[meta.id];
-    const res = await fetch(`./data/study/${meta.file}?v=20261229v69`, { cache: 'no-cache' });
-    const data = await res.json();
-    hub.loadedBanks[meta.id] = data;
-    return data;
+    try {
+      const res = await fetch(`./data/study/${meta.file}?v=20261229v69`, { cache: 'no-cache' });
+      const data = await res.json();
+      hub.loadedBanks[meta.id] = data;
+      return data;
+    } catch {
+      return null; // offline and this bank was never opened
+    }
   }
 
   async function loadSubjectData(subjectObj) {

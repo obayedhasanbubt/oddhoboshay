@@ -6,3 +6,9 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+AGENTS.md
