@@ -17,10 +17,10 @@
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
-    mint: '🌿 Mint Sage',
+    mint: '📘 Study Light',
     paper: '📜 Warm Paper',
     sky: '🌊 Calm Sky',
-    dark: '🌙 Midnight Slate'
+    dark: '🌙 Study Night'
   };
 
   function esc(str = '') {
@@ -57,10 +57,10 @@
       brand.style.opacity = '0.75';
       try {
         sessionStorage.setItem('oddhoboshay_force_profile', '1');
-        sessionStorage.setItem('bcs_hub_active_view', 'profile');
-        history.replaceState(null, '', window.location.pathname + window.location.search + '#profile');
+        sessionStorage.setItem('bcs_hub_active_view', 'home');
+        history.replaceState(null, '', window.location.pathname + window.location.search + '#home');
       } catch {}
-      notify('অধ্যবসায় রিফ্রেশ হচ্ছে — My Profile খোলা হচ্ছে...');
+      notify('অধ্যবসায় রিফ্রেশ হচ্ছে — হোম পেজ খোলা হচ্ছে...');
       setTimeout(() => window.location.reload(), 120);
     };
     brand.addEventListener('click', doRefresh);
@@ -344,6 +344,8 @@
 
   function syncMobileBottomActive(viewName) {
     const mapToTab = {
+      'home': 'home',
+      'about': 'home',
       'subject-care': 'subject-care',
       'job-solution': 'subject-care',
       'exam-tracks': 'subject-care',

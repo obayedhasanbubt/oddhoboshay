@@ -64,7 +64,7 @@ const state = {
   spellingBank: [],
   currentAffairs: { updatedAt: null, count: 0, items: [] },
   userState: { ...DEFAULT_USER_STATE, hasGeminiKey: false },
-  activeView: 'subject-care',
+  activeView: 'home',
   selectedArticleId: null,
   activeStudyTab: 'summary',
   bilingualMode: true,
@@ -1434,7 +1434,7 @@ window.addEventListener('popstate', (e) => {
 
   const st = e.state || {};
   const fromHash = (window.location.hash || '').replace(/^#/, '').trim();
-  const targetView = st.view || fromHash || 'profile';
+  const targetView = st.view || fromHash || 'home';
 
   switchView(targetView, { fromPopstate: true });
   if (targetView === 'subject-care' && window.StudyHub?.restoreFromHistory) {
@@ -1716,7 +1716,7 @@ init();
   }, 400);
 })();
 
-// Refresh & Logo Click always land cleanly on 👤 My Profile & Stats with all sidebar groups collapsed
+// Refresh & Logo Click always land on the Home page with all sidebar groups collapsed
 window.addEventListener('DOMContentLoaded', () => {
   const pvBadge = document.getElementById('navPdfVaultCount');
   if (pvBadge && window.PdfVaultHub?.getVaultSummary) {
@@ -1734,9 +1734,9 @@ window.addEventListener('DOMContentLoaded', () => {
 
   if (forceProfile || isReload) {
     if (window.StudyTools?.collapseAllGroups) window.StudyTools.collapseAllGroups(true);
-    try { history.replaceState({ view: 'profile' }, '', '#profile'); } catch {}
-    const profBtn = document.querySelector('.nav-item[data-view="profile"]');
-    if (profBtn) profBtn.click();
+    try { history.replaceState({ view: 'home' }, '', '#home'); } catch {}
+    const homeBtn = document.querySelector('.nav-item[data-view="home"]');
+    if (homeBtn) homeBtn.click();
     return;
   }
 
@@ -1745,9 +1745,9 @@ window.addEventListener('DOMContentLoaded', () => {
   if (!savedView) {
     try { savedView = sessionStorage.getItem('bcs_hub_active_view') || ''; } catch {}
   }
-  const initialView = savedView || 'subject-care';
+  const initialView = savedView || 'home';
   try { history.replaceState({ view: initialView }, '', `#${initialView}`); } catch {}
-  if (savedView && savedView !== 'subject-care') {
+  if (savedView && savedView !== 'home') {
     const btn = document.querySelector(`.nav-item[data-view="${savedView}"]`);
     if (btn) btn.click();
   }
