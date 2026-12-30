@@ -25,7 +25,11 @@
     });
   }
 
-  document.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', () => go(el.dataset.go)));
+  document.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return; // footer links can still open in a new tab
+    e.preventDefault();
+    go(el.dataset.go);
+  }));
 
   const observer = new MutationObserver(syncSection);
   document.querySelectorAll('.view-section').forEach(s => observer.observe(s, { attributes: true, attributeFilter: ['class'] }));

@@ -22,6 +22,9 @@ npm start        # preview the build on http://localhost:8001
 npm run legacy   # local API server on http://localhost:3456 (run build first)
 ```
 
+## Deploy
+Build command `npm run build`, output folder `out`. Set `SITE_URL` to the public address so canonical links and the sitemap are generated. SEO code is in `app/_seo/`.
+
 ## Run Manual Daily RSS Sync
 ```bash
 node scripts/daily-sync.js

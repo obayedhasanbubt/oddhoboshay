@@ -1356,6 +1356,9 @@ function openSettingsModal() {
     : 'No Gemini key set yet (all free features still active).';
 }
 
+// Home and About arrive inside <template> on other pages (kept out of their search text)
+document.querySelectorAll('template[data-restore]').forEach(t => t.replaceWith(t.content));
+
 // One real URL per view: "/" is Home, "/about/" is About.
 const viewExists = (name) => !!name && !!document.getElementById(`view-${name}`);
 const viewPath = (name) => (name === 'home' ? '/' : `/${name}/`);
@@ -1379,6 +1382,8 @@ const reloadState = window.history.state;
 
 function switchView(viewName, opts = {}) {
   state.activeView = viewName;
+  const pageTitle = document.getElementById(`view-${viewName}`)?.dataset.title;
+  if (pageTitle) document.title = viewName === 'home' ? pageTitle : `${pageTitle} | অধ্যবসায়`;
   try {
     sessionStorage.setItem('bcs_hub_active_view', viewName);
     const nextPath = viewPath(viewName);

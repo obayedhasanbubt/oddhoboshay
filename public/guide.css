@@ -1,0 +1,22 @@
+/* Static reading pages under /subjects/ (no app scripts) */
+.gd-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: var(--surface); border-bottom: 1px solid var(--border); }
+.gd-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--ink); text-decoration: none; }
+.gd-top nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.gd-top nav a { padding: 10px 12px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; }
+.gd { max-width: 860px; margin: 0 auto; padding: 24px 20px 64px; line-height: 1.8; overflow-wrap: anywhere; }
+.gd a { color: var(--primary); }
+.gd h1 { font-size: 28px; line-height: 1.4; margin: 12px 0; }
+.gd h2 { font-size: 21px; line-height: 1.5; margin: 32px 0 10px; }
+.gd h3 { font-size: 16px; line-height: 1.6; margin: 0 0 8px; }
+.gd ul, .gd ol { padding-left: 22px; }
+.gd-crumbs, .gd-source { font-size: 13px; color: var(--ink-muted); }
+.gd-lead { font-size: 17px; }
+.gd-list li { margin-bottom: 8px; }
+.gd-list span { margin-left: 8px; font-size: 13px; color: var(--ink-muted); }
+.gd-box { border: 1px solid var(--border); border-radius: 8px; background: var(--surface); padding: 16px; margin-bottom: 14px; }
+.gd-right { font-weight: 700; }
+.gd-scroll { overflow-x: auto; }
+.gd table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.gd th, .gd td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; overflow-wrap: normal; }
+.gd-pager { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 32px 0 20px; }
+.gd .gd-cta { display: inline-block; padding: 11px 20px; border-radius: 6px; background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; }

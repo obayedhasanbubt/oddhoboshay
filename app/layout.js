@@ -1,12 +1,8 @@
-export const metadata = {
-  title: 'অধ্যবসায় — বিসিএস, ব্যাংক, প্রকৌশল ও সরকারি চাকরির সম্পূর্ণ স্টাডি প্ল্যাটফর্ম',
-};
-
 export const viewport = { themeColor: '#1d5b8f', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" data-theme="mint" suppressHydrationWarning>
+    <html lang="bn" data-theme="mint" suppressHydrationWarning>
       <head>
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />

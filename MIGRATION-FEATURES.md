@@ -146,6 +146,25 @@ Niche-r tick na-dewa line mane **alada kore hat-e jachai hoy nai**, vanga bole n
 ## Porer kaj (note)
 - [ ] Subject book, viva session, higher-study track, agency-r alada URL (jemon `/subject-care/bangla-2nd/`). SEO dhape korte hobe; ekhon kora hobe na.
 
+## SEO / AEO / GEO (2026-12-30)
+
+**Build-er shomoy domain dite hobe:** `SITE_URL=https://apnar-domain npm run build` (Cloudflare-e environment variable). Na dile canonical link, sitemap ar share image-er URL bad jay.
+
+- [x] Protita page-er nijer title, description, canonical, Open Graph, ekta h1
+- [x] JavaScript chara-o HTML-e ashol lekha (bishoy, proshnobank, vocabulary, banan, career, viva ...)
+- [x] `/subjects/` ar 25 bishoyer protita odhyayer alada porar page (app script chara lekha)
+- [x] Structured data: Organization, WebSite, Breadcrumb, Course, Article, FAQ (about page)
+- [x] `sitemap.xml`, `robots.txt` (AI search bot allow), `llms.txt`, 404 page, footer-e ashol link
+- [x] `noindex`: profile, admin, mistake bank, bookmarks, notes, leaderboard, editorials, current affairs
+
+**Owner-ke thik korte hobe**
+- Editorial / current affairs index hobe kina (onno potrikar lekha). Index korte chaile `app/_seo/views.js`.
+- Porar lekha ar MCQ-r uttor ekbar jachai. Egulo ekhon Google ar AI-te jabe.
+- Lekhok / jogajog-er tottho (kar site, ke likheche), Search Console-er jonno.
+- `robots.js`-e GPTBot ar Google-Extended allow kora ache (AI training-eo lekha nite pare).
+
+**Deploy-er por:** Google Search Console ar Bing Webmaster-e sitemap submit, Rich Results Test, PageSpeed Insights (speed ekhono mapa hoy nai).
+
 ## 14. Deploy-er age
 - `docs/` ar nai, tai **`main`-e merge korle GitHub Pages-er live site bondho hobe**. Age Cloudflare-e deploy chalu korte hobe (build `npm run build`, output `out`).
 - Din-e 2 bar auto sync GitHub-e shudhu default branch-e chole.

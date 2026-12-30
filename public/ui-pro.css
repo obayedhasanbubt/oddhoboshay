@@ -659,7 +659,7 @@ body .theme-picker-wrap .theme-picker-menu { top: auto; right: auto; left: 0; bo
 .site-footer .pwa-install-btn, .site-footer .pwa-install-btn:hover { background: var(--accent); border: 1px solid var(--accent); color: var(--on-accent); font-weight: 700; padding: 10px 18px; font-size: 14px; }
 .ft-col { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; }
 .ft-col h3 { margin: 0 0 6px; font-size: 14px; color: #fff; }
-.site-footer .ft-col button, .site-footer .ft-col a, .site-footer .ft-bottom button { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.site-footer .ft-col button, .site-footer .ft-col a, .site-footer .ft-bottom button, .site-footer .ft-bottom a { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; text-decoration: none; cursor: pointer; }
 .site-footer button:not(.pwa-install-btn):hover, .site-footer a:hover { color: var(--accent); text-decoration: underline; }
 .ft-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 34px; padding: 18px 54px 36px; border-top: 1px solid rgba(255, 255, 255, 0.12); color: #93a9bf; font-size: 13px; }
 /* the editorial reader and focus mode use the full screen */
@@ -803,3 +803,9 @@ body.mobile-drawer-open .theme-picker-wrap, body.mobile-drawer-open .scroll-fab-
   .notice-strip-inner { flex-wrap: wrap; position: relative; padding-right: 44px; }
   .notice-strip-inner .close-btn { position: absolute; top: 6px; right: 8px; }
 }
+
+/* SEO text: the page heading for search and screen readers, and the pre-app content */
+.seo-h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.seo-prefill, .seo-faq { line-height: 1.75; }
+.seo-faq { max-width: 860px; margin: 0 auto; padding: 8px 20px 32px; }
+.seo-faq h2 { font-size: 18px; margin: 20px 0 6px; }
