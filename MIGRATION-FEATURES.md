@@ -143,6 +143,9 @@ Niche-r tick na-dewa line mane **alada kore hat-e jachai hoy nai**, vanga bole n
 - Service worker dainik news-er purono copy dhore rakhto.
 - Offline-e prothom visit-er por news ar vocabulary khali thakto.
 
+## Porer kaj (note)
+- [ ] Subject book, viva session, higher-study track, agency-r alada URL (jemon `/subject-care/bangla-2nd/`). SEO dhape korte hobe; ekhon kora hobe na.
+
 ## 14. Deploy-er age
 - `docs/` ar nai, tai **`main`-e merge korle GitHub Pages-er live site bondho hobe**. Age Cloudflare-e deploy chalu korte hobe (build `npm run build`, output `out`).
 - Din-e 2 bar auto sync GitHub-e shudhu default branch-e chole.
