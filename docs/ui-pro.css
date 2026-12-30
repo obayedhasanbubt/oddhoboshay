@@ -789,3 +789,11 @@ body.mobile-drawer-open > .theme-picker-wrap, body.mobile-drawer-open .scroll-fa
   .sidebar-inner > nav > :first-child { margin-top: 0; }
   body:has(#view-editorials.active) .app-shell .sidebar { margin-block: 0; padding: 12px 10px; border-block: 0; border-radius: 0; }
 }
+
+/* sidebar menu uses the whole screen height; floating buttons sit in the page margin */
+@media (min-width: 1041px) {
+  .sidebar-inner { max-height: calc(100vh - var(--topbar-h) - 32px); }
+  body > .theme-picker-wrap { left: 8px; }
+  .scroll-fab-stack { right: 8px; }
+}
+.brand-sub { font-size: 10px; }
