@@ -1,5 +1,463 @@
 [
   {
+    "id": "new-age-bd-4dbc6fe79f",
+    "date": "2026-12-29",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "New Age | The Outspoken Daily",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 07:25:46 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iUGlfWVI3UkgyQ2pUTjFNYTIyU2t1RGtRTmRfOUxWbWxlTzRoTW5Fc2IwMFFrVy1sMWczMlQteXRaTzY2dHFnNUdWSE1lTW9QNEpr?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "New Age | The Outspoken Daily New Age BD",
+        "bn": "নতুন যুগ | স্পষ্টভাষী দৈনিক নিউ এইজ বিডি"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "New Age | The Outspoken Daily New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"New Age | The Outspoken Daily\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"New Age | The Outspoken Daily\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"New Age | The Outspoken Daily\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "New Age | The Outspoken Daily New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "new-age-bd-ebadce751c",
+    "date": "2026-12-29",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Bangladesh signs deal with Turkiye for six T-129 attack helicopters",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 05:07:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTlZsMEx3akNpaE9MeUZDSzNvbWZwUFVVNVJVV2pNVFpWSWNKMVhWUmxvUzZvVFl3dVllUnVfQ3JYLUhVQXl2TnpmUjRNSl9pYjloX1pYS1NaUWNHNEV2TkVJX2ZzVkhNWTQ5bk1zRjlwUkV3c2FIUEEzMUhVRFFTT0g5U3Q2eF9kUUdYNUxDa2ZWUU9iMkxJN1NOcGxhWnNteXhGelJnV1J3cUdrcGlLYmtB?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh signs deal with Turkiye for six T-129 attack helicopters New Age BD",
+        "bn": "বাংলাদেশ ছয়টি টি-১২৯ আক্রমণকারী হেলিকপ্টার নিউ এজ বিডির জন্য তুর্কিয়ের সাথে চুক্তি করেছে"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Bangladesh signs deal with Turkiye for six T-129 attack helicopters New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"Bangladesh signs deal with Turkiye for six T-129 attack helicopters\" — এই সম্পাদকীয়টি বিসিএস-এর Environment & Climate, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bangladesh signs deal with Turkiye for six T-129 attack helicopters\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bangladesh signs deal with Turkiye for six T-129 attack helicopters\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh signs deal with Turkiye for six T-129 attack helicopters New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-0b4c5d85ac",
+    "date": "2026-12-29",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "‘Hormuz Iran’",
+    "author": "none@none.com (Muhammad Ali Siddiqi)",
+    "publishedAt": "Wed, 30 Dec 2026 04:29:51 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2054711/hormuz-iran",
+    "readingMinutes": 4,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "IT is no more the Shah’s Iran. It ceased long ago to be the Iran of the ‘King of Kings’. It is not even Khomeini’s Iran. It is now ‘Hormuz Iran’. Yes, it looks odd that Iran should be called Hormuz Iran, but that is how it is. Hats off to President Masoud Pezeshkian and Foreign Minister Abbas Araghchi for displaying generosity rather than meanness. Both have offered talks to the US.",
+        "bn": "আইটি আর শাহের ইরান নয়। এটি অনেক আগেই 'রাজাদের রাজা' ইরান হওয়া বন্ধ করে দিয়েছে। এমনকি এটি খোমেনির ইরানও নয়। এটি এখন ‘হরমুজ ইরান’। হ্যাঁ, এটা অদ্ভুত মনে হচ্ছে যে ইরানকে হরমুজ ইরান বলা উচিত, কিন্তু এটি এমনই। রাষ্ট্রপতি মাসুদ পেজেশকিয়ান এবং পররাষ্ট্র মন্ত্রী আব্বাস আরাঘচিকে নিরর্থকতার পরিবর্তে উদারতা প্রদর্শনের জন্য হ্যাট অফ। দুজনই যুক্তরাষ্ট্রকে আলোচনার প্রস্তাব দিয়েছেন।"
+      },
+      {
+        "original": "In fact, you sometimes come across humour in Iranian reactions. For instance, there have been reports that Iran used Starlink satellite internet services to support attacks on US regional bases. Iran called it “useful spoils”. SpaceX, which owns Starlink, called the report “patently false”.",
+        "bn": "আসলে, আপনি মাঝে মাঝে ইরানী প্রতিক্রিয়ায় হাস্যরসের সম্মুখীন হন। উদাহরণস্বরূপ, এমন খবর পাওয়া গেছে যে ইরান মার্কিন আঞ্চলিক ঘাঁটিতে হামলার জন্য স্টারলিংক স্যাটেলাইট ইন্টারনেট পরিষেবা ব্যবহার করেছে। ইরান এটিকে \"প্রয়োজনীয় লুণ্ঠন\" বলে অভিহিত করেছে। স্টারলিঙ্কের মালিক স্পেসএক্স এই প্রতিবেদনটিকে \"স্পষ্টভাবে মিথ্যা\" বলে অভিহিত করেছে।"
+      },
+      {
+        "original": "Meanwhile, let us note outgoing UN Secretary-General António Guterres’ statement that an attack on Iran would be a miscalculation. A “miscalculation”? It would be more than that; in fact it could set the entire Middle East on fire, affect oil prices worldwide, and make the occupied West Bank ungovernable.",
+        "bn": "এদিকে, আসুন আমরা জাতিসংঘের বিদায়ী মহাসচিব আন্তোনিও গুতেরেসের বিবৃতিটি নোট করি যে ইরানের উপর আক্রমণ একটি ভুল গণনা হবে। একটি \"ভুল গণনা\"? এটা তার চেয়ে বেশি হবে; প্রকৃতপক্ষে এটি সমগ্র মধ্যপ্রাচ্যে আগুন ধরিয়ে দিতে পারে, বিশ্বব্যাপী তেলের দামকে প্রভাবিত করতে পারে এবং অধিকৃত পশ্চিম তীরকে অশাসনের অযোগ্য করে তুলতে পারে।"
+      },
+      {
+        "original": "Throughout history, Iran has always been a power between the Khyber Pass and what is today Lebanon. Conquerors came and went, but Iran was able to re-emerge with its cultural glory intact and imperial power revived. It was, however, Arab power that shook Iran to its roots. Persia would never be the same again. Yet, despite submission to Arab political power, the Persian-speaking elite chose to run the sprawling Abbasid state machinery with efficiency. This was not destined to last, for men on horseback from Central Asia — good swordsmen speaking a language that was neither Arabic nor Persian — overran the Middle East.",
+        "bn": "ইতিহাস জুড়ে, ইরান সবসময়ই খাইবার গিরিপথ এবং আজকের লেবাননের মধ্যে একটি শক্তি ছিল। বিজেতারা এসেছে এবং গেছে, কিন্তু ইরান তার সাংস্কৃতিক গৌরব অক্ষত এবং সাম্রাজ্যিক শক্তি পুনরুজ্জীবিত করে পুনরায় আবির্ভূত হতে সক্ষম হয়েছিল। অবশ্য আরব শক্তিই ইরানকে তার শিকড় থেকে নাড়িয়ে দিয়েছিল। পারস্য আর আগের মত হবে না। তবুও, আরব রাজনৈতিক ক্ষমতার বশ্যতা সত্ত্বেও, পারস্য-ভাষী অভিজাতরা দক্ষতার সাথে বিস্তৃত আব্বাসীয় রাষ্ট্রযন্ত্র পরিচালনা করতে বেছে নেয়। মধ্য এশিয়া থেকে আসা ঘোড়ার পিঠে চড়ে পুরুষদের জন্য এটি স্থায়ী হয়নি - আরবি বা ফার্সি নয় এমন একটি ভাষায় কথা বলতে ভাল তলোয়ারধারীরা - মধ্যপ্রাচ্য দখল করে।"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "International Affairs",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "IT is no more the Shah’s Iran.",
+      "It ceased long ago to be the Iran of the ‘King of Kings’.",
+      "It is not even Khomeini’s Iran."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"‘Hormuz Iran’\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, International Affairs, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Meanwhile, let us note outgoing UN Secretary-General António Guterres’ statement that an attack on Iran would be a miscalculation."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "It would be more than that; in fact it could set the entire Middle East on fire, affect oil prices worldwide, and make the occupied West Bank ungovernable."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Yet, despite submission to Arab political power, the Persian-speaking elite chose to run the sprawling Abbasid state machinery with efficiency."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "There could be an even worse reaction in chunks of Lebanese territory occupied by Israel, and the government in Beirut could treat it as an act of war and seek other Arab governments’ help."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Even though Iran was “attacked three times”, Mr Araghchi said his country was still ready for talks."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"‘Hormuz Iran’\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"‘Hormuz Iran’\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "IT is no more the Shah’s Iran. It ceased long ago to be the Iran of the ‘King of Kings’. It is not even Khomeini’s Iran. It is now ‘Hormuz Iran’. Yes, it looks odd that Iran should be called Hormuz Iran, but that is how it is. Hats off to President Masoud Pezeshkian and Foreign Minister Abbas Araghchi for displaying generosity rather than meanness. Both have offered talks to th",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-b314d7e136",
+    "date": "2026-12-29",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "হাসিনার স্বেচ্ছায় ফেরার পথই স্বাভাবিক: জয়সওয়াল",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 14:28:42 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LTFhCd1d1NEFtMXItNURlaHY4MUw4bWJZRWNvbGFhNlFfc0FCd24tMlUtQjRickJvZ3FaUUhZMGVydFlkcUVPaW9ESmw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "হাসিনার স্বেচ্ছায় ফেরার পথই স্বাভাবিক: জয়সওয়াল Manab Zamin",
+        "bn": "হাসিনার স্বেচ্ছায় ফেরার পথই স্বাভাবিক: জয়সওয়াল Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): হাসিনার স্বেচ্ছায় ফেরার পথই স্বাভাবিক: জয়সওয়াল",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "হাসিনার স্বেচ্ছায় ফেরার পথই স্বাভাবিক: জয়সওয়াল Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"হাসিনার স্বেচ্ছায় ফেরার পথই স্বাভাবিক: জয়সওয়াল\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"হাসিনার স্বেচ্ছায় ফেরার পথই স্বাভাবিক: জয়সওয়াল\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-b04d9c6fb0",
+    "date": "2026-12-29",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "যৌথ বাহিনীর অভিযান শুরু",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 19:08:17 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KUHV2WXBiTE5LUkNlRGZLZl9uLUphYmcyR3dtaW5fendnQTJrRjZfNDFVMWljendSWFgzWnhWLTEtMHAxMlBfM01ZTTE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "যৌথ বাহিনীর অভিযান শুরু Manab Zamin",
+        "bn": "যৌথ বাহিনীর অভিযান শুরু Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): যৌথ বাহিনীর অভিযান শুরু",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "যৌথ বাহিনীর অভিযান শুরু Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"যৌথ বাহিনীর অভিযান শুরু\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"যৌথ বাহিনীর অভিযান শুরু\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "financial-express-ccfc3164d3",
+    "date": "2026-12-29",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Empowering small businesses",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 18:02:36 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblF5SWgtbDVseUpudkw0OGxfaF9jekd4cU9vbVJzZnI3X0daWW1mX2pEV2kyVFBwN3I3RUZCOWJxVHhFZDBzTXYzTE9uN1pqOUFQaG9UVWppQy1FMXhaQ3hXa1hNZlVtVm84UjNjQTNWYTc1X3NNbHJISHloa0lxMHJySUItQlZ4eHlJc3BJblc5OVHSAZ8BQVVfeXFMTUlYZ2tIVjNWZUM3OGVaTlpTbWZYWXBDdXR2V2pJQWZDQmxvRXRQRnVNRlRISDhFbk9CVXhwVXRtbEFiMUZoUnI5Mmp1YWkzSzRzY2J2ZjZvVE9XbEdlUDl0Ujg4OUQzRzE2bnVyeWdFeUZtTkt5dnVRZF9oTy01V2NBVXEzZm9BMGFsZm0yTUR2UGZDWDBkc1lZOHBKQmM4?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Empowering small businesses The Financial Express",
+        "bn": "ছোট ব্যবসার ক্ষমতায়ন দ্য ফিনান্সিয়াল এক্সপ্রেস"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Empowering small businesses The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Empowering small businesses\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Empowering small businesses\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Empowering small businesses\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Empowering small businesses The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "financial-express-88eb167fce",
+    "date": "2026-12-29",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "High treatment cost and burden of corruption",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 18:02:36 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd21rb2pOQTFtaW1hQUVhZ1RncmdDM3dZZkNwWHhpZWFnNE1KTVA3N0tieml1c1RFSHZkZWdjN0h5RkMwMHhiVzcwZndvNlpiLWJzWnZlNEhfWlZQd1g4RVo3cTJpTXJHNjlMU1IwMHRWdEtxcVZ5X3E1ZVN3UHpSLXJiOUxpdmZEZ1VOVUxkODhZR2RfTzJEamtrQjRJaFJMU1JiWEtvRlp4Z9IBtgFBVV95cUxOc1E2T2JScTFIUVBkX2UwTUQ2TmlROEkyT1BoM2dhbXRLMXh0Y1poa0p3RTFtci1temlBX1ktb1pGS1Zvb3ZQbTQ0WjVTX3FHQ0JnYkJZUWJDS0FkajFJWVl3alpBb3NDbXhvSHNzVzZZdzduTzItUVlxVnNoM0k0eTVqQVFHWjA5ODBTT2FYREU1QWdrVm1qMy1yWTB1RzRlWHplTVhaMjFDOE81Um1BNi1helZEUQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "High treatment cost and burden of corruption The Financial Express",
+        "bn": "উচ্চ চিকিৎসা খরচ এবং দুর্নীতির বোঝা দ্য ফিনান্সিয়াল এক্সপ্রেস"
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "High treatment cost and burden of corruption The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"High treatment cost and burden of corruption\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"High treatment cost and burden of corruption\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"High treatment cost and burden of corruption\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "High treatment cost and burden of corruption The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-star-editorial-19c4b25d60",
     "date": "2026-12-29",
     "newspaperId": "daily-star-editorial",

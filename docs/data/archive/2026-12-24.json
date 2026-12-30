@@ -1,5 +1,64 @@
 [
   {
+    "id": "inqilab-bn-15ca1387af",
+    "date": "2026-12-24",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "নারায়ণগঞ্জে চন্দন শীল ও শামীম ওসমানের শ্যালক আদিয়াত গ্রেফতার",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 02:49:22 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUkhsUElrRGhlZ2ktdGVwREVuMGI5bVBkbTZKclc5NTZQMWs2aktvQWMzNWs3NktRVEQxaThmR1lzUHo4SGVkcFVPOVFCV1R6LWdDSG5KOExrZDg?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "নারায়ণগঞ্জে চন্দন শীল ও শামীম ওসমানের শ্যালক আদিয়াত গ্রেফতার দৈনিক ইনকিলাব",
+        "bn": "নারায়ণগঞ্জে চন্দন শীল ও শামীম ওসমানের শ্যালক আদিয়াত গ্রেফতার দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): নারায়ণগঞ্জে চন্দন শীল ও শামীম ওসমানের শ্যালক আদিয়াত গ্রেফতার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "নারায়ণগঞ্জে চন্দন শীল ও শামীম ওসমানের শ্যালক আদিয়াত গ্রেফতার দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"নারায়ণগঞ্জে চন্দন শীল ও শামীম ওসমানের শ্যালক আদিয়াত গ্রেফতার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"নারায়ণগঞ্জে চন্দন শীল ও শামীম ওসমানের শ্যালক আদিয়াত গ্রেফতার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "daily-sun-bd-96c79156ce",
     "date": "2026-12-24",
     "newspaperId": "daily-sun-bd",

@@ -1,35 +1,7 @@
 {
-  "updatedAt": "2026-12-29T22:06:10.987Z",
+  "updatedAt": "2026-12-30T07:46:10.613Z",
   "count": 32,
   "items": [
-    {
-      "id": "ca-bd-bn-68df96c816",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-24",
-      "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
-      "summary": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZFRYNU5maGRoamxZUlFhUUlDLWR0YzdfTVBuNTlLM0tBb2RwZGtLckVJc09ackpCXzVjTElJYjE2aEFvdUNDUGQtUFI0dnMyQTJobmF1QlB2c3F6VG9z0gFkQVVfeXFMUERrSV93ZVRTUHdJcjZoYkdCV0pEUldhU21NbzRxeVVoWHZwRUpxYkVob1A4amZwa1c4eE1aSTNhRi02dkhNNDJTYnQyZE1VdlpGaHZoWGZqU3NpRjJmTUZwdVh6ZQ?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-bn-0ee9a0afab",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-23",
-      "title": "সাইবার হামলায় ক্ষতির হিসাব\nচেয়ে বাংলাদেশ ব্যাংকের চিঠি",
-      "summary": "সাইবার হামলায় ক্ষতির হিসাব\nচেয়ে বাংলাদেশ ব্যাংকের চিঠি প্রথম আলো",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xd00wX1FVWFltMU5QTUVBUEtfX3oyckx0b1BDb01uWEw0NDJrY2M0MmMzRFR5MVA3UjJxNEZiWHRwTVU2cXJpMktLRDdMU1lOWVR5TkhRZjVTd9IBZ0FVX3lxTE1YZ3h2YnZtMzJpRGgyZXIxR1JiQWZ0Mjg4R3ZyMFdHamJmWGpscEVNRjVYWlYtaEhqZU5seGRQLU5wX1FVMkg3aFBjb1NLa1ZiV2FldW9FSnVDUVp6NzRjSnhDdXRtTlE?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Science & ICT",
-        "Bangladesh Affairs"
-      ]
-    },
     {
       "id": "ca-bd-bn-5059c30e8c",
       "scope": "Bangladesh",
@@ -45,14 +17,29 @@
       ]
     },
     {
-      "id": "ca-bd-bn-d64da555ec",
+      "id": "ca-bd-bn-66fb90afa8",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-29",
-      "title": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই",
-      "summary": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই bdnews24.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xWXNPMDNBSVY5MDdabEdGejBUUW15Wk8yczRJdkl5LTFGblA5LWpPUnRmVHZpTkVXanNPd1E2Y1I1V2ktSUllMmR5TVRiRGV2MEJYWVV0VG9sUDFBZWc?oc=5",
+      "date": "2026-12-24",
+      "title": "নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক",
+      "summary": "নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক প্রথম আলো",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZi1pSV9fOG1oRld1UXM5SnVJY2JDdmVFbHBrTS1CbDc3eVA5WEVlMERKV0d3U2xwN01MekhOQ0MybVBXZU5DRzQ3MFhoRklUX3NZNzBoY08tWHVMdHlhU9IBbkFVX3lxTE1DSUg0NTNzelJUcGtUaEwwTGVkZ3l3M3J1U2ZfTzJ1SndUaVBuSF85NDZENUg2Y2N2VlItRnI2WWJMbUxuOW1FdWlyQ2k4bm5kdV9Gd0xTR2Q3bjZuYVpIemE3UlQ0ajcxS3hvclpn?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Science & ICT",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-bn-68df96c816",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-24",
+      "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
+      "summary": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZFRYNU5maGRoamxZUlFhUUlDLWR0YzdfTVBuNTlLM0tBb2RwZGtLckVJc09ackpCXzVjTElJYjE2aEFvdUNDUGQtUFI0dnMyQTJobmF1QlB2c3F6VG9z0gFkQVVfeXFMUERrSV93ZVRTUHdJcjZoYkdCV0pEUldhU21NbzRxeVVoWHZwRUpxYkVob1A4amZwa1c4eE1aSTNhRi02dkhNNDJTYnQyZE1VdlpGaHZoWGZqU3NpRjJmTUZwdVh6ZQ?oc=5",
       "bcsTags": [
         "Bangladesh Affairs"
       ]
@@ -72,6 +59,19 @@
       ]
     },
     {
+      "id": "ca-bd-bn-d64da555ec",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-29",
+      "title": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই",
+      "summary": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই bdnews24.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xWXNPMDNBSVY5MDdabEdGejBUUW15Wk8yczRJdkl5LTFGblA5LWpPUnRmVHZpTkVXanNPd1E2Y1I1V2ktSUllMmR5TVRiRGV2MEJYWVV0VG9sUDFBZWc?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs"
+      ]
+    },
+    {
       "id": "ca-bd-bn-82a4b8b9c6",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
@@ -86,57 +86,29 @@
       ]
     },
     {
-      "id": "ca-bd-bn-d95853e48d",
+      "id": "ca-bd-bn-8428506721",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
       "date": "2026-12-29",
-      "title": "তুরস্কের ‘অ্যাটাক’ হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি আজ",
-      "summary": "তুরস্কের ‘অ্যাটাক’ হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি আজ Jugantor",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04c3ZqbDFjT2pGX09kRkRkY1JrcjRUQlVxUHFVUUd5TGFYQjZJNm1QdzZ2RzFpNFpMXzZST1BrRGtUcmg3cllBYU1wR2dKcTNVZE5j?oc=5",
+      "title": "রিজার্ভ থেকে আরও ১৭ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক",
+      "summary": "রিজার্ভ থেকে আরও ১৭ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক The Daily Ittefaq",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizARBVV95cUxQT1hDLVllOF9RMTh5blV2bnRocVZCeFFTd0V3ZTNITnBXRk10QXR1N05XMjF2ZEx4QzlLYUxIM1p4Unp1b1lvTnFPc2dycDdFaV9lazlmZkhWUGxGakg0bnNvbjdKNEFBcGU5RmZSWWdGUFlNT2RyRTM4YjFGbjdKZi1rMm5tanV0Umh2VmFTSzRxQkEwT0VzSTB4MVBmM1VubFNzMXNDNVFMZ3dJQ3A2WDc5LWZSWVN0UllQaG9IV1lJSW8tanZ3aFAyem1FNzVOdUJYY0RITjZmZE9XS3psX3QycXYwX2o5Nmd3NzFrT3VLc1VKUUxSZ0hQQldDOTFyYm82Y1NpbkU1d2JxS3VCcVJJeFZ2M1hVRHRJck5WUmc4aExQeDdta0pfTnJNbmpvMWhFcDdTbnJUOEV6QW4wWUtQbXlrZlREcUZELVdOc1VjWVQ0MHRzcFUwYnhmc3cyQlZVWGhweE40ZzAzNy1IckU0U1lDVWxOLVJya0lJNk1PRUw1M1dZX3llc3RGSHlLTEJ2R091ajliUkEyc1NSd2lYVXlVOUpxWjB0bzhkUldZUFgxOFVsbWpLVmI0bmN1YTlPelEwdGlaeDV5X3paQVlIdHlQT2VQQ2ZkUEdHY0Vsa0paUzdIRk4wN3dVMkdYSEJveUZ1ZXByTFVHNUpjSjJCSDFKUTNocVcwc2pmN3VSVDlmN05UUmg1RDBnam9XU2ZEZzN0Q2NDVm81VkhkWW9ZUlkzWURzZGtKWmVWMFdPWXptZ2M4SVlfTzTSAdIEQVVfeXFMTTZvZ0t4ZEFiUlRIVzBMQ1VwUmtCbzdlTGpEbEtjNG53VTZBU2R2NWRVSzhMV215ZW1OT3k4dDNseVUyV1pNeDVhb0ZTVG9yNzBvMFlVZ0dmN1BNMTJySVVYRUQyd29ZZUlhTWNCaU52R1ZMS1MwbjJkSVpCd1FyN3dNRkhUckI1LWNlVWRSMDhqeGpHakZndTZLcmI0ejFrdk5vUFl5cXVmLXRkMzI5V3pLMWlzZndkb1ZhQWtnMGxzVC1fcEV3UUFLZWdCRFprcXpXUkdPSEY0QlhlaTMtT3BWa2Y1VHk4aHFrZzA1anpIbDBWWXV6UHM4WDNpVko1RFNfcm1GeWxzbDhENmFITkdxUzN6ektKVUg3MnJoOU5UWXJNMndON0pMWHNaVzJzUWFWOEZiNkxOS2NkLXZ6ZWc3VEEyUjQ1Z1NwQVlxWFhDTFFERUJrUGRBaFRla2dVdWVQZDZqQ2o1ZmIwOEZVOEo1UjFmYVJXMDZNazVwaFhhc2VteFl6QTdybnA1Nmd2Tld3bTVkX0tBNFVNdVdTZUxlemJqb3JPeml0MGo2Vm1ZN0JmNXRQVUtESUVMNnMyQi1xNnJiUmNoSHQwdFlWNjVuc3FkejVzZ19SRnFDWkw5Ti01RExZNHB6WDg5a3pjU1QxajJlUW10a08tMk5jYmVsZjB3MWVaWG8tSFBQRDhfT2xTdHdhTmVlZzYtOXZfREpZY2c5Y0tEbDRvbWJicnRLeEw4OVFtcUVrbTB3c1l0QTBYRDJmOHNpcGlmOVl0bHBB?oc=5",
       "bcsTags": [
+        "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
     {
-      "id": "ca-bd-bn-6ab03cd5bd",
+      "id": "ca-bd-bn-64f2de5538",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-29",
-      "title": "অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই",
-      "summary": "অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই Bhorer Kagoj",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQlJYVnpQaVlkeVZRUjcyWEN5TmcySmd4LTdMVHJ1aHExTzZNWDc2NTBTTjhVSGh0X0xaRS1NTEIzcWhoR1Z4VnVHaXBPRHBWWW1xTFNn?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-4fdb10fe2d",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
       "date": "2026-12-23",
-      "title": "Cyberattacks disrupt Bangladesh banks amid digital finance boom",
-      "summary": "Cyberattacks disrupt Bangladesh banks amid digital finance boom Nikkei Asia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHVTVzcwSEx4aGltQ1ByaEZISFlLQ3JaWXZDOFJLdldiZkNaLVYzNnJURjFydjM3ZjZxSmMwa1hvVjByTzcwWEhXQzZkNVFONi03UGtMWE40aTVnTUFaVjdQV1BWTWlWWWlCNTdmdTg2aE9HdUVNMWVFOW82ZVNzNFdqZnp4ZUVRNnRrbXpZSWF2Wk5xRk81MFk0cy1PMEU2WGZpcGVQQktNVkt6WXNmSQ?oc=5",
+      "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক",
+      "summary": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক SAMAKAL",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNQW44RjFKOWdXbjMyeVhoZ0lRX2xpYVNWcXlCSFhaZG1aTTFwMlVyNU9UVjBJM3U0TDd3c3RvLWpFNEVGeGRCbzF4TW10Y2V1TlNsT1ByeFB5TFRQNVcwd3ZmX3V1X0ZONWpxTm8wRHYtV1dUZExNMzdPakNyMkxjajhkR3NKN2FGU1dieUdqRnFZNTZZOHpDaEZETTFUc21ES1dwb3pnSjhZLXVlYlBFN0FSMUFTSHdmWnBnWUJQZ2xoV2VtSnd0by10V0xpMnZYTWtxMUdtZ2w1V3VMVWlnS1ZWNl91alNPN3hpbDJfNXVrT0p6SEVhYk5KZlp2Y05aaGIzVW9aZk9PSkhUaC1qMkdvU1dlTzlhVWU1TkFEbUhUWEFxdWI1cG05b0NtaVktWkotTFB2bmYyc2hqd3RQTm05NWpiYnZ0YUo1NV9lSnRmUmxvM1d5YUw3X0FmdVZ4WW5OcXJUTFFxdHZRb19KZzFiNElQQXc3cjFtSlJOR1RzVzBCNmhnNnVRMy1uV0pmTEt5OENNWnM2WWtpcWlwQXRsV1VGYWdjb0tvSHEzT3ZoT2hXRXZFWjU3eE9IdC1ham1XOXlOUEhRSVgwdU1Kb0ludTlkZ1hsZ0h6NnlUMkFZSFpycHdoOFJvQTFnLWs1dWF0amFzYjQzWTBnNWZ5NUpRWXpHVTJiUzdfYktSMFNrR0tsMHp1NGx0MkV3UXFPaDBOQXBrdjd6Zw?oc=5",
       "bcsTags": [
-        "Science & ICT",
-        "Bangladesh Affairs",
-        "Economy & Banking"
-      ]
-    },
-    {
-      "id": "ca-bd-en-db3016bdcc",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "AI-driven cyberattacks pound digital banking in Bangladesh",
-      "summary": "AI-driven cyberattacks pound digital banking in Bangladesh Asia News Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWI2UE9pNkhjLVViM211SnBqNnpCNWxlUDN0NmV2ZV9IdzV1bTJhN0VncGFma09wVVFqM2ZMYXlWVkh6YlBVWnZKYjRnSnlxdDZkUzRqa1E0WUdxWXRSek05d00wT1hwQUZBMFB1QmtBcTltR1k3ck9xT2c4d0FyOW1XcVdkNnFwV0ZrXw?oc=5",
-      "bcsTags": [
-        "Science & ICT",
         "Economy & Banking",
         "Bangladesh Affairs"
       ]
@@ -230,6 +202,36 @@
       ]
     },
     {
+      "id": "ca-bd-en-022e54f048",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-24",
+      "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+      "summary": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports South China Morning Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0dqbDRRaDdESkVWWlg4Vmp2S2U4dFlDOVpPb3ZJMGNLWXpXVlNmWWtmSEIxM2YwdUpDRzlseFBmS1hNaUlaNUNCTU9ESC12a3ZacHZVUnBFNFoxOVYyM2txM1c1VXdWSVNnXzZrSTM3aEQyRUpfSldfMDlQVHFCdnplSXFmRGkxVEtfVkNSYlJQUWtPVk9SLTNCSGRGekZRTmtjYnBtcE5XR1ZpN2wtQ1NIUjhjekNaN1E5ODFmNGhzV1JFYXfSAcYBQVVfeXFMTXBxdlZtLV9NRVQxaUhFWGZWX1VwcjBhbERYeWlBejhmMjkxVW9senBpbEtPMUlaN0NkUFluUDhWZWN2dE8wZGMyUUh3WkhpZ2NBX002UlJsb1FqTFBLYnYxa2NfYjZESlN3aUJ3dFlmcENmMEdKZWRjYzM1QUxWRHBZcEhIdE9ZcWptSmQ4ekp0TmpHRVhfZ2N2YTVHbFh1a3BGX2Y0OV9KZlVLU1FITHRETnJ6bGNDTlMxOWlyZTEwODZmMm1B?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "International Affairs",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-8538a630ac",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-29",
+      "title": "Türkiye signs deal to export 6 ATAK helicopters to Bangladesh",
+      "summary": "Türkiye signs deal to export 6 ATAK helicopters to Bangladesh Türkiye Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFBoUWZKRXJ2SFNpclBFQzN0c0hIbXM2bW9GYUJWWnNFSGpweXhWdlhPNWxMZ0R0bTNRdnBUYWdDaWtOUVA3YWRqVndvMVByMXMwV0NVSHdnV3dEblhZM0g4Q19ySWU0Y1VVeEdLbnJSVGpkRU4zd0pCSElJWEpLa2tjZTViZE5yTmNyZS1waTFlRjl4bVNrcng1Tnc1bzhRSEZBXzM2NFI?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Environment & Climate",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
       "id": "ca-world-un-599d26f0cb",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -302,19 +304,6 @@
       ]
     },
     {
-      "id": "ca-world-un-cde09fd0c3",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
-      "summary": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1hT01oa2hGMFlDRkhJWUkwaWNOX1lFZ1VnUmNVb3h3V3FhaDRqbkU0enJaRC1rMDFoS2NBSzFWQlhwYUJlYVBOblBiR0lXRVAtUjlPVHlNMExiSndPdjh5SDBsSjFKWktoUUdKU25tYUgwSEdUa3ZfZ0EzZkNQdUhPVmk2ZXlKckstRjViWTl1NjNEMWZQeGV1WE5Nek14LU52Wi1CVFFnWldMVFp0Vk5JSWxiTWNzRzVwbEdUM0JXVVNXT1E?oc=5",
-      "bcsTags": [
-        "Economy & Banking"
-      ]
-    },
-    {
       "id": "ca-world-un-e3cdac3665",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -342,14 +331,28 @@
       ]
     },
     {
-      "id": "ca-sci-sports-04a1acb619",
+      "id": "ca-world-un-4c263ab437",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-23",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "summary": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN The European Sting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ01yZ3habmcwSjZkR1c0S0VOSndDLXpiaERvelA0bDN6OHc3ak0zbjFIYmNRS09DaE0yV1BzRjVSRkQtR0FXTVJQdXgwczk0RUhwa1FmRTJUbGxmSnZYQllXRXVWcE1OWnltblhkQ2hJai1KdGdCUGVJYlVZSjU2SlZKSjE2U2hYdVBpQ2UzXy1xZzF0YTBNSE5oVEdfQWludG9wTW11cEpzZw?oc=5",
+      "bcsTags": [
+        "International Affairs",
+        "Economy & Banking"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-1f1ae6dc66",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
       "date": "2026-12-27",
-      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
-      "summary": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
+      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled",
+      "summary": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled ABC7 Los Angeles",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAlBVV95cUxQdUVuRWhicExJWVVCQVk3WkRWZVRuTjNZQkliY01pcktYUEI2d3hMbUZiOFRMTmVTU3pDM1I4WlJuX045T3BIT3hXTFdEUXVYZklUcUI1bW9CYWl2Vm1laHlOV2tVSGRMRDF1bms5cUwyRUlGc2ltRFFhOEZwNzhFUXZCeF9OYkRCQ0VUVXFfWmJOd3lLVkVObElsUnJwNmd1b2tMUHpsQWdWTy1taGtPNVNVSUo0MXh6aTZ5MlgyMUZSZndfUWJxbnN0dFoyTkZLNUNydUEyTmtpa1ppVDBGdmFfVWFWUWw5Mkg5b1FmYTJkNWhRX0NWQ3ZUM2xxNFZPalRFS0xUQmFYc0xZQ0FVWjBGWTBSVTlhc0g0c0t6bTcyQVZ5OTduOC1KdUNKYkxld0hHdnl5RFU1aTM1OHlQSUJseHF0THRNaG9CTHRuaXFKOGFUMjh6STk4dVQ1bXVJdms4N2c0M3AzUXZyMjdTTHFCLVFrOEtyV2c2c1F2X0VnODl0Z3JGV2tHMzV5V2NyU2twNmV5S2FEWHcwdGg1YmNleTdsTlc2ZEZnUjFpMnlWdEE3MkZKYjhtVnlDV2pTSEdmb0EyeVdJRGFuVWM0d1c3bE9haVUyUmRVYjdzZ18wUHFjb0M2bHJpLTQtdFZ5VzVVWEw4dHIydFpIVFlwMEw0UGk3OTdpNzV4d18zYWpIdTVjWjlWYmdKTGxnRWs3Mmx2RkozWTY5Qk5aRGM2dzBDTWNiMU9Zc3pldmRGQzZTWUc1dTFnc2VkdUtnYVZzbGV2TVd1bG93WnlDUmc0SmhrSVBXaE41M2k1ZW5WZlN0QTFHQWowcGtCdEMxaGpLSnhPT3VBZmN6LVNYZUdYVmVwWXV0cWowR0QteE1kd3VGcDI1amdvVE9LZkU4NFNrakxpY3g5R3VrbEhRZ1NTdEh1WjByaUV4V2x6TmFJVUlxRFRvUWFqY3I4ZmZVOWRHQXFrYjJCQ3NjcUhwZDNSalZkelZLN2t3NEJHZTR3X1hrMC1CbHRhZTZPUE9qelFyMjFIeUlKYjBhVU13NHJueml6SXo4YnBDSlVZckQ2U2dCUm5Jd29ZTnFxZE5TSjJTZ3QtZXFTNnJXZEtldFdqcWM4WlVkRl82UjNkWXdkR29KWFR3Y2tBZjJLXzBWcEJRV2ROUC00NXNOVjBEYjF6eFNsSzNYYzNKckl6WVRsM0dGeXNJcFNSMFc4UTU3bVJCUUZCSk96aExWbG80TEhsWTE1bXhGTVVTdkxlem9UUTVBMUswNVpVUDJ5N1NXbzRiXzRNZzZ1VXR2ZUdnUHJpSnNZYVlJaDVLalY4dnFTTUdTU0pkU19QajNWVmp5T0c2Qk9ub0VjaEFhZGt1Z2RrYW03WnR4LWJaRDF6SkJCQ0o0QkhSQlY2ZGJ2SUNFR3R6bWg2YlZ4WXpzRHhSLU9BVjYyY2NUMkV3UUs0eWdZU0l4eERKZUdQSnlFNjRYQkN4U3RnTjRFVk9UNFRuOW9fMlhraTZTRG04OWstaE9KZWZ2NkwxNzZLTw?oc=5",
       "bcsTags": [
         "Science & ICT"
       ]
@@ -368,6 +371,19 @@
       ]
     },
     {
+      "id": "ca-sci-sports-14c1877d85",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-23",
+      "title": "Claudia Sheinbaum | Education, Policies, & Biography",
+      "summary": "Claudia Sheinbaum | Education, Policies, & Biography Britannica",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWTJnTjdBajhlODR0bC1mMWd5dTAyUDVkSGVIRTI4T01SaVNmdVFreFJyY19oUGR0UWJTT3g1N0ZSM1IzWWgydW1aR2dHdzU1SDRnX2N3blNlNldNSFQ2SUdVS2Y?oc=5",
+      "bcsTags": [
+        "Society & Education"
+      ]
+    },
+    {
       "id": "ca-sci-sports-f864b427aa",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -376,6 +392,20 @@
       "title": "A search for seed 42 data flags a Nobel laureate’s paper; AI’s role remains unproven",
       "summary": "A search for seed 42 data flags a Nobel laureate’s paper; AI’s role remains unproven dukagjini.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmhWZExHc0tDUXlLbVVoLWxLRk9ENlNaZ3ZxMkJJQkwwMHcyYV8xT1VpR1hJZzVMQjdJS0VmUkJlZ3l2VVRfU2tEZzJkT3hrbWxsN051YjRxYmk3R29RajVLQ2daZjd3VEIzYjgzUm11bzBuYTlpdlBtRmV1TS1qN0x0WTFZS0tId2o3NjVPSUtkdnlyTy1nOTFSZWJEQ21HRFVkZ0pOQ2Z3UQ?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-6806b77cff",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-25",
+      "title": "A Running List Of The Totally Real, Not At All Fake Awards Donald Trump Has Received",
+      "summary": "A Running List Of The Totally Real, Not At All Fake Awards Donald Trump Has Received HuffPost",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHdmUVVmLVgweWlreEd4OGxiN0J2TS1Ba2FfNUkxY09uRTVxeWJ3WjBoUDBXTzZpLTBaOUVJTFlCOTlwaEJPUzRJWS1OY1dFdF9rWHQyQ0Q2VU1LTWRMMF9uTkJQUmlTR3E2UmVlQ21QbFhiSzAteVQ0MFhoSVFlcjdnV1ZSWXZYcXdJTDZ4MUhCOFV5M0tydnpIN0VGbl81UnlOZHV6YVFyRmNEbVpxZg?oc=5",
       "bcsTags": [
         "Bangladesh Affairs",
         "International Affairs"
@@ -417,32 +447,6 @@
       "title": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe",
       "summary": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe ProtoThema English",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVBYdkdGX0V2czNCMFZLajBwVDAzTE5HLXVPd2NheGxxbThBMVVhNEZZbWFFODVIN3hUVTB1Mk9qYllqNDhiWGxFWlhtSWVGSXpBNENwZnZWYnpqZzU3QTZDS1VwaUdVS2xnZ1FIVWlIQk1YV3hHdFI3TzFIQkxtWmhseWNRYURGZnJFV09mSk1JclptYXRNcWFoUUg4ZXZwS0tRVUZwRVcwNm1aazRuMExUdnFMalE5cXR4WU9kRk9PeDAweDVzenlMTUludzQ?oc=5",
-      "bcsTags": [
-        "Science & ICT"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-cb88c8b514",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-24",
-      "title": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención'",
-      "summary": "Hugo Rodallega tells ex-Pasto coach Jonathan Risueño: 'Al parecer te hace falta un poco de atención' 懂球帝",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZM2JiUHhqR2hWVVlYNGlJcjNXS1Vpb2p3OEJmNkxsSzcyQ0E1cFpXQ3lBa0k5WU9lTUloQzc2NmRFNUlCcHpNWlBpWVdTYVU?oc=5",
-      "bcsTags": [
-        "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-4cb47dd10f",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-27",
-      "title": "AI Pioneer Geoffrey Hinton Warns of a 'Very Bleak Future' if Artificial Intelligence Is Not Controlled Soon",
-      "summary": "AI Pioneer Geoffrey Hinton Warns of a 'Very Bleak Future' if Artificial Intelligence Is Not Controlled Soon International Business Times Australia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWkFHak5ucGpRRHhxbFpNZVJBbzFRMDRSZ0NKNVFjSndMRDhEQmVtVmNLcDRCN1ZoUEN5bHlJc0MyRkNaTm94VG1PREw4MTBaNTItWFFqTzVGRTBTakVXWkdFREFQUzhtVWp3SXp3TnpfSElDZFk5TWFTUW5SVEFrdA?oc=5",
       "bcsTags": [
         "Science & ICT"
       ]
