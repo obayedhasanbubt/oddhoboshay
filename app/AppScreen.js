@@ -7,9 +7,11 @@ import { esc } from './_seo/html';
 import { faqHtml, prefill } from './_seo/prefill';
 import { VIEWS, viewMeta } from './_seo/views';
 
-const markup = readFileSync(join(process.cwd(), 'app', 'app-markup.html'), 'utf8');
+const readMarkup = () => readFileSync(join(process.cwd(), 'app', 'app-markup.html'), 'utf8');
+const cachedMarkup = readMarkup();
+const getMarkup = () => (process.env.NODE_ENV === 'development' ? readMarkup() : cachedMarkup);
 
-export const views = [...markup.matchAll(/id="view-([a-z-]+)"/g)].map(m => m[1]);
+export const views = [...cachedMarkup.matchAll(/id="view-([a-z-]+)"/g)].map(m => m[1]);
 
 // Where the element with this id has its content: [start, end] offsets in html
 function inner(html, id) {
@@ -32,7 +34,7 @@ const replaceInner = (html, id, fn) => {
 
 function markupFor(view) {
   // Mark this route's section as the open one, so a reload never flashes Home first
-  let html = markup.replace(/<[a-z]+\b[^>]*\bid="view-([a-z-]+)"[^>]*>/g, (tag, id) => {
+  let html = getMarkup().replace(/<[a-z]+\b[^>]*\bid="view-([a-z-]+)"[^>]*>/g, (tag, id) => {
     const closed = tag.replace(/(class="[^"]*?)\s+active\b/, '$1').replace('>', ` data-title="${esc(viewMeta(id).title)}">`);
     return id === view ? closed.replace('class="', 'class="active ') : closed;
   });

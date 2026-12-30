@@ -156,6 +156,11 @@
 
   function setGroupOpen(groupEl, isOpen) {
     if (!groupEl) return;
+    if (isOpen) {
+      document.querySelectorAll('.nav-group.open').forEach(g => {
+        if (g !== groupEl) setGroupOpen(g, false);
+      });
+    }
     slideGroup(groupEl, isOpen);
     groupEl.classList.toggle('open', isOpen);
     const toggle = groupEl.querySelector('.nav-group-toggle');
@@ -195,9 +200,9 @@
       try {
         const saved = JSON.parse(localStorage.getItem(SIDEBAR_GROUPS_KEY) || 'null');
         if (Array.isArray(saved)) {
-          document.querySelectorAll('.nav-group').forEach(g => {
-            setGroupOpen(g, saved.includes(g.dataset.group));
-          });
+          const groups = [...document.querySelectorAll('.nav-group')];
+          const openGroup = groups.find(g => saved.includes(g.dataset.group));
+          groups.forEach(g => setGroupOpen(g, g === openGroup));
         } else {
           const activeNav = document.querySelector('.nav-item.active');
           if (activeNav?.dataset.view) expandGroupForView(activeNav.dataset.view);
@@ -303,6 +308,19 @@
         if (isMobileViewport()) {
           if (document.body.classList.contains('mobile-drawer-open')) closeMobileDrawer();
           else openMobileDrawer();
+        } else if (document.getElementById('view-editorials')?.classList.contains('active')) {
+          const isOpen = document.body.classList.toggle('ed-sidebar-open');
+          topBtn.classList.toggle('active', isOpen);
+          topBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          const edBtn = document.getElementById('btnToggleEditorialSidebar');
+          if (edBtn) {
+            edBtn.classList.toggle('active', isOpen);
+            edBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            const icon = edBtn.querySelector('.est-icon');
+            const label = edBtn.querySelector('.est-label');
+            if (icon) icon.textContent = isOpen ? '✕' : '☰';
+            if (label) label.textContent = isOpen ? 'লুকান' : 'ফিল্টার ও মেনু';
+          }
         } else {
           setZenMode(!document.body.classList.contains('zen-mode'));
         }

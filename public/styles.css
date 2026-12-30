@@ -250,7 +250,7 @@ body {
 /* App Shell */
 .app-shell {
   display: grid;
-  grid-template-columns: 256px 1fr;
+  grid-template-columns: 304px 1fr;
   min-height: calc(100vh - 64px);
 }
 

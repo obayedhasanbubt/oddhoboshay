@@ -410,12 +410,83 @@ async function init() {
   }
 }
 
-function populateFilters() {
-  $('#categoryFilter').innerHTML = '<option value="all">All BCS Categories</option>' +
-    state.categories.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+function setCustomSelectValue(wrapId, value) {
+  const wrap = document.getElementById(wrapId);
+  if (!wrap) return;
+  const list = wrap.querySelector('.custom-select-list');
+  const label = wrap.querySelector('.custom-select-label');
+  if (!list) return;
+  let matchedText = '';
+  list.querySelectorAll('.custom-select-option').forEach(li => {
+    const active = li.dataset.value === String(value);
+    li.classList.toggle('active', active);
+    li.setAttribute('aria-selected', active ? 'true' : 'false');
+    if (active) matchedText = li.textContent;
+  });
+  wrap.dataset.value = String(value);
+  if (label && matchedText) label.textContent = matchedText;
+}
 
-  $('#paperFilter').innerHTML = `<option value="all">All ${state.sources.length} Newspapers</option>` +
-    state.sources.map(s => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.shortName)} (${escapeHtml(s.region)})</option>`).join('');
+function closeAllCustomSelects(exceptWrap = null) {
+  $$('.custom-select.open').forEach(wrap => {
+    if (wrap === exceptWrap) return;
+    wrap.classList.remove('open');
+    const btn = wrap.querySelector('.custom-select-trigger');
+    const list = wrap.querySelector('.custom-select-list');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+    if (list) list.classList.add('hidden');
+  });
+}
+
+function populateCustomSelect(wrapId, items, currentValue) {
+  const wrap = document.getElementById(wrapId);
+  if (!wrap) return;
+  const list = wrap.querySelector('.custom-select-list');
+  if (!list) return;
+  list.innerHTML = items.map(it => {
+    const active = it.value === String(currentValue);
+    return `<li class="custom-select-option${active ? ' active' : ''}" role="option" data-value="${escapeHtml(it.value)}" aria-selected="${active ? 'true' : 'false'}">${escapeHtml(it.label)}</li>`;
+  }).join('');
+  setCustomSelectValue(wrapId, currentValue);
+}
+
+function wireCustomSelect(wrapId, onChange) {
+  const wrap = document.getElementById(wrapId);
+  if (!wrap) return;
+  const btn = wrap.querySelector('.custom-select-trigger');
+  const list = wrap.querySelector('.custom-select-list');
+  if (!btn || !list) return;
+
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const willOpen = !wrap.classList.contains('open');
+    closeAllCustomSelects(wrap);
+    wrap.classList.toggle('open', willOpen);
+    btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    list.classList.toggle('hidden', !willOpen);
+  });
+
+  list.addEventListener('click', (e) => {
+    const li = e.target.closest('.custom-select-option');
+    if (!li) return;
+    const val = li.dataset.value;
+    setCustomSelectValue(wrapId, val);
+    closeAllCustomSelects();
+    btn.focus();
+    onChange(val);
+  });
+}
+
+function populateFilters() {
+  populateCustomSelect('categoryFilterWrap', [
+    { value: 'all', label: 'All BCS Categories' },
+    ...state.categories.map(c => ({ value: c, label: c }))
+  ], state.categoryFilter);
+
+  populateCustomSelect('paperFilterWrap', [
+    { value: 'all', label: `All ${state.sources.length} Newspapers` },
+    ...state.sources.map(s => ({ value: s.id, label: `${s.shortName} (${s.region})` }))
+  ], state.paperFilter);
 }
 
 function renderNavCounts() {
@@ -1492,23 +1563,55 @@ $$('#regionFilter .chip').forEach(chip => {
     chip.classList.add('active');
     state.regionFilter = chip.dataset.region;
     state.paperFilter = 'all';
-    $('#paperFilter').value = 'all';
+    setCustomSelectValue('paperFilterWrap', 'all');
     renderFeed();
     renderReader();
   });
 });
 
-$('#paperFilter').addEventListener('change', (e) => {
-  state.paperFilter = e.target.value;
+wireCustomSelect('paperFilterWrap', (val) => {
+  state.paperFilter = val;
   renderFeed();
   renderReader();
 });
 
-$('#categoryFilter').addEventListener('change', (e) => {
-  state.categoryFilter = e.target.value;
+wireCustomSelect('categoryFilterWrap', (val) => {
+  state.categoryFilter = val;
   renderFeed();
   renderReader();
 });
+
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.custom-select')) closeAllCustomSelects();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeAllCustomSelects();
+});
+
+// Toggle left sidebar smoothly on the Editorials page
+const btnToggleEdSidebar = document.getElementById('btnToggleEditorialSidebar');
+if (btnToggleEdSidebar) {
+  const syncEdSidebarBtn = () => {
+    const isOpen = document.body.classList.contains('ed-sidebar-open');
+    btnToggleEdSidebar.classList.toggle('active', isOpen);
+    btnToggleEdSidebar.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    const icon = btnToggleEdSidebar.querySelector('.est-icon');
+    const label = btnToggleEdSidebar.querySelector('.est-label');
+    if (icon) icon.textContent = isOpen ? '✕' : '☰';
+    if (label) label.textContent = isOpen ? 'লুকান' : 'ফিল্টার ও মেনু';
+    const topBtn = document.getElementById('btnZenMode');
+    if (topBtn) {
+      topBtn.classList.toggle('active', isOpen);
+      topBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+  };
+  btnToggleEdSidebar.addEventListener('click', () => {
+    document.body.classList.toggle('ed-sidebar-open');
+    syncEdSidebarBtn();
+  });
+  syncEdSidebarBtn();
+}
 
 $('#globalSearch').addEventListener('input', (e) => {
   state.searchQuery = e.target.value.trim();

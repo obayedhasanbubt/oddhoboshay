@@ -208,14 +208,26 @@
         </div>
 
         <div class="sidebar-heading" style="margin-top:12px;">🗞 Specific Newspaper</div>
-        <select id="paperFilter" class="select-input">
-          <option value="all">All 25 Newspapers</option>
-        </select>
+        <div class="custom-select" id="paperFilterWrap" data-value="all">
+          <button type="button" class="custom-select-trigger select-input" id="paperFilterBtn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="custom-select-label">All 25 Newspapers</span>
+            <span class="custom-select-arrow" aria-hidden="true"></span>
+          </button>
+          <ul class="custom-select-list hidden" id="paperFilter" role="listbox" aria-label="Specific Newspaper">
+            <li class="custom-select-option active" role="option" data-value="all" aria-selected="true">All 25 Newspapers</li>
+          </ul>
+        </div>
 
         <div class="sidebar-heading" style="margin-top:12px;">🏷 BCS Syllabus Tag</div>
-        <select id="categoryFilter" class="select-input">
-          <option value="all">All BCS Categories</option>
-        </select>
+        <div class="custom-select" id="categoryFilterWrap" data-value="all">
+          <button type="button" class="custom-select-trigger select-input" id="categoryFilterBtn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="custom-select-label">All BCS Categories</span>
+            <span class="custom-select-arrow" aria-hidden="true"></span>
+          </button>
+          <ul class="custom-select-list hidden" id="categoryFilter" role="listbox" aria-label="BCS Syllabus Tag">
+            <li class="custom-select-option active" role="option" data-value="all" aria-selected="true">All BCS Categories</li>
+          </ul>
+        </div>
       </div>
       </div>
     </aside>
@@ -404,9 +416,15 @@
         <div class="editorial-grid">
           <div class="feed-column">
             <div class="feed-header">
-              <div>
-                <h2 id="feedHeading">Daily Editorials</h2>
-                <p id="feedSubheading" class="muted">Loading archive...</p>
+              <div class="feed-header-top">
+                <div>
+                  <h2 id="feedHeading">Daily Editorials</h2>
+                  <p id="feedSubheading" class="muted">Loading archive...</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm editorial-sidebar-toggle" id="btnToggleEditorialSidebar" aria-expanded="false" aria-controls="appSidebar" title="ফিল্টার ও মেনু সাইডবার দেখান বা লুকান">
+                  <span class="est-icon" aria-hidden="true">☰</span>
+                  <span class="est-label">ফিল্টার ও মেনু</span>
+                </button>
               </div>
             </div>
             <div class="article-list" id="articleList"></div>
