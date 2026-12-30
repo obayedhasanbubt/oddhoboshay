@@ -1,5 +1,67 @@
 [
   {
+    "id": "financial-express-c7febc0bc7",
+    "date": "2026-12-23",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Renovating road near Ahsan Manzil",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 18:04:13 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWNDdEE0dmxoWWZuS1R3ZnYzMU5NeUZwZlUwRnFTV0djQkFOOFFrMEdCSHIxMmRsV2t1a0lYNHVQdlMtazNxc0dLYk5teVc2ckwxZTl4dmZZcmN0T3JDMHVPLXI0Z1BEcHoxLTZxQ0JzajZWbGZPQ2hpTWpwRURJdmJab3ZSS0lJdl9CcFVwU1gzaHYtUFNLZkRGQdIBpwFBVV95cUxOdnVFTDJWaGFoZW1uT3R1SDFBbTBRRWw4QWtMNmhjYlVESi14bVgxTFRwb3Y4ZUMzMm5PWmk5UGwwdW1LS0Q0NFRuVmFsbGJLd0xxdi1UU3BVSHRBZkVpNElHWW80ZWxCNXhqa1FFdS0wVUZZdzJ4SXlUWk5VY3VvNzZPSWJsMExJdHplbFY3ZmNEcG1xZTVfQlZJRVJXRmZNVUdENktmcw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Renovating road near Ahsan Manzil The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Renovating road near Ahsan Manzil The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Renovating road near Ahsan Manzil\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Renovating road near Ahsan Manzil\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Renovating road near Ahsan Manzil\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Renovating road near Ahsan Manzil The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-star-editorial-8feff9b86d",
     "date": "2026-12-23",
     "newspaperId": "daily-star-editorial",

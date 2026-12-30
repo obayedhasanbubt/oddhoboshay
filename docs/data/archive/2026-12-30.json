@@ -1,5 +1,2190 @@
 [
   {
+    "id": "daily-star-editorial-5c3a8996b9",
+    "date": "2026-12-30",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "India has tried the wind. Now let the sun shine",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 06:01:44 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2tvTEhyaWhoRmRKT1NoMVJZd2FEUjU5dlR5S2lRUExEMVJod3NzSU5wLXZ6enFKQmk2ZXpqR1pKMHFXY2RLcU1TN0kzS0Y0aTRGWVhKR1ZneFZFN3daY3dCVmxMeFZfVHlabTREbHF1Z19FRlYyR0VXQ2NWRXVQeFUzRVYtbElfMGRZZXVxbmZKWU9JX3libWxyRC0wdzJSaTBVNw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "India has tried the wind. Now let the sun shine The Daily Star",
+        "bn": "ভারত হাওয়া চেষ্টা করেছে। এখন সূর্য জ্বলুক ডেইলি স্টার"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Now let the sun shine The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"India has tried the wind. Now let the sun shine\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Now let the sun shine The Daily Star"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"India has tried the wind. Now let the sun shine\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"India has tried the wind. Now let the sun shine\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "India has tried the wind. Now let the sun shine The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "daily-star-editorial-1714d9c16e",
+    "date": "2026-12-30",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "India’s costly choice to indulge an ousted foreign leader",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 03:02:26 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOFU2cjJBbHpLeFZFMlRsSnpwMnppN0ZkaDRKSDR0UVFwSUlIMlhKejd5U0d2a1k2VFV0Y3VBdExYY1pHTEZ6MjZXUXNBVHhtckZiZThZbHFJUEpndG5xVTQ5a3lEZHRCR2JGZzh4N1hjeU9yUW4tS2RsTHRuaDdkUWNwb3lVUjllZGJ3UFFQUXlVY1ctdFh2bmJXSmZCOERTZlByZkZGS2FjQQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "India’s costly choice to indulge an ousted foreign leader The Daily Star",
+        "bn": "ক্ষমতাচ্যুত বিদেশী নেতা দ্য ডেইলি স্টারকে প্ররোচিত করা ভারতের ব্যয়বহুল পছন্দ"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "India’s costly choice to indulge an ousted foreign leader The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"India’s costly choice to indulge an ousted foreign leader\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"India’s costly choice to indulge an ousted foreign leader\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"India’s costly choice to indulge an ousted foreign leader\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "India’s costly choice to indulge an ousted foreign leader The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "ittefaq-bn-ec91b24355",
+    "date": "2026-12-30",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "ছাত্রীদের সঙ্গে গল্প ও সেলফিতে মেতে উঠলেন জাইমা রহমান",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 08:47:37 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswRBVV95cUxORWRNbnRMOGhIdXBBb2tFcm9ndlRxSW1rcVAyN1ZYcHdYR2RUMUtaSll4Z1FEaFRRaXRnT0FhdThVSDhlalVlSkxVZ0VkaFdYMHBFVUNLWjJKdW15RFloQ291SEVNQWQ3VWVDZVFmUXlBbE55R1hvaGhCNVJzRGNvVzdOdi0xcjBjNDRSejRtV2d4bmRjbGpISkllNzNJU3c2QnpZU2xNbUdmbzdWVXlha215MnFncUNnZGM2YXdqWlVYVVpUeElmUzFpVHZCa2VDTy1XbFM0d0JNN1VxRzhQRUhHeXNYc0pvek9XR0wtT0RzSm1aWWp3ZUU0TnZ5Q2pOaWUyWTNUdm5kaWRmbWR5MFhvY2trZjItLWREOEFIalJTMnUtYTdKVGNYeGFteDE1clRxX1dwUkJ0NVlNeW43V0dFYjBLLS02WUhBbjNDRU9ZVWdCcHlSUlhiRkZqZE1RQy1zMmN4R19fNXRNV3p4Rjhlb2Rvczg3TDBUSVVqUmRxLUJvSnVHUzJCOEtfakNVdkR4cGQ3eHRUV0JNZTMtVXoxUEhxaEJDY09lQmkwUFBEc2VuWkc0SHI1aE1KQ1h6eTJ6clRpR25JdE5XQ3UtM2ZOMnRFWklJWnNrQ3pjNkVPQWRQa0tZMFgza3BaTkkwRXAzMDYtenpwWW9rT3ZJVlR4Ui1nLVcyUmlDTC1TUHByZUNOOUxlT01oa2l6OGozZ2x4ektqczJydGE1Ny1TbzVuTdIBuARBVV95cUxOLUwyQlFJMFItdEJzSjFfZHFRM0JxeTI2eXlKR1E1N3VfUTROSV95LU5rcGtDREdOdHo1N0ZIM21GRkxKT0x0ekUwSkxmNVh4QjdlR1Bzb085NmUzb2dSckFKcWloZTJGYUNiV3JsT0hmd244Mm5QcjZnd21UblBUVEJ6U1l6MU1ZeVNPVTJQRWN1czhpR1pUSG1XYi1CZVgtMW4ya2RCemE4RVdsRlZHRFRXWnIwemFRMjgyUVgtaDRkRzBLcUE0RXZzZFVaS2FCTncxRXd5UnlZWnRGcVF0ZmFxRFYxajZYSG9uRHczckVKRlZCSFh6TVpUTllWWVZtSF9Nd3ZvZklRRDJZckpCUFJoX1JvZlhPRk9jWXM5R2ROV0VlUlNBVnByczZmZzg2MTZBOWU2TFUzckZHb2pSY2taWXgxSTdlWk0wQlFKRHpGdi1odVVadERCTDQybDV0ZnRoS08xN0hrUGJMb2xMZ0FkeHJrVjF5dnNuWnYtYjNiSS13RlRacnk0X2w3NUJ2VUFENzd5SWptNXVTZ1RHcy1QZklmbDJwdHVVWmJIUjIzcXY1cXc3Z01JYWlJU29IdTk0VzY4NV9IXzY5bjYwbl9UUnlLQmx5dVN0c2RlaVZsRS11WW9MYWRPN2hlcG9GRWpPRVR3YzUybmlnUVJfNEkwcnZUV3ZhRllaVXJpWE5EdDVMQTd5UUZWUzkxMk91R2NLeFp5TUlscC1QU2hUN3pDQmlTNWtn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ছাত্রীদের সঙ্গে গল্প ও সেলফিতে মেতে উঠলেন জাইমা রহমান The Daily Ittefaq",
+        "bn": "ছাত্রীদের সঙ্গে গল্প ও সেলফিতে মেতে উঠলেন জাইমা রহমান The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): ছাত্রীদের সঙ্গে গল্প ও সেলফিতে মেতে উঠলেন জাইমা রহমান",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ছাত্রীদের সঙ্গে গল্প ও সেলফিতে মেতে উঠলেন জাইমা রহমান The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ছাত্রীদের সঙ্গে গল্প ও সেলফিতে মেতে উঠলেন জাইমা রহমান\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ছাত্রীদের সঙ্গে গল্প ও সেলফিতে মেতে উঠলেন জাইমা রহমান\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "ittefaq-bn-39e56c719d",
+    "date": "2026-12-30",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "২৪৯ কোটি টাকার চিনি-তেল-ডাল কিনবে সরকার",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 08:28:38 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQMFZyU2FwbVk1TjE2ck5WRXVjU3VtdWhDUEZwaXZhRHhLZllNcUNPS1gzajliUTFtbXRmVjJLUFhJU2p1ZkdQMTBCM0d2LWdSWS1FWXdhMmxMZDR4UEd2ZHVvMnd2MnF5NkZ3UFBUaTFZNXlUcUowQ3ZRdUFUOTZXa1ZmQm9IWTJ3cWY0bEtFWFlmVV9NbE1ZNDBxdW5JV2NMeWxuR2U1SzhTYVdKQVZjQXBRS3JUNnV4MW1OU2QxYmtXY3BDT3RQYnhUYkFGeHI1SjU2VkxzZEtYOXhya2MxcXVfeXBqdnItaENPU1J3R0JhVmpHNmU2Q2dHZnQ1RnZKd2djcmNjeXFqMV90SmxJdi1VZGQ2d2EtUVR4Z1B3Qlp6SEZhbUZYbHpjN2RkS3k2bGk4ZHJQTXF3T05wcXdfdW52OFBReUpwN0w3TnN3eVhWTkZIcVAwWng4ckpfaTZONHgwb001RXlPVkh0Y0ozMGJiQy1qUHhwVUxDMWp1OEFYREs1WGZ3dTRhb1U3X2FINlpEMU5lenhDM0tfenlFeENnbnhoZm5wWUx6RzRzcXJBMHk1U3R6MjJzajBqRkhQNXpMbkc3SHIxM0NVV3d6aFYyY9IB2ANBVV95cUxNMnRuUkRwcm41RV8wOFZtb25tNGxMOUJiNXZzdUlvbjBoYm9IelJONEE0WHNEXzlicFItdW1OT05hZHAybXFOaGFQYm05ZjFMQk9CelN4WXZKYWk3TndlaGg0RTVBaVc0NHhvclg3aW5qa1FZS1pYTlJKTERmWFFYQ2ZEbkFFNE5OekNyV2hEV2JON1JPOXc2MGk2VFFHdnA2MjQ2V3poSDNnMHZPbmI4TW15Zk5DWndBUnlrTnNXMnlCdnM0ZkNqTzVlVTcxNkZ3b3Z0YWFKa1ltMGVxNGlZQm8wNWVaM0ZHTVVPNlhMd09qY1Z0UmVUc3FBRENxYVl6bEFQZHJJYTQ3WjRKcTItdzQ3NXJFNlRqSjNra3lrb1lXSU9iOUFxdGFrbzNPV2JHLVdkMnhBdUdub09EenRRQXdaeWNJb0RlZ3oza2xxREFUUXpzMkMxMTNsbGxWVWp1NkJoT0dyS09lMEU2MEtiaF80QVZGWmlJZ0pmREpyemRhQ3ZZcUw5WWFka1JwdExFSUlySnhjd3pvdEVIcjNIczFIUDVBRzFGdFZQaTdoTU1HSEx6SDRmOWpFcHdwdmNFckplR0xPUmo4c1pjTkptUDZkdWxSUXhq?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "২৪৯ কোটি টাকার চিনি-তেল-ডাল কিনবে সরকার The Daily Ittefaq",
+        "bn": "২৪৯ কোটি টাকার চিনি-তেল-ডাল কিনবে সরকার The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): ২৪৯ কোটি টাকার চিনি-তেল-ডাল কিনবে সরকার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "২৪৯ কোটি টাকার চিনি-তেল-ডাল কিনবে সরকার The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"২৪৯ কোটি টাকার চিনি-তেল-ডাল কিনবে সরকার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"২৪৯ কোটি টাকার চিনি-তেল-ডাল কিনবে সরকার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-3e6a6189f2",
+    "date": "2026-12-30",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "২০২৬-১২-৩০ | যুগান্তর ইপেপার",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 00:58:25 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kd1RqajJWVmdiRzhjSUNFaXdaOTZCeENUb1dQNkozcHlLYVV2N0p4V2YxVVR5WGZsR25aWmtHZDQ0cU52UUUyVHZwYlEweXdsYmlLTms0OTd5WVNQVjNPQ3JxTlRFdURlT3ZmMmFGdlVMa0prTG9rb013?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "২০২৬-১২-৩০ | যুগান্তর ইপেপার Jugantor",
+        "bn": "২০২৬-১২-৩০ | যুগান্তর ইপেপার Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): ২০২৬-১২-৩০ | যুগান্তর ইপেপার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "২০২৬-১২-৩০ | যুগান্তর ইপেপার Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"২০২৬-১২-৩০ | যুগান্তর ইপেপার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"২০২৬-১২-৩০ | যুগান্তর ইপেপার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-8c3264acaa",
+    "date": "2026-12-30",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া রুটে ফেরি চলাচল বন্ধ",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 03:05:54 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vOFgtMms5Nm1kOFBBdl9PcTRrU21zM2ZtOW0zN051MkFuVmxYTXNRU2xYTXYwbmFkVUxwdmpILV9HeXZ0aHRIQllJWU9vZkxlV285Ml9MSlE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া রুটে ফেরি চলাচল বন্ধ Jugantor",
+        "bn": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া রুটে ফেরি চলাচল বন্ধ Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া রুটে ফেরি চলাচল বন্ধ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া রুটে ফেরি চলাচল বন্ধ Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া রুটে ফেরি চলাচল বন্ধ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া রুটে ফেরি চলাচল বন্ধ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-0f8093d549",
+    "date": "2026-12-30",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "ব্যাংকে না গিয়েই জমা দেওয়া যাবে ই-পাসপোর্টের ফি, জেনে নিন নিয়ম ও খরচ",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 04:48:18 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RRmgyTmxCd1RBWkdBYXFsaExqVWY3M1BpM3FwM3BLVjB5WG0wMW84T0swNTFqMzgtdU1uM3NHYnV4enZKdm9QeVpmRGozZXg3WUJJ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ব্যাংকে না গিয়েই জমা দেওয়া যাবে ই-পাসপোর্টের ফি, জেনে নিন নিয়ম ও খরচ Jugantor",
+        "bn": "ব্যাংকে না গিয়েই জমা দেওয়া যাবে ই-পাসপোর্টের ফি, জেনে নিন নিয়ম ও খরচ Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): ব্যাংকে না গিয়েই জমা দেওয়া যাবে ই-পাসপোর্টের ফি, জেনে নিন নিয়ম ও খরচ",
+      "Relevant for BCS Economy & Banking preparation."
+    ],
+    "summaryBn": [
+      "ব্যাংকে না গিয়েই জমা দেওয়া যাবে ই-পাসপোর্টের ফি, জেনে নিন নিয়ম ও খরচ Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ব্যাংকে না গিয়েই জমা দেওয়া যাবে ই-পাসপোর্টের ফি, জেনে নিন নিয়ম ও খরচ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ব্যাংকে না গিয়েই জমা দেওয়া যাবে ই-পাসপোর্টের ফি, জেনে নিন নিয়ম ও খরচ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-818022ba1e",
+    "date": "2026-12-30",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "'যুক্তরাষ্ট্রের ‘আগ্রাসী আচরণ’ থেকে দেশকে রক্ষায় পারমাণবিক শক্তি আরো জোরদার করতে হবে'",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 12:32:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZGpPVkVBOHkxYUIwY09GNG1vdEJwVHNXV1k4NzNzSWZTUnJRZVFxeVNGWDljaHJhc01ZMGJLTk1lZ21nUlYxTEh3WlRYSlBWRzFXR3A3UkllZw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "'যুক্তরাষ্ট্রের ‘আগ্রাসী আচরণ’ থেকে দেশকে রক্ষায় পারমাণবিক শক্তি আরো জোরদার করতে হবে' Daily Naya Diganta",
+        "bn": "'যুক্তরাষ্ট্রের ‘আগ্রাসী আচরণ’ থেকে দেশকে রক্ষায় পারমাণবিক শক্তি আরো জোরদার করতে হবে' Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): 'যুক্তরাষ্ট্রের ‘আগ্রাসী আচরণ’ থেকে দেশকে রক্ষায় পারমাণবিক শক্তি আরো জোরদার করতে হবে'",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "'যুক্তরাষ্ট্রের ‘আগ্রাসী আচরণ’ থেকে দেশকে রক্ষায় পারমাণবিক শক্তি আরো জোরদার করতে হবে' Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"'যুক্তরাষ্ট্রের ‘আগ্রাসী আচরণ’ থেকে দেশকে রক্ষায় পারমাণবিক শক্তি আরো জোরদার করতে হবে'\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"'যুক্তরাষ্ট্রের ‘আগ্রাসী আচরণ’ থেকে দেশকে রক্ষায় পারমাণবিক শক্তি আরো জোরদার করতে হবে'\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "the-hindu-editorial-08067e48bd",
+    "date": "2026-12-30",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Chill and fog: On the winter session of Parliament",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 23:58:34 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Important Bills should not be pushed through without deliberation",
+        "bn": "বিবেচ্য বিষয় ছাড়া গুরুত্বপূর্ণ বিল পেশ করা উচিত নয়"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Important Bills should not be pushed through without deliberation"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Chill and fog: On the winter session of Parliament\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Chill and fog: On the winter session of Parliament\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Chill and fog: On the winter session of Parliament\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Important Bills should not be pushed through without deliberation",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-967bc9915c",
+    "date": "2026-12-30",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 00:09:30 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/caught-in-drought-on-tamil-nadus-declaration-of-statewide-drought/article71873190.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Farmers should be provided liberal compensation for crop loss",
+        "bn": "ফসলের ক্ষতির জন্য কৃষকদের উদারভাবে ক্ষতিপূরণ দিতে হবে"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Farmers should be provided liberal compensation for crop loss"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Caught in drought: On Tamil Nadu’s declaration of Statewide drought\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Caught in drought: On Tamil Nadu’s declaration of Statewide drought\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Caught in drought: On Tamil Nadu’s declaration of Statewide drought\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Farmers should be provided liberal compensation for crop loss",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "tbs-thoughts-2cbbb8cea0",
+    "date": "2026-12-30",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Deal on J-10CEs rattles nerves, not strategic balance",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 06:08:47 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1o5dVJHZ0xzbk5MckVLMXpBdGlMU1pKZzZwT2VDcUpLbVd2dlIxbFhwbkZ2YzR1aTZ1YlQzZ1pMdi01SUdQWXBSRVc2U1ByR19hSmZzcjlNVXJ2M2gyM0NVYjVjNDlQaDMwSm4xcHRVcnNveFVDQkJpT1FpcmdmTm1tNlJ5cnczb1NPOG5fcGNEOU1p?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Deal on J-10CEs rattles nerves, not strategic balance The Business Standard",
+        "bn": "J-10CEs-এর ডিল স্নায়ুকে বিচলিত করে, কৌশলগত ভারসাম্য নয় দ্য বিজনেস স্ট্যান্ডার্ড"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Deal on J-10CEs rattles nerves, not strategic balance The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Deal on J-10CEs rattles nerves, not strategic balance\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Deal on J-10CEs rattles nerves, not strategic balance\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Deal on J-10CEs rattles nerves, not strategic balance\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Deal on J-10CEs rattles nerves, not strategic balance The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-070c8160fa",
+    "date": "2026-12-30",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "বিদায় ২০২৬",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 18:25:05 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KdGk1Rlg3NWlVOUU0VWkxZ3c3QjdSc1B5UGVZRWE1NkxGZkNLcWtkUG1rTzRicWJtYllGdEZCQVdobFVSLWZ4dGlMZE0?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বিদায় ২০২৬ Manab Zamin",
+        "bn": "বিদায় ২০২৬ Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): বিদায় ২০২৬",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বিদায় ২০২৬"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বিদায় ২০২৬\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বিদায় ২০২৬\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-0419f32539",
+    "date": "2026-12-30",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "ভারত",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 16:43:49 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uLTNzaGktTmxSa1RVNGx0NkxsVm1NalkySVptQXY1amI0Ri01ZFF4Q1EybmVIRjA4R0M1aG5RY0traV9jVy1qbEtuME1IeWNzWG83QmROeWMya2otUk83czdPd0doMmVMUk8zVDVkMkNOZ2NWN1FPX3JWRQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ভারত Manab Zamin",
+        "bn": "ভারত Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): ভারত",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ভারত"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ভারত\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ভারত\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "prothom-alo-bn-481e46e914",
+    "date": "2026-12-30",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 04:35:22 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDWXNabDJZLU92YjBmSHpBWjF6NW9vU21zVEFKaFF1UnlEUWNGOHNrWGFVaXJwUWF4UTlEMzVlYVBWalA5aXgySDFGc1ZCQTJXLU9qNThPMmJKQ05XQWE1MUhn0gFvQVVfeXFMUGhWQnJiY1MwMGVCczVrWGN6VHlLeHNjSVNfZC1NdzBXT0VidUlaTjZMVVFQZHdhNG5JVVptNjJobjFjd1NZbF9LMzVxamhSWk0zQkh5RXRLaTBma3NKV0V6RHdad0JOQnJDNDJtNjVj?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে প্রথম আলো",
+        "bn": "হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-3e69235741",
+    "date": "2026-12-30",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "ট্রাম্পের নতুন গ্যাংস্টারগিরি",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 01:37:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxOU0dPRFFrUlBrRGdsUG5LMGJkVmREVm1LdkVGZEtMRy1KVDRzc05Ja3FDLWF4c2hnaTdJZS1yVnlteGNIU1RBcXJZaWE4VlpsWVFJTWc1eXB6WjV3VktUeUNKMXpRY0xXSTlRemJhSlc1cWkyblQ4eDR4aTZzYnRjLTZmVFZlRldOdjM4YXhiR2VRdzUyMjc2MW5NQkVFVFJJZHZxMEFFaG5tUWV6Y3dnRGxINVRxWlVOWWh0aGhkZnVyMjJkcFQ1d3h4SkE4a3VmNFpsUUZFcy1tV1c1dlpYQzBBZS0wVXN6UFR2N0YzVWdvRHJOQ3NUcHQxZ2pWcGlUdmM3SUFMUHJnU2M2TmVyVlFvd0JEdVNiUDFNTXBSQWhJd0xDOW9WWEt2VHk0R2ZPU3JicUFHd29qZFQ1cFRDX1FSR2lYMUN0eGg1Q2VRQWUyUVJYM2RSUmhTRDBTQlVyd0FEWENtWmhJRjE5ZkNmSzk4NjFmSEk0ZlFRYjh2QkthaWltMXZMOTFxRnVDeUw2ektPR2tjcGstWWZj?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ট্রাম্পের নতুন গ্যাংস্টারগিরি SAMAKAL",
+        "bn": "ট্রাম্পের নতুন গ্যাংস্টারগিরি SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): ট্রাম্পের নতুন গ্যাংস্টারগিরি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ট্রাম্পের নতুন গ্যাংস্টারগিরি SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ট্রাম্পের নতুন গ্যাংস্টারগিরি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ট্রাম্পের নতুন গ্যাংস্টারগিরি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-40f9d401ea",
+    "date": "2026-12-30",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "রাজনৈতিক ঐক্য জরুরি",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 01:44:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPb0Nqd3ZuT3F3S1lOUU5BaEtOaWJYaDdvaGlsMFl6dkNOV2RMQ2ZaTGRFbDVzSFBLbXRfemVEZWlNQU5HaG5fczNjNl9UejJwYTJxaHUwQ1FlbjM0RFJGZC1kSGF2VHZIU2RCcV9uYUpHQWlrZjVoSVdYdG5lNVJWa2JXczNQaTZWTzJER3hsOXloYjBOZFlLMzFMSEZvYTUtQ3FUTEpTeDlUT0JrUlVMM2d3SlR2bVBiZnZnUk8zdzNlb05DbVVocWNQekh0OGUwUmhlaW9kQ0w4RmFRbW11OVVZNk16Z1BEN1RSWjFkdVJ1VjlQeVYwQnRSZDBRZG91M0NNc2dHbm02M3BETE1JZGFtS09qcXdBSFB0d0pGQTd1NEpo?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "রাজনৈতিক ঐক্য জরুরি SAMAKAL",
+        "bn": "রাজনৈতিক ঐক্য জরুরি SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): রাজনৈতিক ঐক্য জরুরি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "রাজনৈতিক ঐক্য জরুরি SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"রাজনৈতিক ঐক্য জরুরি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"রাজনৈতিক ঐক্য জরুরি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "economist-leaders-a1d9324e93",
+    "date": "2026-12-30",
+    "newspaperId": "economist-leaders",
+    "newspaper": "The Economist",
+    "shortName": "The Economist",
+    "region": "World English",
+    "language": "en",
+    "section": "Leaders (Editorials)",
+    "accent": "#e3120b",
+    "paywall": true,
+    "title": "Taxing is hard. Even in China",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 11:56:46 +0000",
+    "sourceUrl": "https://www.economist.com/leaders/2026/12/30/taxing-is-hard-even-in-china",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The government fears autonomy and accountability",
+        "bn": "সরকার স্বায়ত্তশাসন ও জবাবদিহিতাকে ভয় পায়"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The government fears autonomy and accountability"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Economist): \"Taxing is hard. Even in China\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "accountability",
+        "uccharon": "অ্যাকাউন্ট্যাবিলিটি (uh-kown-tuh-BIL-i-tee)",
+        "pos": "noun",
+        "bn": "জবাবদিহিতা / দায়বদ্ধতা",
+        "en": "Obligation to explain and justify actions transparently.",
+        "synonyms": [
+          "responsibility",
+          "answerability",
+          "liability"
+        ],
+        "antonyms": [
+          "impunity",
+          "irresponsibility"
+        ],
+        "bcsRef": "35th–46th BCS Governance",
+        "example": "Institutional accountability is the backbone of democratic governance."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The government fears autonomy and accountability"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Taxing is hard. Even in China\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Economist highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Taxing is hard. Even in China\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The government fears autonomy and accountability",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "economist-leaders-c77db81a03",
+    "date": "2026-12-30",
+    "newspaperId": "economist-leaders",
+    "newspaper": "The Economist",
+    "shortName": "The Economist",
+    "region": "World English",
+    "language": "en",
+    "section": "Leaders (Editorials)",
+    "accent": "#e3120b",
+    "paywall": true,
+    "title": "Why France’s choice matters for all of Europe",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 13:58:07 +0000",
+    "sourceUrl": "https://www.economist.com/leaders/2026/12/30/why-frances-choice-matters-for-all-of-europe",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The crowded political middle needs to pick a single candidate, or all will fail",
+        "bn": "জনাকীর্ণ রাজনৈতিক মধ্যম একটি একক প্রার্থী বাছাই করা প্রয়োজন, নতুবা সবাই ব্যর্থ হবে"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "The crowded political middle needs to pick a single candidate, or all will fail"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Economist): \"Why France’s choice matters for all of Europe\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Why France’s choice matters for all of Europe\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Economist highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Why France’s choice matters for all of Europe\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The crowded political middle needs to pick a single candidate, or all will fail",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "economist-leaders-025e57a74d",
+    "date": "2026-12-30",
+    "newspaperId": "economist-leaders",
+    "newspaper": "The Economist",
+    "shortName": "The Economist",
+    "region": "World English",
+    "language": "en",
+    "section": "Leaders (Editorials)",
+    "accent": "#e3120b",
+    "paywall": true,
+    "title": "Poor countries are no longer starved of energy",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 13:58:07 +0000",
+    "sourceUrl": "https://www.economist.com/leaders/2026/12/30/poor-countries-are-no-longer-starved-of-energy",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Thank cheap renewables and free enterprise",
+        "bn": "সস্তা পুনর্নবীকরণযোগ্য এবং বিনামূল্যে এন্টারপ্রাইজ ধন্যবাদ"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Thank cheap renewables and free enterprise"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Economist): \"Poor countries are no longer starved of energy\" — এই সম্পাদকীয়টি বিসিএস-এর Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Poor countries are no longer starved of energy."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Poor countries are no longer starved of energy\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Economist highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Poor countries are no longer starved of energy\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Thank cheap renewables and free enterprise",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-9f09c707ba",
+    "date": "2026-12-30",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+    "author": "Stuart Ingham",
+    "publishedAt": "Wed, 30 Dec 2026 13:00:21 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Building a home now costs £76,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulations",
+        "bn": "একটি বাড়ি তৈরি করতে এখন 2020 সালের তুলনায় £76,000 বেশি খরচ হয়েছে৷ সরকারকে অবশ্যই ডেভেলপারদের সাথে কাজ করতে হবে, সামাজিক আবাসনকে পুনরুজ্জীবিত করতে হবে এবং উচ্ছৃঙ্খল প্রবিধানগুলি আনপিক করতে হবে৷"
+      },
+      {
+        "original": "Labour’s 10-year plan is intended to create hope for the future. In many areas it has succeeded, but there is no mention of Keir Starmer’s target to build 1.5m homes by the end of the parliament, or any housebuilding target at all. That’s unfortunate, because housebuilding remains the best hope the country has for growth and to reduce the cost of living. Rather than downgrading its aspirations, the government needs to run at the target and tackle the policies that are hampering delivery.",
+        "bn": "শ্রমের 10-বছরের পরিকল্পনা ভবিষ্যতের জন্য আশা তৈরি করার উদ্দেশ্যে। অনেক ক্ষেত্রে এটি সফল হয়েছে, কিন্তু সংসদের শেষ নাগাদ 1.5 মিলিয়ন বাড়ি তৈরি করার লক্ষ্যে Keir Starmer-এর কোনো উল্লেখ নেই, বা কোনো বাড়ি তৈরির লক্ষ্যমাত্রা নেই। এটা দুর্ভাগ্যজনক, কারণ গৃহনির্মাণই দেশের প্রবৃদ্ধির জন্য এবং জীবনযাত্রার খরচ কমানোর জন্য সবচেয়ে ভালো আশা। তার আকাঙ্খাকে কমিয়ে আনার পরিবর্তে, সরকারকে লক্ষ্যে দৌড়াতে হবে এবং বিতরণে বাধা সৃষ্টিকারী নীতিগুলি মোকাবেলা করতে হবে।"
+      },
+      {
+        "original": "Labour MPs worry that new housing is often expensive and does nothing for many of their constituents. But volume of supply matters. Every young professional in a new flat is one not sharing houses built for families. The Centre for British Progress calculates that , if the UK met its housebuilding target for five years, renters in Lambeth, London, would be about £250 a month better off, while those in Manchester and Birmingham would see more than £40 in savings. The planning and development consultancy Lichfields suggests the economy would be about £9.6bn bigger by 2030-31 if we hit the target. That could be up to about £4bn in extra revenue for public services without raising a single tax.",
+        "bn": "লেবার এমপিরা উদ্বিগ্ন যে নতুন আবাসন প্রায়শই ব্যয়বহুল এবং তাদের অনেকের জন্য কিছুই করে না। কিন্তু সরবরাহের পরিমাণ গুরুত্বপূর্ণ। একটি নতুন ফ্ল্যাটে প্রতিটি তরুণ পেশাদার পরিবারের জন্য নির্মিত বাড়িগুলি ভাগ করে না। সেন্টার ফর ব্রিটিশ প্রগ্রেস হিসেব করে যে, যদি যুক্তরাজ্য পাঁচ বছরের জন্য তার হাউস বিল্ডিংয়ের লক্ষ্য পূরণ করে, তাহলে লন্ডনের ল্যাম্বেথের ভাড়াটিয়ারা মাসে প্রায় £250 ভালো হবে, যেখানে ম্যানচেস্টার এবং বার্মিংহামে যারা £40 এর বেশি সঞ্চয় দেখবে। প্ল্যানিং অ্যান্ড ডেভেলপমেন্ট কনসালটেন্সি লিচফিল্ডস পরামর্শ দেয় যে আমরা লক্ষ্যমাত্রা অর্জন করলে 2030-31 সালের মধ্যে অর্থনীতি প্রায় £9.6 বিলিয়ন বড় হবে। এটি একটি একক ট্যাক্স বাড়ানো ছাড়াই পাবলিক সার্ভিসের জন্য অতিরিক্ত রাজস্ব প্রায় £4bn পর্যন্ত হতে পারে।"
+      },
+      {
+        "original": "Stuart Ingham was director of the No 10 Policy Unit under Keir Starmer",
+        "bn": "স্টুয়ার্ট ইংহাম কেয়ার স্টারমারের অধীনে নং 10 পলিসি ইউনিটের পরিচালক ছিলেন"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Building a home now costs £76,000 more than it did in 2020.",
+      "The government must work with developers, revive social housing and unpick fussy regulations Labour’s 10-year plan is intended to create hope for the future.",
+      "In many areas it has succeeded, but there is no mention of Keir Starmer’s target to build 1.5m homes by the end of the parliament, or any housebuilding target at all."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Building a home now costs £76,000 more than it did in 2020."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The government must work with developers, revive social housing and unpick fussy regulations Labour’s 10-year plan is intended to create hope for the future."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "That’s unfortunate, because housebuilding remains the best hope the country has for growth and to reduce the cost of living."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Rather than downgrading its aspirations, the government needs to run at the target and tackle the policies that are hampering delivery."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Every young professional in a new flat is one not sharing houses built for families."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Building a home now costs £76,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulations",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-c905b27183",
+    "date": "2026-12-30",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+    "author": "Larry Elliott",
+    "publishedAt": "Wed, 30 Dec 2026 08:00:15 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real",
+        "bn": "AI-তে বিনিয়োগ বাড়তে থাকবে বা বুদবুদ ফেটে যাবে। জলবায়ু ঝুঁকির সাথে সাথে, একটি বিশ্বব্যাপী আর্থিক সংকটের হুমকিটি খুব বাস্তব"
+      },
+      {
+        "original": "Analysis: Five charts that underpin the UK economy in 2027",
+        "bn": "বিশ্লেষণ: পাঁচটি চার্ট যা 2027 সালে যুক্তরাজ্যের অর্থনীতির উপর ভিত্তি করে"
+      },
+      {
+        "original": "Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried.",
+        "bn": "ফেব্রুয়ারী মাসের শেষের দিকে যখন আমেরিকা ও ইসরাইল ইরানে হামলা চালায় তখন মন্দার বিপদের ঘণ্টা বাজে। যে কেউ মধ্যপ্রাচ্যের ইতিহাস সম্পর্কে কিছু জানত তারা তেলের ধাক্কার সম্ভাব্য অর্থনৈতিক পরিণতি বুঝতে পেরেছিল - এবং তাদের উদ্বিগ্ন হওয়ার প্রতিটি কারণ ছিল।"
+      },
+      {
+        "original": "The closure of the strait of Hormuz sent the price of crude soaring above $100 a barrel . In the past, a sustained price move of that sort has been enough to derail the global economy.",
+        "bn": "হরমুজ প্রণালী বন্ধ হয়ে যাওয়ায় অপরিশোধিত তেলের দাম প্রতি ব্যারেল 100 ডলারের উপরে উঠে গেছে। অতীতে, এই ধরণের একটি টেকসই মূল্য পরিবর্তন বিশ্ব অর্থনীতিকে লাইনচ্যুত করার জন্য যথেষ্ট ছিল।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Environment & Climate",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Investment in AI will continue to rise or the bubble will burst.",
+      "With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February.",
+      "Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Environment & Climate, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-8d2866da8d",
+    "date": "2026-12-30",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
+    "author": "Zoe Williams",
+    "publishedAt": "Wed, 30 Dec 2026 16:00:25 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on. And tolerance of hard times is waning",
+        "bn": "এনএইচএস থেকে শুরু করে বিদেশী যুদ্ধ পর্যন্ত সমস্ত বিষয়ে 14টি প্রশ্নের মানুষের উত্তর ছিল হতাশাবাদী - এবং বেশিরভাগই স্পট-অন। এবং কঠিন সময়ের সহনশীলতা হ্রাস পাচ্ছে"
+      },
+      {
+        "original": "In December 2025, the pollsters More in Common asked the British public to make predictions on 14 issues for the year ahead . They (or is that we?) were right about almost everything. The only wrong prediction was that the UK would enter a recession, which it did not – but in a way, it was the economy that made the mistake, rather than the crowd. The pessimistic answer tended to be the right one.",
+        "bn": "2025 সালের ডিসেম্বরে, পোলস্টার মোর ইন কমন ব্রিটিশ জনসাধারণকে আগামী বছরের জন্য 14টি বিষয়ে ভবিষ্যদ্বাণী করতে বলেছিল। তারা (বা এটা আমরা?) প্রায় সবকিছু সম্পর্কে সঠিক ছিল. একমাত্র ভুল ভবিষ্যদ্বাণীটি ছিল যে যুক্তরাজ্য মন্দায় প্রবেশ করবে, যা এটি করেনি - কিন্তু একটি উপায়ে, ভিড়ের পরিবর্তে অর্থনীতিই ভুল করেছিল। হতাশাবাদী উত্তরটি সঠিক হতে থাকে।"
+      },
+      {
+        "original": "Nearly two-thirds of people thought it likely that 2026 would see “violent riots and protests” in the UK – an easy starter, since that’s what happened in both of the previous years and few of the contributing factors had gone away. We still had a media ceaselessly fomenting panic about small boats and violent suspicion of refugees; there was still a resurgent far right creating ersatz grassroots vigilantes via Telegram accounts hundreds of miles away, cheer-led by have-a-go politicians and billionaires (and one billionaire in particular).",
+        "bn": "প্রায় দুই-তৃতীয়াংশ লোক মনে করেছিল যে সম্ভবত 2026 সালে যুক্তরাজ্যে \"হিংসাত্মক দাঙ্গা ও বিক্ষোভ\" দেখা যাবে - এটি একটি সহজ স্টার্টার, কারণ এটি আগের উভয় বছরেই ঘটেছে এবং অবদানকারী কিছু কারণ চলে গেছে। ছোট নৌকা এবং উদ্বাস্তুদের হিংসাত্মক সন্দেহ নিয়ে আতঙ্ক ছড়ানোর জন্য আমাদের কাছে এখনও একটা মিডিয়া ছিল; টেলিগ্রাম অ্যাকাউন্টের মাধ্যমে কয়েকশ মাইল দূরে ersatz তৃণমূলের ভিজিলান্টস তৈরি করে একটি পুনরুত্থান এখনও ছিল, যা রাজনীতিবিদ এবং বিলিয়নেয়ারদের (এবং বিশেষ করে একজন বিলিয়নিয়ার) দ্বারা পরিচালিত হয়েছিল।"
+      },
+      {
+        "original": "Zoe Williams is a Guardian columnist",
+        "bn": "জো উইলিয়ামস একজন গার্ডিয়ান কলামিস্ট"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on.",
+      "And tolerance of hard times is waning In December 2025, the pollsters More in Common asked the British public to make predictions on 14 issues for the year ahead .",
+      "They (or is that we?) were right about almost everything."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "resurgent",
+        "uccharon": "রিসার্জেন্ট (ri-SUR-juhnt)",
+        "pos": "adjective",
+        "bn": "পুনরুত্থিত / নতুন উদ্যমে জেগে ওঠা",
+        "en": "Increasing or reviving after a period of little activity.",
+        "synonyms": [
+          "reviving",
+          "rebounding",
+          "re-emerging",
+          "rising"
+        ],
+        "antonyms": [
+          "declining",
+          "dwindling",
+          "waning"
+        ],
+        "bcsRef": "38th & 45th BCS",
+        "example": "Resurgent manufacturing exports boosted fourth-quarter GDP."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Asked to forecast 2026, the British public were almost 100% correct."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "We demand better in 2027 | Zoe Williams."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "And tolerance of hard times is waning In December 2025, the pollsters More in Common asked the British public to make predictions on 14 issues for the year ahead ."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Nearly two-thirds of people thought it likely that 2026 would see “violent riots and protests” in the UK – an easy starter, since that’s what happened in both of the previous years and few of the contributing factors had gone away."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on. And tolerance of hard times is waning",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bangla-tribune-bn-e1f9192859",
+    "date": "2026-12-30",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 04:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiywRBVV95cUxOVkpZbWR4VF9yWVNKNkVoN0Y2X3lTNEJiN2Z0SlY0ODBwM3BYR1k4d1NvSnhjTklENVRxZUNudWxhVG5tSS1jV1dUeW9hRkliNE1ZSDZac1J2Wkdta05MdnBjZWNiTTNHX3JXWjNLMjY4bkQ3ZnBzWHdicWF2Tnl6ZXBacnFMTnBfUkV6SzhmNTdSTWVMUWh6NndnNzhOY09Yb2tUZHJpR1JOQWNXcEpjdmZqN01NVmlMaDZuTHRBMEZUdkx5a25DQzZmdWJzakhLQ1BwOWU3MVhZcjN0YmdpMk1NWlJhVzNDOVd0QnU0TkcxU0w0RE9LZ2xVUlBUaVRDVnRDeHl0YWdPcU96VGVyR0E4ZldWZ0tRMnU5TkRPNG5VTE4xeHZtUzUtbldWOG5qN0Q0dTRndFdKaVVIb3FOSEZ6ZHVoNDVveDNlb3lhUHhENUdVNUt1VVF3WmJOY2dqMS00d25yeHFHUHRDb1VWd1I3cUhFczR6TS1PQXJpWmRYSjRkQTVNbHc5MUFPSGhUWTdNbVRHZkprUW9yZVM4eTluSWctV2Y4bEpjQ1pTWEFPMFVDdWVLeFNBT2dqbk1pZW5ZcVNZREdtWUgzbzF1ZWZwTzFKOEk5UkpISVBsN0FpZXRxQUgyYWpTMDlnY0Y4d2Q4WHJaMkZGZl9HUEVXQ2pocUdCeG1aeWFpS1ROT01xakdEZnFXMVZoNnB4VUpPSU13TldkMWc4ampwWFlkWldvQ09UUG9Ic3RPRElCZThtLXktc3N3N1RyNNIB0ARBVV95cUxOd29Ram83QVRYTWZVZUxjUzB6Sk93NFYxRjVNVFNHeDdLbUJkUTVqVEt0UG0yMlNNNmpGYjlnOTh4bFBOaUNaZWhYVVZia01xWlpnMVZPMFNad0NNVG0xR0VaMDU0Mk00WVhlSlJFTGFIU1BGY0RoTVVWQVZBR2ZmY3pVUkNUUkVkcnkyZnJWYWJMSk9NY1pSYlYxQ1g1VjB5NXp2aWgzN2QzUmNqZGpCTnVtZjNjcWhwc0JwREpFSEZTakFGSE5hWlp4MDQ0ekw4RGQwck9MRHZoQlVWcGpUOGRkdUZOVm9WaFlRUkRscF9GVVNKWUYtQS1Fbmd5emZ1VUNFdUNfUGd2S0gyYzFjTkNuMVd2OFRPOGVtWExXYm5VWlREZmFJM0w4QXlnOHdubUZGYnBWSzIyZ2x5ZUE3YXMzeDNqbExWcGsyRnJ2ODNPc3FpRlliV1laV1VsdWFubTZqWUhFdkVDc0I3bXRjbjhqMzFiUER3Z3ZpRFhEaWFpVU45S3hNT3ZOaDIzcnU0TDkwVDRvWTBNbjlJQmpzai1GYjFJSTVwd09FTXA0cy10U3oxVF90S2R5RFlYUUthNnUtYXNwM2hSR2czZWo2X0lSMWhmT2lHRmNZUmh4SVUtZUFWbVhQcDM0VHFxbW1relRjN0JneFlsajVlbmdtY05kZDlIamo1QlozZ3lSR3V5V05XN3FKNVA2d1I1YWZIT1VNVW55Nzk0UkVfMGEzVk1qNXFQY3lyamhyQk1fVU14ckVXUmxoUU9vMlVUYWs2?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি Bangla Tribune",
+        "bn": "খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি Bangla Tribune"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি Bangla Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bangla-tribune-bn-7684aea0d2",
+    "date": "2026-12-30",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 06:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOQ0w1bVZjTzJpanl6RTBBaWNBcnZZd2lvWGtLV0dDd1lESWN1Y0ZxTWRwTVN2b05xdWpXbFpGdURSVE9kamo5X3dGNTVLLXYxeDZVSzRQb21FdnNKTUpKZkRyLWdMOVZwUVp6T0R4OHl2Vl9GYkNOV1E4V3ZkYW5ISTZra3JjUmV1VXZhODBYRS1qWV9HNUZGUHdEckN5QUcxZjdHcmlDVENXU3l6NWtrX20xdU4wdjVwR2ZMLWtyUWNhMVBkcFpPRVNqLXFrZC0yYmZQTmpGUDBOVEFHMWtOMkhuTGcwNUpxVkdCbWwyd2Fmb0hxNVhUZUlseHRqQVVaS1lLWW5URlRFRVBRVWRJSlB1ZDhXdDU2WkFkbnlZR2w1WXpKamNNMzZIU08xQ2N1dGFJSjBkaG81ajZlNldFbFlRLVd2d2l1bUo2MlQwZk9UTHVRVUZqRkJZUkNZWEdzYkFHd1ljVnhaTDhkY3oyd09aQ2xPQVZ2UnAyZlJwaUY0d19qTUx0YmNwWFVBTzNlZDdSbUt5eXdqR25Ya2hHUERqMzU3QWZ4TTBxSGpCUVhQUW12aDNQMEE2dDUtdXNvU080T1VUZTRjMFJBSzY0SW1aU2VxcFkteVhvQmROUzRwVTQ2eHZ1elVxSnFwYVJiRHE4QkdvbndiMl9HRHFpV01UaUw2RkVLX2RHSlFjcHFyTmdscnNRZUdiUjE0TWpNRFQyeGFKS0NOb01nVmV0MFIxSEw0Sk5aVHJ4UnJ5OEhTd9IBxwRBVV95cUxOUGN4WlRNeHFVeHh0MUtBT2R5cHdrSUtPT3VCWDdxNkNDQ3hVTGNuVkJyeklmMnBoVXI4Y0Rxajd6SnJDRDE5emwtYXdOZ0VDRHQwb19GU0pYQ1c5cV83ZlpzZGFiQi1SXzU5Nk5LZXhYTHgwOWRWZXNqYzNqaWNPTVk4em5VV1d1akFsRHNPc3ZyazA5LWd3YXJTSjlFUUdOVWh5ZlREdkllZDAxTVVISkpNZ0RLUVlOMHdySTBUNGtSMmIwZkdjQXRsSVpRSEJQSkJzMExpVkNMSVN5NGE0aDJxZ2xMVktSNEZWcy1Nc2V3WUNROWF1LU5RalF4Qm00dTA1T2RkZ3FTZU1ySjBsWFNQeEZCazZrZnVrZmJacFB3MU01RWY2WXBxU0RaT2E0d1NENkxhVzJCdWNBV2tOZ0pHNUN2VE5PbTlMdmVUSVJ6c182X3czZTRqZlFxODY5N2NpSWRBV0U0QmtxVUxVVEdzbWc0ZHBySmhEZW9ESFlDUS1QbnRkdF9EM0JuQ0JtNUJhdXA3Tl9ic0c5clZtT19qb2VKQWl6RlFGMWlJU3BkbVNsTzIxNUd4UWxnb1NWNzI5aEhSOHRkMGZXdF8xTDVsLTR3UmVpNzVKVjNmeWdJMV9Xa0dYeThka2xOelF5V1M1X1BIOTJ4MUhiWDZHRFpSYzJMZG5yeUItMDFjeDFablpDWmlwa0lLY0JEaXR3QzEya3JlZ1ZVV0FZdVNRc0JGOW1rV3NXVUtIRXRSdkZQU1BxOGlZ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক Bangla Tribune",
+        "bn": "খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক Bangla Tribune"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক Bangla Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"খালেদা জিয়া: জীবনে ও প্রস্থানে ঐক্যের এক প্রতীক\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "nyt-opinion-7ae136de75",
+    "date": "2026-12-30",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "What My Phone Will Never Know About Me",
+    "author": "Jon Methven",
+    "publishedAt": "Wed, 30 Dec 2026 14:47:43 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.",
+        "bn": "উবার জানে আমি কোথায় গিয়েছিলাম। Spotify জানে আমি কি শুনেছি। শ্রুতিমধু জানে কতটা পড়েছি। কিন্তু তাদের কেউই তা পায় না যা সত্যিই বছরটিকে সার্থক করেছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Spotify knows what I listened to.",
+      "Audible knows how much I read.",
+      "But none of them get what really made the year worthwhile."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"What My Phone Will Never Know About Me\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"What My Phone Will Never Know About Me\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"What My Phone Will Never Know About Me\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-823655e847",
+    "date": "2026-12-30",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+    "author": "Ben Rhodes",
+    "publishedAt": "Wed, 30 Dec 2026 21:11:36 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.",
+        "bn": "প্রেসিডেন্ট ইরান এবং কিউবাকে স্থায়ী শত্রু হিসাবে বিবেচনা করার জন্য আমেরিকান প্ররোচনা অনুসরণ করেছেন, ওয়াশিংটনের পুরানো স্কোর স্থির করার জন্য যুদ্ধ শুরু করেছেন।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-0752427a7b",
+    "date": "2026-12-30",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "This May Be the Year of an Intelligence Explosion. Then What?",
+    "author": "David Wallace-Wells",
+    "publishedAt": "Wed, 30 Dec 2026 21:51:35 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/30/opinion/ai-2027.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "A handful of ideas at the start of what will be a very interesting year.",
+        "bn": "একটি খুব আকর্ষণীয় বছর কি হবে শুরুতে ধারণা একটি মুষ্টিমেয়."
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "A handful of ideas at the start of what will be a very interesting year."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"This May Be the Year of an Intelligence Explosion. Then What?\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"This May Be the Year of an Intelligence Explosion. Then What?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"This May Be the Year of an Intelligence Explosion. Then What?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "A handful of ideas at the start of what will be a very interesting year.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "inqilab-bn-5bd42f27a6",
+    "date": "2026-12-30",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "জনগণের ঐক্যই জাতির মূল শক্তি",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 18:01:09 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mVXBsdHlQQ2Y0Sk1lRlhMSGpXMFlIUi1jckh0bWs1MjhrRXQ2czhzRzR1UzdVVHFDTjIwdU5VbklGTXQydl85QUhqT3hWbVlCTlE5V0wzNVY3VFQ2LXc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "জনগণের ঐক্যই জাতির মূল শক্তি দৈনিক ইনকিলাব",
+        "bn": "জনগণের ঐক্যই জাতির মূল শক্তি দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): জনগণের ঐক্যই জাতির মূল শক্তি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "জনগণের ঐক্যই জাতির মূল শক্তি দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"জনগণের ঐক্যই জাতির মূল শক্তি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"জনগণের ঐক্যই জাতির মূল শক্তি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bbc-world-80a53c2708",
+    "date": "2026-12-30",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 18:49:24 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+        "bn": "দুই সম্ভাব্য রাষ্ট্রপতি প্রতিযোগীকে হতাশাগ্রস্ত রিপাবলিকান ভিত্তির সাথে ট্রাম্পের উত্তরাধিকার-সংজ্ঞায়িত উচ্চাকাঙ্ক্ষার ভারসাম্য বজায় রাখতে হবে।"
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-2320c34742",
+    "date": "2026-12-30",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 16:12:12 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+        "bn": "হাভানায় মার্কিন সামরিক বাহিনী একটি শিপইয়ার্ডে হামলা চালানোর দুই দিন পর কিউবার প্রেসিডেন্ট একটি প্রতিবাদী নোটে আঘাত করেছেন।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Cuba 'will not kneel before the empire', President Díaz-Canel says\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Cuba 'will not kneel before the empire', President Díaz-Canel says\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Cuba 'will not kneel before the empire', President Díaz-Canel says\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-55aab9096a",
+    "date": "2026-12-30",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 21:03:27 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "bn": "নববর্ষের যুদ্ধবিরতি, যা 1 জানুয়ারি সন্ধ্যা পর্যন্ত বহাল থাকবে, উভয় পক্ষের মারাত্মক স্ট্রাইক অনুসরণ করে।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Second 48-hour ceasefire between Ukraine and Russia takes effect\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Second 48-hour ceasefire between Ukraine and Russia takes effect\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Second 48-hour ceasefire between Ukraine and Russia takes effect\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-01893d923e",
+    "date": "2026-12-30",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "In Lebanon’s capital, one crisis bleeds into the next",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 19:59:29 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+        "bn": "আলী হাসেম একটা শান্ত সন্ধ্যার আশায় ছিলেন। যে বিশৃঙ্খলা দেখা দিয়েছে লেবানন দেশকে হাইলাইট করেছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Ali Hashem was hoping for a quiet evening.",
+      "The chaos that unfolded highlighted the country Lebanon has turned into."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"In Lebanon’s capital, one crisis bleeds into the next\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The chaos that unfolded highlighted the country Lebanon has turned into."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"In Lebanon’s capital, one crisis bleeds into the next\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"In Lebanon’s capital, one crisis bleeds into the next\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-e6049bb0e1",
+    "date": "2026-12-30",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Greece to enforce social media ban for under-15s from January 1",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 20:35:04 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Greece to enforce social media ban for under-15s from January 1\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Greece to enforce social media ban for under-15s from January 1."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Greece to enforce social media ban for under-15s from January 1\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Greece to enforce social media ban for under-15s from January 1\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-c6b4e97114",
+    "date": "2026-12-30",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 20:40:36 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Israeli strike in Tripoli marks first attack in northern Lebanon since June\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Israeli strike in Tripoli marks first attack in northern Lebanon since June."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Israeli strike in Tripoli marks first attack in northern Lebanon since June\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Israeli strike in Tripoli marks first attack in northern Lebanon since June\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "ittefaq-bn-b5b2cc2b1f",
     "date": "2026-12-30",
     "newspaperId": "ittefaq-bn",
