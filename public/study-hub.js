@@ -267,7 +267,7 @@
           const pct = Math.min(100, Math.round((masteredCount / Math.max(1, estTotal)) * 100));
           return `
             <div class="subject-card ${isLive ? '' : 'upcoming'}" data-subjid="${esc(s.id)}" data-live="${isLive ? '1' : '0'}">
-              <img class="subj-banner" src="/subject-art/${esc(s.id)}.svg" alt="" width="640" height="200" loading="lazy">
+              <img class="subj-banner" src="/subject-art/${esc(s.id)}.svg" alt="" width="640" height="280" loading="lazy">
               <div class="track-head">
                 <span class="region-pill">${esc(s.group)}</span>
                 <span class="bcs-tag">${esc(s.marks || '✓ Live')} ${masteredCount ? '• ' + masteredCount + ' Done' : ''}</span>
