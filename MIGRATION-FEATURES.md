@@ -14,7 +14,7 @@ Headless Chrome-e, Supabase ar translate **nokol (mock)** kore. Ashol database-e
 |---|---|
 | Shob view khole, protita dhoroner control-e ek bar click, purono app-er pashe | Notun kono error nai |
 | Sign in, exam shuru, submit, result save, Mistake Bank, profile, admin panel | Pass, purono app-er motoi |
-| Search dropdown, settings popup, back button, `#vocab` type link, theme ar font mone rakha | Pass |
+| Search dropdown, settings popup, back button, purono `#vocab` link, theme ar font mone rakha | Pass |
 | Note save kore reload, editorial list ar reader | Pass |
 | Offline reload (ek bar visit-er por) | Home, Subject Care, vocabulary, About khole. Je question bank age khola hoy nai, sheta internet chara ashe na |
 | Mobile, tablet, desktop dark: pashe ber hoye jawa | Nai (screenshot shudhu mobile ar desktop dark dekha hoyeche) |
@@ -30,8 +30,8 @@ Niche-r tick na-dewa line mane **alada kore hat-e jachai hoy nai**, vanga bole n
 - [ ] Sidebar: collapsible group, khola group mone rakha, protita item-er count badge
 - [ ] Editorial page-e sidebar-e date list ar region / paper / category filter
 - [ ] Mobile: drawer menu, bottom nav, quick login / sign up banner
-- [ ] URL-e view (`#exam-archive`), back / forward, sub-page-eo back kaj kora
-- [x] Reload ba logo click-e Home, sidebar group bondho
+- [x] Protita view-er nijer URL (`/exam-archive/`), reload-e ek-i page ar sub-page (subject book, viva session, higher-study track), back / forward. Purono `#view` link-o chole. Sub-page-er alada URL nai (porer dhap, SEO-r sathe)
+- [x] Logo click-e Home; reload-e je page-e chilen shetai
 - [x] Footer (Install App, link, সরকারি ওয়েবসাইট), go-to-top button
 - [x] 4-ta theme, pochondo mone rakha
 - [x] Font size 3 dhap

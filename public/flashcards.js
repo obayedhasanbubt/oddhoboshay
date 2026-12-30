@@ -112,7 +112,7 @@
     let cards = [];
 
     if (deckId === 'constitution') {
-      const cat = await fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
+      const cat = await fetch(`/data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
       (cat.constitutionQuickSheet || []).forEach((c, i) => {
         cards.push({
           id: `const_qs_${i}`,
@@ -124,7 +124,7 @@
         });
       });
       try {
-        const bd = await fetch(`./data/study/gk-bd-constitution.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
+        const bd = await fetch(`/data/study/gk-bd-constitution.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
         (bd.topics || []).forEach((t, ti) => {
           (t.formulas || []).forEach((f, fi) => {
             if (typeof f === 'string') return;
@@ -151,7 +151,7 @@
         { file: 'eee-electronics.json', label: 'EEE Electronics' }
       ];
       const loaded = await Promise.all(files.map(f =>
-        fetch(`./data/study/${f.file}?v=${ASSET_VER}`, { cache: 'no-cache' })
+        fetch(`/data/study/${f.file}?v=${ASSET_VER}`, { cache: 'no-cache' })
           .then(r => r.json()).then(data => ({ data, label: f.label })).catch(() => null)
       ));
       loaded.filter(Boolean).forEach(({ data, label }) => {
@@ -172,7 +172,7 @@
       });
       cards = shuffle(cards).slice(0, 120);
     } else if (deckId === 'vocab') {
-      const dict = await fetch(`./data/dictionary.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
+      const dict = await fetch(`/data/dictionary.json?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
       cards = Object.entries(dict).map(([word, d]) => ({
         id: `voc_${word}`,
         front: word.charAt(0).toUpperCase() + word.slice(1),

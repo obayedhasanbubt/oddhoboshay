@@ -101,7 +101,7 @@
 
   async function ensureIndex() {
     if (hs.index) return hs.index;
-    const res = await fetch(`./data/higher-study/index.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/higher-study/index.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     hs.index = await res.json();
     return hs.index;
   }
@@ -111,7 +111,7 @@
     const idx = await ensureIndex();
     const meta = (idx.tracks || []).find(t => t.id === trackId);
     if (!meta) return null;
-    const res = await fetch(`./data/higher-study/${meta.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/higher-study/${meta.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
     const data = await res.json();
     hs.tracksCache[trackId] = data;
     return data;
@@ -134,7 +134,7 @@
     const sids = Array.isArray(track.megaSources) ? track.megaSources : [];
     await Promise.all(sids.map(async (sid) => {
       try {
-        const res = await fetch(`./data/study/mcqs/${sid}.json?v=${ASSET_VER}`);
+        const res = await fetch(`/data/study/mcqs/${sid}.json?v=${ASSET_VER}`);
         if (!res.ok) return;
         const data = await res.json();
         const shortName = String(data.name || sid).split('(')[0].trim();
@@ -279,7 +279,7 @@
         hs.omrAnswers = {};
         hs.omrSubmitted = false;
         try {
-          history.pushState({ view: 'higher-study', sub: 'hs-track', trackId: hs.activeTrackId }, '', '#higher-study');
+          appHistory.pushState({ view: 'higher-study', sub: 'hs-track', trackId: hs.activeTrackId }, '', '/higher-study/');
         } catch {}
         render();
       });

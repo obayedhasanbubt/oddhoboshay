@@ -2465,11 +2465,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+      const res = await fetch(`/data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch(`./data/study/banks-index.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+      const res = await fetch(`/data/study/banks-index.json?v=${ASSET_VER}`, { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -2496,8 +2496,8 @@
         let data = cloud.subjectMcqCache[s.id];
         if (!data) {
           // Ultra-fast compact MCQ-only bundle (~15x smaller than full textbook JSON!)
-          let res = await fetch(`./data/study/mcqs/${s.id}.json?v=${ASSET_VER}`);
-          if (!res.ok) res = await fetch(`./data/study/${s.file}?v=${ASSET_VER}`);
+          let res = await fetch(`/data/study/mcqs/${s.id}.json?v=${ASSET_VER}`);
+          if (!res.ok) res = await fetch(`/data/study/${s.file}?v=${ASSET_VER}`);
           data = await res.json();
           cloud.subjectMcqCache[s.id] = data;
         }

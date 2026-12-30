@@ -25,7 +25,7 @@
       if (changed) {
         const cleanSearch = url.searchParams.toString();
         const nextUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
-        history.replaceState(null, '', nextUrl);
+        appHistory.replaceState(null, '', nextUrl);
       }
     } catch {}
   })();
@@ -506,7 +506,7 @@
 
     sState.indexingPromise = (async () => {
       try {
-        const res = await fetch(`./data/study/search-index.json?v=${ASSET_VER}`);
+        const res = await fetch(`/data/study/search-index.json?v=${ASSET_VER}`);
         const data = await res.json();
         sState.searchIndex = {
           chapters: (data.chapters || []).map(c => ({
@@ -537,7 +537,7 @@
     try {
       let bundle = sState.mcqBundleCache[liteMcq.sid];
       if (!bundle) {
-        const res = await fetch(`./data/study/mcqs/${liteMcq.sid}.json?v=${ASSET_VER}`);
+        const res = await fetch(`/data/study/mcqs/${liteMcq.sid}.json?v=${ASSET_VER}`);
         bundle = await res.json();
         sState.mcqBundleCache[liteMcq.sid] = bundle;
       }

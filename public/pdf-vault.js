@@ -24,8 +24,8 @@
   const MAX_MCQS_PER_DOC = 500;
   const MAX_JSON_IMPORT_BYTES = 2 * 1024 * 1024;
   // Self-hosted same-origin Mozilla PDF.js (v3.11.174) — 0 external CDN risk & 100% CSP-compliant!
-  const PDFJS_LOCAL = `./vendor/pdfjs/pdf.min.js?v=${ASSET_VER}`;
-  const PDFJS_WORKER_LOCAL = `./vendor/pdfjs/pdf.worker.min.js?v=${ASSET_VER}`;
+  const PDFJS_LOCAL = `/vendor/pdfjs/pdf.min.js?v=${ASSET_VER}`;
+  const PDFJS_WORKER_LOCAL = `/vendor/pdfjs/pdf.worker.min.js?v=${ASSET_VER}`;
 
   // ==================== 7-LAYER CYBER SECURITY HELPERS ====================
   function sanitizeUntrustedText(raw, maxLen = 2000) {

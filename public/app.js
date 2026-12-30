@@ -314,14 +314,14 @@ async function loadArticlesForDate(dateParam) {
     const all = [];
     for (const d of state.dates) {
       try {
-        const res = await fetch(`./data/archive/${d.date}.json`);
+        const res = await fetch(`/data/archive/${d.date}.json`);
         if (res.ok) all.push(...(await res.json()));
       } catch {}
     }
     return applyArticleOverrides(all);
   }
 
-  const res = await fetch(`./data/archive/${dateParam}.json`);
+  const res = await fetch(`/data/archive/${dateParam}.json`);
   if (!res.ok) return [];
   return applyArticleOverrides(await res.json());
 }
@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v69', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v69', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v69', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v69', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v69', { cache: 'no-cache' })
+        fetch('/data/manifest.json?v=20261229v69', { cache: 'no-cache' }),
+        fetch('/data/blueprint.json?v=20261229v69', { cache: 'no-cache' }),
+        fetch('/data/dictionary.json?v=20261229v69', { cache: 'no-cache' }),
+        fetch('/data/spelling.json?v=20261229v69', { cache: 'no-cache' }),
+        fetch('/data/current-affairs.json?v=20261229v69', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1356,16 +1356,37 @@ function openSettingsModal() {
     : 'No Gemini key set yet (all free features still active).';
 }
 
+// One real URL per view: "/" is Home, "/about/" is About.
+const viewExists = (name) => !!name && !!document.getElementById(`view-${name}`);
+const viewPath = (name) => (name === 'home' ? '/' : `/${name}/`);
+const viewFromPath = () => {
+  const name = window.location.pathname.replace(/^\/+|\/+$/g, '');
+  return viewExists(name) ? name : 'home';
+};
+// Old "#view" links keep working
+const viewFromHash = () => {
+  const name = window.location.hash.replace(/^#/, '').trim();
+  return viewExists(name) ? name : '';
+};
+// The browser's own history methods, not the ones Next.js wraps: the wrapped ones stamp
+// every entry with the route it was loaded on, and Back would then redraw the wrong page.
+const appHistory = {
+  pushState: (...args) => History.prototype.pushState.apply(window.history, args),
+  replaceState: (...args) => History.prototype.replaceState.apply(window.history, args)
+};
+// Read now, before anything rewrites it: the sub-page that was open before a reload
+const reloadState = window.history.state;
+
 function switchView(viewName, opts = {}) {
   state.activeView = viewName;
   try {
     sessionStorage.setItem('bcs_hub_active_view', viewName);
-    const nextHash = `#${viewName}`;
+    const nextPath = viewPath(viewName);
     if (!opts.fromPopstate) {
       if (opts.replace) {
-        history.replaceState({ view: viewName }, '', nextHash);
-      } else if (window.location.hash !== nextHash || history.state?.sub) {
-        history.pushState({ view: viewName }, '', nextHash);
+        appHistory.replaceState({ view: viewName }, '', nextPath);
+      } else if (window.location.pathname !== nextPath || history.state?.sub) {
+        appHistory.pushState({ view: viewName }, '', nextPath);
       }
     }
   } catch {}
@@ -1410,7 +1431,11 @@ function switchView(viewName, opts = {}) {
 }
 
 // Keep browser Back/Forward strictly inside the SPA!
+// Capture phase + stopImmediatePropagation: the Next.js router must not also react,
+// or it swaps in fresh markup over the running app.
 window.addEventListener('popstate', (e) => {
+  e.stopImmediatePropagation();
+  if (!e.state && !viewFromHash()) return; // in-page anchor such as the skip link
   // Close open slide-over drawer or modal cleanly before navigating
   const srcDrawer = document.getElementById('sourceRefDrawer');
   if (srcDrawer && !srcDrawer.classList.contains('hidden')) {
@@ -1433,8 +1458,7 @@ window.addEventListener('popstate', (e) => {
   }
 
   const st = e.state || {};
-  const fromHash = (window.location.hash || '').replace(/^#/, '').trim();
-  const targetView = st.view || fromHash || 'home';
+  const targetView = st.view || viewFromHash() || viewFromPath();
 
   switchView(targetView, { fromPopstate: true });
   if (targetView === 'subject-care' && window.StudyHub?.restoreFromHistory) {
@@ -1452,7 +1476,7 @@ window.addEventListener('popstate', (e) => {
   } else if (targetView === 'ielts-hub' && window.IeltsHub?.restoreFromHistory) {
     window.IeltsHub.restoreFromHistory(st);
   }
-});
+}, true);
 
 // Wire Global Events
 $$('.nav-item').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
@@ -1698,7 +1722,7 @@ window.BCSApp = {
   }
 };
 
-init();
+const appReady = init();
 
 // Prevent browser password-manager autofill into search box
 (function protectSearchBox() {
@@ -1722,33 +1746,25 @@ window.addEventListener('DOMContentLoaded', () => {
   if (pvBadge && window.PdfVaultHub?.getVaultSummary) {
     pvBadge.textContent = String(window.PdfVaultHub.getVaultSummary().count || 0);
   }
-  const navEntry = performance.getEntriesByType?.('navigation')?.[0];
-  const isReload = navEntry?.type === 'reload' || (performance.navigation && performance.navigation.type === 1);
-  let forceProfile = false;
-  try {
-    if (sessionStorage.getItem('oddhoboshay_force_profile') === '1') {
-      forceProfile = true;
-      sessionStorage.removeItem('oddhoboshay_force_profile');
+  // A reload stays on the same page, and on the same sub-page (subject book, viva session...)
+  const view = viewFromHash() || viewFromPath();
+  // drop the router's own "__..." keys before writing the state back
+  const sub = reloadState?.view === view && reloadState.sub
+    ? Object.fromEntries(Object.entries(reloadState).filter(([key]) => !key.startsWith('__')))
+    : null;
+  // Home keeps the router's state as it is
+  if (view !== 'home' || window.location.hash) {
+    try { appHistory.replaceState(sub || { view }, '', viewPath(view)); } catch {}
+  }
+  if (view === 'home') return;
+  // Draw the page only once the data is in, or it renders empty
+  appReady.then(() => {
+    if (window.location.pathname !== viewPath(view)) return; // the user already moved on
+    if (sub) {
+      try { appHistory.replaceState(sub, '', viewPath(view)); } catch {}
+      window.dispatchEvent(new PopStateEvent('popstate', { state: sub }));
+    } else {
+      document.querySelector(`.nav-item[data-view="${view}"]`)?.click();
     }
-  } catch {}
-
-  if (forceProfile || isReload) {
-    if (window.StudyTools?.collapseAllGroups) window.StudyTools.collapseAllGroups(true);
-    try { history.replaceState({ view: 'home' }, '', '#home'); } catch {}
-    const homeBtn = document.querySelector('.nav-item[data-view="home"]');
-    if (homeBtn) homeBtn.click();
-    return;
-  }
-
-  const fromHash = (window.location.hash || '').replace(/^#/, '').trim();
-  let savedView = fromHash;
-  if (!savedView) {
-    try { savedView = sessionStorage.getItem('bcs_hub_active_view') || ''; } catch {}
-  }
-  const initialView = savedView || 'home';
-  try { history.replaceState({ view: initialView }, '', `#${initialView}`); } catch {}
-  if (savedView && savedView !== 'home') {
-    const btn = document.querySelector(`.nav-item[data-view="${savedView}"]`);
-    if (btn) btn.click();
-  }
+  });
 });

@@ -127,7 +127,7 @@ self.addEventListener('fetch', (event) => {
         }
         return res;
       }).catch(async () => {
-        const cached = await caches.match(req);
+        const cached = await caches.match(req, { ignoreSearch: req.mode === 'navigate' });
         if (cached) return cached;
         if (req.mode === 'navigate') {
           return (await caches.match('./index.html')) || caches.match('./');

@@ -34,6 +34,8 @@ const assets = readdirSync(join('out', '_next', 'static'), { recursive: true })
 // Today's editorials, so the news pages also open offline after one visit
 const { today } = JSON.parse(readFileSync(join('out', 'data', 'manifest.json'), 'utf8'));
 assets.push(`./data/archive/${today}.json`);
+// every page, so a reload on any of them works offline
+assets.push(...pages.map(p => p.replaceAll('\\', '/')).filter(p => /^[a-z-]+\/index\.html$/.test(p)).map(p => `./${p.slice(0, -10)}`));
 const swPath = join('out', 'sw.js');
 const build = createHash('sha256').update(assets.join()).digest('hex').slice(0, 8);
 const sw = readFileSync(swPath, 'utf8')

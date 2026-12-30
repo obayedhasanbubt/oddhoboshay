@@ -1287,7 +1287,7 @@
   // ==================== TAB 3 & 4: MS OFFICE PRACTICAL ACADEMY ====================
   async function ensureCoursesLoaded() {
     if (tl.courses) return tl.courses;
-    const res = await fetch(`./data/study/ms-office-courses.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/study/ms-office-courses.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     tl.courses = await res.json();
     return tl.courses;
   }

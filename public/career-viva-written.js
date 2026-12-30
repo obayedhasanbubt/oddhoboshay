@@ -88,21 +88,21 @@
 
   async function ensureCareer() {
     if (st.careerData) return st.careerData;
-    const res = await fetch(`./data/career-guide.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/career-guide.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     st.careerData = await res.json();
     return st.careerData;
   }
 
   async function ensureViva() {
     if (st.vivaData) return st.vivaData;
-    const res = await fetch(`./data/viva-hub.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/viva-hub.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     st.vivaData = await res.json();
     return st.vivaData;
   }
 
   async function ensureWritten() {
     if (st.writtenData) return st.writtenData;
-    const res = await fetch(`./data/written-archive.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/written-archive.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     st.writtenData = await res.json();
     if (st.writtenData.papers?.length && !st.writtenData.papers.some(p => p.id === st.activePaperId)) {
       st.activePaperId = st.writtenData.papers[0].id;
@@ -112,7 +112,7 @@
 
   async function ensureCatalog() {
     if (st.catalogData) return st.catalogData;
-    const res = await fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     st.catalogData = await res.json();
     return st.catalogData;
   }
@@ -560,7 +560,7 @@
       const open = () => {
         st.activeAgencyId = card.dataset.aid;
         try {
-          history.pushState({ view: 'career-guide', sub: 'agency-detail', agencyId: st.activeAgencyId }, '', '#career-guide');
+          appHistory.pushState({ view: 'career-guide', sub: 'agency-detail', agencyId: st.activeAgencyId }, '', '/career-guide/');
         } catch {}
         renderAgenciesTab(body, data);
         body.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -823,7 +823,7 @@
         st.activeSessionId = btn.dataset.sid;
         st.vivaMode = 'read';
         try {
-          history.pushState({ view: 'viva-hub', sub: 'viva-session', sessionId: st.activeSessionId }, '', '#viva-hub');
+          appHistory.pushState({ view: 'viva-hub', sub: 'viva-session', sessionId: st.activeSessionId }, '', '/viva-hub/');
         } catch {}
         renderViva();
       });
@@ -838,7 +838,7 @@
         st.mockRetry = 0;
         st.mockDone = false;
         try {
-          history.pushState({ view: 'viva-hub', sub: 'viva-session', sessionId: st.activeSessionId }, '', '#viva-hub');
+          appHistory.pushState({ view: 'viva-hub', sub: 'viva-session', sessionId: st.activeSessionId }, '', '/viva-hub/');
         } catch {}
         startMockTimer();
         renderViva();
@@ -1123,7 +1123,7 @@
 
     if (!st.subjectWrittenCache[activeMeta.id]) {
       body.innerHTML = `<div class="pro-loader-box bn-text"><span class="pro-spinner"></span><span>${esc(activeMeta.name)} লিখিত সমাধান প্রস্তুত হচ্ছে...</span></div>`;
-      const mod = await fetch(`./data/study/${activeMeta.file}?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
+      const mod = await fetch(`/data/study/${activeMeta.file}?v=${ASSET_VER}`, { cache: 'no-cache' }).then(r => r.json());
       const items = [];
       (mod.topics || []).forEach((t, ti) => {
         (t.written || []).forEach((w, wi) => {

@@ -351,7 +351,10 @@ async function handleApi(req, res, urlObj) {
 function serveStatic(req, res, urlObj) {
   let reqPath = urlObj.pathname === '/' ? '/index.html' : urlObj.pathname;
   const safePath = path.normalize(reqPath).replace(/^(\.\.[/\\])+/, '');
-  const fullPath = path.join(PUBLIC_DIR, safePath);
+  let fullPath = path.join(PUBLIC_DIR, safePath);
+  // /about/ is a folder with its own index.html
+  const pageIndex = path.join(fullPath, 'index.html');
+  if (fullPath.startsWith(PUBLIC_DIR) && fs.existsSync(pageIndex)) fullPath = pageIndex;
 
   if (!fullPath.startsWith(PUBLIC_DIR) || !fs.existsSync(fullPath) || fs.statSync(fullPath).isDirectory()) {
     const fallback = path.join(PUBLIC_DIR, 'index.html');

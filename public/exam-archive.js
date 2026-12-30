@@ -342,10 +342,10 @@
 
     ar.loading = true;
     ar.loadPromise = (async () => {
-      const idxRes = await fetch(`./data/study/banks-index.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+      const idxRes = await fetch(`/data/study/banks-index.json?v=${ASSET_VER}`, { cache: 'no-cache' });
       const idx = await idxRes.json();
       const bankDatas = await Promise.all((idx.banks || []).map(async (b) => {
-        const r = await fetch(`./data/study/${b.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
+        const r = await fetch(`/data/study/${b.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
         const d = await r.json();
         return { meta: b, data: d };
       }));

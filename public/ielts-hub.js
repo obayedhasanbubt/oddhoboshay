@@ -233,14 +233,14 @@
 
   async function ensureSeriesLoaded() {
     if (ih.seriesData) return ih.seriesData;
-    const res = await fetch(`./data/ielts/series-tests.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/ielts/series-tests.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     ih.seriesData = await res.json();
     return ih.seriesData;
   }
 
   async function ensureVocabLoaded() {
     if (ih.vocabData) return ih.vocabData;
-    const res = await fetch(`./data/ielts/vocab-master.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+    const res = await fetch(`/data/ielts/vocab-master.json?v=${ASSET_VER}`, { cache: 'no-cache' });
     ih.vocabData = await res.json();
     return ih.vocabData;
   }

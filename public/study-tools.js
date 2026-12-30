@@ -56,12 +56,10 @@
     const doRefresh = () => {
       brand.style.opacity = '0.75';
       try {
-        sessionStorage.setItem('oddhoboshay_force_profile', '1');
         sessionStorage.setItem('bcs_hub_active_view', 'home');
-        history.replaceState(null, '', window.location.pathname + window.location.search + '#home');
       } catch {}
       notify('অধ্যবসায় রিফ্রেশ হচ্ছে — হোম পেজ খোলা হচ্ছে...');
-      setTimeout(() => window.location.reload(), 120);
+      setTimeout(() => window.location.assign('/'), 120);
     };
     brand.addEventListener('click', doRefresh);
     brand.addEventListener('keydown', (e) => {
@@ -449,14 +447,14 @@
 
   async function ensureAllSubjectsForTracker() {
     if (!trackerCache.catalog) {
-      const res = await fetch(`./data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
+      const res = await fetch(`/data/study/catalog.json?v=${ASSET_VER}`, { cache: 'no-cache' });
       trackerCache.catalog = await res.json();
     }
     const missing = trackerCache.catalog.subjects.filter(s => s.status === 'live' && !trackerCache.subjectsData[s.id]);
     if (missing.length > 0) {
       await Promise.all(missing.map(async s => {
         try {
-          const r = await fetch(`./data/study/${s.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
+          const r = await fetch(`/data/study/${s.file}?v=${ASSET_VER}`, { cache: 'no-cache' });
           trackerCache.subjectsData[s.id] = await r.json();
         } catch {}
       }));
@@ -1387,7 +1385,7 @@
 
   function initPWA() {
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
     }
 
     const installBtn = document.getElementById('btnPwaInstall');
