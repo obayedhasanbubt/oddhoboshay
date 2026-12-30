@@ -2488,10 +2488,10 @@
   async function collectQuestionsForSubjects(subjectIds) {
     await ensureExamSources();
     const subjects = (cloud.allCatalog?.subjects || []).filter(s => subjectIds.includes(s.id));
-    const pool = [];
-    const seen = new Set();
-
-    await Promise.all(subjects.map(async (s) => {
+    // Files arrive in any order, so each subject fills its own list and the lists are
+    // joined in catalog order. Without this the seeded Daily Challenge differs per load.
+    const perSubject = await Promise.all(subjects.map(async (s) => {
+      const found = [];
       try {
         let data = cloud.subjectMcqCache[s.id];
         if (!data) {
@@ -2506,22 +2506,25 @@
           const tidx = typeof t.tidx === 'number' ? t.tidx : arrIdx;
           const tMcqs = t.mcqs || [];
           tMcqs.forEach((m, mi) => {
-            const key = hashQuestion(m.q);
-            if (!seen.has(key)) {
-              seen.add(key);
-              pool.push({
-                ...m,
-                difficulty: classifyDifficulty(m, mi, tMcqs.length),
-                tag: m.examTag || m.tag || s.name,
-                subjectName: shortName,
-                src: { sid: s.id, sname: shortName, tidx, ttitle: t.title }
-              });
-            }
+            found.push({
+              ...m,
+              difficulty: classifyDifficulty(m, mi, tMcqs.length),
+              tag: m.examTag || m.tag || s.name,
+              subjectName: shortName,
+              src: { sid: s.id, sname: shortName, tidx, ttitle: t.title }
+            });
           });
         });
       } catch {}
+      return found;
     }));
-    return pool;
+    const seen = new Set();
+    return perSubject.flat().filter(q => {
+      const key = hashQuestion(q.q);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
   }
 
   function stopCustomTimer() {
