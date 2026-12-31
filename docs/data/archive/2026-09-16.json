@@ -1,0 +1,61 @@
+[
+  {
+    "id": "naya-diganta-bn-42c6cf9b14",
+    "date": "2026-09-16",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "Print version: 2027-01-01",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 16 Sep 2026 06:05:19 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xaGRjT25hZk1ITlp2aUt2Wk5qc0ViUG9KNTdMTDE1TWxfc3pJM2FkWEtuU1prX0ljcjRCeWlkUXJjV2JhUm83RjNXSG9yRFVzNTRWUQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Print version: 2027-01-01 Daily Naya Diganta",
+        "bn": "Print version: 2027-01-01 Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): Print version: 2027-01-01",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "Print version: 2027-01-01 Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Print version: 2027-01-01 Daily Naya Diganta"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Print version: 2027-01-01\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Print version: 2027-01-01\"?"
+      }
+    ],
+    "translationPractice": null
+  }
+]

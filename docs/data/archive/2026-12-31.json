@@ -1,5 +1,1431 @@
 [
   {
+    "id": "daily-star-editorial-9fb7576f9e",
+    "date": "2026-12-31",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Hasina’s theatrics and India’s strategic blunder: What happened and what’s next",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 03:03:10 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1hCYVZTNFlkdXBra2tSOENVZVhVbzFvZFk1MnpUcG44OFpiMERCZTEyUU9JRTNOeTNwZ1BnMXVSZVdDVzBjSHZyZkxhbTZoVExoQ1FPTUptSEJKcXN3WUs1bGdqakZVRVdQZmxyTlJ6QmIwU1NnM1RLQTdIRlY2NGRmM2JzUjRKb2NYQWwwM1lkd0RhekFwZEU0Nk8yY091bU41UkhLbndPbDN3OE96STBWVUN0Y3UxSWNjaDFUZW10OHRkd1pyWi0tTQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Hasina’s theatrics and India’s strategic blunder: What happened and what’s next The Daily Star",
+        "bn": "হাসিনার থিয়েট্রিক্স এবং ভারতের কৌশলগত ভুল: কী ঘটেছিল এবং পরবর্তী কী হয় দ্য ডেইলি স্টার"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Hasina’s theatrics and India’s strategic blunder: What happened and what’s next The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Hasina’s theatrics and India’s strategic blunder: What happened and what’s next\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Hasina’s theatrics and India’s strategic blunder: What happened and what’s next."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Hasina’s theatrics and India’s strategic blunder: What happened and what’s next The Daily Star"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Hasina’s theatrics and India’s strategic blunder: What happened and what’s next\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Hasina’s theatrics and India’s strategic blunder: What happened and what’s next\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Hasina’s theatrics and India’s strategic blunder: What happened and what’s next The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "naya-diganta-bn-a059f94cc5",
+    "date": "2026-12-31",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "১৩ বছরের মধ্যে সবচেয়ে বেশি বার্ষিক দরপতনে স্বর্ণ",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 09:39:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMXkzQUtvb2l6LWVueDZqZUlLbGwwbjJYN3hJeWtCbVBwbG1INWR4Qmp5d3hycWp0cUZqSG9uc3ZXYVVITDVhZnVwT19xSERFdURlQ1dOLXgteWJzXzlESmJkRnBvQQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "১৩ বছরের মধ্যে সবচেয়ে বেশি বার্ষিক দরপতনে স্বর্ণ Daily Naya Diganta",
+        "bn": "১৩ বছরের মধ্যে সবচেয়ে বেশি বার্ষিক দরপতনে স্বর্ণ Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): ১৩ বছরের মধ্যে সবচেয়ে বেশি বার্ষিক দরপতনে স্বর্ণ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "১৩ বছরের মধ্যে সবচেয়ে বেশি বার্ষিক দরপতনে স্বর্ণ Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"১৩ বছরের মধ্যে সবচেয়ে বেশি বার্ষিক দরপতনে স্বর্ণ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"১৩ বছরের মধ্যে সবচেয়ে বেশি বার্ষিক দরপতনে স্বর্ণ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "daily-sun-bd-63d45053a5",
+    "date": "2026-12-31",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory? - daily-sun.com",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 10:53:38 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wQ2ZfSndXWU5URTczU0EzTndqZGtHMEEtelM0MUJvelZlNDBIT3J3WHJ0UjYwOVg1ZkhVSHo2NzFidGF3ZWg4YUFnVlBQVnlmQ0hnWU93?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory? daily-sun.com",
+        "bn": "মতামত জরিপ - আপনি কি মনে করেন 2026 সালের HSC সম্পূরক পরীক্ষায় 65.47% পাসের হার সন্তোষজনক? daily-sun.com"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory? - daily-sun.com\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory?"
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory?"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory? - daily-sun.com\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory? - daily-sun.com\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Opinion Poll - Do you think the 65.47% pass rate in the 2026 HSC supplementary examinations is satisfactory? daily-sun.com",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-5a0cc0706f",
+    "date": "2026-12-31",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 12:33:17 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "bn": "বুধবার এক বৈঠকে মার্কিন প্রেসিডেন্ট বড় ধরনের যুদ্ধ কার্যক্রম পুনরায় শুরু করার বিষয়ে আলোচনা করেছেন এমন প্রতিবেদনে তেলের দাম 6% এর বেশি বেড়েছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-f1ab0737d2",
+    "date": "2026-12-31",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 17:53:40 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "bn": "প্রত্যন্ত কাশ্মীর উপত্যকায় ব্যাপক তুষারধসের পর অনুসন্ধান ও উদ্ধার অভিযান অব্যাহত রয়েছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"At least 31 dead and dozens missing after avalanche buries Kashmir village\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"At least 31 dead and dozens missing after avalanche buries Kashmir village\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"At least 31 dead and dozens missing after avalanche buries Kashmir village\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-1706964530",
+    "date": "2026-12-31",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "খালেদা জিয়ার স্মরণসভায় আবেগাপ্লুত প্রধানমন্ত্রী",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 11:30:07 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QQk8xeC1Ba2FfVmFFdlRTVmcxZllMTWdxQlNXaGhudHdOcGlWZ1M4S1hVNzdLdVh6VU4yWGJveFhpam9BM3VqNTlBa3U?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "খালেদা জিয়ার স্মরণসভায় আবেগাপ্লুত প্রধানমন্ত্রী Manab Zamin",
+        "bn": "খালেদা জিয়ার স্মরণসভায় আবেগাপ্লুত প্রধানমন্ত্রী Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): খালেদা জিয়ার স্মরণসভায় আবেগাপ্লুত প্রধানমন্ত্রী",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "খালেদা জিয়ার স্মরণসভায় আবেগাপ্লুত প্রধানমন্ত্রী Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"খালেদা জিয়ার স্মরণসভায় আবেগাপ্লুত প্রধানমন্ত্রী\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"খালেদা জিয়ার স্মরণসভায় আবেগাপ্লুত প্রধানমন্ত্রী\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "prothom-alo-bn-bae7310fb8",
+    "date": "2026-12-31",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "বাংলাদেশ এখন একটা বিপজ্জনক পর্ব অতিক্রম করছে",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 11:18:31 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tR3FMdmtSX0dFS1A0SFBCelFpTVNfV01aNWxkbHBtSXRqNXpBX0xPRm5aaWRnUl9RN1RnQ0FuNklRT1hYM2pLdGlqSGVrSE94TWszZnFaYlPSAWZBVV95cUxNQ1FYUm12bDdTbVFrYUw5eWNsUy04bTVpbTRMb21EWDV3Zmk3UFJVRTNYNkJQWWRrbUQ2RG92NEhiWjY1SFhjdEZPQUsxdlNmOTR6SHE4NUVFT3FvaVJTNUlNTU9MQ2c?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বাংলাদেশ এখন একটা বিপজ্জনক পর্ব অতিক্রম করছে প্রথম আলো",
+        "bn": "বাংলাদেশ এখন একটা বিপজ্জনক পর্ব অতিক্রম করছে প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): বাংলাদেশ এখন একটা বিপজ্জনক পর্ব অতিক্রম করছে",
+      "Relevant for BCS Bangladesh Affairs preparation."
+    ],
+    "summaryBn": [
+      "বাংলাদেশ এখন একটা বিপজ্জনক পর্ব অতিক্রম করছে প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বাংলাদেশ এখন একটা বিপজ্জনক পর্ব অতিক্রম করছে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বাংলাদেশ এখন একটা বিপজ্জনক পর্ব অতিক্রম করছে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "prothom-alo-bn-0a0cb959e8",
+    "date": "2026-12-31",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 02:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LYzROQmRIZkRQcjVpdEJzY1FwSzNPWmRtM01iWmtiS1hBTlBKaU9zSUxPZ0U0Rm0zSjI2Z3ZPYUdseDROYkd1bnM3R2QxSzg3TS1WbW9fUzlCU3JVYm9LRDJB0gFvQVVfeXFMT0I4ZGs2a2xmU1NhVDVneFlmRWNhZTlsSmduYzBETWItb0N0UnB5d0JXU1JOLXB3dnlub0VFLTNsOGhSdk1ZRmVObTZQbWJMeTJlQnViZkpua3FqNlU0RnNLZGtMYXlaUkpBNjZQQUtN?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী প্রথম আলো",
+        "bn": "হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "nyt-opinion-ae971e2834",
+    "date": "2026-12-31",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Trump Thinks He Can Break Cuba. He’s Wrong.",
+    "author": "Carlos Alzugaray",
+    "publishedAt": "Thu, 31 Dec 2026 14:17:23 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The island’s future must be decided in Havana, not in Washington.",
+        "bn": "দ্বীপের ভবিষ্যৎ নির্ধারণ করতে হবে হাভানায়, ওয়াশিংটনে নয়।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The island’s future must be decided in Havana, not in Washington."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Trump Thinks He Can Break Cuba. He’s Wrong.\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Trump Thinks He Can Break Cuba. He’s Wrong.\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Trump Thinks He Can Break Cuba. He’s Wrong.\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The island’s future must be decided in Havana, not in Washington.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-01030ea7b2",
+    "date": "2026-12-31",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Justification and Judgment on the U.S. Attack on Cuba",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 11:00:30 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.",
+        "bn": "হাভানায় একটি শিপইয়ার্ডে রাষ্ট্রপতি ট্রাম্পের ক্ষেপণাস্ত্র হামলার পরে পাঠকরা সমালোচনা, উল্লাস এবং সতর্কতার সাথে প্রতিক্রিয়া জানিয়েছেন। এছাড়াও: উত্তম অভিভাবকত্ব সহ কিশোর অপরাধ রোধ করা; পায়েস নিয়ে প্রতিবাদ।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana.",
+      "Also: Preventing juvenile crime with good parenting; protesting with pies."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Justification and Judgment on the U.S. Attack on Cuba\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Justification and Judgment on the U.S. Attack on Cuba\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Justification and Judgment on the U.S. Attack on Cuba\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-c04f6fab31",
+    "date": "2026-12-31",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Unemployment Stats Look Good. Why Aren’t People Getting Raises?",
+    "author": "Jared Bernstein",
+    "publishedAt": "Thu, 31 Dec 2026 17:00:30 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Despite low unemployment, wage growth is lagging.",
+        "bn": "কম বেকারত্ব সত্ত্বেও মজুরি বৃদ্ধি পিছিয়ে রয়েছে।"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Despite low unemployment, wage growth is lagging."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Unemployment Stats Look Good. Why Aren’t People Getting Raises?\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Despite low unemployment, wage growth is lagging."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Unemployment Stats Look Good. Why Aren’t People Getting Raises?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Unemployment Stats Look Good. Why Aren’t People Getting Raises?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Despite low unemployment, wage growth is lagging.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "samakal-bn-c161794595",
+    "date": "2026-12-31",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "২০২৭ সালের সঙ্গে সংলাপ",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 01:26:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNZUZzLTRaYUI4dlM3SUs2akxNYzBmMGMtVGxwUXp4cDJqeDl2NmowZmM4LTFhaFItREFlRjJQZzlYeWVoQ3NYeFk1cC1Fc3docWZqYWdFZ25PbVp0UnNFTkhoekhIRXBzYTR3dTdrRkI1eHhYZjM0SkROU1E2ZWowRXlpNHg3LXdfLU5KY3ZrdEpiTDdtYklJbzFaU3lyZzNzSFRkQ2w3VHh3OC16SVg5SFpxWFBNMFZobDJMMmpvSXgzMXh3N3ZtSlIycHlVb1YtM2RQWEVWWlhzUFRiRFdxTGdOYU13XzNuUTRiYkhGYzhtbEQxbno5VGFtLWZhOE42ZkFTNjJRTHJQUkRQYWxyTGYtNWxXaFlkR3N0Ujh5X1NVVkl6WldmYzh6ZmFHbHV3TW4xMFVSVUdhbHM4NFE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "২০২৭ সালের সঙ্গে সংলাপ SAMAKAL",
+        "bn": "২০২৭ সালের সঙ্গে সংলাপ SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): ২০২৭ সালের সঙ্গে সংলাপ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "২০২৭ সালের সঙ্গে সংলাপ SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"২০২৭ সালের সঙ্গে সংলাপ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"২০২৭ সালের সঙ্গে সংলাপ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "inqilab-bn-a962790c02",
+    "date": "2026-12-31",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "ইংরেজি নববর্ষে সন্ত্রাসমুক্ত ও সম্প্রীতির বাংলাদেশ চাই",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 18:05:12 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tM1MwNzBZSEpCSkN4aUYxdWdQdnZsSTFvcGE3eTVoeHo4WEdLSU9PdnQtU3hsNHh2MXZWMEhwbGJmM2I1YkdOa2FIaVRuOTQ4OWZ1T0RQMWdzdlJIRnc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ইংরেজি নববর্ষে সন্ত্রাসমুক্ত ও সম্প্রীতির বাংলাদেশ চাই দৈনিক ইনকিলাব",
+        "bn": "ইংরেজি নববর্ষে সন্ত্রাসমুক্ত ও সম্প্রীতির বাংলাদেশ চাই দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): ইংরেজি নববর্ষে সন্ত্রাসমুক্ত ও সম্প্রীতির বাংলাদেশ চাই",
+      "Relevant for BCS Bangladesh Affairs preparation."
+    ],
+    "summaryBn": [
+      "ইংরেজি নববর্ষে সন্ত্রাসমুক্ত ও সম্প্রীতির বাংলাদেশ চাই দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ইংরেজি নববর্ষে সন্ত্রাসমুক্ত ও সম্প্রীতির বাংলাদেশ চাই\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ইংরেজি নববর্ষে সন্ত্রাসমুক্ত ও সম্প্রীতির বাংলাদেশ চাই\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "inqilab-bn-4181bf78b1",
+    "date": "2026-12-31",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "সবার প্রিয় বেগম খালেদা জিয়া",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 18:05:20 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90ZzBPNzg0WF9ObEVHclVWSTQ3Q3kwQS1hWWoxMFZQdFZ0V0FHcXl3b2VRcGtLYzJDWlVpeVJndnltTXEyVFdoVm1ZZW1HLTdXUlRKQVY4cEFCV3VHQ1E?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সবার প্রিয় বেগম খালেদা জিয়া দৈনিক ইনকিলাব",
+        "bn": "সবার প্রিয় বেগম খালেদা জিয়া দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): সবার প্রিয় বেগম খালেদা জিয়া",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সবার প্রিয় বেগম খালেদা জিয়া দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সবার প্রিয় বেগম খালেদা জিয়া\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সবার প্রিয় বেগম খালেদা জিয়া\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "financial-express-b81c0d6513",
+    "date": "2026-12-31",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Understatement of NPLs is concerning",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 18:02:41 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOODdmN3QxeUYxQlRaUmZRdkl5R1dsSUNNT0RVY1d6eFl6ek5OWUUzLUM2YnpOWnRJMDd0N0NJZHFxOU1US013aTZXRjZ1NXRvMGRVbi1SRC1jVEdtRF96NzdsODZNMVYtZkhNUGRKb0VKRUVWV3kzNHVkcF9aT2pneTBOU2ZVblF6NFZDcXl5MGNKRWJaTXRNdWp2aW9iYXPSAasBQVVfeXFMT0gyaWNTcW9ObzVrWU1CMVYzR0pNbkkyUkFic0JKb1RYWTU5UURHU2hfUTloOVktdGdDOHVId1lKYW53SGlyQ3hCdjQ5aldnZHJpTUljUkpvUWdxSGhILUpRM0NyN0FkcmJPRFVxMzFwVUdfSUx6bF9JMWxhYlZqOVprdjk5RW9PYVBpN3FRaTVfc2wzaUlVdmE1LWFvS1F2OXJtTE41T25rZFBJ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Understatement of NPLs is concerning The Financial Express",
+        "bn": "এনপিএল-এর আন্ডারস্টেটমেন্ট ফিনান্সিয়াল এক্সপ্রেস সম্পর্কিত"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Understatement of NPLs is concerning The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Understatement of NPLs is concerning\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Understatement of NPLs is concerning."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Understatement of NPLs is concerning The Financial Express"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Understatement of NPLs is concerning\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Understatement of NPLs is concerning\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Understatement of NPLs is concerning The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-308f96008d",
+    "date": "2026-12-31",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Inadequate signals: on industrial production data for November 2026",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 01 Jan 2027 00:12:25 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Recent IIP data neither capture the past nor predict the future well",
+        "bn": "সাম্প্রতিক আইআইপি ডেটা অতীতকে ধরে না বা ভবিষ্যতের ভবিষ্যদ্বাণী করে না"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Recent IIP data neither capture the past nor predict the future well"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Inadequate signals: on industrial production data for November 2026\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Inadequate signals: on industrial production data for November 2026."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Inadequate signals: on industrial production data for November 2026\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Inadequate signals: on industrial production data for November 2026\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Recent IIP data neither capture the past nor predict the future well",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-83ec70b585",
+    "date": "2026-12-31",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "A test of transparency: on the Delimitation Commission",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 01 Jan 2027 00:17:11 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Delimitation Commission must adopt a participative approach",
+        "bn": "সীমাবদ্ধতা কমিশন অবশ্যই একটি অংশগ্রহণমূলক পন্থা অবলম্বন করবে"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Delimitation Commission must adopt a participative approach"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"A test of transparency: on the Delimitation Commission\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"A test of transparency: on the Delimitation Commission\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"A test of transparency: on the Delimitation Commission\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Delimitation Commission must adopt a participative approach",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-d23758d601",
+    "date": "2026-12-31",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 19:18:22 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+        "bn": "মার্কিন যুক্তরাষ্ট্র একটি বিতর্কিত অভিবাসন প্রয়োগকারী উদ্যোগে 15টি দেশের জন্য অস্থায়ী সুরক্ষিত মর্যাদা শেষ করেছে।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"In rare move, Trump administration continues TPS legal status for Ukraine\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"In rare move, Trump administration continues TPS legal status for Ukraine\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"In rare move, Trump administration continues TPS legal status for Ukraine\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-73e9af4fc1",
+    "date": "2026-12-31",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 19:25:01 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+        "bn": "অধিকার অফিস বলছে, হত্যা, বাস্তুচ্যুতি এবং ফিলিস্তিনি ভূমি দখলের ঘটনা দায়মুক্তির সাথে ডিসেম্বর মাস পর্যন্ত অব্যাহত ছিল।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "impunity",
+        "uccharon": "ইমপিউনিটি (im-PYOO-ni-tee)",
+        "pos": "noun",
+        "bn": "দায়মুক্তি / শাস্তিহীনতার সংস্কৃতি",
+        "en": "Exemption from punishment or freedom from consequences.",
+        "synonyms": [
+          "immunity",
+          "exemption",
+          "licence"
+        ],
+        "antonyms": [
+          "accountability",
+          "liability",
+          "punishment"
+        ],
+        "bcsRef": "38th & 45th BCS / Daily Star",
+        "example": "Ending the culture of impunity is crucial for road safety."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-1363bcc19d",
+    "date": "2026-12-31",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 21:17:56 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+        "bn": "জাতিসংঘের মুখপাত্র স্টিফেন ডুজারিক সুদানের একটি হোটেলে ড্রোন হামলার নিন্দা করেছেন যাতে আল জাজিরার ক্যামেরাম্যান নিহত হয়।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"UN Condemns drone strike that killed Al Jazeera cameraman in Sudan\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"UN Condemns drone strike that killed Al Jazeera cameraman in Sudan\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"UN Condemns drone strike that killed Al Jazeera cameraman in Sudan\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-5617d583ab",
+    "date": "2026-12-31",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox",
+    "author": "JJ Fox",
+    "publishedAt": "Thu, 31 Dec 2026 13:00:52 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Scientific uncertainty should inspire greater curiosity, not flawed assumptions about a patient’s psychology",
+        "bn": "বৈজ্ঞানিক অনিশ্চয়তা বৃহত্তর কৌতূহলকে অনুপ্রাণিত করা উচিত, রোগীর মনোবিজ্ঞান সম্পর্কে ত্রুটিপূর্ণ অনুমান নয়"
+      },
+      {
+        "original": "Why does uncertainty about a woman’s biology so often become certainty about her psychology?",
+        "bn": "কেন একজন মহিলার জীববিজ্ঞান সম্পর্কে অনিশ্চয়তা প্রায়শই তার মনোবিজ্ঞান সম্পর্কে নিশ্চিত হয়ে ওঠে?"
+      },
+      {
+        "original": "I am an actor, or I was before I became unable to reliably sit up. I played Queen Judith in Vikings among other roles, until I was hospitalised with an acute Epstein-Barr virus infection and severe viral hepatitis. Illness persisted and I was diagnosed with myalgic encephalomyelitis (ME) in August 2019.",
+        "bn": "আমি একজন অভিনেতা, বা আমি আগে ছিলাম আমি নির্ভরযোগ্যভাবে উঠে বসতে পারিনি। আমি অন্যান্য ভূমিকার মধ্যে ভাইকিং-এ রানী জুডিথের চরিত্রে অভিনয় করেছি, যতক্ষণ না আমি তীব্র এপস্টাইন-বার ভাইরাস সংক্রমণ এবং গুরুতর ভাইরাল হেপাটাইটিসে হাসপাতালে ভর্তি হয়েছিলাম। অসুস্থতা অব্যাহত ছিল এবং আগস্ট 2019 এ আমার মায়ালজিক এনসেফালোমাইলাইটিস (ME) ধরা পড়ে।"
+      },
+      {
+        "original": "JJ Fox is the pen name of writer and actor Jennie Jacques, who appeared in Vikings and the BBC’s WPC 56",
+        "bn": "জেজে ফক্স হল লেখক এবং অভিনেতা জেনি জ্যাকসের কলম নাম, যিনি ভাইকিংস এবং বিবিসির WPC 56-এ উপস্থিত হয়েছেন"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Scientific uncertainty should inspire greater curiosity, not flawed assumptions about a patient’s psychology Why does uncertainty about a woman’s biology so often become certainty about her psychology?",
+      "I am an actor, or I was before I became unable to reliably sit up.",
+      "I played Queen Judith in Vikings among other roles, until I was hospitalised with an acute Epstein-Barr virus infection and severe viral hepatitis."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Scientific uncertainty should inspire greater curiosity, not flawed assumptions about a patient’s psychology Why does uncertainty about a woman’s biology so often become certainty about her psychology?"
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "I am an actor, or I was before I became unable to reliably sit up."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "I played Queen Judith in Vikings among other roles, until I was hospitalised with an acute Epstein-Barr virus infection and severe viral hepatitis."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Illness persisted and I was diagnosed with myalgic encephalomyelitis (ME) in August 2019."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Scientific uncertainty should inspire greater curiosity, not flawed assumptions about a patient’s psychology",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-4c176c3482",
+    "date": "2026-12-31",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown",
+    "author": "Gordon Brown",
+    "publishedAt": "Thu, 31 Dec 2026 16:00:01 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods. But it’s a big task and will need funding",
+        "bn": "প্রারম্ভিক বছরের কেন্দ্রগুলির ব্রিটেনের শিওর স্টার্ট মডেল শিশুদের তাদের শৈশব পুনরুদ্ধার করার অনুমতি দিতে পারে। কিন্তু এটি একটি বড় কাজ এবং তহবিল প্রয়োজন হবে"
+      },
+      {
+        "original": "Five-year-old Kawthar has spent almost all of her first years moving from one unsafe refuge in Gaza to another in an attempt by her family to dodge the bullets, bombs and missiles. Displaced again and again, and with food available only intermittently, she has also been suffering from malnutrition. For months, she became too frightened to sleep. She was terrified of the bombing and attacks, her mother said. “She was afraid we would die or be harmed and something terrible would happen to us.”",
+        "bn": "গুলি, বোমা এবং ক্ষেপণাস্ত্র এড়াতে তার পরিবারের প্রচেষ্টায় পাঁচ বছর বয়সী কাওথার তার প্রথম বছরের প্রায় পুরোটাই কাটিয়েছে গাজার এক অনিরাপদ আশ্রয়স্থল থেকে অন্য জায়গায় যাওয়ার জন্য। বারবার বাস্তুচ্যুত, এবং মাঝে মাঝে খাবার পাওয়া যায়, সেও অপুষ্টিতে ভুগছে। কয়েক মাস ধরে, তিনি ঘুমাতে খুব ভয় পেয়েছিলেন। তার মা বলেন, বোমা হামলা ও হামলার ঘটনায় তিনি আতঙ্কিত ছিলেন। \"তিনি ভয় পেয়েছিলেন যে আমরা মারা যাব বা ক্ষতিগ্রস্থ হব এবং আমাদের সাথে ভয়ানক কিছু ঘটবে।\""
+      },
+      {
+        "original": "But within a few weeks of joining one of the charity Theirworld ’s early learning centres, now established near her temporary home in Gaza’s Khan Younis, Kawthar has begun to play, draw and, as her mother reports, do things for herself.",
+        "bn": "কিন্তু দাতব্য সংস্থা Theirworld-এর প্রাথমিক শিক্ষা কেন্দ্রে যোগদানের কয়েক সপ্তাহের মধ্যে, যা এখন গাজার খান ইউনিসে তার অস্থায়ী বাড়ির কাছে প্রতিষ্ঠিত হয়েছে, কাওথার তার মায়ের রিপোর্ট অনুযায়ী খেলতে, আঁকা এবং নিজের জন্য কিছু করতে শুরু করেছে।"
+      },
+      {
+        "original": "Gordon Brown was UK prime minister from 2007 to 2010. Theirworld was founded by Sarah Brown and is supported by the Office of Gordon and Sarah Brown",
+        "bn": "গর্ডন ব্রাউন 2007 থেকে 2010 পর্যন্ত যুক্তরাজ্যের প্রধানমন্ত্রী ছিলেন। তাদের ওয়ার্ল্ড সারাহ ব্রাউন দ্বারা প্রতিষ্ঠিত হয়েছিল এবং গর্ডন এবং সারা ব্রাউনের অফিস দ্বারা সমর্থিত"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods.",
+      "But it’s a big task and will need funding Five-year-old Kawthar has spent almost all of her first years moving from one unsafe refuge in Gaza to another in an attempt by her family to dodge the bullets, bombs and missiles.",
+      "Displaced again and again, and with food available only intermittently, she has also been suffering from malnutrition."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "But it’s a big task and will need funding Five-year-old Kawthar has spent almost all of her first years moving from one unsafe refuge in Gaza to another in an attempt by her family to dodge the bullets, bombs and missiles."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Gordon Brown was UK prime minister from 2007 to 2010."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Theirworld was founded by Sarah Brown and is supported by the Office of Gordon and Sarah Brown Do you have an opinion on the issues raised in this article?"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods. But it’s a big task and will need funding",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "ittefaq-bn-19656d8069",
     "date": "2026-12-31",
     "newspaperId": "ittefaq-bn",

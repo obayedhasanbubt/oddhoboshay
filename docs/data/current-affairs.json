@@ -1,59 +1,88 @@
 {
-  "updatedAt": "2026-12-31T07:49:13.902Z",
-  "count": 32,
+  "updatedAt": "2026-12-31T21:46:23.284Z",
+  "count": 24,
   "items": [
     {
-      "id": "ca-bd-bn-5059c30e8c",
+      "id": "ca-bd-bn-66a7248821",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-24",
-      "title": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে",
-      "summary": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X2wzcWdIZWVOdHh4emhHbjgxVjIyNDhMOUFDbmVocFlUVUFFak5yMXpLVTN2aXNCTk5MVFRQZ2dXdUY2VXEtM1hVMFJpNkVfUDlRbll3M2Fwc0lLRlI3eHhlcUxFeU1welVrWFBB?oc=5",
+      "date": "2026-12-31",
+      "title": "দেশে এই প্রথম ব্যাংক অবসায়নের সিদ্ধান্ত বাংলাদেশ ব্যাংকের",
+      "summary": "দেশে এই প্রথম ব্যাংক অবসায়নের সিদ্ধান্ত বাংলাদেশ ব্যাংকের প্রথম আলো",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2V0RKbWgwQ05VM3hmUENsRVJxN3JEQzNjNWMxN2RaM1g0akczUmx0cXh2RXZKTU5Ua3NUUDRFRjZROVRkbVR4cTJLMGhiQ2k5TFVOdXg2SDVCVmdUZ0llOdIBbkFVX3lxTFBmS2M2YzE4X1hVaWdsOGxBM1NiUkFNLVFmRmpOOFpySkxsYV9IWHlLTE1WVTRaOFlibHU1QUZJZWw4ZGREZTB6RTJEMjI2UGctLWpiWllkWktITV9ITG44U2QySFExRmpBWGhDZEtR?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
     {
-      "id": "ca-bd-bn-5bb6db4430",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-25",
-      "title": "বাংলাদেশ ব্যাংক নেবে ১৫০ এডি, আবেদনের সময় বাড়ল",
-      "summary": "বাংলাদেশ ব্যাংক নেবে ১৫০ এডি, আবেদনের সময় বাড়ল প্রথম আলো",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0QkVQVmJTT2hOazRxR2NCN2JZWWhLRDJOXzcxbXNkeUdvNXdYeFFaWmlsRnhiNnhKVUxFRkhhang1SXo5WWV4bmFYdlkyOS1WR2NoMUFVd9IBZEFVX3lxTFBZV1QteGxhdVlEYzQybEY4TS1JWVlWSUI1OU90UjVacERXNDdLaVhnZE93STFpYVYwZmtaSk1JUHRpTzhQNjJPOG5xWXoydlV1cVZXM2JaVnlGNHVTekhvWUw3ZmE?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-bn-17cc8354bd",
+      "id": "ca-bd-bn-818ab51c83",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
       "date": "2026-12-29",
-      "title": "চা-শিল্পে ১৫শ’ কোটি টাকার পুনঃঅর্থায়ন তহবিল গঠন করছে বাংলাদেশ ব্যাংক",
-      "summary": "চা-শিল্পে ১৫শ’ কোটি টাকার পুনঃঅর্থায়ন তহবিল গঠন করছে বাংলাদেশ ব্যাংক Bangla Tribune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQSTVoTk5iSDVnVzVxUUo0MXd3QzRjR3BwOWVJODlVTUtkcjRGXzRGMFVtRWM4Skd3UU14bHJlcVljTnh0ZUNobEY0aVVsSFpqNkVCUW5YbE5waURJNHdmZjlnVmcxT0hJZE9Sdlh2R1JLa1kxOTlqTUJ6bjFrWlpNeFQyeGhaX1UwaXhGRUVjQ3l5Z3AwVGNSX282RWtOaTJHZkt6U0NhdEF2aWdLb1ZuWWlmNGRYR3ExLXQ1X3M5amdoTnFESTZaaTJCSlBzWlZ3Sk9UQ1B0UFNtemZWMDRLeWZiSmhYTnVPdHBTb3I0R3lhc1NrXzMwQ2ZzdmlJeVlJTlVfVTJYYnB1TXlvcnRqR1d0bEhrQk5LMkZuOTRUc21ZRlFjN1RJMEFXT0l2dGJOUnlCY1dTcGEyQlZ4azRaSThvaHJJZWV0OElXcVVKRkNsN3hITlZfbHFtLTYtVjFqem9LODBqNVpLZjc1LTAyalVpVUU2c1V6cjdQZ25XU1Y2YUMzbDA2bVVwWDhUYlcwcFlYUXhJZExpaXd2cG1zRHZnckZKbUdNcUNIV0JUVnMzWXA4WnhKYkdMcnhscW5KNW40dERoVzdqdzRPZmtqaUk3ZDVhTThlSEsxUS1LTW1tdjYzOFAtNHllRWVzVlE3bTdvVldocnp0ZVBhNDBCd1BVdGtpOUNyZkF2NzgxU1AzOXVsVkVkWjAwLThQU1NsNnBoYldhd1pXeWlJMXhpT21rNnVMTGtBLUVPR0NuTnlybTRXTzNvVHRCcHlEY2tmZ1RaVElvaXZkRDlOdzln0gHkBEFVX3lxTFBWY1haUzd1NlB5WWxqVXdXbWd5NWJRV0hoTjk1Y2JIRVhjSjVMaWd3Q0VtbGxyaXZtT3pSdFkzYTBRSlhQTjBzMGVNRlA5RXlZNHZmMzZDRFVXMDNnVmxRN1RZTkVkRnI0MnFjX1JyRmNfbUFaQllTZm5VZ2R4VFM5dGlhcmNqeFdOWWhST290RktpVFVSZE9yOVVtY0VkS2o1WFhEajU2N0tUQnlIdXpKeGJhVW1BTm5QMjFxVmoyT0lIYW5Cb1JxTnk5T0tKdDlUanZsOEVGWW5NWndOekVVQ2NsSXNXVjdFRjdTeWx3LVVscGV1S1V4VGVFM05BNF9rb2Q0XzFmT0dOVzJ5d0pveDJYSXlOcHNTeUNMaWtVTXdOX241c2phZXAtZUMzRVhUSEVCWVF6SUFhQ0wtMnBFQ1RabUxBQTFhMlhoN1hTSkwwQzJ6Y25vVmFKcEIwRkw5d3h5bG0wTHBQWnZjMGJOOUxwQkNoNExkc3RjRS1XaXB0elBSVW1lcGk0VWM1T0dRV1dTbE91UHk0YlU5dGZ2djB3SmQ1NDdGbjd1akZFNW8xWlFCbGU4N3pmSWxhU2pwQlVFX2oya2RiUWRmYU1Zd21KLVRETHpuc2ZTaEtwX2NodU8tTlZINjlKTkxlZFRrMjIyQkY0UzAybEc5UUxMaGpRemZ5VDRWRldlQjBqeWtmbXRmeDhjNTZaRVJkUmNxeGZuVlJUdjlMSjlpX3BKMVRMRUJKTV9oVkl1THZqeEVuYXdPNkpIeFhyRmxyMFNmQ1BGSkk3NGNrTTNJTk9TNERLUA?oc=5",
+      "title": "বাংলাদেশ ব্যাংকের হস্তক্ষেপের পরও ১২৬ টাকার ওপরে রেমিট্যান্সের ডলার",
+      "summary": "বাংলাদেশ ব্যাংকের হস্তক্ষেপের পরও ১২৬ টাকার ওপরে রেমিট্যান্সের ডলার The Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sVXFxbmdsVUJOTzl2TzZBb0FCS2FUMTcxNEZWdERCNUFjR05MaE42bUhwZ2xnSGlnZGdoZmRPYllMbV9NSllyaGVxTkxjaVN6MUZwejRMTldzQU9xV0hCTHVobHdtVU1IalE?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
     {
-      "id": "ca-bd-bn-68df96c816",
+      "id": "ca-bd-bn-abdb79995d",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-24",
-      "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
-      "summary": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZFRYNU5maGRoamxZUlFhUUlDLWR0YzdfTVBuNTlLM0tBb2RwZGtLckVJc09ackpCXzVjTElJYjE2aEFvdUNDUGQtUFI0dnMyQTJobmF1QlB2c3F6VG9z0gFkQVVfeXFMUERrSV93ZVRTUHdJcjZoYkdCV0pEUldhU21NbzRxeVVoWHZwRUpxYkVob1A4amZwa1c4eE1aSTNhRi02dkhNNDJTYnQyZE1VdlpGaHZoWGZqU3NpRjJmTUZwdVh6ZQ?oc=5",
+      "date": "2026-12-31",
+      "title": "প্রথমবারের মতো একটি ব্যাংক বন্ধের সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক",
+      "summary": "প্রথমবারের মতো একটি ব্যাংক বন্ধের সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক Jagonews24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVFlvZUxUd2RlQjAzR3NFRXdSTHBxNjFlaWJNQmR0OTNEUUJsenB5MHRLYWEyay11OXhES1NESmowWDZuMl9kbVZpM3ZQUVdwdFQ2VGxXc2k3OGs?oc=5",
       "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-bn-8565cdfa52",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-31",
+      "title": "নীতি সুদহার কমালো বাংলাদেশ ব্যাংক, কার্যকর ৩ জানুয়ারি",
+      "summary": "নীতি সুদহার কমালো বাংলাদেশ ব্যাংক, কার্যকর ৩ জানুয়ারি Bangla Tribune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPMDZIeExxRmFSZDlnZmxKX3JZdV9SbW9PUVV3a2UyRTRhVUdWWmo3SFpLZ0NROEVpaUN3VjBldV9rZktNcWNLdGdIdFV5Ym94THZ3V1V0bHZ4MzJxQ0FFY2pvVjEtb0N5Q21tTjVTQS14N2wxTWpqNG5aZVlGNVNlX1FsMWFiUHUtX2tGNlZXSUtVZ3doRE1kQnZPcmszUzRvVkV1aDQxaFRSU2pfcHdFUmZrX1NuTkROb0hQdEMyMUhueFloX1FLcEQ3ODJsLWZUTl9aQlJEUENfYVVtN28xVG9Dcm9kaFZGUzdZRUFlcGZIYk5kY1VMNFZUWmM4VGFfLVpSQUhEQzkzTG5xbVlYRVN6MVVhbWpzYkdvX3NOYy0tX1lTaHBwV2t5Q0ZuR1RKX3UyOGlEZzZSOXZpbUJqMEJYcTNuWFpPUlFPcjhMYkpVcF84T1Y5Wm55WWpwOW40SGxpNEh5bVJYTmNheWE4TWFkUHhlU0VRRVNYbUV1aVRKYTlVQTNCay1CZXVCeEg0T0V2N2dsSGJMQm9qSjNyRW1KWUl4bW0xaUFMV3VSUFRzSTg1SnN3a1hwUjZ1QmRmU0dfYnoyNkNHM3NGQ3hJbk1sUHd1ZTNKYld1ZFJaNkJQOWt3eUpzdnU1R1NwQ3pfUGphLWdhMnpCcjQySVU3Wm50bi1vY1hKem9CQWdxWi1WSjhLYmpqcVhlaEE4UE81bm16dTB5WWQyU0VNTkdxRWRZczFTT3R5OF9qaGpDN3F0NS1XNGVUN0p4TEQ1eUxPd1ZRcWxkYlk4cnFqeUdLYzJFcGtuTF9LWWVFaVdlajRMQUJ1cGhj0gH8BEFVX3lxTE5ZZHZPc1FVYzd4cS1xS3lEOGVlSC1PZzVxUnNJbjB6NnNrTkhfV3dRUExRZkd5eFpKbEtpLVp6ZDF6eFRKMFhITXFVVjFkalNjSXd2WmtIcGdUS1JsbTB4RWNaWGx4SE9DNzZyMEQzZXRIUW9NNlY5cUN0UWdaSGxrRVVCYzc5NzgybmhUMEwzcW5WS2FmV1d2TG5Kb21XYkwwNWZQRHRXRG82U1ZZQnE0TUNPZTVhRTVweHE5NHREUWVhcF9pMEo5QUw3Rmtfb3NsTmlIVW9RS3NlS3BZZXNWS1JMMjZRUDQyalpkcGdKTVdySXRzamlSWmsyRTNmWXppWlJsc1ppZVU3a21TUUdMbklya2tBVDdsVDQ1a21rMGpuOXJEd3RKR1hqb21BRkdvMXdURkVxTUpBTHBBY1NuejZDSEo2cy1aamFqV013NFNVa0pKcW5xV3lCektCUzNMUERNbXhPMTB2cXYzYzZjdm5LR2lfT0xhbHRPR0RYX2tKX21vcmtZM21kTkxZeHJKcWx5SjV0VTlJN2RBcU1vd1hYUXNoMW04NENtOTNEaGNZQUxoZTM5c1hiWlZGamFJcWVnaUlTckV6eGRkLWFPOGRMRjZuTkowM3ZCTGxnV1RCRE5GSldjc0RzY3U4VE56MmYxQ05DRW5MSlZpSVNOTEpZeEZBeXpzVnhrYy1rNGQ1MWw0Y3EzVmcyWTAwNG42cDQxUU1mUXRsRFYxbHBUbDcwc1FjbFRzM3RCSWZ3T29sbU1WcDFqSHBtOE9YLTNlZWdzT25tTFgxQ0M5MExqcXduVXR2a0RNZFR2U1JxdDdiSjdTU1FuUzhvag?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-bn-bdd3554d72",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-31",
+      "title": "কার্ব মার্কেটের ডলার দর নিয়ে সতর্ক করল বাংলাদেশ ব্যাংক",
+      "summary": "কার্ব মার্কেটের ডলার দর নিয়ে সতর্ক করল বাংলাদেশ ব্যাংক Banglanews24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fWGV6QzRJTE05dXpjUlNQd1VaUmtrQXgzczZHcmJDUUkxbFY0OXF1bl8wb2pTOV9lZTFIODNpeEVHejV5ZFYyVWw1NkJtVEpwTk1MWnNOeTVWbU5NclpCOV9Ybi03OFB5NUpxTnhmYVJqN3pxVjNiY2Q1MA?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-bn-9e4f7d9b8f",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-31",
+      "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক",
+      "summary": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক Bangla Telegraph",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nUFdWU3RSMFB4ZUlHNWpDQXhxeVRDUDRURC1rRTA4U29xamRNaTFKbXNRaWNqQVFiWTM4NUFtNDdMNngxendnR09lQTVFOGhIOTlyTjFuQk9vdw?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
@@ -72,176 +101,31 @@
       ]
     },
     {
-      "id": "ca-bd-bn-d64da555ec",
+      "id": "ca-bd-bn-580156b51c",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-29",
-      "title": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই",
-      "summary": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই bdnews24.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xWXNPMDNBSVY5MDdabEdGejBUUW15Wk8yczRJdkl5LTFGblA5LWpPUnRmVHZpTkVXanNPd1E2Y1I1V2ktSUllMmR5TVRiRGV2MEJYWVV0VG9sUDFBZWc?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-bn-82a4b8b9c6",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-29",
-      "title": "দুই দিনে প্রায় ৩২ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক",
-      "summary": "দুই দিনে প্রায় ৩২ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক Jagonews24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05UWVXTmw4TkhFOTYzY250aHJXTGthUDU4aDIyUFNDMUJ5alZURTBJUUtoU094MnpOeTM5eGlFRU9uR3AtQjF0RFdOQUlKOW1sZVVCd1lhX0FOU2c?oc=5",
+      "date": "2026-12-31",
+      "title": "বাংলাদেশের অর্থনীতি ও বাণিজ্য: ২০২৭ সালে নজরে থাকবে যে ১০ বিষয়",
+      "summary": "বাংলাদেশের অর্থনীতি ও বাণিজ্য: ২০২৭ সালে নজরে থাকবে যে ১০ বিষয় দ্য ডেইলি স্টার বাংলা",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXUGdaUU1oN21ubWVDR204Sk1ZQzZkdlA2VHpTN3h1czd5eS1CTnpYU1AyUUo3azlwQXhiSHZCeG9vNDVNR0Z0VVBwSFY3U015U1NUV2dRNDVWZExwQS1IYjVR?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
     {
-      "id": "ca-bd-bn-1ad5677454",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-30",
-      "title": "বাংলাদেশ ব্যাংক সুদহার কমালেও যে কারণে কমবে না চালের দাম",
-      "summary": "বাংলাদেশ ব্যাংক সুদহার কমালেও যে কারণে কমবে না চালের দাম দ্য ডেইলি স্টার বাংলা",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yNUFvU0tjMy1hcWRmN2dZdWJJTjNTaFJwNGl6a0MyOFRCU2FQOWczdjAyWVF3OEJkdTBYT2NUekF4V2d1YWRDYjUwSThpX2dfSUozazE5Q1VWN3BpZ1pPeVNR?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-21297f5621",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-30",
-      "title": "World Bank Lends Bangladesh $378 Million for Broadband, Health",
-      "summary": "World Bank Lends Bangladesh $378 Million for Broadband, Health ESG News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95VFViMnVBSENORXliM3NDLU52cHFmRG5DRjctY180Wm56cUVSaDdMbHBZaFUwSjVOYUJ1OHlnYVYzbEF3LTZ4TEo1OGFKd3dLWTVTVGl4QmswVUNYVGZsV1Fyb1lYek1RMmtxbmhxbEtIVmNOVHc?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Society & Education",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-83b772781a",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-28",
-      "title": "Bangladesh becomes third export customer for China’s J-10CE fighter",
-      "summary": "Bangladesh becomes third export customer for China’s J-10CE fighter Air Data News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQjA2V29IWlBrSEVFc0lxQVZVUWliVk9tZDJkbnB4cUFOOEtMVHNqbnZoZ0txLXB3NkEwSjBBQjJ6T0hHbWliTkU5bzhSLTR5ZGRMeV9zRVdsbFBwSEdrV2Y3TTNHRW9uVFVtTmxNREdDRkJqUWtUc1VtcTA3YnkyWnMza2R0dURua0g5ZUFhZ3lRZHFWQWh2YUFaanc?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "International Affairs",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-8d814fc5ee",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-29",
-      "title": "Türkiye agrees deal to export 6 Atak helicopters to Bangladesh | Daily Sabah",
-      "summary": "Türkiye agrees deal to export 6 Atak helicopters to Bangladesh | Daily Sabah Daily Sabah",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRF9kSDJyWmJJNFVLTUJYUkdjMzRCekx6c2t0eU55ZWtxdzJOenN5MlBJa0NwX25RaV9HVENTR2JEVVowVk10UE80QmlBRGlLSTZPRDEzNDRUZDJyMGEtdURfZnBFTno3Y1VJbDdTWjRZVlA5c3kta0UzOFl0WkVaS1lPQVJual9uZ1lwajBTeWhVR21SZi1wX3ZDOXh6WVJMQlk5cUhvQzRrd9IBrwFBVV95cUxOV1dveXhkdXJIcUwzbVR4eEI3TVFKZDRGS3FKdEN3WDN0Q2xTMVJfN0s4TG1BS0pBRFdFWklfc2JjUENtbFZDVk8tN3VnTE1ENEpmVkVJaklvLS0xYmI2MmhtNG56WDlha2RTN3FFVEtZc1lubEZEWkVhdWFubjB4UVRnaXAyak1BTGRSRV8ycWFsMjJPMHF3UE1xZXJ0clU5N1JQSHNJM1hQSHZ4QTdv?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Environment & Climate",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-2945795128",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-28",
-      "title": "Bangladesh orders J-10CE in export success for China",
-      "summary": "Bangladesh orders J-10CE in export success for China FlightGlobal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMV9EODlhekE0VkRMSUhRNWhlR3JuWEZJWUVtd3Y3d2F5emtLUkRqYlhUSnZ3UnJBYjNWb003aklPUzF1QXZiekxOVW9nS3l2YVRmc0ppUE9Cc05NWngzaWZNMXRtT09NOHZhZ1pFMVYwQ05MSXFZSVNyOGRRRktDcmMyZnVRSkN4Njl0Si1MQlA4MkM3bGcxLWxjMlAzdGs?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "International Affairs",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-f3c11d2b7f",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-26",
-      "title": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda",
-      "summary": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGJDUmNXNE5RWUsyTDhzVlJJY3FBNldELWdTMl8xZTk4QTJjQ1BLeEJQQmhmRjFxeHVZMjdvS3NVMUQ1NEpEcGQ5eHB5TkJTNzhqQlNKamFvLWN2c3FlSFh2dG41bFVXekxPbU9NVGVHVnhnMGlTRGRBQWVzdXFiVnM1YWt3M1FWNGdNdVlvMHUxWFI3dl9hUWJlV05kb3hBUWZZOW1pMA?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-7e0b18b12e",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-29",
-      "title": "Bangladesh Becomes the Fourth Export Customer of T129 ATAK TurDef",
-      "summary": "Bangladesh Becomes the Fourth Export Customer of T129 ATAK TurDef TURDEF",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhPamJwWTFEM0JrbHl5NjBTNjNCWEpCX2ozLXRBX1ctRlYybXlSU0ppRE41R3ZQby1GRVNJYi1wYV8ySlh1anUtNWV5ZS15VFg4ZG9ybGptVzlTLXpwX2FnQ2pfcmU0MWlXdDJzSUt4MHJjY2dYbDhoaUJKeVNwYkhneTYzYkl4Rzl6Tzl1VUlDaG50ZjV3?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-022e54f048",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-24",
-      "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-      "summary": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0dqbDRRaDdESkVWWlg4Vmp2S2U4dFlDOVpPb3ZJMGNLWXpXVlNmWWtmSEIxM2YwdUpDRzlseFBmS1hNaUlaNUNCTU9ESC12a3ZacHZVUnBFNFoxOVYyM2txM1c1VXdWSVNnXzZrSTM3aEQyRUpfSldfMDlQVHFCdnplSXFmRGkxVEtfVkNSYlJQUWtPVk9SLTNCSGRGekZRTmtjYnBtcE5XR1ZpN2wtQ1NIUjhjekNaN1E5ODFmNGhzV1JFYXfSAcYBQVVfeXFMTXBxdlZtLV9NRVQxaUhFWGZWX1VwcjBhbERYeWlBejhmMjkxVW9senBpbEtPMUlaN0NkUFluUDhWZWN2dE8wZGMyUUh3WkhpZ2NBX002UlJsb1FqTFBLYnYxa2NfYjZESlN3aUJ3dFlmcENmMEdKZWRjYzM1QUxWRHBZcEhIdE9ZcWptSmQ4ekp0TmpHRVhfZ2N2YTVHbFh1a3BGX2Y0OV9KZlVLU1FITHRETnJ6bGNDTlMxOWlyZTEwODZmMm1B?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "International Affairs",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-cfb75c7083",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-24",
-      "title": "No full-scale digital banking without security clearance: Bangladesh Bank",
-      "summary": "No full-scale digital banking without security clearance: Bangladesh Bank The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOekd4UFY3UzJxa2J2VjFTRnIyMUlMci04T1JsSjFsYnN1ZU9WLTFQMmxWU2hUZE1KbGZvTTQtYnNGbzNlOGxrTlBWaHdEMUxpVnhBS0o0QXZQMl8wdElmdkNIZkRHbHZLTTBwbE1pdWg0cS1tem91YklGVW0xekM5alNTdGk4U2pNc3JPcjdJUVlRR1A1RzZJX1pwYlF3ZDBFTjBVWkc3ckFXYjVGT0tHRV9Bd09ibklwRXVmSw?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "Economy & Banking",
-        "Science & ICT"
-      ]
-    },
-    {
-      "id": "ca-world-un-8e686187a2",
+      "id": "ca-world-un-a6c0bf0ea8",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
       "language": "en",
-      "date": "2026-12-24",
-      "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "summary": "UN urges ratification of cybercrime treaty as threat grows UN News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QbnJLVlFLNThfTDZ5bjV4M2NFcVloUGJPQ2tOLU1vUzZvc1lERTFzX3Z2NXhBVFF6LXVRMHJzUDhUWG9pWFZzbkdfMUJMOWl3UnIwMVBvaw?oc=5",
+      "date": "2026-12-31",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "summary": "Gaza and West Bank: Palestinians still facing death and violence UN News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jQ1N0RGg4WUdsSHR4LVVqeUtTYjBqdHZmcWlsNTdoeGVzMW5YOVZnWW9iUGRpOGszV1R6NEl2OXc2al9jaTRWeV9EMEM1ZXhZNzVlWEkySQ?oc=5",
       "bcsTags": [
         "International Affairs",
-        "Science & ICT"
+        "Economy & Banking"
       ]
     },
     {
@@ -259,6 +143,19 @@
       ]
     },
     {
+      "id": "ca-world-un-3c6e224c96",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-31",
+      "title": "UN Performance or Lack Thereof: Where UN Bodies Deliver and Where They Fall Short",
+      "summary": "UN Performance or Lack Thereof: Where UN Bodies Deliver and Where They Fall Short Impakter",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qMFloYmNYLXcxNE9vejJncDlOcGVYVWxiZnVDR2llcUF1b0U0WU5DSDlIWEZVbWZVQUh5cEd4aktzdnBxV1NEMXcwQmhiSkN6bEdiTlRMeTR1ejZBcDBaS0d3?oc=5",
+      "bcsTags": [
+        "International Affairs"
+      ]
+    },
+    {
       "id": "ca-world-un-f437af1fe1",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -272,16 +169,30 @@
       ]
     },
     {
-      "id": "ca-world-un-cbf75cd92d",
+      "id": "ca-world-un-fc8323f2ae",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
       "language": "en",
-      "date": "2026-12-24",
-      "title": "West Bank sees record high Israeli settler attacks in 2026: UN | Daily Sabah",
-      "summary": "West Bank sees record high Israeli settler attacks in 2026: UN | Daily Sabah Daily Sabah",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazF5dlEwTlE0M3RpbWtEdDN2bTVDYzFtN2lLTHExU254cXR5M1lzLS04bVZkRDhPb0JoRjBxVXRYc2dIdFBobHY5N1FNcE55Qm42UzhLam9Xb3Q1SDFuNTVzU0NXaU1WSlNWOEJlcmVNckVDLV9jbERBTVpiQVVlQVM2emxwV01fa25lVFlvTi1lR0gwVTFsNWMwWDFkQWFGT1NqTnFR0gGrAUFVX3lxTE1MQlFVSDBxZTYxNmxmckVBbVhrR0drX0J2bXJ2STlMRWVoYlJvc183XzhPZVMwMXhKc0wyY09Ed0I0Mk1HN3NsX003MjkzMGJWRm9TT2VUaldzRG5GU1c5RVphRmE2cnlwUVNMNmhTdTdoMGZkSmJ3dUNaaDdnX2YtQUlZQ1k2c0laXzJ1emg0QWk0WGhYNFYwcnBORUdMTGNFcHRvdFVOMjZrRQ?oc=5",
+      "date": "2026-12-25",
+      "title": "Kazakhstan Ranks Among World’s 50 Most Prosperous Countries in HelloSafe Index",
+      "summary": "Kazakhstan Ranks Among World’s 50 Most Prosperous Countries in HelloSafe Index The Astana Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjE0U2tVQnc3anNFWUxLQ3FYWnFOQzEwRFZCUi01ZXMtTnIyMU1Zb3NJbS1kRkE1TE15M1RRaDU1UEdxb0F2ZmZJdXZqbFA2SjE1dlljbXBwVVdhdWtHaU00YU1CME9nc3hCWjU3c0ROTmpTVGNFRUZVUVFQLXNPVzFVQzdfaVdxNU1xc1c4OU9kRmdENnlWOG1aTXZvQVVvODRENEZZcTRuZkotZFFF?oc=5",
       "bcsTags": [
-        "Economy & Banking",
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-world-un-239e647849",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-31",
+      "title": "Nobel Peace Prize: Controversial winners",
+      "summary": "Nobel Peace Prize: Controversial winners DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Va3ZJQ0FFcHgwbnBJX2tNVDRBakQ3aWNTcXhHNHdSckdSWlJMOU9rNlBScWY4X2NvazJiRFhld2FXa1A5a1JsT1JFckN2eEFpcnlmVUFqVTZKdk1SQzN6b3RFNGJpUFF2ZnEwamVKLW9tNjIyZG1kcXRYaEM?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
         "International Affairs"
       ]
     },
@@ -307,32 +218,6 @@
       "title": "Christmas in Gaza: Wishes of peace and justice for all",
       "summary": "Christmas in Gaza: Wishes of peace and justice for all UN News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wLVFNTmdCZk5lVHB1RDNjc2w2c2xZY2lsLTBVdi1FT2VPWWx6VnFlOEJjNHFyTjZjdVRaXzVydlNhQ3piblZvNnNFc2I4LWFwODV4Q3hDcw?oc=5",
-      "bcsTags": [
-        "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-world-un-aa0745c4b9",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-24",
-      "title": "Netanyahu’s record of crimes and violations against 8 Arab countries",
-      "summary": "Netanyahu’s record of crimes and violations against 8 Arab countries Middle East Monitor",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbkRPaHN2dXlaUVFjZFVRekFUcVh6RFNPRTd2NGlnVFBZWHQzRlBNdTJZUVFLT0w2S1lVYlI2U2NIYzlKUy1DN3EyN3lhZ2RzcjFqVEFtS3JQbmtmaW1wMVJNX24zQ3pXdkpybm5ZX1FmLTd6MWZ5WW0waW1neEI4cE1kd0ZwN01TZW5FZU5yMVRyYjlpZDBBXzB5WGRaa0YxMDhjVHBfU0xUWk1HeDhoQdIBtgFBVV95cUxONVVqNXotQ0JIcnJha1RQQ1B6UFFCdUZwWUFEVEhzdlNXWmR2Z0luY1d2R3ZQYWwtMTd1ME9OaHZIMk1SNWJqWk5xN25vVmtMOU1RZVhFNkZSWG4zWmxlWm85Z21ZamI4VGx3R3ZySGpPajhuNURVQjVJcDBhbmRILUctYUNMTzB1S1ZiczVaM25JWGRINVNWdHR2VFRoZVBjdHVQUkdTZWtpRENWMDNvVXdRZHJZZw?oc=5",
-      "bcsTags": [
-        "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-world-un-2d7d63510d",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-30",
-      "title": "Ocean decline, sea level rise and high seas treaty top AOSIS message at UN",
-      "summary": "Ocean decline, sea level rise and high seas treaty top AOSIS message at UN Island Times News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVHlRemNXcnhGZmJZU09BVUpDTG1kTVY2eFA1bzU4MFFMNmdqWFoxLV9YUFNEMnE2TDM2ampkRlpoUTA1ZGlEeFpIQVlfMUlVM1pyNXh5SzJLQzdER2h6d2ZHVUNsUmQwLWotd2w2UGlObHBIUGR3SWhCYUZ6MlRpNjh2LU5FX3p1YTRJZDBxUVZGMHVzWlFSNG5UOV82OGc?oc=5",
       "bcsTags": [
         "International Affairs"
       ]
@@ -377,14 +262,14 @@
       ]
     },
     {
-      "id": "ca-sci-sports-4e71d3740d",
+      "id": "ca-sci-sports-806bea0572",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-30",
-      "title": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all",
-      "summary": "Trump's strike on Cuba should end FIFA 'Peace' Prize once and for all crossroadstoday.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMi1JWDl5SmVYR3h1MmJsaFZ2Rzl4MFAyTEQ2S2g0VHRpdG8zWU1rdGtTQUhpaWtXZlk3cE85NjFaZEVTMDJweWVCVklQQzlkUUo1X2hrU2hiOGNxbEpTSGRSN3VrYTZvRGNDQlM2Q01nc1lxb0VuWkpvTkRheF9ISlg0VUJMNzVscEVIVnhzbk1IMzZzUGVPMV91XzUwYUFrRVh0anRYZnllYWM2cW9yYWJnSTN1aUFTSkpwYkVmcnhIWjRxczEwdGRHY1d5VWFkZ08teFJkMTdrNzlhWExzUFVEX2ticG8xX2FuYTZ6NmQ3V0VidkVKbEItQ3IxLXNP?oc=5",
+      "date": "2026-12-31",
+      "title": "Impakter’s Most-Read Stories of 2026",
+      "summary": "Impakter’s Most-Read Stories of 2026 Impakter",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DQldEQnVXTDBjdF9lNFAzeTFpWTJVV056MmI1b0VENTZCMkRtRDdnUjVWNUZpSUx4WFUxbENGUzZQTzNpTG1NVGYyZ01uUVpZTmo3MDQySml0eGw4RlczY21iZWZQMEF1?oc=5",
       "bcsTags": [
         "Bangladesh Affairs",
         "International Affairs"
@@ -433,16 +318,15 @@
       ]
     },
     {
-      "id": "ca-sci-sports-c97a5df679",
+      "id": "ca-sci-sports-0c48bf7e3e",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-28",
-      "title": "'You're telling me the FIFA Peace Prize winner started another war?': Donald Trump mocked after Cuba strikes",
-      "summary": "'You're telling me the FIFA Peace Prize winner started another war?': Donald Trump mocked after Cuba strikes thecomeback.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0kzbktHMW1zanJObGJrX2c2VlNYREh4QXMzM0VfaFl0QjRzN0hlaXlETTd0dDU3YUEteGl4YmlpMTZkZThPNFNSeklLdm1LOXVjNWlJNGJWWXVpUzdmRVNtcFhXcDVwNmxhWmtWeFFKNm5RNHZXSzhtMU9lZGlfY2hLWE40ZjlLeFZreGstOUtiWDNsei1VeGpIN1lSVkR1RS1XUEk2UzQ3YzdwODlpbUVfalZDU08yanFkLWVuWHExR0lQaUZvaGhwT1k2Q2NrS2V3eQ?oc=5",
+      "date": "2026-12-26",
+      "title": "At least 5 killed in coal mine blast in India, local media reports",
+      "summary": "At least 5 killed in coal mine blast in India, local media reports Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RMVNrR2ZWN1BmWllqdjFPUV92czNzQTRVbUhEZ2dUMWtWeE9yb1hpb2VwRFdQMWtyNFZFWDdMeFlFdXpjMGhRVjg5dDh1WkNtak1EZlBoaldiQXpqN2lDQmJza3prelE?oc=5",
       "bcsTags": [
-        "Bangladesh Affairs",
         "International Affairs"
       ]
     }
