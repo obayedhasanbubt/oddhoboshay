@@ -1,5 +1,130 @@
 [
   {
+    "id": "manabzamin-bn-15eb173cb0",
+    "date": "2026-12-29",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "বাংলারজমিন",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 18:43:36 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWEVwZkFycEl4M1ZwbTJlOUFuMkVZclZGNThqdHFTcjhnNi0zTWgzMG1HSUlPbFR2YlR5MVllUTlral9jYTFHeEFvZmlOZzNGUUFqNDM1ZXQ4cU5ZelJhN2VyeHFRbUVCdmVnLXA5MUhFSl8xcVJSY2xuZW1SU2xXOFJtLTJ3cWJKN2dxZTVIQTExemJnbEo4dXZjV0NJQmlnZ05MSVYtUUoyMDY2RC1TR2Z3NE9pUFotMVdZU09wUWdxaGtq?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বাংলারজমিন Manab Zamin",
+        "bn": "বাংলারজমিন Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): বাংলারজমিন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বাংলারজমিন"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বাংলারজমিন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বাংলারজমিন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "tbs-thoughts-742987fa30",
+    "date": "2026-12-29",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Cuba under fire: Is Trump reviving the Monroe Doctrine?",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 13:29:28 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUkVFMDMtdHhIYmszY1NXSjRwb0VIaWFqTmNiWE5veUcwckxiS2RoNXJsNzk1LTNiWFVfMVFucFdDRkpCMGJUajhwSk01UHF4cGF5U0FuUnlKLS1oZng2WVR0Q2RPWXhWWGhYUU1zVXNiMmhLa0xhaUp5Z2drQnhzTHh0TjVLa1FPdi11N3dvMUs?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Cuba under fire: Is Trump reviving the Monroe Doctrine? The Business Standard",
+        "bn": "কিউবা আগুনের নিচে: ট্রাম্প কি মনরো মতবাদকে পুনরুজ্জীবিত করছেন? বিজনেস স্ট্যান্ডার্ড"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Cuba under fire: Is Trump reviving the Monroe Doctrine?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Cuba under fire: Is Trump reviving the Monroe Doctrine?\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Cuba under fire: Is Trump reviving the Monroe Doctrine?."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Cuba under fire: Is Trump reviving the Monroe Doctrine?"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Cuba under fire: Is Trump reviving the Monroe Doctrine?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Cuba under fire: Is Trump reviving the Monroe Doctrine?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Cuba under fire: Is Trump reviving the Monroe Doctrine? The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "new-age-bd-4dbc6fe79f",
     "date": "2026-12-29",
     "newspaperId": "new-age-bd",

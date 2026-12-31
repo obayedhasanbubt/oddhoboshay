@@ -1,5 +1,126 @@
 [
   {
+    "id": "jugantor-bn-faf0bb590d",
+    "date": "2026-12-30",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "জাবি অধ্যাপক স্নিগ্ধার কক্ষে তালা ও নামফলক ভাঙচুরের ঘটনায় তদন্ত কমিটি",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 16:17:23 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43V09aSUQ4Q3hsaHRvVHVOQUhOV0Rsemk2M3FNc0JiNGtFQXI5Y3FiLWZaWjhRbEJoN3dOWnMxa0dJZ3FjYjRfbU14MVo1TmlON1NJ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "জাবি অধ্যাপক স্নিগ্ধার কক্ষে তালা ও নামফলক ভাঙচুরের ঘটনায় তদন্ত কমিটি Jugantor",
+        "bn": "জাবি অধ্যাপক স্নিগ্ধার কক্ষে তালা ও নামফলক ভাঙচুরের ঘটনায় তদন্ত কমিটি Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): জাবি অধ্যাপক স্নিগ্ধার কক্ষে তালা ও নামফলক ভাঙচুরের ঘটনায় তদন্ত কমিটি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "জাবি অধ্যাপক স্নিগ্ধার কক্ষে তালা ও নামফলক ভাঙচুরের ঘটনায় তদন্ত কমিটি Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"জাবি অধ্যাপক স্নিগ্ধার কক্ষে তালা ও নামফলক ভাঙচুরের ঘটনায় তদন্ত কমিটি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"জাবি অধ্যাপক স্নিগ্ধার কক্ষে তালা ও নামফলক ভাঙচুরের ঘটনায় তদন্ত কমিটি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "nyt-opinion-25339b17f7",
+    "date": "2026-12-30",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Trump’s Biggest Promise Was a Lie",
+    "author": "Mehron Abdi and Sarah Andersen",
+    "publishedAt": "Wed, 30 Dec 2026 22:32:05 +0000",
+    "sourceUrl": "https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was-a-lie.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Trump pledged to keep America out of foreign wars, arguing that war “hurts economies.” So why is he still sending American strikes across sovereign borders?",
+        "bn": "ট্রাম্প আমেরিকাকে বিদেশী যুদ্ধ থেকে দূরে রাখার প্রতিশ্রুতি দিয়েছিলেন, এই যুক্তি দিয়ে যে যুদ্ধ \"অর্থনীতির ক্ষতি করে।\" তাহলে কেন তিনি এখনও সার্বভৌম সীমান্ত পেরিয়ে আমেরিকান হামলা পাঠাচ্ছেন?"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Trump pledged to keep America out of foreign wars, arguing that war “hurts economies.” So why is he still sending American strikes across sovereign borders?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Trump’s Biggest Promise Was a Lie\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Trump’s Biggest Promise Was a Lie\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Trump’s Biggest Promise Was a Lie\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Trump pledged to keep America out of foreign wars, arguing that war “hurts economies.” So why is he still sending American strikes across sovereign borders?",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-star-editorial-5c3a8996b9",
     "date": "2026-12-30",
     "newspaperId": "daily-star-editorial",
@@ -2073,7 +2194,7 @@
     "paragraphs": [
       {
         "original": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
-        "bn": ""
+        "bn": "অস্ট্রেলিয়া, যুক্তরাজ্য, ইতালি, ফ্রান্স এবং নরওয়ে সহ দেশগুলি ইতিমধ্যে সোশ্যাল মিডিয়ার উপর নিষেধাজ্ঞা গ্রহণ করেছে বা ঘোষণা করেছে।"
       }
     ],
     "bcsTags": [
@@ -2139,7 +2260,7 @@
     "paragraphs": [
       {
         "original": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-        "bn": ""
+        "bn": "ইসরায়েলি সেনাবাহিনী বলেছে যে তারা হিজবুল্লাহর জন্য একটি অস্ত্রের চালান লক্ষ্যবস্তু করেছে, কিন্তু লেবাননের সেনাবাহিনী বলেছে যে কোন অস্ত্র পাওয়া যায়নি।"
       }
     ],
     "bcsTags": [

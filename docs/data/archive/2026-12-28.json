@@ -1,5 +1,63 @@
 [
   {
+    "id": "inqilab-bn-bbd7d3f6fa",
+    "date": "2026-12-28",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "জীববৈচিত্র্য ও পরিবেশ",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 28 Dec 2026 18:16:05 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nNkV0TDVvMmhrVnhza2lnb3NjOTFsYXpiWEpNRXNhWDVnSDFnQ3B3UVQ2M2dyWmMxZ2ZDWnhlcEhoRGVrZjBjX012VE43RHJNMWt4YXRnZ0l2dnVMM3c?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "জীববৈচিত্র্য ও পরিবেশ দৈনিক ইনকিলাব",
+        "bn": "জীববৈচিত্র্য ও পরিবেশ দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): জীববৈচিত্র্য ও পরিবেশ",
+      "Relevant for BCS Environment & Climate preparation."
+    ],
+    "summaryBn": [
+      "জীববৈচিত্র্য ও পরিবেশ দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"জীববৈচিত্র্য ও পরিবেশ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"জীববৈচিত্র্য ও পরিবেশ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "naya-diganta-bn-fea6617948",
     "date": "2026-12-28",
     "newspaperId": "naya-diganta-bn",
