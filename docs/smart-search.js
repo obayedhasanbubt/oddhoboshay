@@ -5,7 +5,7 @@
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
   const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v2';
-  const ASSET_VER = '20261229v71';
+  const ASSET_VER = '20261229v72';
 
   // 1. Clean URL immediately: capture ?ref=... then strip ?v=... / ?ref=... so address bar stays spotless!
   (function cleanAddressBar() {
