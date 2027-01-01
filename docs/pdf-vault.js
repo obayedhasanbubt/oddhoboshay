@@ -13,7 +13,7 @@
 (function () {
   'use strict';
 
-  const ASSET_VER = '20261229v70';
+  const ASSET_VER = '20261229v71';
   const DB_NAME = 'oddhoboshay_pdf_vault_db';
   const DB_VERSION = 1;
   const STORE_NAME = 'pdfs';

@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261229v70', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261229v70', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261229v70', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261229v70', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261229v70', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261229v71', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261229v71', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261229v71', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261229v71', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261229v71', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1394,6 +1394,7 @@ function switchView(viewName, opts = {}) {
   if (viewName === 'pdf-vault' && window.PdfVaultHub?.render) window.PdfVaultHub.render();
   if (viewName === 'typing-office' && window.TypingOfficeLab?.render) window.TypingOfficeLab.render();
   if (viewName === 'ielts-hub' && window.IeltsHub?.render) window.IeltsHub.render();
+  if (viewName === 'about' && window.AboutPageHub?.render) window.AboutPageHub.render();
 
   if (window.StudyTools?.syncMobileBottomActive) window.StudyTools.syncMobileBottomActive(viewName);
 

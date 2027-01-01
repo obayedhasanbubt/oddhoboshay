@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  const ASSET_VER = '20261229v70';
+  const ASSET_VER = '20261229v71';
   const STATS_KEY = 'oddhoboshay_typing_stats_v1';
   const OFFICE_DONE_KEY = 'oddhoboshay_office_done_v1';
 

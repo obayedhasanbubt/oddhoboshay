@@ -13,7 +13,7 @@
   const NOTES_KEY = 'oddhoboshay_quick_notes_v1';
   const POMO_KEY = 'oddhoboshay_pomodoro_v1';
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
-  const ASSET_VER = '20261229v70';
+  const ASSET_VER = '20261229v71';
 
   const VALID_THEMES = ['mint', 'paper', 'sky', 'dark'];
   const THEME_LABELS = {
@@ -369,7 +369,8 @@
       'pdf-vault': 'syllabus-tracker',
       'typing-office': 'syllabus-tracker',
       'profile': 'account',
-      'admin': 'account'
+      'admin': 'account',
+      'about': 'account'
     };
     const activeKey = mapToTab[viewName] || 'subject-care';
     document.querySelectorAll('#mobileBottomNav .mbn-item').forEach(btn => {
