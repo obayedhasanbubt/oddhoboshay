@@ -1,5 +1,64 @@
 [
   {
+    "id": "kaler-kantho-bn-a6cdb0801f",
+    "date": "2026-12-30",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "পরিবর্তন হোক অর্থবহ",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6SFdiLU9wZFZkRWdxekp2Q3VfNXdMRWFjUnFla25QeDZGdUFsZDhpRnVQRC11SVJ6QkZkQ3pjRUdoMTN1djZsUEk2T0tVTzZaX2pZaVdwXzBvM0dmUlVNX2pDeDRRWEFXYW5rb044TnVleTJRa20wQndB?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "পরিবর্তন হোক অর্থবহ কালের কণ্ঠ",
+        "bn": "পরিবর্তন হোক অর্থবহ কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): পরিবর্তন হোক অর্থবহ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "পরিবর্তন হোক অর্থবহ কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"পরিবর্তন হোক অর্থবহ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"পরিবর্তন হোক অর্থবহ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "ittefaq-bn-c70cbb8abc",
     "date": "2026-12-30",
     "newspaperId": "ittefaq-bn",

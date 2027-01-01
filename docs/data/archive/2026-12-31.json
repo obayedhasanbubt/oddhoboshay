@@ -1,5 +1,303 @@
 [
   {
+    "id": "samakal-bn-f56e2c4c95",
+    "date": "2026-12-31",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "রাষ্ট্রীয় ও সামাজিক উদ্যোগ চাহি",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 01:32:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQWU5jMEkxQlhqSlEwekF1WjhyOWJhOTVPUkoyaWhubWFrSlFDMDZvNHpZT0JIaVRyUVdjQ3MzQ091VmFQQzFNZ1hKZW9aSEUwVUEwbWhxWVBnaTNzU1VhMTc0d3hCS3lKanRVckVWclQ2NVhOY2Z2ZEhWNFVjckg4T0x1RUhHRXdSeHBzbjVjTndodURWTndrcmJZVlZKX1JUTnphZnpqY3hUTWl4QWJZaTRNSUU4Qm1aOHlkYlNzZWp1VGlfaDZ2UEIxS2RIeFoxY25NUE5IQ3MwM3phWnh0TEJvcnIzblFfQ0VEbjdPakE2OE8xekt6Vk1fN05EMmxkNjV0dnlxOUh6YVVVLU5lOUVKclExWGZ1UnRDTEs5cG1qc1Azb3I4akhuTGYtSEQ2SVhWNE5BaldtakxyWVUzM1hBX0c3cWJVWmN3NXZhTjF1aVlsaUFNVmVzT0J4T0FGejRMSXBJZDRhQnZmVERNVV8zQ0lCVnlra2M4eGtIMHZzNVpTUXU5M21ZRXJHX25CSUdtNnAxT2RQRmV6WHNj?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "রাষ্ট্রীয় ও সামাজিক উদ্যোগ চাহি SAMAKAL",
+        "bn": "রাষ্ট্রীয় ও সামাজিক উদ্যোগ চাহি SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): রাষ্ট্রীয় ও সামাজিক উদ্যোগ চাহি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "রাষ্ট্রীয় ও সামাজিক উদ্যোগ চাহি SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"রাষ্ট্রীয় ও সামাজিক উদ্যোগ চাহি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"রাষ্ট্রীয় ও সামাজিক উদ্যোগ চাহি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-e7f559a6b6",
+    "date": "2026-12-31",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "‘ভারতীয় প্রক্সি বাহিনীর’ সাথে সংঘর্ষ, ৫ সেনা হারাল পাকিস্তান",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 14:47:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10NXF0YzBsemJsOE54OTRTVDhqLUdmekFicTNmV2pJd2lIdERDLUtUeTJfa0Fzdk1oYkF6RUQ0SzI2a0gtOF9CMXkybmRyNTYtTFRmRGJKZDUySk0wamZzcjd3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "‘ভারতীয় প্রক্সি বাহিনীর’ সাথে সংঘর্ষ, ৫ সেনা হারাল পাকিস্তান Daily Naya Diganta",
+        "bn": "‘ভারতীয় প্রক্সি বাহিনীর’ সাথে সংঘর্ষ, ৫ সেনা হারাল পাকিস্তান Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): ‘ভারতীয় প্রক্সি বাহিনীর’ সাথে সংঘর্ষ, ৫ সেনা হারাল পাকিস্তান",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "‘ভারতীয় প্রক্সি বাহিনীর’ সাথে সংঘর্ষ, ৫ সেনা হারাল পাকিস্তান Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"‘ভারতীয় প্রক্সি বাহিনীর’ সাথে সংঘর্ষ, ৫ সেনা হারাল পাকিস্তান\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"‘ভারতীয় প্রক্সি বাহিনীর’ সাথে সংঘর্ষ, ৫ সেনা হারাল পাকিস্তান\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-071de51081",
+    "date": "2026-12-31",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "১৭ দিন পর কাল চালু হচ্ছে ট্রেন, থামবে না গোপালগঞ্জে",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 17:06:40 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yRkhxbktaSHREZk93MldzNmpieVN1LUZyeGlzRExZQ0ZWYVEzanZGMWZ5X1VCV2NLeE1NSGNwY3lZZ3RhSnVsd0o2ZXhvMjIxbTVn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "১৭ দিন পর কাল চালু হচ্ছে ট্রেন, থামবে না গোপালগঞ্জে Jugantor",
+        "bn": "১৭ দিন পর কাল চালু হচ্ছে ট্রেন, থামবে না গোপালগঞ্জে Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): ১৭ দিন পর কাল চালু হচ্ছে ট্রেন, থামবে না গোপালগঞ্জে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "১৭ দিন পর কাল চালু হচ্ছে ট্রেন, থামবে না গোপালগঞ্জে Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"১৭ দিন পর কাল চালু হচ্ছে ট্রেন, থামবে না গোপালগঞ্জে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"১৭ দিন পর কাল চালু হচ্ছে ট্রেন, থামবে না গোপালগঞ্জে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "tbs-thoughts-de7923d7ca",
+    "date": "2026-12-31",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "My fears for the next two years: Paul Krugman",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 12:56:27 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1B1eVpqMlJrRW1rdlhsQjl3SjRsTmltWG5yajc0eGVrdWNGN0JYTjVyNk9uVU9GdmYySGlOazBVcVRGZlFtdTBVbHFjSllNZ2VFVlRsTkRZRnowNTlKNlFJWWdPN0lfUzFpZmx0M2NhSW9LWHZVX0FvYi1oWWRSYUhicw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "My fears for the next two years: Paul Krugman The Business Standard",
+        "bn": "আগামী দুই বছরের জন্য আমার ভয়: পল ক্রুগম্যান দ্য বিজনেস স্ট্যান্ডার্ড"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "My fears for the next two years: Paul Krugman The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"My fears for the next two years: Paul Krugman\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"My fears for the next two years: Paul Krugman\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"My fears for the next two years: Paul Krugman\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "My fears for the next two years: Paul Krugman The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bonik-barta-64f2c1ce43",
+    "date": "2026-12-31",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "সরকারের জন্য অর্থনৈতিকভাবে নির্ধারণী বছর হতে যাচ্ছে ২০২৭",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 07:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PekxHOVRIY0M4VDZ1SVYwcmZvRG1WTmtpZ2hZY3o2OWFvUmdCN3I5VndxRE96bzZWeFF1VlVVWEJibjNoYUFTTGNRRVRIN29HRW9HcUgtdlJ3MzAzd0E?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সরকারের জন্য অর্থনৈতিকভাবে নির্ধারণী বছর হতে যাচ্ছে ২০২৭ Bonik Barta",
+        "bn": "সরকারের জন্য অর্থনৈতিকভাবে নির্ধারণী বছর হতে যাচ্ছে ২০২৭ Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): সরকারের জন্য অর্থনৈতিকভাবে নির্ধারণী বছর হতে যাচ্ছে ২০২৭",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সরকারের জন্য অর্থনৈতিকভাবে নির্ধারণী বছর হতে যাচ্ছে ২০২৭ Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সরকারের জন্য অর্থনৈতিকভাবে নির্ধারণী বছর হতে যাচ্ছে ২০২৭\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সরকারের জন্য অর্থনৈতিকভাবে নির্ধারণী বছর হতে যাচ্ছে ২০২৭\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "daily-star-editorial-37e2cf6ee4",
     "date": "2026-12-31",
     "newspaperId": "daily-star-editorial",

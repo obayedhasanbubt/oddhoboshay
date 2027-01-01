@@ -1,5 +1,67 @@
 [
   {
+    "id": "new-age-bd-2109208652",
+    "date": "2026-12-29",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "AI advances, cyber threats grow in Bangladesh",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 29 Dec 2026 18:54:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHpEWWVQdmZZS1p4RF9zam1obnhZWXFSVXp4LWtLRWNSY0tnTWFoSmpjYWhYdEEtRnZLNHJOYmxZSVRjeDJfb2wyNXJlY0FRTEdPQkhiN0R5Ym1XeExKZjVPWTYzX2Vhd3Vib1FlOTZfLWIyZmE5ZWxxMF9HWC1lWU42ODY0cWNrczJXVmVIVVExMGc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "AI advances, cyber threats grow in Bangladesh New Age BD",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "AI advances, cyber threats grow in Bangladesh New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"AI advances, cyber threats grow in Bangladesh\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"AI advances, cyber threats grow in Bangladesh\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"AI advances, cyber threats grow in Bangladesh\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "AI advances, cyber threats grow in Bangladesh New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "new-age-bd-9623805b5f",
     "date": "2026-12-29",
     "newspaperId": "new-age-bd",
