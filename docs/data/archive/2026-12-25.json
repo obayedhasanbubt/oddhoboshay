@@ -1,5 +1,71 @@
 [
   {
+    "id": "dhaka-tribune-de00a678cf",
+    "date": "2026-12-25",
+    "newspaperId": "dhaka-tribune",
+    "newspaper": "Dhaka Tribune",
+    "shortName": "Dhaka Tribune",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Op-Ed",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate?",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 03:15:01 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlF4RmFKT2E1dUhjakpTdjNPVkxmNGs1YnJqemRkcGtEby05c01oSlNhWkVLT0hnMUl4M25JZWc1U3FfdWVIc1ZCVVh4LXhXOGZKbjdlRkg1MHAzZVltZ25hcENhVFRFQlNUXzM2LUp5UkhzRUJZQ2RldGd1Q3ZjS1ktbmNpX1hwZ01ma1BINTlWa3NoTHFfeTZB0gGfAUFVX3lxTE1uV3g1T1lEUFUteWNVRW9UV01yMGtVODdFODZQeHJSZzVpMnhHNFdsZlp5ckZqcF82Y2RnQmRQNUNWazdNQUZGMHJtUDdKWWxDZ2RJaVlyV2hSMEVEV0pXSUxVdXhObFItLUZCazZ5cFhyclRuZjNmOGFiMk1nUFNrcVhVMkhrTHpMZGMzaXZoam9QZjJUYWNYdDJCalZNMA?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate? Dhaka Tribune",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dhaka Tribune): \"Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate?\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate?."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate?"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dhaka Tribune highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Beyond paper roadmaps: Can Bangladesh finally unshackle its business climate? Dhaka Tribune",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "inqilab-bn-16ae9b223f",
     "date": "2026-12-25",
     "newspaperId": "inqilab-bn",

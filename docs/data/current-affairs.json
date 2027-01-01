@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T21:46:23.284Z",
-  "count": 24,
+  "updatedAt": "2027-01-01T07:59:07.666Z",
+  "count": 32,
   "items": [
     {
       "id": "ca-bd-bn-66a7248821",
@@ -59,14 +59,14 @@
       ]
     },
     {
-      "id": "ca-bd-bn-bdd3554d72",
+      "id": "ca-bd-bn-580156b51c",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
       "date": "2026-12-31",
-      "title": "কার্ব মার্কেটের ডলার দর নিয়ে সতর্ক করল বাংলাদেশ ব্যাংক",
-      "summary": "কার্ব মার্কেটের ডলার দর নিয়ে সতর্ক করল বাংলাদেশ ব্যাংক Banglanews24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fWGV6QzRJTE05dXpjUlNQd1VaUmtrQXgzczZHcmJDUUkxbFY0OXF1bl8wb2pTOV9lZTFIODNpeEVHejV5ZFYyVWw1NkJtVEpwTk1MWnNOeTVWbU5NclpCOV9Ybi03OFB5NUpxTnhmYVJqN3pxVjNiY2Q1MA?oc=5",
+      "title": "বাংলাদেশের অর্থনীতি ও বাণিজ্য: ২০২৭ সালে নজরে থাকবে যে ১০ বিষয়",
+      "summary": "বাংলাদেশের অর্থনীতি ও বাণিজ্য: ২০২৭ সালে নজরে থাকবে যে ১০ বিষয় দ্য ডেইলি স্টার বাংলা",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXUGdaUU1oN21ubWVDR204Sk1ZQzZkdlA2VHpTN3h1czd5eS1CTnpYU1AyUUo3azlwQXhiSHZCeG9vNDVNR0Z0VVBwSFY3U015U1NUV2dRNDVWZExwQS1IYjVR?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
@@ -87,30 +87,143 @@
       ]
     },
     {
-      "id": "ca-bd-bn-8428506721",
+      "id": "ca-bd-bn-028fe9d223",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-29",
-      "title": "রিজার্ভ থেকে আরও ১৭ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক",
-      "summary": "রিজার্ভ থেকে আরও ১৭ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক The Daily Ittefaq",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizARBVV95cUxQT1hDLVllOF9RMTh5blV2bnRocVZCeFFTd0V3ZTNITnBXRk10QXR1N05XMjF2ZEx4QzlLYUxIM1p4Unp1b1lvTnFPc2dycDdFaV9lazlmZkhWUGxGakg0bnNvbjdKNEFBcGU5RmZSWWdGUFlNT2RyRTM4YjFGbjdKZi1rMm5tanV0Umh2VmFTSzRxQkEwT0VzSTB4MVBmM1VubFNzMXNDNVFMZ3dJQ3A2WDc5LWZSWVN0UllQaG9IV1lJSW8tanZ3aFAyem1FNzVOdUJYY0RITjZmZE9XS3psX3QycXYwX2o5Nmd3NzFrT3VLc1VKUUxSZ0hQQldDOTFyYm82Y1NpbkU1d2JxS3VCcVJJeFZ2M1hVRHRJck5WUmc4aExQeDdta0pfTnJNbmpvMWhFcDdTbnJUOEV6QW4wWUtQbXlrZlREcUZELVdOc1VjWVQ0MHRzcFUwYnhmc3cyQlZVWGhweE40ZzAzNy1IckU0U1lDVWxOLVJya0lJNk1PRUw1M1dZX3llc3RGSHlLTEJ2R091ajliUkEyc1NSd2lYVXlVOUpxWjB0bzhkUldZUFgxOFVsbWpLVmI0bmN1YTlPelEwdGlaeDV5X3paQVlIdHlQT2VQQ2ZkUEdHY0Vsa0paUzdIRk4wN3dVMkdYSEJveUZ1ZXByTFVHNUpjSjJCSDFKUTNocVcwc2pmN3VSVDlmN05UUmg1RDBnam9XU2ZEZzN0Q2NDVm81VkhkWW9ZUlkzWURzZGtKWmVWMFdPWXptZ2M4SVlfTzTSAdIEQVVfeXFMTTZvZ0t4ZEFiUlRIVzBMQ1VwUmtCbzdlTGpEbEtjNG53VTZBU2R2NWRVSzhMV215ZW1OT3k4dDNseVUyV1pNeDVhb0ZTVG9yNzBvMFlVZ0dmN1BNMTJySVVYRUQyd29ZZUlhTWNCaU52R1ZMS1MwbjJkSVpCd1FyN3dNRkhUckI1LWNlVWRSMDhqeGpHakZndTZLcmI0ejFrdk5vUFl5cXVmLXRkMzI5V3pLMWlzZndkb1ZhQWtnMGxzVC1fcEV3UUFLZWdCRFprcXpXUkdPSEY0QlhlaTMtT3BWa2Y1VHk4aHFrZzA1anpIbDBWWXV6UHM4WDNpVko1RFNfcm1GeWxzbDhENmFITkdxUzN6ektKVUg3MnJoOU5UWXJNMndON0pMWHNaVzJzUWFWOEZiNkxOS2NkLXZ6ZWc3VEEyUjQ1Z1NwQVlxWFhDTFFERUJrUGRBaFRla2dVdWVQZDZqQ2o1ZmIwOEZVOEo1UjFmYVJXMDZNazVwaFhhc2VteFl6QTdybnA1Nmd2Tld3bTVkX0tBNFVNdVdTZUxlemJqb3JPeml0MGo2Vm1ZN0JmNXRQVUtESUVMNnMyQi1xNnJiUmNoSHQwdFlWNjVuc3FkejVzZ19SRnFDWkw5Ti01RExZNHB6WDg5a3pjU1QxajJlUW10a08tMk5jYmVsZjB3MWVaWG8tSFBQRDhfT2xTdHdhTmVlZzYtOXZfREpZY2c5Y0tEbDRvbWJicnRLeEw4OVFtcUVrbTB3c1l0QTBYRDJmOHNpcGlmOVl0bHBB?oc=5",
+      "date": "2026-12-31",
+      "title": "নীতি সুদহার কমানোর সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক",
+      "summary": "নীতি সুদহার কমানোর সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক The Daily Ittefaq",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipARBVV95cUxOeXYtRDlsazBwSW0zMkZSbHAyOE1lcDRqRVdKenBrNzkxaVBfSy0tRndVY2ZSVEQzOXk3b1RQODVjWkh5cDcxTmNZZllBNy03SDVJdktIQVZReVhEZ2dxd3FqTlJOLWpEZWw2ZnppWW51aE1fZWlLZXdOQW1yNnphS0pDOFE3Wk5kUG94RF9PZ2xBOS1oRFRnaWRtTlRKU09iSWw0NGdiVnUzTlphLU5va2pQSC1sREo1ZHR5Q2xodXlabzY4bzFXZmVHVUxtdnVEZ3BtTFczOEhOLTlJcUt6eE14dFUxUnVMSnNqQTVUbEE2Wm5iemVIMENWdzNmMmN1Qm5aeEhXNDNva2J3YS1uZDR4NU0wZEpnVTJNYW1JSkdKTWtHWTJTSXJfWWZ2UkJHSHNxZDNGTzZmdkVkMnEtVlNOS1l2Q1VfRGNzZHZZcHJRTHJPTm1MaVFBRmU5bkw5YmRHNXllaF9kZElsYlpZRjFHUUZISmU4eHhwWVotV2ZHUW1Na3h5S0dCQzdkOWRxRXFlUWlsRVVYd1RPc2l1amFZODcxY0Q2S2phaTBVUjMtX0xEVWdTb0Q0RENuLVQxbXJyMTVPUlZYalZIcFZ5aGNPazJuUE9BUmxFejZkOV9rM3pyaEpLQVZlblpsaEtNWVpid1VIeEtOUkRyOWF1MDZKTE5MVU5hMTVXUkNrMmRiV3BJeXJ2UER3QWdqc0VfNXRQTNIBqgRBVV95cUxQR0xCMXFzOVFxU1JQTWNVTWhGdE5tMWlhSks0dHdpRjlRYmdURlZQM2N2WXZFd0F1TXNNYVcxVEUySllfQ2ZiNDNBQTRoenB3SlJRcFRYeGtoR1ZodXhyT0pQNlh0VjF1cEV2S2xOWE1tRTk0SnJvOUFUWG5DUVdOT0tKZ01oVV9jZVF6bDBlZFp4aDkwaTI2QWh3eEVYOVNpU1I1ZGFGMGQ4V2dnalFITEpOLThaTVFmSTM4U3RKSDdoU195dVN3X0dBR2JMOEF4VEkxdm0xNEFNdkRJRk4xWlRtQk54UXZlR0RReHVFbDZ3cU92cUszQjZjQjZQLVoyOXJ0TTdWSGxoRENYVlIxQUlSZ21EX0tPT05wOHhIMVVFT00wU1BRLUk1RlljcHhaSnJ5Tzd6b21tNTVuRVdra0tRYzVHR184bkRaVk5xdFo3aHFLM1B4cTNxNGp0bU1ielNxTTd4c3VJZEhPNmtpOEl5Tno5SkNaM2FhMl9SU3diSm1UNEtyMmdtN3VJM0lsUUxYQm9NME9tNjRZMWczOXBRWHE0SjF2TlpLVlM0eExac1BvSlFlTkJCOElCYy1yUXh0Z1FJZFc3QUMwaThuY2RPMzN0NWdFdEVXcmhxWVVtVWczeUNYR2k0UVVKWkxXdXU5VzBLQzlVQWotb1I3V2R2YkhRcFQ4cjN2STdWc3dIcl8yYUduaklrRFJiR19QcmJpQnViaXEyZw?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
     {
-      "id": "ca-bd-bn-580156b51c",
+      "id": "ca-bd-bn-a9b18c18c6",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-31",
-      "title": "বাংলাদেশের অর্থনীতি ও বাণিজ্য: ২০২৭ সালে নজরে থাকবে যে ১০ বিষয়",
-      "summary": "বাংলাদেশের অর্থনীতি ও বাণিজ্য: ২০২৭ সালে নজরে থাকবে যে ১০ বিষয় দ্য ডেইলি স্টার বাংলা",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXUGdaUU1oN21ubWVDR204Sk1ZQzZkdlA2VHpTN3h1czd5eS1CTnpYU1AyUUo3azlwQXhiSHZCeG9vNDVNR0Z0VVBwSFY3U015U1NUV2dRNDVWZExwQS1IYjVR?oc=5",
+      "date": "2026-12-29",
+      "title": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ, আর কারা কিনেছে?",
+      "summary": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ, আর কারা কিনেছে? BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CRzliaVVNRHVTZ2U0U0RsT0JRV21JaGladWdUcDhvdFhZaGZ0TVo2dnBGTklraHFuVFM2TDN4WHFFc0pxNlFBT2R6MkNWdkdpVVFHb0ZNUTJrbmtLOXpN0gFkQVVfeXFMTkQ2SGdHYkNvVmZkLS1NMGhRM0pTRUlRU2xEelVMa3ZGUmk2WmdRcTJaRnM4alh1d0RqeHlhdXNPUUFEWEhNbzltWEFvdWVnRXJfcDZCVHJYc1hLWDBIbGJCcVJ0NA?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-8d814fc5ee",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-29",
+      "title": "Türkiye agrees deal to export 6 Atak helicopters to Bangladesh | Daily Sabah",
+      "summary": "Türkiye agrees deal to export 6 Atak helicopters to Bangladesh | Daily Sabah Daily Sabah",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRF9kSDJyWmJJNFVLTUJYUkdjMzRCekx6c2t0eU55ZWtxdzJOenN5MlBJa0NwX25RaV9HVENTR2JEVVowVk10UE80QmlBRGlLSTZPRDEzNDRUZDJyMGEtdURfZnBFTno3Y1VJbDdTWjRZVlA5c3kta0UzOFl0WkVaS1lPQVJual9uZ1lwajBTeWhVR21SZi1wX3ZDOXh6WVJMQlk5cUhvQzRrd9IBrwFBVV95cUxOV1dveXhkdXJIcUwzbVR4eEI3TVFKZDRGS3FKdEN3WDN0Q2xTMVJfN0s4TG1BS0pBRFdFWklfc2JjUENtbFZDVk8tN3VnTE1ENEpmVkVJaklvLS0xYmI2MmhtNG56WDlha2RTN3FFVEtZc1lubEZEWkVhdWFubjB4UVRnaXAyak1BTGRSRV8ycWFsMjJPMHF3UE1xZXJ0clU5N1JQSHNJM1hQSHZ4QTdv?oc=5",
       "bcsTags": [
         "Economy & Banking",
+        "Environment & Climate",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-21297f5621",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-30",
+      "title": "World Bank Lends Bangladesh $378 Million for Broadband, Health",
+      "summary": "World Bank Lends Bangladesh $378 Million for Broadband, Health ESG News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95VFViMnVBSENORXliM3NDLU52cHFmRG5DRjctY180Wm56cUVSaDdMbHBZaFUwSjVOYUJ1OHlnYVYzbEF3LTZ4TEo1OGFKd3dLWTVTVGl4QmswVUNYVGZsV1Fyb1lYek1RMmtxbmhxbEtIVmNOVHc?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Society & Education",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-33d081fa63",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-31",
+      "title": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
+      "summary": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector South China Morning Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUmJpdE9XdUtXT2pjYTJJczJiN0l3aG5NV3IzS2h5WEp6NkUydFBBZ0tmTFdrS1hickpNSFFNeEVzNGJZNnBEaFRjU1p3TnJsQm1qUi1DOXhodjdVVkZKcnRDaFJKTmV2ODU1TmFIeHBzRjZ1UGx4YlFSNFZRWld3cGcwaW5XYnkydUNjUzh1OElTY0tBelRUWF90ZTUzT05tZTFGVlU5V3VqZ1dWVG9uSzA3b2RUb0dSclA1LW9iSmdtVWpxQ1N6X3RySTJEUdIBzgFBVV95cUxQVmluLUlYdGFOWEVvVjNQV0pXRlF6MzYzQkdSNXFnQmNSekl3eGk3ei1yemlfTVVDRlBpUHR5OUZ2c01vTkxzZmtxUnA5SGJtMkpsZkhNQlFOZU1HRVNmREo1ZDdoTXpPNjh3QW1PQkFDVjVyMDRwa245UnBzNkVlSWZQbzYwWTVnSDZUaXdWc2g4LVB6Nk5tclNoem5acGg4RlpueThiYnZzamhjU2VqY2JManVReTlfRWZYZWVlYlpmMnVQV3hVWkwyN01KZw?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-1bb772bd4b",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-30",
+      "title": "Bangladesh orders six T129 attack helicopters",
+      "summary": "Bangladesh orders six T129 attack helicopters FlightGlobal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUR3UmMwZ0ZSbXVtMzBtMl9scXdYbG9Bd1gtNzVOeC1YUmdFaUl5V3d2b0RHTWFtRlNqVWVsdWl6NlBsSDlFdHJOcHNHd21SWG1lU3VoZjI5aHFDMnRtakFTVk1fZnliVmJBVWxOVVVFMDE1aWQtTVVaaWFJUGVOTFg2eEp1SHFuRFFlUzNWQ0RaSGxqMUE?oc=5",
+      "bcsTags": [
+        "Environment & Climate",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-7e0b18b12e",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-29",
+      "title": "Bangladesh Becomes the Fourth Export Customer of T129 ATAK TurDef",
+      "summary": "Bangladesh Becomes the Fourth Export Customer of T129 ATAK TurDef TURDEF",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhPamJwWTFEM0JrbHl5NjBTNjNCWEpCX2ozLXRBX1ctRlYybXlSU0ppRE41R3ZQby1GRVNJYi1wYV8ySlh1anUtNWV5ZS15VFg4ZG9ybGptVzlTLXpwX2FnQ2pfcmU0MWlXdDJzSUt4MHJjY2dYbDhoaUJKeVNwYkhneTYzYkl4Rzl6Tzl1VUlDaG50ZjV3?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-85d1e41aa3",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-31",
+      "title": "Bangladesh Krishi Bank wins remittance award in US",
+      "summary": "Bangladesh Krishi Bank wins remittance award in US New Age BD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzJqZXhBOFpJUnVZN0txNzRzSVRmZGFYYWJWODVMeGhMeHZaaUlxRm01T0FGMmZmZ05aRmFYbHB3Y0tzNGRBOTVkVUdvZDZzU3hCZkFDVFN5N1hsU0U0d3hfRk5CcVF4TWQ3SmlCaVkteGdUM2hyOUkwbEpyQlUycGk5eXBPbjdiZk1hU3RfZkwzdWZYVkFscFpvU2lEVmdRUG1jQ3Fhb2QzZzA?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-8538a630ac",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-29",
+      "title": "Türkiye signs deal to export 6 ATAK helicopters to Bangladesh",
+      "summary": "Türkiye signs deal to export 6 ATAK helicopters to Bangladesh Türkiye Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFBoUWZKRXJ2SFNpclBFQzN0c0hIbXM2bW9GYUJWWnNFSGpweXhWdlhPNWxMZ0R0bTNRdnBUYWdDaWtOUVA3YWRqVndvMVByMXMwV0NVSHdnV3dEblhZM0g4Q19ySWU0Y1VVeEdLbnJSVGpkRU4zd0pCSElJWEpLa2tjZTViZE5yTmNyZS1waTFlRjl4bVNrcng1Tnc1bzhRSEZBXzM2NFI?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Environment & Climate",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-7d2d0d0982",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-26",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HSEdULS1iejgxVmRvbUxTNzB2eTVtWjc5Sll1QVhfbGlNWVZnTnQwMVFYVC1ZNTlpazRXX2l0cXBmM3BUTXVDMEJtMUdIY3BVT0pNZUJQX2JVNkE?oc=5",
+      "bcsTags": [
         "Bangladesh Affairs"
       ]
     },
@@ -169,16 +282,15 @@
       ]
     },
     {
-      "id": "ca-world-un-fc8323f2ae",
+      "id": "ca-world-un-daa06cc1e9",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
       "language": "en",
-      "date": "2026-12-25",
-      "title": "Kazakhstan Ranks Among World’s 50 Most Prosperous Countries in HelloSafe Index",
-      "summary": "Kazakhstan Ranks Among World’s 50 Most Prosperous Countries in HelloSafe Index The Astana Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjE0U2tVQnc3anNFWUxLQ3FYWnFOQzEwRFZCUi01ZXMtTnIyMU1Zb3NJbS1kRkE1TE15M1RRaDU1UEdxb0F2ZmZJdXZqbFA2SjE1dlljbXBwVVdhdWtHaU00YU1CME9nc3hCWjU3c0ROTmpTVGNFRUZVUVFQLXNPVzFVQzdfaVdxNU1xc1c4OU9kRmdENnlWOG1aTXZvQVVvODRENEZZcTRuZkotZFFF?oc=5",
+      "date": "2026-12-31",
+      "title": "Trump's Board of Peace to detail its plans for Gaza reconstruction - ABC News",
+      "summary": "Trump's Board of Peace to detail its plans for Gaza reconstruction ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2lKamRqTlRTWEFLWFhUTUVLSlk4SU5rLTVOY0JzSGpxNkRkZENHN3U0V3MwNEg2VmZQb2RUUTc4alBiVl85U2VTMVgxMkZkejFvVDBBblU4TklOYlZEbWxEb2s3TG1Ud005RDl2dXFGZVUwYUVSQ3NKRTAxejJ4ZXFrUUR0d04ydVBpNVp3TkEtaHgtZ0hEY0FpZWxnRlZ60gGmAUFVX3lxTE5tazd1VGRKT3lwZmsyV2RQTnduWjkwUXRPajc0emI4NHZtdEFCVENiZTcyY2dFSHo0TjVpV2g2UUVjVndtZ1RpMWpXcnA1dTQzcVN0bDJVRXl0SThzSHUyZVNhYVZvb25CQnR4N0FYM2hleTRzcVZHTURFNVZrVk53M0pfNFZuVDR1QlZFOXI2Q2J0eE15RG8xNTdWTHJVeHB4b251S0E?oc=5",
       "bcsTags": [
-        "Bangladesh Affairs",
         "International Affairs"
       ]
     },
@@ -210,14 +322,14 @@
       ]
     },
     {
-      "id": "ca-world-un-de48fbe8f6",
+      "id": "ca-world-un-592522ff6a",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
       "language": "en",
-      "date": "2026-12-25",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "summary": "Christmas in Gaza: Wishes of peace and justice for all UN News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wLVFNTmdCZk5lVHB1RDNjc2w2c2xZY2lsLTBVdi1FT2VPWWx6VnFlOEJjNHFyTjZjdVRaXzVydlNhQ3piblZvNnNFc2I4LWFwODV4Q3hDcw?oc=5",
+      "date": "2026-12-31",
+      "title": "TV BRICS Expands Global Network To 300 Partners Across 37 Countries In 2026",
+      "summary": "TV BRICS Expands Global Network To 300 Partners Across 37 Countries In 2026 Sada Elbalad English",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHRzdEJTNmpvV3NHdHpvSXZzUjVpV0FBQkF3WVFISmtVV3d4a3hWcFVuUlFWN3RWeExnWW1SSXdIc0RRdG44WGp3VFdNWFJ4Y05zTVNZWGstOXhhMGtNaGZRbkRGUGQwLTY3cjJ4c1EzVGRabFVtLW1zZUIyZ25qd3ZQN0VlQmV2dGVUZXdBV2h4d3BiNHBr?oc=5",
       "bcsTags": [
         "International Affairs"
       ]
@@ -249,19 +361,6 @@
       ]
     },
     {
-      "id": "ca-sci-sports-73c9373b83",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-27",
-      "title": "What did 'Godfather of AI' Geoffrey Hinton warn? A 'very bleak future' unless AI is brought under control",
-      "summary": "What did 'Godfather of AI' Geoffrey Hinton warn? A 'very bleak future' unless AI is brought under control Nacionale",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWduN2tYTGRZNEh1NWI2V3FnTVFxazFkLXZScGU4T2lsVU5QR0JFQzRPYUdOZEQ2bVJIMy1LdmcwWGpKTXYxVlNDX1hVYXZRc1JmRVJSLWJ2UG8ySDB2YmJfZXpuTjd4X2FrbW1rTG45blFfQ0JQTmlOZ09oQU5nRlEyei1YRVZKYkMzTzl0bkYwTGlGSm5hSGtBNjFDV3p4eTZfcjlUc1pMZVhEc2Z3dExGbEJndw?oc=5",
-      "bcsTags": [
-        "Science & ICT"
-      ]
-    },
-    {
       "id": "ca-sci-sports-806bea0572",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -276,17 +375,16 @@
       ]
     },
     {
-      "id": "ca-sci-sports-feefae1f03",
+      "id": "ca-sci-sports-73c9373b83",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-29",
-      "title": "'The best weapon is to sit down and talk': The Nordic city that teaches people how to disagree",
-      "summary": "'The best weapon is to sit down and talk': The Nordic city that teaches people how to disagree BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcTVqeHlHdWxtb09xZ0NXNWlNQkxMNmdFMjRMZHVIWjJvRkxDcC1DVVgzN3U2YTQ0M0tDMTRZR205Wnp5YUpDcnJaSzlzNjNORTVsUkdpbnVCa21XVk12Y0U2S0hoU3FwZGVwb1pOaUdxTWcxRTAyUXdpNFI2N1RFRUZSQ0NoWnpZVXVQWmV0Q0dYU0Mxa1U0TGVSUQ?oc=5",
+      "date": "2026-12-27",
+      "title": "What did 'Godfather of AI' Geoffrey Hinton warn? A 'very bleak future' unless AI is brought under control",
+      "summary": "What did 'Godfather of AI' Geoffrey Hinton warn? A 'very bleak future' unless AI is brought under control Nacionale",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWduN2tYTGRZNEh1NWI2V3FnTVFxazFkLXZScGU4T2lsVU5QR0JFQzRPYUdOZEQ2bVJIMy1LdmcwWGpKTXYxVlNDX1hVYXZRc1JmRVJSLWJ2UG8ySDB2YmJfZXpuTjd4X2FrbW1rTG45blFfQ0JQTmlOZ09oQU5nRlEyei1YRVZKYkMzTzl0bkYwTGlGSm5hSGtBNjFDV3p4eTZfcjlUc1pMZVhEc2Z3dExGbEJndw?oc=5",
       "bcsTags": [
-        "Bangladesh Affairs",
-        "International Affairs"
+        "Science & ICT"
       ]
     },
     {
@@ -318,16 +416,30 @@
       ]
     },
     {
-      "id": "ca-sci-sports-0c48bf7e3e",
+      "id": "ca-sci-sports-c97a5df679",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-26",
-      "title": "At least 5 killed in coal mine blast in India, local media reports",
-      "summary": "At least 5 killed in coal mine blast in India, local media reports Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RMVNrR2ZWN1BmWllqdjFPUV92czNzQTRVbUhEZ2dUMWtWeE9yb1hpb2VwRFdQMWtyNFZFWDdMeFlFdXpjMGhRVjg5dDh1WkNtak1EZlBoaldiQXpqN2lDQmJza3prelE?oc=5",
+      "date": "2026-12-28",
+      "title": "'You're telling me the FIFA Peace Prize winner started another war?': Donald Trump mocked after Cuba strikes",
+      "summary": "'You're telling me the FIFA Peace Prize winner started another war?': Donald Trump mocked after Cuba strikes thecomeback.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0kzbktHMW1zanJObGJrX2c2VlNYREh4QXMzM0VfaFl0QjRzN0hlaXlETTd0dDU3YUEteGl4YmlpMTZkZThPNFNSeklLdm1LOXVjNWlJNGJWWXVpUzdmRVNtcFhXcDVwNmxhWmtWeFFKNm5RNHZXSzhtMU9lZGlfY2hLWE40ZjlLeFZreGstOUtiWDNsei1VeGpIN1lSVkR1RS1XUEk2UzQ3YzdwODlpbUVfalZDU08yanFkLWVuWHExR0lQaUZvaGhwT1k2Q2NrS2V3eQ?oc=5",
       "bcsTags": [
+        "Bangladesh Affairs",
         "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-2bf5658e9c",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-27",
+      "title": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe",
+      "summary": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe ProtoThema English",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVBYdkdGX0V2czNCMFZLajBwVDAzTE5HLXVPd2NheGxxbThBMVVhNEZZbWFFODVIN3hUVTB1Mk9qYllqNDhiWGxFWlhtSWVGSXpBNENwZnZWYnpqZzU3QTZDS1VwaUdVS2xnZ1FIVWlIQk1YV3hHdFI3TzFIQkxtWmhseWNRYURGZnJFV09mSk1JclptYXRNcWFoUUg4ZXZwS0tRVUZwRVcwNm1aazRuMExUdnFMalE5cXR4WU9kRk9PeDAweDVzenlMTUludzQ?oc=5",
+      "bcsTags": [
+        "Science & ICT"
       ]
     }
   ]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "daily-sun-bd-dbf81a6848",
+    "date": "2025-11-17",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Expert Opinions, Editorials & Analysis - daily-sun.com",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 17 Nov 2025 00:39:51 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NOXBsTklOYWtodW1mQTduWFRIVEs0SEZCTENBV3ozVTgyVlJSVmtaOWtQaEhzR0sza0RsZDlrQkR1ZHlNVTdV?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Expert Opinions, Editorials & Analysis daily-sun.com",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Expert Opinions, Editorials & Analysis daily-sun.com"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"Expert Opinions, Editorials & Analysis - daily-sun.com\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Expert Opinions, Editorials & Analysis - daily-sun.com."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Expert Opinions, Editorials & Analysis daily-sun.com"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Expert Opinions, Editorials & Analysis - daily-sun.com\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Expert Opinions, Editorials & Analysis - daily-sun.com\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Expert Opinions, Editorials & Analysis daily-sun.com",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

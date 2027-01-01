@@ -1,5 +1,603 @@
 [
   {
+    "id": "daily-star-editorial-37e2cf6ee4",
+    "date": "2026-12-31",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "We must make 2027 a turning point for Bangladesh",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 18:01:55 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeE9lOFVCaC11OVl5MERkSGl3M1hhdDRoY1BxeVA4VW40TktmMmpkUURVWlhkbmhFM0RfVERUbnh2MFpYeFdtNlRMZmNwRlZlbTkwRmxFV1dVblhIOEE1MndCc0diNE9ValktT1pfOHpKamgzbTJESU1ObVo4Q1R0MEE0NExtOXJydV81QnhxOXNtdmRnbkhpaEszT1kzcGRaTEtmblJicDU5X21Hak5wYVhuSQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "We must make 2027 a turning point for Bangladesh The Daily Star",
+        "bn": "আমাদের অবশ্যই 2027কে বাংলাদেশের জন্য একটি টার্নিং পয়েন্ট করতে হবে দ্য ডেইলি স্টার"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "We must make 2027 a turning point for Bangladesh The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"We must make 2027 a turning point for Bangladesh\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "We must make 2027 a turning point for Bangladesh."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "We must make 2027 a turning point for Bangladesh The Daily Star"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"We must make 2027 a turning point for Bangladesh\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"We must make 2027 a turning point for Bangladesh\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "We must make 2027 a turning point for Bangladesh The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "ittefaq-bn-32142f01d3",
+    "date": "2026-12-31",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "আবারও পেছাল এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময়",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 08:14:07 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOR252YndlYThxMjgyZGxVN3JyRjhwMjZHVUZEdTZJRTFqR3NhQnJsanVtNmhxSlNpS0lHV3RtVjB1aGRHT0xjdHN4T29teXdad0hfTF9UWEV2OVktSWoxR0pOeGFLdVduNElXdE90U1ZOMF9QcVdZeEhxRG0wMmgxTGdKWHpNaUliOXVXQktwVDdIakdVeHA2eEdqOFhSWEhuZDc0VXBueERGMjMtN2hkSkYtbzB1RHEyOFVIWkg2ZGVRa3dUZ3NTTWZneUZ1ZnJIcVk1OFJtUWdIRVpkSnNWVDRZYUZEcnNQd25DRzR1NVVEamJ2MjNnWlg0UHpPVVZGVWc5UDZTRFVHX2lpaXJHeDhja09mcnZuTlg2Z00tYms3MmlQdmxMcS1LTy1MWFNoNlhNRUlyMDI5RGFEaWJFX2Qzd1BmREE0clJ2ejVBeWMyNVZScVcxSGc0b1liOUNCZGlPdnVQVUNDOThUMHZoTFdKOE44WEM1c1J5bDlCOW4tZE84eFhWMHpTdkpCeDM4cGFhRUQ0V2JQeEhvTTBQajFaNjdoLVpjMFZlbjFZTExzRVNjaHBERUlrMTJ6ZFg0dDBHYi1wWGQwNHpaWkdNYUE5MTBaUnRNRlNlaDZ4eWVHSVk3SkNrdU5tZWR1MGNaYUJjRWpISEpoaTYtdFQyR2lWU2NFZ1NOM2FPcXYtT1EtTTZXTlRBbFBvajlXa0FWUlRWQ0dFYnZMOGxxLWtNaFRJM0M1aTFFdEFqWDRvaGlybVJkMkhzM9IBzgRBVV95cUxPMDBpVzVLU2tmUkZpUG52dmdMQlRlNmVyN2hlOTZyUmVOREJxeWRXMFd5OU5BRjhna1lfTFBKdm04LVNITG1MTXlNV1B5U1plM004ZWs4MVdxN3Eza3B1TmxhQUxVSW1leFdaMVJ4RUJJUHJKVVBVWExnUWlId3AwZnBtZTl4TmdfVEFMXzg0aHFUd004M184YzlEQ25nRVdDeWdFU0t1bElYUGt4RXZDb1R4M01QVW5TTWxMMTdVN2o4NS1HcTE1anh6RHVrT0dEWU9QbEdkaFYzSjZROWdIREVsUVZ4bXNjZWw5Uk42VHpDZG5uRl82dDBEQlRpc0VrdkpMd24yYURMWXVrN0o3MUFwNUFScUtlRkFlY21DYlBRam5yNDNDZkpoZlFYcVBwTHlEbDc3WTJ2LXZ6cS1hdmFwUXZ4WVFMYlhTbl9yNHIzSEhjOGdkV1p5UEE0MlJXM1NITkszbmwwdEtUVTBneFhhTEZaUmFRQVRiejFXQzF4cTBiOWRHWi1QOHZjV0NGUUZFU0RFSmx0alQ2Y1cwUmNDczhVYTh0VTNWU0V0VHhZOTliV2phX3ZmQUFnT2Z5Rm94QTE0N280bGdqeVJ5aG92VDJOQkt4LVRaemxfUzZ3OWFyOHVZQ1FVVndwaC1xc2xGcnYwSkduOWRiUTZESWhTM200Vmt0c3N4NndpY3dNWUhBSmVCMzdrRW9UeUhIWTVCMkoxV1lnRjBQRUZvMFJxZFkxY0hyQUp3ZTFYenh4azlqVHRXWTMxaGJKdw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "আবারও পেছাল এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময় The Daily Ittefaq",
+        "bn": "আবারও পেছাল এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময় The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): আবারও পেছাল এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময়",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "আবারও পেছাল এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময় The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"আবারও পেছাল এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময়\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"আবারও পেছাল এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময়\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-3e49bd2223",
+    "date": "2026-12-31",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "গোপালগঞ্জের ঐতিহাসিক নাম ‘রাজগঞ্জ’ পুনর্বহালের দাবি",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 14:10:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3cWVMMnNkbXA2Y2p1clB4R3RleC1LUjF4ZEpXaXZSX2lVZ0w2dVY1UGMwM3M4TkxkVHo1dkZST0IxTkVGd0xPa3FKRUJWSDR3TjVPTDFNR2d6QWl1RGlr?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "গোপালগঞ্জের ঐতিহাসিক নাম ‘রাজগঞ্জ’ পুনর্বহালের দাবি Daily Naya Diganta",
+        "bn": "গোপালগঞ্জের ঐতিহাসিক নাম ‘রাজগঞ্জ’ পুনর্বহালের দাবি Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): গোপালগঞ্জের ঐতিহাসিক নাম ‘রাজগঞ্জ’ পুনর্বহালের দাবি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "গোপালগঞ্জের ঐতিহাসিক নাম ‘রাজগঞ্জ’ পুনর্বহালের দাবি Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"গোপালগঞ্জের ঐতিহাসিক নাম ‘রাজগঞ্জ’ পুনর্বহালের দাবি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"গোপালগঞ্জের ঐতিহাসিক নাম ‘রাজগঞ্জ’ পুনর্বহালের দাবি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-ec59b9c33f",
+    "date": "2026-12-31",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 17:14:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcWNYWWpzX20yckZZQ2RHU3ktTmRjbWtoekk1eHI0amlnUVdvYWNMbTU0X2JlZFJGaW1zMkxSd0RxNWFZamJBTWVCeWlqVGNUb09ubC1FcS1sM0cyVDdj?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার Daily Naya Diganta",
+        "bn": "যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-320d437617",
+    "date": "2026-12-31",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "কড়া নিরাপত্তায় বর্ষবরণ",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 19:39:39 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4eHoxWVRiRmMtWjlEQTNzS1FQc1J3ZUFWUkM2S0ZrZXZTdm9NX0g4UDFyR3JvOVppQVFiT2xXUjR5U3JJc1pocXpfdS0?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "কড়া নিরাপত্তায় বর্ষবরণ Manab Zamin",
+        "bn": "কড়া নিরাপত্তায় বর্ষবরণ Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): কড়া নিরাপত্তায় বর্ষবরণ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "কড়া নিরাপত্তায় বর্ষবরণ Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"কড়া নিরাপত্তায় বর্ষবরণ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"কড়া নিরাপত্তায় বর্ষবরণ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-7ddd02e0f3",
+    "date": "2026-12-31",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "বিরতির ঘোষণা ইধিকার",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 19:39:44 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tQVJnSHBrQllSMmFKMHZiUmM1RjVFaDg2dGxabWRlcFNGOHUtWFNhY1JObEVka1VWR094TUZlOUphUFBDR1Vnem1PWVc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বিরতির ঘোষণা ইধিকার Manab Zamin",
+        "bn": "বিরতির ঘোষণা ইধিকার Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): বিরতির ঘোষণা ইধিকার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বিরতির ঘোষণা ইধিকার Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বিরতির ঘোষণা ইধিকার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বিরতির ঘোষণা ইধিকার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-f125f8f00e",
+    "date": "2026-12-31",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "ইসরা ও মিরাজের শিক্ষা",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 02:12:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSkEwdDNxNEt3dVptNnlrQzJZNE03U0JqNXZTUnNuazZuRnVGSllEZVJ1cl9CcHNYa2pYanVzWTBPeXV2dk5iazFkWjVicnRtNDhBWVhHQThqRE13WEg3dDFmekFIOXE2RnYwVC1NSmZlN1BtWklDbnhTUmZKR2VSZTFURmhVSlF0cHZucWIxY2xtWjE2LUFsWXFjM1JWSENnbnNvU2UtcDJMZTA1bnBSYmpxbXRwakFveTc3WTVDWUg4VFFFaHM4OU54VDVmX2U0SEdaQmw2bzdpcHFaWHZ4c0FscDJ4UVBxU2JGbU9oUEVvTUt3NjhIQ0FxNDZvSzlnMGlqM2YzNXZJOHg3Rzdqa3FEM0ZLN0xQY1A1VWpPeWdlRkRlOVFTY0k4WV9oRE9sSWc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ইসরা ও মিরাজের শিক্ষা SAMAKAL",
+        "bn": "ইসরা ও মিরাজের শিক্ষা SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): ইসরা ও মিরাজের শিক্ষা",
+      "Relevant for BCS Society & Education preparation."
+    ],
+    "summaryBn": [
+      "ইসরা ও মিরাজের শিক্ষা SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ইসরা ও মিরাজের শিক্ষা\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ইসরা ও মিরাজের শিক্ষা\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-2a6c074538",
+    "date": "2026-12-31",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "শঙ্কা নহে, চাহি স্বস্তি ও সমৃদ্ধি",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 02:12:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioANBVV95cUxPNEQ0aWtPTGdER21kb2pkVlBGak9SRERaTkpTWHVBdC1FSGNablpMWkROUUNJNFJJY1gxSjROb3g2OE5lNmdPWlNwRllzUGhScGtPNUxKMklrRG1VZHZfQUM3WE1ma2dLSXJxZzVmNDQxN1BhVUpUa1hycF9xVWFXTy1tRDN4dldtSkI3cUNPc3BrRDRzalVwNG8tMy1uTzlyUVcwZkItS3Vud3RwWTdOOExpcy1FQ3lraTNoQlE0bGwxVGNlMkM2X0RmU3FTTEppQ0NtQUFJVkxXQ1JHRUE5X2FLYWdVSmxOYzRuVDNRajNoZ2JnZDBFQ1BCQnVvY0t0VWtSMnFLcVBvQWJTS3NRYlpIcnc4UDZGZEFPWXZHZGw1WFNVOFJ1SERIUWtGRTFxWFlacUpoQkhZelBlVWFkMTFIYzdHcFMwWHM4T0tsdzV6T1FlNGxGWDJ4d3ptRXZGR2ZaQ1N4cnlmeElWWlZtQUw0NEkwR0ZiWnoxd180dlU3TV9YQjR3aDBUSE9ZeHZZeml3RDJRYVkxU2pjZnVXbQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "শঙ্কা নহে, চাহি স্বস্তি ও সমৃদ্ধি SAMAKAL",
+        "bn": "শঙ্কা নহে, চাহি স্বস্তি ও সমৃদ্ধি SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): শঙ্কা নহে, চাহি স্বস্তি ও সমৃদ্ধি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "শঙ্কা নহে, চাহি স্বস্তি ও সমৃদ্ধি SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"শঙ্কা নহে, চাহি স্বস্তি ও সমৃদ্ধি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"শঙ্কা নহে, চাহি স্বস্তি ও সমৃদ্ধি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "inqilab-bn-ed9d50b1f0",
+    "date": "2026-12-31",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "সম্পাদকীয় । দৈনিক ইনকিলাব",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 16:52:34 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OT3lsOC1vb1lRRmlBWjJPOUdVQTFSbzJhNllTZ0M0bTAtTEhVdVgwWmFqVWdOeHJUV3otU0ZlQzNBV1MyUll0TloycE9SazN5MDJpdGRB?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সম্পাদকীয় । দৈনিক ইনকিলাব দৈনিক ইনকিলাব",
+        "bn": "সম্পাদকীয় । দৈনিক ইনকিলাব দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): সম্পাদকীয় । দৈনিক ইনকিলাব",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দৈনিক ইনকিলাব দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সম্পাদকীয় । দৈনিক ইনকিলাব\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সম্পাদকীয় । দৈনিক ইনকিলাব\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bbc-world-4108926d75",
+    "date": "2026-12-31",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "'The toughest year for Cubans'",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 31 Dec 2026 21:09:02 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "bn": "বিবিসির উইল গ্রান্ট কিউবার হাভানার রাস্তা থেকে রিপোর্ট করেছে, যেখানে মার্কিন হামলার পর উত্তেজনা রয়ে গেছে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"'The toughest year for Cubans'\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"'The toughest year for Cubans'\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"'The toughest year for Cubans'\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-star-editorial-9fb7576f9e",
     "date": "2026-12-31",
     "newspaperId": "daily-star-editorial",
