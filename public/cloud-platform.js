@@ -110,6 +110,7 @@
       confidence: null
     },
     // Admin State
+    adminLevel: 'student', // 'owner' | 'admin' | 'student'
     adminTab: 'users', // 'users' | 'attempts' | 'notices' | 'reports'
     adminUsers: [],
     adminAttempts: [],
@@ -4062,12 +4063,14 @@
 
   // ==================== VIEW 14: ADMIN PANEL (OWNER ONLY — RLS ENFORCED) ====================
   async function loadAdminData() {
-    const [users, attempts, notices, reports] = await Promise.all([
+    const [level, users, attempts, notices, reports] = await Promise.all([
+      sbFetch('/rest/v1/rpc/get_my_admin_level', { method: 'POST', body: '{}' }).catch(() => 'admin'),
       sbFetch('/rest/v1/profiles?order=created_at.desc&limit=500'),
       sbFetch('/rest/v1/exam_attempts?order=created_at.desc&limit=300'),
       sbFetch('/rest/v1/notices?order=created_at.desc&limit=50'),
       sbFetch('/rest/v1/question_reports?order=created_at.desc&limit=100')
     ]);
+    cloud.adminLevel = typeof level === 'string' ? level : 'admin';
     cloud.adminUsers = Array.isArray(users) ? users : [];
     cloud.adminAttempts = Array.isArray(attempts) ? attempts : [];
     cloud.adminNotices = Array.isArray(notices) ? notices : [];
@@ -4128,12 +4131,13 @@
       return !q || `${u?.full_name || ''} ${u?.email || ''} ${a.exam_title} ${a.exam_category}`.toLowerCase().includes(q);
     });
 
+    const isOwner = cloud.adminLevel === 'owner';
     el.innerHTML = `
       <div class="hero-banner" style="background:linear-gradient(135deg,#1e1b4b,#0f766e);margin-bottom:18px;">
         <div class="row-gap" style="justify-content:space-between;">
           <div>
-            <h2>👑 Owner Admin Panel — অধ্যবসায়</h2>
-            <p>সকল রেজিস্টার্ড ইউজার, প্রোফাইল, পরীক্ষার রেজাল্ট, নোটিশ বোর্ড ও রিপোর্ট — সম্পূর্ণ রিয়েল-টাইম কন্ট্রোল।</p>
+            <h2>${isOwner ? '👑 Owner Boss Panel — অধ্যবসায়' : '🛡️ Admin Panel — অধ্যবসায়'}</h2>
+            <p>${isOwner ? 'সকল অ্যাডমিন, রেজিস্টার্ড ইউজার, পরীক্ষার রেজাল্ট, নোটিশ বোর্ড ও রিপোর্ট — সম্পূর্ণ সর্বোচ্চ নিয়ন্ত্রণ।' : 'সকল ইউজার, পরীক্ষার রেজাল্ট, নোটিশ বোর্ড ও রিপোর্ট ম্যানেজমেন্ট (অ্যাডমিন নিয়ন্ত্রণ শুধুমাত্র Owner Boss-এর হাতে)।'}</p>
           </div>
           <button class="btn btn-sm btn-light-ghost" id="btnRefreshAdmin">↻ Refresh Data</button>
         </div>
@@ -4177,10 +4181,11 @@
                 ${filteredUsers.map(u => {
                   const st = statsByUser[u.id] || { count: 0, right: 0, wrong: 0, best: 0, accSum: 0 };
                   const avgAcc = st.count ? (st.accSum / st.count).toFixed(1) : '0.0';
+                  const isOwnerRow = String(u.email || '').toLowerCase() === 'obayedhasanbubt@gmail.com';
                   return `
                     <tr>
                       <td>
-                        <strong>${esc(u.full_name)}</strong> ${u.role === 'admin' ? '<span class="bcs-tag">👑 Admin</span>' : ''}<br/>
+                        <strong>${esc(u.full_name)}</strong> ${isOwnerRow ? '<span class="bcs-tag">👑 Owner Boss</span>' : u.role === 'admin' ? '<span class="bcs-tag">🛡️ Admin</span>' : ''}<br/>
                         <span class="small muted">${esc(u.email)}</span>
                       </td>
                       <td>
@@ -4194,11 +4199,25 @@
                       <td>
                         <div class="row-gap">
                           <button class="btn btn-sm btn-outline btn-admin-user-exams" data-uid="${esc(u.id)}">👁 Exams</button>
-                          ${u.role !== 'admin' ? `
-                            <button class="btn btn-sm btn-outline btn-admin-block" data-uid="${esc(u.id)}" data-blk="${u.is_blocked ? '1' : '0'}">
-                              ${u.is_blocked ? '✅ Unblock' : '🚫 Block'}
-                            </button>
-                          ` : ''}
+                          ${isOwner && !isOwnerRow ? (
+                            u.role === 'admin' ? `
+                              <button class="btn btn-sm btn-outline btn-owner-admin-act" data-uid="${esc(u.id)}" data-oact="${u.is_blocked ? 'unblock' : 'block'}">
+                                ${u.is_blocked ? '✅ Unblock Admin' : '🚫 Block Admin'}
+                              </button>
+                              <button class="btn btn-sm btn-outline btn-owner-admin-act" data-uid="${esc(u.id)}" data-oact="demote">⬇️ Remove Admin</button>
+                            ` : `
+                              <button class="btn btn-sm btn-outline btn-admin-block" data-uid="${esc(u.id)}" data-blk="${u.is_blocked ? '1' : '0'}">
+                                ${u.is_blocked ? '✅ Unblock' : '🚫 Block'}
+                              </button>
+                              <button class="btn btn-sm btn-outline btn-owner-admin-act" data-uid="${esc(u.id)}" data-oact="promote">🛡️ Make Admin</button>
+                            `
+                          ) : (!isOwner ? (
+                            u.role !== 'admin' ? `
+                              <button class="btn btn-sm btn-outline btn-admin-block" data-uid="${esc(u.id)}" data-blk="${u.is_blocked ? '1' : '0'}">
+                                ${u.is_blocked ? '✅ Unblock' : '🚫 Block'}
+                              </button>
+                            ` : `<span class="small muted">🔒 Owner Controlled</span>`
+                          ) : `<span class="small muted">👑 Boss</span>`)}
                         </div>
                       </td>
                     </tr>
@@ -4322,6 +4341,29 @@
         });
         toast(nextBlk ? '🚫 ইউজার ব্লক করা হয়েছে।' : '✅ ইউজার আনব্লক করা হয়েছে।');
         renderAdminView();
+      });
+    });
+
+    el.querySelectorAll('.btn-owner-admin-act').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const uid = btn.dataset.uid;
+        const act = btn.dataset.oact;
+        try {
+          await sbFetch('/rest/v1/rpc/owner_manage_admin', {
+            method: 'POST',
+            body: JSON.stringify({ p_target_user_id: uid, p_action: act })
+          });
+          const msgs = {
+            promote: '🛡️ ইউজারকে অ্যাডমিন করা হয়েছে।',
+            demote: '⬇️ অ্যাডমিন পদ সরানো হয়েছে।',
+            block: '🚫 অ্যাডমিন ব্লক করা হয়েছে।',
+            unblock: '✅ অ্যাডমিন আনব্লক করা হয়েছে।'
+          };
+          toast(msgs[act] || '✅ আপডেট সম্পন্ন।');
+          renderAdminView();
+        } catch (err) {
+          toast(`⚠️ ${err.message}`);
+        }
       });
     });
 
