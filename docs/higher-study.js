@@ -10,7 +10,7 @@
 (function () {
   'use strict';
 
-  const ASSET_VER = '20261229v73';
+  const ASSET_VER = '20261229v74';
 
   const hs = {
     index: null,
