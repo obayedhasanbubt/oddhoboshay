@@ -1,16 +1,16 @@
 // অধ্যবসায় Service Worker — Network-First with Offline Cache Fallback (100% Free PWA)
-const CACHE_NAME = 'oddhoboshay-cache-20261229v69';
+const CACHE_NAME = 'oddhoboshay-cache-20261229v70';
 
 const CORE_SHELL = [
   './',
   './index.html',
   './styles.css?v=20261229v69',
-  './ui-pro.css?v=20261229v69',
+  './ui-pro.css?v=20261229v70',
   './app.js?v=20261229v69',
-  './sections.js?v=20261229v69',
+  './sections.js?v=20261229v70',
   './eee-diagrams.js?v=20261229v69',
   './math-render.js?v=20261229v69',
-  './cloud-platform.js?v=20261229v69',
+  './cloud-platform.js?v=20261229v70',
   './study-hub.js?v=20261229v69',
   './smart-search.js?v=20261229v69',
   './study-tools.js?v=20261229v69',

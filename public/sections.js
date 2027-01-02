@@ -31,6 +31,19 @@
     go(el.dataset.go);
   }));
 
+  document.querySelectorAll('[data-ab-tab]').forEach(btn => btn.addEventListener('click', () => {
+    const id = btn.dataset.abTab;
+    const scope = btn.closest('#view-about') || document;
+    scope.querySelectorAll('[data-ab-tab]').forEach(b => {
+      const act = b.dataset.abTab === id;
+      b.classList.toggle('active', act);
+      b.setAttribute('aria-selected', act ? 'true' : 'false');
+    });
+    scope.querySelectorAll('[data-ab-panel]').forEach(p => {
+      p.classList.toggle('hidden', p.dataset.abPanel !== id);
+    });
+  }));
+
   const observer = new MutationObserver(syncSection);
   document.querySelectorAll('.view-section').forEach(s => observer.observe(s, { attributes: true, attributeFilter: ['class'] }));
   syncSection();
