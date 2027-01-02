@@ -1,5 +1,63 @@
 [
   {
+    "id": "bonik-barta-ced95193d0",
+    "date": "2026-12-30",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "ভবিষ্যৎ অর্থনীতির গতিপথ নির্ধারণেও বড় প্রভাব রাখবে জ্বালানি",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 30 Dec 2026 06:11:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lVy1MUTh2c3hFTE4wVVg1TFlQN3ZwM1lIRmRVdXM0V1lYbzVXMEZtbnk1Nk1NLWtueEl3TTRsRUgtRVExUlpoSFpvM0tVZEEtbmFHejJfcmxZTUM1a0E?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ভবিষ্যৎ অর্থনীতির গতিপথ নির্ধারণেও বড় প্রভাব রাখবে জ্বালানি Bonik Barta",
+        "bn": "ভবিষ্যৎ অর্থনীতির গতিপথ নির্ধারণেও বড় প্রভাব রাখবে জ্বালানি Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): ভবিষ্যৎ অর্থনীতির গতিপথ নির্ধারণেও বড় প্রভাব রাখবে জ্বালানি",
+      "Relevant for BCS Economy & Banking preparation."
+    ],
+    "summaryBn": [
+      "ভবিষ্যৎ অর্থনীতির গতিপথ নির্ধারণেও বড় প্রভাব রাখবে জ্বালানি Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ভবিষ্যৎ অর্থনীতির গতিপথ নির্ধারণেও বড় প্রভাব রাখবে জ্বালানি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ভবিষ্যৎ অর্থনীতির গতিপথ নির্ধারণেও বড় প্রভাব রাখবে জ্বালানি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "kaler-kantho-bn-a6cdb0801f",
     "date": "2026-12-30",
     "newspaperId": "kaler-kantho-bn",

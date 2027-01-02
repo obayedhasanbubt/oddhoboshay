@@ -1,5 +1,303 @@
 [
   {
+    "id": "new-age-bd-ed7d580984",
+    "date": "2027-01-01",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "New Age | The Outspoken Daily",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 01 Jan 2027 05:57:48 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44THdPdTlCQ3FTcndjQUlGTnJyeUZfSHQ4ZnlHMmduaVpWanBLNHRrOFpUSDVOMGpUX3llem5OZUd2dTR2Z1VsZEd5OTdqWl9QZ2pr?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "New Age | The Outspoken Daily New Age BD",
+        "bn": "নতুন যুগ | স্পষ্টভাষী দৈনিক নিউ এইজ বিডি"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "New Age | The Outspoken Daily New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"New Age | The Outspoken Daily\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"New Age | The Outspoken Daily\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"New Age | The Outspoken Daily\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "New Age | The Outspoken Daily New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "ittefaq-bn-24a5863ee7",
+    "date": "2027-01-01",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "হরমুজ প্রণালির কাছে ট্যাংকারে হামলা, ভারতীয়সহ নিখোঁজ ৩ নাবিক",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 01 Jan 2027 09:25:17 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipARBVV95cUxNVkhTTkN3SkRwa2V4ODMtd1VNNGd1N0IxLUY2Zi02QjZCN3RpS1BMODM4RGJBQkpYTkp0b29Fb1Voc2ctNVRqRG5sREhadEZLeTVFM3BQRmNLYWx3VGxzc3J4VDdWNFE5SGF1eG1faFpPVVVWZGxrM3VvLVMzcnRhd2VNYTZZRjF5d1l6RlpFWDdjYXlqWEZPa1FiRWF0ZHV6NC1tVGFlbkVLdnhXMVpYaFg3YzZ3dlRlcjZHWUU2VnY0cUlIMDB6TjJvdHRqbWJ3OWxZQVFoRVdOa1dfdUJOTWMzRVZta3pSWWRYdU5JYmUtN0NZczZqMU0ybzlDd1F1YVVSdE9GRFFhSWJQbU9adjBLczlYaUJWbDF4RUtoSzhhZWFWaDViY21ORGhFM0dLVDY0R1EwaE1qS2xqVUtUWTlRUWpXdHBNbjlrYm1NTHdvLXZDVDZFb1YtTng3bVN0cFNEMzdEMC1hVi15c0RacmtiNUpHTTQyZWlDTFBRRzljdmhRZHhOUF80MUgzY1UwN1RzWHBGejctVVJoRDlfY1pMUUtEdzNEQUtkSk56dF9yR05ZMnVFNTA0cGo4YWd1bGoxcm1oTVBkZjRZUFZsQVFFYjk3dlpxdk1CWHhLd0o2c0l2SzhGMHFnV25IaDZnRFZVcURmNFIzaVFhSGpXaEpfSVg2SnlkalJnRW9XdW9HREdwZDE0RmlpbmtScnl0VVBwM9IBqgRBVV95cUxOSDdYZmgwbzl6ZmtFRGJ3c1d4MVc2aTVtZXdWckNCWTNIeW5hVklFbnhYb285MUpIaEZrdHZ3SmNfdG52Z0U5Y3RvcEVybDY3NG9MZGs5VWp4VEN3MU9zZm8wdEJ3ZGdraXEtQXZ3ZE9lT3g2cl9aZ3diUjRpam91ZEhlVnYxUWNlVVZDQ3Q3TDNMSEVsVmNJbHZaTFpxYmpka3VoajIwU081d1dkU0FRdU0wdWhIdkRIb00zSnE1SU9wbTZOM2VvaFpIMGgtZlRDM2l4QWpzYTZaY3Vha0U4V3VlUHVhVkxodmcxLUtlVWl0bWFISDJKY2FtYkppT0ZyY3Fzb0d1MzRGNjVhNFY1ejFiNVZoZDRqVkI3cjlKbTdBd2ZhN3REdW1jMVl4OXphTFdETFpEcmdFYk52c2JjM0FTS1hpaXVrNG1PNi14OHNMYW85cmF3ZnFpdG1GQkRkUTlSUWFRN19ZenVFWVRPdU5xY0FjRE1fY3NvekJ2OE81MWw0RVIzVlNNbGhaNEpZcG9wenpEVUJtcmthRXdUM2xxU0NhaVF3eW9jLU9Ub0piUTBfZWd6cmJndFEyaURpcW15UElqUXo5UC1Ja3dsSTJDdG9sOVRoSFdycWpRbnhKZmh3XzFEdGNtaGx0VFNNOHR3UzJfaWtPTEktUnUzQm5Qc29KVVk3enp2eEdlRWVpSnNmNmdibzBmZUxUSmpMYUY3VDdIaHZaQQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "হরমুজ প্রণালির কাছে ট্যাংকারে হামলা, ভারতীয়সহ নিখোঁজ ৩ নাবিক The Daily Ittefaq",
+        "bn": "হরমুজ প্রণালির কাছে ট্যাংকারে হামলা, ভারতীয়সহ নিখোঁজ ৩ নাবিক The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): হরমুজ প্রণালির কাছে ট্যাংকারে হামলা, ভারতীয়সহ নিখোঁজ ৩ নাবিক",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "হরমুজ প্রণালির কাছে ট্যাংকারে হামলা, ভারতীয়সহ নিখোঁজ ৩ নাবিক The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"হরমুজ প্রণালির কাছে ট্যাংকারে হামলা, ভারতীয়সহ নিখোঁজ ৩ নাবিক\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"হরমুজ প্রণালির কাছে ট্যাংকারে হামলা, ভারতীয়সহ নিখোঁজ ৩ নাবিক\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "ittefaq-bn-51ba0e5c02",
+    "date": "2027-01-01",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "বছরের প্রথম দিনেই গোপালগঞ্জে হাজির যুবদল নেতা নয়ন",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 01 Jan 2027 13:48:26 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNb3NadjdfbjhGcUl0Z25VMVFlN3VXMzlUb2lvWUExb1k0Q0x4eUF0czQ2cXZ5X1JBekluaUVTZm15U2dLZExNYnB0bEZraHF4Z3J2TTUtVjE2YkFQV0tBSVNKUTIxQ0NlRjBOcW9pRFF6RG5id3NPVVgtNmY1WnZlLVNwaGM0T2ZSUkJBYTZWWWl4cjlxWFlFamFhXzlsa3drSjl4c1hxRUJMMWZ2MjRFXzVEcWZwVWxuLVl0LW1PVFdZcTlicVNNcjBxYmxDSTUxOE5MV1RWOFdxNGt6d3FwU1k2cFY3WVMwNUNESnBISHBfajdGSzlZWFFOS0N5QU9ORWYxYnV3VTM4eDk2N1JUU3FPSEVZZjJlR0hPeWVndW9LZlFpdU56dF9qT2kxcWlxMGlQNFAwVklzeU5CTko3a1pwRnZqOGwwZ1Mxb2ZBVXJEdTNMMEY0SFFpbFgxZUE4WnJXcHl4dFBoV0tFSWVlM2VLSkI0Y2ZJcnd2a1htNzFPVVViX3lzY0xsZkF2R2g0YXRrMW1xZ0lSS0NQSTZEXzRSYi1XTUxPOXEwYVNlanR2Vkk2bjZUb3VMRWhKZ0h2M0hPdTVBeEZ5bHZ4Snlod21BXzlfNFBCNHltUXhvQ1ZHY1dvUDF4TVp1Y0ptYWZKYWwwM3ZzX1c4WVJ1eFJCLVhUSWpwbFhKakZJSzZRY3BJejFmN296NWRkZTNYTEpDRjh4NHZOeC1vcFdMWTBwM0RxQU9wTmhFekc0V1NyZUZWaG5HNWFRWloxRdIB0ARBVV95cUxPbU52bk82QmQxOVkwNUhyaEVlMUJRN25SNVQ1ZkNFZTJJMUVwUjI4M21lOXYtUWFrcTY5R3FhZXB1cmpXdEZNU3BOTVlRR1N5MkdIMF81bGoxTjZ5TUdlRENUV2RfVkJuazFEWHR5ME1UWlVyVmNVeGJUdUpKU0M3dE1xQU5mTkFaSXg1Y1owV2t3MDRRX0xaMTFKWHBQa1FhT3Y1RVhoZ3dNT3pLZmgtUUhhV2JPU2tMV2JILUF1c3ZYQXRmTk5hTURsTTRYN1JISFpGdkFCZkxQeDluZU1mQUtBTmtlaGxYV3UzcHVfbzZyVUpWcl9HM21FVkRmbWFSdWp0QS16ck5nN3g1ckN4Y255VjBRb2dnOHIzRzBqTm9PMUxCM3p4N1p5MjVGUy1qaTV1U09KU2Q5NFNoTVpKd3hYODlXMXAtSjJrMEIzQnI0VUkyMjBkSDJ1WmwzWVhKWW5aVWpTODYzWUNsQzhGVXdRb0JjdURwWE1aWmtLSG1RQjc4OTZUTEotdExhSjlYVzRWcVlqY1VyTUctbEh2Rk1qcGFhMHhZMHRCOEhpM09PTFN5cDBnazg2MjBIVTdnd2FlZm1Tc2pMN2w0bGNUXy1WOFBJRUtWLS1uM2hmazRqaXloUnBEMS0zd2R4QWE4cDRidEVsQk9yRGZwYW1KZEp3clQwSUtHTzFmc3dEUTkxR1BrbWs5Qmc5QnFjNkMzeXJrMTBrRW9TNG5DX1N2ajlBV0xfV1hqa2p2SlRQaWxVbXE0NEs3N094MHlCRlIt?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বছরের প্রথম দিনেই গোপালগঞ্জে হাজির যুবদল নেতা নয়ন The Daily Ittefaq",
+        "bn": "বছরের প্রথম দিনেই গোপালগঞ্জে হাজির যুবদল নেতা নয়ন The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): বছরের প্রথম দিনেই গোপালগঞ্জে হাজির যুবদল নেতা নয়ন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বছরের প্রথম দিনেই গোপালগঞ্জে হাজির যুবদল নেতা নয়ন The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বছরের প্রথম দিনেই গোপালগঞ্জে হাজির যুবদল নেতা নয়ন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বছরের প্রথম দিনেই গোপালগঞ্জে হাজির যুবদল নেতা নয়ন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-a79906b955",
+    "date": "2027-01-01",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "মৃত্যুফাঁদ",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 01 Jan 2027 21:19:50 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rYnl2MnNzYUVfaTA4S2lJbnpFNnQ3T24zTjNGYTJzTTNqODY3eF9BVVJGaXhnekVmbktWOVVaNm9DaHh4Z29yVXR1NDQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "মৃত্যুফাঁদ Manab Zamin",
+        "bn": "মৃত্যুফাঁদ Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): মৃত্যুফাঁদ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "মৃত্যুফাঁদ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"মৃত্যুফাঁদ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"মৃত্যুফাঁদ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "prothom-alo-bn-e1b624542e",
+    "date": "2027-01-01",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "বিবাদ এড়ানো ও বিরোধ মেটানো মুমিনের দায়িত্ব",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 01 Jan 2027 06:07:36 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5bkJKaEJFVnFQQnhLQXBuNWEzU1htVE9hSUF1UlNFX2NmV3ZWVkZoenI5TVNCYW0tQjlxMzVFWjBabTU2TTd0NUc2OExOWWZVQlR3eTR5X2dhTjVXSzcyM1pR0gFvQVVfeXFMUGRhS0psMzRuRW44U3gtZVVheWRHQjltMmJOT2I0ZlNLYmt5M2hvTzdkX3NqZERRX3NnU3lJSWlyTzNLZGUtckhRbV9FM1g2TEFvaWprTGl5ZE1MSDUxR0ZBT1EyWWdWOGxiMFlpMms0?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বিবাদ এড়ানো ও বিরোধ মেটানো মুমিনের দায়িত্ব প্রথম আলো",
+        "bn": "বিবাদ এড়ানো ও বিরোধ মেটানো মুমিনের দায়িত্ব প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): বিবাদ এড়ানো ও বিরোধ মেটানো মুমিনের দায়িত্ব",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বিবাদ এড়ানো ও বিরোধ মেটানো মুমিনের দায়িত্ব প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বিবাদ এড়ানো ও বিরোধ মেটানো মুমিনের দায়িত্ব\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বিবাদ এড়ানো ও বিরোধ মেটানো মুমিনের দায়িত্ব\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "ittefaq-bn-32be49cc07",
     "date": "2027-01-01",
     "newspaperId": "ittefaq-bn",

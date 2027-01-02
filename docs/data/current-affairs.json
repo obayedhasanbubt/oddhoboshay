@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:03:11.653Z",
+  "updatedAt": "2027-01-02T07:38:09.944Z",
   "count": 32,
   "items": [
     {
@@ -31,20 +31,6 @@
       ]
     },
     {
-      "id": "ca-bd-bn-818ab51c83",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2027-01-01",
-      "title": "বাংলাদেশ ব্যাংকের হস্তক্ষেপের পরও ১২৬ টাকার ওপরে রেমিট্যান্সের ডলার",
-      "summary": "বাংলাদেশ ব্যাংকের হস্তক্ষেপের পরও ১২৬ টাকার ওপরে রেমিট্যান্সের ডলার The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sVXFxbmdsVUJOTzl2TzZBb0FCS2FUMTcxNEZWdERCNUFjR05MaE42bUhwZ2xnSGlnZGdoZmRPYllMbV9NSllyaGVxTkxjaVN6MUZwejRMTldzQU9xV0hCTHVobHdtVU1IalE?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
       "id": "ca-bd-bn-8565cdfa52",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
@@ -53,6 +39,20 @@
       "title": "নীতি সুদহার কমালো বাংলাদেশ ব্যাংক, কার্যকর ৩ জানুয়ারি",
       "summary": "নীতি সুদহার কমালো বাংলাদেশ ব্যাংক, কার্যকর ৩ জানুয়ারি Bangla Tribune",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPMDZIeExxRmFSZDlnZmxKX3JZdV9SbW9PUVV3a2UyRTRhVUdWWmo3SFpLZ0NROEVpaUN3VjBldV9rZktNcWNLdGdIdFV5Ym94THZ3V1V0bHZ4MzJxQ0FFY2pvVjEtb0N5Q21tTjVTQS14N2wxTWpqNG5aZVlGNVNlX1FsMWFiUHUtX2tGNlZXSUtVZ3doRE1kQnZPcmszUzRvVkV1aDQxaFRSU2pfcHdFUmZrX1NuTkROb0hQdEMyMUhueFloX1FLcEQ3ODJsLWZUTl9aQlJEUENfYVVtN28xVG9Dcm9kaFZGUzdZRUFlcGZIYk5kY1VMNFZUWmM4VGFfLVpSQUhEQzkzTG5xbVlYRVN6MVVhbWpzYkdvX3NOYy0tX1lTaHBwV2t5Q0ZuR1RKX3UyOGlEZzZSOXZpbUJqMEJYcTNuWFpPUlFPcjhMYkpVcF84T1Y5Wm55WWpwOW40SGxpNEh5bVJYTmNheWE4TWFkUHhlU0VRRVNYbUV1aVRKYTlVQTNCay1CZXVCeEg0T0V2N2dsSGJMQm9qSjNyRW1KWUl4bW0xaUFMV3VSUFRzSTg1SnN3a1hwUjZ1QmRmU0dfYnoyNkNHM3NGQ3hJbk1sUHd1ZTNKYld1ZFJaNkJQOWt3eUpzdnU1R1NwQ3pfUGphLWdhMnpCcjQySVU3Wm50bi1vY1hKem9CQWdxWi1WSjhLYmpqcVhlaEE4UE81bm16dTB5WWQyU0VNTkdxRWRZczFTT3R5OF9qaGpDN3F0NS1XNGVUN0p4TEQ1eUxPd1ZRcWxkYlk4cnFqeUdLYzJFcGtuTF9LWWVFaVdlajRMQUJ1cGhj0gH8BEFVX3lxTE5ZZHZPc1FVYzd4cS1xS3lEOGVlSC1PZzVxUnNJbjB6NnNrTkhfV3dRUExRZkd5eFpKbEtpLVp6ZDF6eFRKMFhITXFVVjFkalNjSXd2WmtIcGdUS1JsbTB4RWNaWGx4SE9DNzZyMEQzZXRIUW9NNlY5cUN0UWdaSGxrRVVCYzc5NzgybmhUMEwzcW5WS2FmV1d2TG5Kb21XYkwwNWZQRHRXRG82U1ZZQnE0TUNPZTVhRTVweHE5NHREUWVhcF9pMEo5QUw3Rmtfb3NsTmlIVW9RS3NlS3BZZXNWS1JMMjZRUDQyalpkcGdKTVdySXRzamlSWmsyRTNmWXppWlJsc1ppZVU3a21TUUdMbklya2tBVDdsVDQ1a21rMGpuOXJEd3RKR1hqb21BRkdvMXdURkVxTUpBTHBBY1NuejZDSEo2cy1aamFqV013NFNVa0pKcW5xV3lCektCUzNMUERNbXhPMTB2cXYzYzZjdm5LR2lfT0xhbHRPR0RYX2tKX21vcmtZM21kTkxZeHJKcWx5SjV0VTlJN2RBcU1vd1hYUXNoMW04NENtOTNEaGNZQUxoZTM5c1hiWlZGamFJcWVnaUlTckV6eGRkLWFPOGRMRjZuTkowM3ZCTGxnV1RCRE5GSldjc0RzY3U4VE56MmYxQ05DRW5MSlZpSVNOTEpZeEZBeXpzVnhrYy1rNGQ1MWw0Y3EzVmcyWTAwNG42cDQxUU1mUXRsRFYxbHBUbDcwc1FjbFRzM3RCSWZ3T29sbU1WcDFqSHBtOE9YLTNlZWdzT25tTFgxQ0M5MExqcXduVXR2a0RNZFR2U1JxdDdiSjdTU1FuUzhvag?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-bn-3646ed96fc",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-27",
+      "title": "২০৪১ সালের মধ্যে বাংলাদেশের অর্থনীতি হবে ১ ট্রিলিয়ন ডলারের, তবে বৈশ্বিক অবস্থান নেমে যাবে ৩৮তম স্থানে: সিইবিআর",
+      "summary": "২০৪১ সালের মধ্যে বাংলাদেশের অর্থনীতি হবে ১ ট্রিলিয়ন ডলারের, তবে বৈশ্বিক অবস্থান নেমে যাবে ৩৮তম স্থানে: সিইবিআর The Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qZDc3aTRIZGd0YXplOUZSU2dWZDNLc3VibHp2Y3B5YkhxRm1UemVtVmZCMkRqUlUxQkhsNGFaSnBrSkRTVlpfTUhScUF5U3o0amtzVlVGQnZaMk5ZSXpYYTBqRXFEWTVabHc?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
@@ -102,14 +102,14 @@
       ]
     },
     {
-      "id": "ca-bd-bn-a9b18c18c6",
+      "id": "ca-bd-bn-d64da555ec",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
       "date": "2026-12-29",
-      "title": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ, আর কারা কিনেছে?",
-      "summary": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ, আর কারা কিনেছে? BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CRzliaVVNRHVTZ2U0U0RsT0JRV21JaGladWdUcDhvdFhZaGZ0TVo2dnBGTklraHFuVFM2TDN4WHFFc0pxNlFBT2R6MkNWdkdpVVFHb0ZNUTJrbmtLOXpN0gFkQVVfeXFMTkQ2SGdHYkNvVmZkLS1NMGhRM0pTRUlRU2xEelVMa3ZGUmk2WmdRcTJaRnM4alh1d0RqeHlhdXNPUUFEWEhNbzltWEFvdWVnRXJfcDZCVHJYc1hLWDBIbGJCcVJ0NA?oc=5",
+      "title": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই",
+      "summary": "তুরস্ক থেকে অ্যাটাক হেলিকপ্টার কিনছে বাংলাদেশ, চুক্তি সই bdnews24.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xWXNPMDNBSVY5MDdabEdGejBUUW15Wk8yczRJdkl5LTFGblA5LWpPUnRmVHZpTkVXanNPd1E2Y1I1V2ktSUllMmR5TVRiRGV2MEJYWVV0VG9sUDFBZWc?oc=5",
       "bcsTags": [
         "Bangladesh Affairs"
       ]
@@ -258,6 +258,33 @@
       ]
     },
     {
+      "id": "ca-world-un-9d3f1ebd25",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-29",
+      "title": "COFFIS at COP 31 - International Institute for Sustainable Development",
+      "summary": "COFFIS at COP 31 International Institute for Sustainable Development",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ST1ZjSTJUMnJLSlVRVjJBRlMxcXVleW1DN2VscVNWVW04N0NUeUNSMEM3NlNWNjFZNXBkMGpvd0ZrT0RJRXNXb2FR?oc=5",
+      "bcsTags": [
+        "Environment & Climate"
+      ]
+    },
+    {
+      "id": "ca-world-un-c7e0b58f74",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2027-01-02",
+      "title": "Mapping the world’s $23 trillion public development finance landscape",
+      "summary": "Mapping the world’s $23 trillion public development finance landscape Pekingnology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11bEgxZTRLaXhxVjduMXNLbG1NSWtvNW1TMG5scGgtVy1WTnZvSjdoNGx2R2NvR3lkS2ZsMlJTSU1OVG5wcjVkdlU5YzhpRldxTDNYVndCbzhSUzVMSm5DZzg2eUttVE1YeXBuM1dXbmZqZEpHSjlj?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
       "id": "ca-world-un-3c6e224c96",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -285,19 +312,6 @@
       ]
     },
     {
-      "id": "ca-world-un-f437af1fe1",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-29",
-      "title": "North Atlantic Treaty Organization (NATO) | Countries, Founders, Article 5, History, Headquarters, & Purpose",
-      "summary": "North Atlantic Treaty Organization (NATO) | Countries, Founders, Article 5, History, Headquarters, & Purpose Britannica",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObVlYSXFkY05Fb29oVVk1SFNSVThsSHRSdVRkcWRVZ2laeTFwcHJkWThoT1J1enNSRXJrenRKaDB4UVNYd0x6eTd3b2lWbVE3LVVjbk5QN3B1WXdLZkpvbmxtZGE0dmZiVU5RRUNTWHU2QTNnd3c?oc=5",
-      "bcsTags": [
-        "International Affairs"
-      ]
-    },
-    {
       "id": "ca-world-un-0329e7489f",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -312,30 +326,17 @@
       ]
     },
     {
-      "id": "ca-world-un-daa06cc1e9",
+      "id": "ca-world-un-d024e502d6",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
       "language": "en",
-      "date": "2026-12-31",
-      "title": "Trump's Board of Peace to detail its plans for Gaza reconstruction - ABC News",
-      "summary": "Trump's Board of Peace to detail its plans for Gaza reconstruction ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2lKamRqTlRTWEFLWFhUTUVLSlk4SU5rLTVOY0JzSGpxNkRkZENHN3U0V3MwNEg2VmZQb2RUUTc4alBiVl85U2VTMVgxMkZkejFvVDBBblU4TklOYlZEbWxEb2s3TG1Ud005RDl2dXFGZVUwYUVSQ3NKRTAxejJ4ZXFrUUR0d04ydVBpNVp3TkEtaHgtZ0hEY0FpZWxnRlZ60gGmAUFVX3lxTE5tazd1VGRKT3lwZmsyV2RQTnduWjkwUXRPajc0emI4NHZtdEFCVENiZTcyY2dFSHo0TjVpV2g2UUVjVndtZ1RpMWpXcnA1dTQzcVN0bDJVRXl0SThzSHUyZVNhYVZvb25CQnR4N0FYM2hleTRzcVZHTURFNVZrVk53M0pfNFZuVDR1QlZFOXI2Q2J0eE15RG8xNTdWTHJVeHB4b251S0E?oc=5",
+      "date": "2026-12-30",
+      "title": "Group of Seven",
+      "summary": "Group of Seven Britannica",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42M3pTSlJVU2NjUndDRF9RcUJJZTBsNm9zX09IeXZSbGtJN3dWc0dJcG1IZ1hqSG1wUUdRZVA4cXhxUmRHeVUwQTRiVGI0cW11YTd0Y1VkRHJlWUk?oc=5",
       "bcsTags": [
+        "Bangladesh Affairs",
         "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-world-un-e741216f04",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2027-01-01",
-      "title": "Opinion | Why is the West so uneasy about letting China lead ocean governance?",
-      "summary": "Opinion | Why is the West so uneasy about letting China lead ocean governance? South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU1c1ZWVFZXM2OGo4MENjeVpmZk1PTV9NYjBLYjFESXhkLUFfY0tiRUdHYTFfNXljODlKN1prSnlmcjZwMlhBRnZ1NXp6OV9iOERmOXNxXzlyQWo5aGtucTVhdVR4TjNoSGNIekp5Nk52RndKODJFSTEtdzl1cEhUWEV4NUpRbHh2dk5GRDdlNnpOYlo5OXhscHFIMUZ6eVB1aTZudWF0TGx3X0ZzOE5jb2g3VXdrNWZaTzhB0gG7AUFVX3lxTE9CQWFqRWhGX082WWNieWJURWhfQU9NTU9hT2puTW11OFFUZjEzeUVEQ19QQU1zNHhCdDEyN1JKeFBKT0VvQU5LX3VvVUd3NU5jNHBpUkZXTDFTTFVEQndzYmlBdEg5ai02TVRlZWN4aHA5UzQ2SWxIdFRra0hxV3RqRXYwR0JZd1RtX1Q3VlBuN1R2a28tQmVZcGNSX1hPV2xIWnI3bGxMbVhINnc1SzhtNDlQNlZpa21kQm8?oc=5",
-      "bcsTags": [
-        "International Affairs",
-        "Governance & Law"
       ]
     },
     {
@@ -393,19 +394,6 @@
       ]
     },
     {
-      "id": "ca-sci-sports-73c9373b83",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-27",
-      "title": "What did 'Godfather of AI' Geoffrey Hinton warn? A 'very bleak future' unless AI is brought under control",
-      "summary": "What did 'Godfather of AI' Geoffrey Hinton warn? A 'very bleak future' unless AI is brought under control Nacionale",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWduN2tYTGRZNEh1NWI2V3FnTVFxazFkLXZScGU4T2lsVU5QR0JFQzRPYUdOZEQ2bVJIMy1LdmcwWGpKTXYxVlNDX1hVYXZRc1JmRVJSLWJ2UG8ySDB2YmJfZXpuTjd4X2FrbW1rTG45blFfQ0JQTmlOZ09oQU5nRlEyei1YRVZKYkMzTzl0bkYwTGlGSm5hSGtBNjFDV3p4eTZfcjlUc1pMZVhEc2Z3dExGbEJndw?oc=5",
-      "bcsTags": [
-        "Science & ICT"
-      ]
-    },
-    {
       "id": "ca-sci-sports-feefae1f03",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -443,6 +431,19 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVXRuaUFxSzg0Tkw5b04xX2NBZ0JxcXF6N1h5bDZNcVpQV1JfRU1icnFhNU96TnVRc2kwWXJiUzFXY2JVc0pLYlJrSERmMEZBN08tWTh1V2hzWGU5a011MWJmeFZ5dmdaa0MxT0wzN1ZTOW9ZMHFyTEN5cDFORXlTdlJJeTcxRk9pNlJQVkhqdVhFNDNZX1ZwY2lCQ2cySnBJ?oc=5",
       "bcsTags": [
         "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-1c3e7427fd",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2027-01-01",
+      "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos",
+      "summary": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos NDTV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzc0anFPdnozdUp1cmdqeHdCTHVQT3RIV3pHcDgtNUVnRWdFVGRQUHZpT1QyT3d1cHV4Y0FKQnpQZEZIYl9faW9kTF8xWFROcm5XaEdlN0VNNEtzd0duS3ZkT1V2WHhwcVZjbVBnN1hnSzFlTDBmVXVSVmdiVm1zek5mU2o1VTVBRnRCVkY5MEcxMVE?oc=5",
+      "bcsTags": [
         "International Affairs"
       ]
     }

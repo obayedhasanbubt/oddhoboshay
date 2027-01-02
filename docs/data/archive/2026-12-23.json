@@ -1,5 +1,66 @@
 [
   {
+    "id": "dhaka-tribune-c383093e43",
+    "date": "2026-12-23",
+    "newspaperId": "dhaka-tribune",
+    "newspaper": "Dhaka Tribune",
+    "shortName": "Dhaka Tribune",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Op-Ed",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "A failure to respect our heritage",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 07:34:31 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdjRWQlNmNGFROXFZUHVUekFoci1Ebk82QVF1WnpvdUtsMXpZY2lpT2hlbzlkMDlNVjZDWGkzVGJyQzM2bVJRVU5yT1BqQ0NPR2N3WVZZMzNOdUtJcWY4cWdWUU1rX25BeGRDU2tScXJGdzlrRnpaVGI3QUdNZF8wclNRTG9WaGNZTm9nOGFmckLSAZYBQVVfeXFMTkl0MEdwcGF4a1NUX2ZJcDN3TGVRbHpNMHMweDRqRld1Q2J6eXNXdnVwdE85ZmdCTFVlVzFtQWpIT0x6N3JyNHdRQzJWT3JNeWxTeUJCU244cW9BQlJMcDlCcXdMWHV5cExQWW53azFCVExZelFWVXlKa1hzVWpaS1M4SXc3RnhZaGxlUXNKSnlkLXhJZklR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "A failure to respect our heritage Dhaka Tribune",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "A failure to respect our heritage Dhaka Tribune"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dhaka Tribune): \"A failure to respect our heritage\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "A failure to respect our heritage Dhaka Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"A failure to respect our heritage\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dhaka Tribune highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"A failure to respect our heritage\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "A failure to respect our heritage Dhaka Tribune",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "financial-express-c7febc0bc7",
     "date": "2026-12-23",
     "newspaperId": "financial-express",
